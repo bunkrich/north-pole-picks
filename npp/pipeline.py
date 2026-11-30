@@ -84,8 +84,10 @@ def fetch() -> list[dict]:
         o = omdb.by_imdb_id(records[i]["imdb_id"])
         if o:
             records[i] = catalog.build_record(details[i], o)
-    if not omdb.enabled:
-        log("OMDb: no key or daily limit reached; remaining movies use cached/TMDB ratings only")
+    if omdb.stopped:
+        log(f"OMDb stopped early ({omdb.stopped}); remaining movies use cached/TMDB ratings only")
+    elif not omdb.enabled:
+        log("OMDb: no OMDB_API_KEY set; using TMDB ratings only")
 
     catalog.dedupe_ids(records)
     finalise(records, cur)

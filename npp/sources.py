@@ -54,6 +54,10 @@ class OMDb:
     def __init__(self, api_key: str, http: Http):
         self.api_key = api_key
         self.http = http
+        self.stopped: str | None = None   # why OMDb was switched off mid-run, for the log
+
+    def _stop(self, reason: str) -> None:
+        self.api_key, self.stopped = "", reason
 
     @property
     def enabled(self) -> bool:
@@ -66,11 +70,11 @@ class OMDb:
             res = self.http.get_json(OMDB_API, {"i": imdb_id, "apikey": self.api_key},
                                      cache_if=lambda d: "limit" not in d.get("Error", "").lower())
         except HttpError as e:
-            if e.status == 401:   # daily limit reached: keep going without OMDb for the rest of this run
-                self.api_key = ""
+            if e.status == 401:   # bad/unactivated key or daily limit: finish the run without OMDb
+                self._stop(str(e))
                 return None
             raise
         if res.get("Response") == "False" and "limit" in res.get("Error", "").lower():
-            self.api_key = ""
+            self._stop(res["Error"])
             return None
         return res if res.get("Response") == "True" else None
