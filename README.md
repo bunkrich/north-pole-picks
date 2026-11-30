@@ -1,0 +1,108 @@
+# 🎄 North Pole Picks
+
+**Every Christmas movie, one score, and where to watch it.**
+Live at **[northpolepicks.com](https://northpolepicks.com)**.
+
+Rotten Tomatoes, IMDb, Metacritic and TMDB each tell part of the story, and every one of them
+is cluttered with things that aren't Christmas movies. North Pole Picks pulls them together for
+just this one genre: a single, explainable **Picks Score**, plus where each movie is streaming in
+the US right now.
+
+## How it works
+
+```mermaid
+flowchart LR
+  subgraph "GitHub Actions · daily in December"
+    A[TMDB<br/>discover by keyword] --> B[TMDB details<br/>posters · providers · trailers]
+    B --> C[OMDb<br/>IMDb · RT · Metacritic]
+    C --> D[score.py<br/>Picks Score]
+    D --> E[(data/movies.json)]
+  end
+  E -- git push --> F[Netlify build<br/>python -m npp build]
+  F --> G[Static site<br/>1 page per movie]
+```
+
+- **The dataset is the database.** `data/movies.json` is committed to the repo, sorted and
+  pretty-printed so every refresh is a reviewable git diff ("Elf left Max, arrived on Hulu").
+- **Fetching and building are separate.** Only the scheduled GitHub Action talks to the APIs.
+  Netlify builds from the committed file with no network and no secrets, so a deploy can't be
+  broken by an API outage.
+- **Cached and polite.** Raw API responses are cached (never including API keys) and reused
+  between runs, so OMDb's 1,000-a-day free tier fills in the long tail over a few runs, best-known
+  movies first.
+- **Zero dependencies.** The pipeline is standard-library Python 3.11. The site is plain HTML,
+  one stylesheet and about 60 lines of JavaScript. Every page works with JavaScript off.
+
+## The Picks Score
+
+A plain average of ratings goes wrong in three ways, and the score fixes each one
+([`npp/score.py`](npp/score.py), explained for readers at [/about](https://northpolepicks.com/about/)):
+
+1. **Different scales.** Each source is mapped onto 0–100.
+2. **Small samples lie.** Vote-based ratings are shrunk toward the catalog average with a Bayesian
+   prior, the same idea as IMDb's Top 250: `adjusted = v/(v+m)·R + m/(v+m)·C`.
+   A 40-vote TV movie at 8.9 can't outrank *Home Alone*.
+3. **Critics and audiences disagree.** A Critics score (Rotten Tomatoes, Metacritic) and an
+   Audience score (IMDb, TMDB) are computed separately, then blended 45/55. Missing sources drop
+   out and the remaining weights renormalise.
+
+Each score carries a **confidence** level (high / medium / low) from the number of sources and votes.
+
+## Run it locally
+
+```bash
+python -m unittest discover -s tests -t .   # 20 tests, no network
+python -m npp build                          # render dist/ from data/movies.json
+python -m http.server -d dist                # open http://localhost:8000
+
+# refresh the data (needs free keys from themoviedb.org and omdbapi.com)
+export TMDB_TOKEN=... OMDB_API_KEY=...
+python -m npp fetch
+```
+
+## What counts as a Christmas movie
+
+[`data/curation.json`](data/curation.json) holds the rules: the TMDB keywords that qualify a movie,
+minimum votes and runtime, hand-picked includes and excludes, and extra tags. `launch_limit`
+publishes the N best-known movies; set it to `null` to publish everything.
+
+## The dataset
+
+One record per movie in `data/movies.json`:
+
+| Field | Example | Notes |
+|---|---|---|
+| `id` | `elf-2003` | URL slug: `/movie/elf-2003/` |
+| `tmdb_id`, `imdb_id` | `10719`, `tt0319343` | |
+| `title`, `year`, `runtime`, `certification` | `Elf`, `2003`, `97`, `PG` | |
+| `overview`, `tagline`, `director`, `genres` | | |
+| `vibes` | `["comedy","family"]` | browse filters, from genres, studios and keywords |
+| `poster`, `backdrop`, `trailer` | `/abc.jpg`, YouTube key | TMDB image paths |
+| `ratings` | `{"imdb":{"value":7.1,"votes":312345},"rt":{"value":85}}` | raw, per source |
+| `score` | `{"picks":79,"critics":76,"audience":81,"confidence":"high"}` | computed |
+| `providers` | `{"flatrate":[…],"rent":[…],"buy":[…],"link":…}` | US, from JustWatch via TMDB |
+| `popularity`, `featured` | | `featured` = in the launch set |
+
+## Project layout
+
+```
+npp/
+  http.py       cached JSON client with retries and rate limiting
+  sources.py    TMDB + OMDb clients
+  catalog.py    raw API responses → clean records; load/save the dataset
+  score.py      the Picks Score
+  pipeline.py   discover → enrich → score → save
+  site.py       static site generator
+site/           stylesheet, script and static files copied into dist/
+data/           movies.json (the dataset) and curation.json (the rules)
+tests/          unit tests with fixtures
+```
+
+## Credits
+
+Built by **Brent Unkrich** ([@bunkrich](https://github.com/bunkrich)) with Claude. Sister site:
+[Clubhouse Tonight](https://clubhousetonight.com).
+
+Movie data and images from [TMDB](https://www.themoviedb.org). Streaming availability from
+[JustWatch](https://www.justwatch.com). Ratings via [OMDb](https://www.omdbapi.com).
+This product uses the TMDB API but is not endorsed or certified by TMDB.

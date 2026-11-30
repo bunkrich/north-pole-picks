@@ -1,0 +1,47 @@
+# Pulls fresh data from TMDB + OMDb and commits data/movies.json if anything changed.
+# Netlify sees the commit and redeploys. Daily in December, weekly the rest of the year.
+name: Refresh data
+on:
+  schedule:
+    - cron: "17 9 * 12 *"     # every day in December, 4:17 AM ET
+    - cron: "17 9 * 1-11 1"   # Mondays the rest of the year
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      # API responses are cached between runs (keys are never part of the cache), so OMDb's
+      # 1,000/day free tier fills in the long tail over a few days instead of failing.
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: api-cache-${{ github.run_id }}
+          restore-keys: api-cache-
+      - name: Fetch + score
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+        run: python -m npp fetch
+      - name: Tests still pass on fresh data
+        run: python -m unittest discover -s tests -t . && python -m npp build
+      - name: Commit if changed
+        run: |
+          git diff --quiet data/movies.json && { echo "No changes"; exit 0; }
+          git config user.name "north-pole-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/movies.json
+          git commit -m "data: refresh $(date -u +%Y-%m-%d) ($(python -c 'import json;print(len(json.load(open("data/movies.json"))))') movies)"
+          git push

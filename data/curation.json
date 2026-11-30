@@ -1,0 +1,10 @@
+{
+ "_about": "Hand-editable rules for what counts as a Christmas movie. TMDB keywords are matched by name at run time. include/exclude/vibes use TMDB movie ids.",
+ "keywords": ["christmas", "christmas party", "christmas eve", "santa claus", "christmas tree", "christmas spirit", "christmas movie"],
+ "min_votes": 3,
+ "min_runtime": 20,
+ "launch_limit": 150,
+ "include": [],
+ "exclude": [],
+ "vibes": {}
+}

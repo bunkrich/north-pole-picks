@@ -1,0 +1,104 @@
+"""The data pipeline: discover → enrich → score → save.
+
+    python -m npp fetch      pull everything from TMDB + OMDb into data/movies.json
+    python -m npp score      re-score data/movies.json without any network calls
+    python -m npp build      render the static site into dist/ (no network)
+
+Raw API responses are cached in .cache/ (keyed without API keys), so a re-run only pays
+for what changed, and OMDb's 1,000-requests-a-day free tier fills in over a few runs:
+movies people actually know are looked up first.
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+from pathlib import Path
+
+from . import catalog
+from .http import Http
+from .score import score_all
+from .sources import TMDB, OMDb
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+CATALOG = DATA / "movies.json"
+CURATION = DATA / "curation.json"
+CACHE = ROOT / ".cache"
+
+
+def log(msg: str) -> None:
+    print(msg, file=sys.stderr, flush=True)
+
+
+def load_curation() -> dict:
+    return json.loads(CURATION.read_text())
+
+
+def notability(r: dict) -> int:
+    """How well known a movie is. Drives the launch set and OMDb lookup order."""
+    rt = r.get("ratings", {})
+    return max(rt.get("imdb", {}).get("votes", 0), rt.get("tmdb", {}).get("votes", 0) * 8)
+
+
+def mark_featured(records: list[dict], limit: int | None) -> None:
+    """The launch set: the `limit` best-known movies. limit=None publishes everything."""
+    ranked = sorted(records, key=notability, reverse=True)
+    keep = {r["tmdb_id"] for r in (ranked if limit is None else ranked[:limit])}
+    for r in records:
+        r["featured"] = r["tmdb_id"] in keep
+
+
+def fetch() -> list[dict]:
+    cur = load_curation()
+    tmdb = TMDB(os.environ.get("TMDB_TOKEN", ""), Http(CACHE / "tmdb", min_interval=0.03))
+    omdb = OMDb(os.environ.get("OMDB_API_KEY", ""), Http(CACHE / "omdb", ttl_seconds=30 * 24 * 3600, min_interval=0.1))
+    exclude, include = set(cur["exclude"]), set(cur["include"])
+
+    kw = tmdb.keyword_ids(cur["keywords"])
+    log(f"keywords: {kw}")
+    missing = set(cur["keywords"]) - set(kw)
+    if missing:
+        log(f"  (no exact TMDB keyword for: {sorted(missing)})")
+
+    candidates: dict[int, dict] = {}
+    for m in tmdb.discover(list(kw.values())):
+        if m["id"] not in exclude and (m.get("vote_count", 0) >= cur["min_votes"] or m["id"] in include):
+            candidates[m["id"]] = m
+    for tid in include - set(candidates):
+        candidates[tid] = {"id": tid}
+    log(f"candidates: {len(candidates)}")
+
+    details = []
+    for i, tid in enumerate(candidates, 1):
+        d = tmdb.details(tid)
+        if (d.get("runtime") or 0) >= cur["min_runtime"] or tid in include:
+            details.append(d)
+        if i % 250 == 0:
+            log(f"  details {i}/{len(candidates)}")
+
+    # build without OMDb first so we can rank by notability, then enrich best-known first
+    records = [catalog.build_record(d) for d in details]
+    order = sorted(range(len(details)), key=lambda i: notability(records[i]), reverse=True)
+    for i in order:
+        o = omdb.by_imdb_id(records[i]["imdb_id"])
+        if o:
+            records[i] = catalog.build_record(details[i], o)
+    if not omdb.enabled:
+        log("OMDb: no key or daily limit reached; remaining movies use cached/TMDB ratings only")
+
+    catalog.dedupe_ids(records)
+    finalise(records, cur)
+    log(f"done: {len(records)} movies, {sum(r['featured'] for r in records)} featured, "
+        f"{tmdb.http.live_requests} TMDB + {omdb.http.live_requests} OMDb live requests")
+    return records
+
+
+def finalise(records: list[dict], cur: dict) -> None:
+    """Steps that need no network: curation overrides, scores, and the launch set."""
+    for r in records:
+        extra = cur.get("vibes", {}).get(str(r["tmdb_id"]))
+        if extra:
+            r["vibes"] = sorted(set(r["vibes"]) | set(extra))
+    score_all(records)
+    mark_featured(records, cur.get("launch_limit"))

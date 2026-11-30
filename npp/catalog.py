@@ -1,0 +1,150 @@
+"""The catalog: turns raw TMDB + OMDb responses into one clean, flat record per movie,
+and reads/writes the committed dataset (data/movies.json).
+
+The record shape is the contract between the pipeline and the site. It's documented in
+README.md ("The dataset") and checked by tests/test_catalog.py.
+"""
+from __future__ import annotations
+
+import json
+import re
+import unicodedata
+from pathlib import Path
+
+US = "US"
+
+# TMDB genre / keyword / company → our "vibes" (the filters people actually browse by)
+GENRE_VIBES = {
+    "Animation": "animated", "Comedy": "comedy", "Romance": "romance", "Family": "family",
+    "Music": "musical", "Action": "action", "Thriller": "action", "Horror": "horror",
+    "Drama": "drama", "Fantasy": "magic",
+}
+COMPANY_VIBES = {"hallmark": "hallmark", "lifetime": "lifetime", "netflix": "netflix-original"}
+KEYWORD_VIBES = {"musical": "musical", "holiday romance": "romance", "christmas horror": "horror"}
+
+
+def slugify(title: str, year: int | None) -> str:
+    s = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"['’]", "", s)
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return f"{s}-{year}" if year else s
+
+
+def _year(date: str | None) -> int | None:
+    return int(date[:4]) if date and len(date) >= 4 and date[:4].isdigit() else None
+
+
+def _num(v: str | None, cast=float):
+    """OMDb returns everything as strings, with 'N/A' for missing and commas in vote counts."""
+    if not v or v == "N/A":
+        return None
+    try:
+        return cast(v.replace(",", "").replace("%", "").split("/")[0])
+    except ValueError:
+        return None
+
+
+def _certification(details: dict) -> str | None:
+    for country in details.get("release_dates", {}).get("results", []):
+        if country.get("iso_3166_1") == US:
+            for rel in sorted(country.get("release_dates", []), key=lambda r: r.get("type", 9)):
+                if rel.get("certification"):
+                    return rel["certification"]
+    return None
+
+
+def _trailer(details: dict) -> str | None:
+    vids = [v for v in details.get("videos", {}).get("results", [])
+            if v.get("site") == "YouTube" and v.get("type") == "Trailer"]
+    vids.sort(key=lambda v: (not v.get("official"), v.get("published_at", "")))
+    return vids[0]["key"] if vids else None
+
+
+def _providers(details: dict) -> dict:
+    us = details.get("watch/providers", {}).get("results", {}).get(US, {})
+    out = {"link": us.get("link")}
+    for kind in ("flatrate", "free", "ads", "rent", "buy"):
+        items = sorted(us.get(kind, []), key=lambda p: p.get("display_priority", 99))
+        out[kind] = [{"id": p["provider_id"], "name": p["provider_name"], "logo": p.get("logo_path")} for p in items]
+    return out
+
+
+def _omdb_ratings(omdb: dict | None) -> dict:
+    if not omdb:
+        return {}
+    r: dict = {}
+    imdb, votes = _num(omdb.get("imdbRating")), _num(omdb.get("imdbVotes"), int)
+    if imdb is not None:
+        r["imdb"] = {"value": imdb, "votes": votes or 0}
+    for src in omdb.get("Ratings", []):
+        if src.get("Source") == "Rotten Tomatoes" and (v := _num(src.get("Value"), int)) is not None:
+            r["rt"] = {"value": v}
+    if (mc := _num(omdb.get("Metascore"), int)) is not None:
+        r["metacritic"] = {"value": mc}
+    return r
+
+
+def vibes_for(details: dict) -> list[str]:
+    v = {GENRE_VIBES[g["name"]] for g in details.get("genres", []) if g["name"] in GENRE_VIBES}
+    for c in details.get("production_companies", []):
+        v |= {tag for key, tag in COMPANY_VIBES.items() if key in c.get("name", "").lower()}
+    for k in details.get("keywords", {}).get("keywords", []):
+        if (tag := KEYWORD_VIBES.get(k["name"].lower())):
+            v.add(tag)
+    year = _year(details.get("release_date"))
+    if year and year < 1975:
+        v.add("classic")
+    return sorted(v)
+
+
+def build_record(details: dict, omdb: dict | None = None) -> dict:
+    """One movie, flattened. Everything the site needs and nothing it doesn't."""
+    year = _year(details.get("release_date"))
+    ratings = {"tmdb": {"value": details.get("vote_average") or None, "votes": details.get("vote_count") or 0}}
+    if not ratings["tmdb"]["value"]:
+        ratings.pop("tmdb")
+    ratings |= _omdb_ratings(omdb)
+    return {
+        "id": slugify(details["title"], year),
+        "tmdb_id": details["id"],
+        "imdb_id": details.get("external_ids", {}).get("imdb_id") or details.get("imdb_id"),
+        "title": details["title"],
+        "original_title": details.get("original_title"),
+        "year": year,
+        "release_date": details.get("release_date") or None,
+        "runtime": details.get("runtime") or None,
+        "certification": _certification(details),
+        "overview": (details.get("overview") or "").strip(),
+        "tagline": (details.get("tagline") or "").strip() or None,
+        "genres": [g["name"] for g in details.get("genres", [])],
+        "vibes": vibes_for(details),
+        "keywords": sorted(k["name"] for k in details.get("keywords", {}).get("keywords", [])),
+        "poster": details.get("poster_path"),
+        "backdrop": details.get("backdrop_path"),
+        "trailer": _trailer(details),
+        "director": omdb.get("Director") if omdb and omdb.get("Director") != "N/A" else None,
+        "popularity": round(details.get("popularity") or 0, 2),
+        "ratings": ratings,
+        "providers": _providers(details),
+    }
+
+
+def dedupe_ids(records: list[dict]) -> None:
+    """Two movies with the same title and year get the TMDB id appended to the second slug."""
+    seen: set[str] = set()
+    for r in sorted(records, key=lambda r: r["tmdb_id"]):
+        if r["id"] in seen:
+            r["id"] = f"{r['id']}-{r['tmdb_id']}"
+        seen.add(r["id"])
+
+
+# -- the committed dataset ----------------------------------------------------------------------
+def load(path: Path) -> list[dict]:
+    return json.loads(path.read_text()) if path.exists() else []
+
+
+def save(path: Path, records: list[dict]) -> None:
+    """Sorted by TMDB id with one key per line, so a weekly refresh produces a readable git diff."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    records = sorted(records, key=lambda r: r["tmdb_id"])
+    path.write_text(json.dumps(records, indent=1, ensure_ascii=False, sort_keys=False) + "\n")
