@@ -98,6 +98,12 @@ data/           movies.json (the dataset) and curation.json (the rules)
 tests/          unit tests with fixtures
 ```
 
+## Licensing note: non-commercial
+
+The TMDB API key is registered for **non-commercial use**. Before adding anything that earns money
+(ads, affiliate links such as Amazon or streaming referral links, sponsorships, paid features),
+get a commercial agreement with TMDB first and check OMDb's and JustWatch's terms too.
+
 ## Credits
 
 Built by **Brent Unkrich** ([@bunkrich](https://github.com/bunkrich)) with Claude. Sister site:
