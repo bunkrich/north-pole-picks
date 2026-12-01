@@ -19,7 +19,7 @@ GENRE_VIBES = {
     "Music": "musical", "Action": "action", "Thriller": "action", "Horror": "horror",
     "Drama": "drama", "Fantasy": "magic",
 }
-COMPANY_VIBES = {"hallmark": "hallmark", "lifetime": "lifetime", "netflix": "netflix-original"}
+COMPANY_VIBES = {"hallmark": "hallmark", "crown media": "hallmark", "lifetime": "lifetime", "netflix": "netflix-original"}
 KEYWORD_VIBES = {"musical": "musical", "holiday romance": "romance", "christmas horror": "horror"}
 
 

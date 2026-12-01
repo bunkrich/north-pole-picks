@@ -153,3 +153,15 @@ class BigCatalog(unittest.TestCase):
             self.assertIn(f"browse all {len(records)}", index)            # no-JS note
             self.assertEqual(len(json.loads((out / "movies.json").read_text())), len(records))  # JS gets them all
             self.assertTrue((out / "movie" / "m-149" / "index.html").exists())                   # every page built
+
+
+class Unrated(unittest.TestCase):
+    def test_movie_with_no_ratings_says_too_new(self):
+        new = catalog.build_record(fixture("tmdb_elf.json") | {"vote_count": 0, "vote_average": 0})
+        new["ratings"] = {}
+        pipeline.finalise([new], {"launch_limit": None})
+        self.assertIsNone(new["score"]["picks"])
+        html = site.movie_page(new, "Dec 1, 2026")
+        self.assertIn("Too new to score", html)
+        self.assertNotIn("Picks Score None", html)
+        self.assertNotIn('class="scorebox"', html)

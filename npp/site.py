@@ -233,6 +233,11 @@ def movie_page(m: dict, updated: str = "") -> str:
             '<a href="/about/">How we score</a></p>')
     sub = "".join(f'<li><span>{n}</span><b>{s[k]}</b></li>'
                   for n, k in (("Audience", "audience"), ("Critics", "critics"), ("Crowd", "crowd")) if s.get(k) is not None)
+    scorebox = (f'<div class="scorebox">{score_badge(s, "big")}<div><h2>Picks Score</h2><ul class="sub">{sub}</ul>'
+                f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/about/">how it works</a></p></div></div>'
+                if s.get("picks") is not None else
+                '<p class="muted noscore"><span class="badge">Too new to score</span> Not enough ratings yet. '
+                'We\'ll score it once people start watching.</p>')
     only = ('<p class="muted aonly"><span class="badge">Audience-only</span> No critics score yet, so this one is '
             'based on audience ratings alone.</p>' if s.get("audience_only") else "")
     watch = (provider_row("Stream", p.get("flatrate", [])) + provider_row("Free", p.get("free", []) + p.get("ads", []))
@@ -253,7 +258,8 @@ def movie_page(m: dict, updated: str = "") -> str:
         tags = '<a class="tag" href="/#secretly">🎁 Secretly Christmas</a>' + tags
     sv = streams(m)
     where = f"Stream it on {', '.join(x['name'] for x in sv[:3])}." if sv else ""
-    desc = f"{m['title']} ({m['year']}): Picks Score {s.get('picks', '–')}. {where} {m['overview'][:120]}".strip()
+    rated = f"Picks Score {s['picks']}." if s.get("picks") is not None else "New, not scored yet."
+    desc = f"{m['title']} ({m['year']}): {rated} {where} {m['overview'][:120]}".strip()
     body = f"""<main class="movie">
 <div class="backdrop"{backdrop}></div>
 <article class="wrap mv">
@@ -262,8 +268,7 @@ def movie_page(m: dict, updated: str = "") -> str:
     <h1>{e(m["title"])}</h1>
     <p class="meta">{e(meta_line(m))}{" · " + e(", ".join(m["genres"][:3])) if m["genres"] else ""}</p>
     {f'<p class="tagline">{e(m["tagline"])}</p>' if m.get("tagline") else ""}
-    <div class="scorebox">{score_badge(s, "big")}<div><h2>Picks Score</h2><ul class="sub">{sub}</ul>
-      <p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/about/">how it works</a></p></div></div>
+    {scorebox}
     {only}
     <p class="overview">{e(m["overview"])}</p>
     {f'<p class="muted">Directed by {e(m["director"])}</p>' if m.get("director") else ""}
