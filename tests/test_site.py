@@ -39,3 +39,31 @@ class SiteBuild(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SecretlyChristmas(unittest.TestCase):
+    def test_flagged_movies_get_their_own_section(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        dh = catalog.build_record(fixture("tmdb_elf.json") | {"id": 562, "title": "Die Hard", "release_date": "1988-07-15"})
+        records = [elf, dh]
+        pipeline.finalise(records, {"launch_limit": None, "secretly_christmas": {"562": "Die Hard"}})
+        self.assertEqual([r["secretly"] for r in records], [False, True])
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "dist"
+            site.build(records, out, updated="Dec 1, 2026")
+            index = (out / "index.html").read_text()
+            main, secret = index.split('id="secretly"')
+            self.assertIn("/movie/elf-2003/", main)
+            self.assertNotIn("/movie/die-hard-1988/", main)
+            self.assertIn("/movie/die-hard-1988/", secret)
+            self.assertTrue(json.loads((out / "movies.json").read_text())[1]["x"] in (True, False))
+
+
+class RunLog(unittest.TestCase):
+    def test_entry_counts_changes(self):
+        old = [{"tmdb_id": 1, "score": {"picks": 70}, "providers": {}}, {"tmdb_id": 2, "score": {}, "providers": {}}]
+        new = [{"tmdb_id": 1, "score": {"picks": 75}, "providers": {}, "ratings": {"imdb": {}}},
+               {"tmdb_id": 3, "score": {}, "providers": {}, "ratings": {}}]
+        e = pipeline.run_entry(old, new, {"omdb": "ok"})
+        self.assertEqual((e["status"], e["added"], e["removed"], e["changed"], e["with_imdb"]), ("ok", 1, 1, 1, 1))
+        self.assertEqual(pipeline.run_entry(old, new, {"omdb": "no key"})["status"], "partial")

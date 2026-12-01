@@ -51,7 +51,7 @@ Each score carries a **confidence** level (high / medium / low) from the number 
 ## Run it locally
 
 ```bash
-python -m unittest discover -s tests -t .   # 20 tests, no network
+python -m unittest discover -s tests -t .   # unit tests, no network
 python -m npp build                          # render dist/ from data/movies.json
 python -m http.server -d dist                # open http://localhost:8000
 
@@ -60,11 +60,21 @@ export TMDB_TOKEN=... OMDB_API_KEY=...
 python -m npp fetch
 ```
 
+## Run log
+
+Every scheduled refresh appends one line to [`data/runs.jsonl`](data/runs.jsonl), even when nothing
+changed or the run failed: status (`ok` / `partial` / `failed`), how many movies were added, removed or
+changed (score or where-to-watch), how many have IMDb ratings, live API requests, and why OMDb stopped
+if it did (bad key vs. daily limit). It's the project's honest operating history.
+
 ## What counts as a Christmas movie
 
 [`data/curation.json`](data/curation.json) holds the rules: the TMDB keywords that qualify a movie,
-minimum votes and runtime, hand-picked includes and excludes, and extra tags. `launch_limit`
-publishes the N best-known movies; set it to `null` to publish everything.
+minimum votes and runtime, hand-picked includes and excludes, and extra tags. `secretly_christmas`
+lists movies that are *set* at Christmas but aren't *about* it (Die Hard, Carol, Eyes Wide Shut): they
+stay in the dataset but get their own "Secretly Christmas" section instead of the main ranking. `launch_limit`
+publishes the N best-known movies (`secretly_launch_limit` for that section); set them to `null`
+to publish everything.
 
 ## The dataset
 

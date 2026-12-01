@@ -113,6 +113,8 @@ def card(m: dict) -> str:
 
 
 def index_page(movies: list[dict], updated: str) -> str:
+    main = [m for m in movies if not m.get("secretly")]
+    secret = [m for m in movies if m.get("secretly")]
     vibes = sorted({v for m in movies for v in m["vibes"] if v in VIBE_LABELS}, key=list(VIBE_LABELS).index)
     services = sorted({p["name"] for m in movies for p in streams(m)})
     pills = '<button class="pill" aria-pressed="true" data-vibe="">All</button>' + "".join(
@@ -121,7 +123,7 @@ def index_page(movies: list[dict], updated: str) -> str:
     body = f"""<main>
 <section class="hero wrap">
   <h1>Every Christmas movie, ranked.</h1>
-  <p>One score from critics and audiences, and where to stream it tonight. {len(movies)} movies, updated {e(updated)}.</p>
+  <p>One score from critics and audiences, and where to stream it tonight. {len(main)} movies, updated {e(updated)}.</p>
 </section>
 <section id="browse" class="wrap">
   <div class="tools">
@@ -131,8 +133,13 @@ def index_page(movies: list[dict], updated: str) -> str:
       <option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select>
   </div>
   <div class="pills" role="group" aria-label="Filter by vibe">{pills}</div>
-  <p class="count" id="count" aria-live="polite">{len(movies)} movies</p>
-  <div class="grid" id="grid">{"".join(card(m) for m in movies)}</div>
+  <p class="count" id="count" aria-live="polite">{len(main)} movies</p>
+  <div class="grid" id="grid">{"".join(card(m) for m in main)}</div>
+</section>
+<section id="secretly" class="wrap secretly">
+  <h2>🎁 Secretly Christmas</h2>
+  <p class="muted">Great movies that happen at Christmas but aren't really about it. Yes, Die Hard is here. Argue amongst yourselves.</p>
+  <div class="grid" id="grid-secretly">{"".join(card(m) for m in secret)}</div>
 </section>
 </main>"""
     return page("Best Christmas Movies Ranked, Plus Where to Stream · North Pole Picks",
@@ -167,6 +174,8 @@ def movie_page(m: dict) -> str:
                if m.get("trailer") else "")
     backdrop = f' style="--bd:url({IMG}/w1280{e(m["backdrop"])})"' if m.get("backdrop") else ""
     tags = "".join(f'<a class="tag" href="/#{v}">{VIBE_LABELS[v]}</a>' for v in m["vibes"] if v in VIBE_LABELS)
+    if m.get("secretly"):
+        tags = '<a class="tag" href="/#secretly">🎁 Secretly Christmas</a>' + tags
     sv = streams(m)
     where = f"Stream it on {', '.join(x['name'] for x in sv[:3])}." if sv else ""
     desc = f"{m['title']} ({m['year']}): Picks Score {s.get('picks', '–')}. {where} {m['overview'][:120]}".strip()
@@ -237,7 +246,7 @@ def client_json(movies: list[dict]) -> str:
     """Only what the filters need: about 150 bytes a movie."""
     rows = [{"id": m["id"], "t": m["title"], "y": m["year"], "rt": m["runtime"], "c": m.get("certification"),
              "p": m["poster"], "s": (m.get("score") or {}).get("picks"), "pop": m["popularity"], "v": m["vibes"],
-             "w": [x["name"] for x in streams(m)]} for m in movies]
+             "w": [x["name"] for x in streams(m)], "x": bool(m.get("secretly"))} for m in movies]
     return json.dumps(rows, separators=(",", ":"), ensure_ascii=False)
 
 

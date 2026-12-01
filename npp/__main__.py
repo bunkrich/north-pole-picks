@@ -13,7 +13,16 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     if args.command in ("fetch", "all"):
-        catalog.save(pipeline.CATALOG, pipeline.fetch())
+        old = catalog.load(pipeline.CATALOG)
+        try:
+            records, stats = pipeline.fetch()
+        except Exception as e:  # log the failure honestly, then fail the job
+            pipeline.append_run(pipeline.run_entry(old, old, {}, status="failed", error=f"{type(e).__name__}: {e}"))
+            raise
+        entry = pipeline.run_entry(old, records, stats)
+        pipeline.append_run(entry)
+        catalog.save(pipeline.CATALOG, records)
+        pipeline.log(f"run log: {entry}")
     if args.command == "score":
         records = catalog.load(pipeline.CATALOG)
         pipeline.finalise(records, pipeline.load_curation())

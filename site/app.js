@@ -2,10 +2,12 @@
 // Without JavaScript the full grid still shows; this only re-orders and hides cards.
 (() => {
   const $ = (s) => document.querySelector(s);
-  const grid = $("#grid"), count = $("#count"), q = $("#q"), svc = $("#svc"), sort = $("#sort");
+  const grid = $("#grid"), secretGrid = $("#grid-secretly"), count = $("#count");
+  const q = $("#q"), svc = $("#svc"), sort = $("#sort");
   if (!grid) return;
 
-  const cards = new Map([...grid.children].map((el) => [el.dataset.id, el]));
+  // "Secretly Christmas" movies (set at Christmas, not about it) live in their own grid below the main ranking
+  const cards = new Map([...grid.children, ...(secretGrid?.children ?? [])].map((el) => [el.dataset.id, el]));
   const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, "");
   const state = { q: "", vibe: location.hash.slice(1), svc: "", sort: "picks" };
   let rows = [];
@@ -24,10 +26,14 @@
       .filter((r) => (!state.vibe || r.v.includes(state.vibe)) && (!state.svc || r.w.includes(state.svc))
         && terms.every((t) => r.search.includes(t)))
       .sort(sorters[state.sort]);
-    const frag = document.createDocumentFragment();
-    for (const r of shown) frag.append(cards.get(r.id));
-    grid.replaceChildren(frag);
-    count.textContent = shown.length ? `${shown.length} ${shown.length === 1 ? "movie" : "movies"}` : "No movies match. Try another filter.";
+    const main = shown.filter((r) => !r.x), secret = shown.filter((r) => r.x);
+    grid.replaceChildren(...main.map((r) => cards.get(r.id)));
+    if (secretGrid) {
+      secretGrid.replaceChildren(...secret.map((r) => cards.get(r.id)));
+      secretGrid.parentElement.hidden = secret.length === 0;
+    }
+    count.textContent = main.length ? `${main.length} ${main.length === 1 ? "movie" : "movies"}`
+      : secret.length ? "Only in Secretly Christmas below." : "No movies match. Try another filter.";
     document.querySelectorAll(".pill").forEach((p) => p.setAttribute("aria-pressed", String(p.dataset.vibe === state.vibe)));
   }
 

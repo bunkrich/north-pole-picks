@@ -25,6 +25,7 @@ DATA = ROOT / "data"
 CATALOG = DATA / "movies.json"
 CURATION = DATA / "curation.json"
 CACHE = ROOT / ".cache"
+RUNLOG = DATA / "runs.jsonl"
 
 
 def log(msg: str) -> None:
@@ -41,15 +42,18 @@ def notability(r: dict) -> int:
     return max(rt.get("imdb", {}).get("votes", 0), rt.get("tmdb", {}).get("votes", 0) * 8)
 
 
-def mark_featured(records: list[dict], limit: int | None) -> None:
-    """The launch set: the `limit` best-known movies. limit=None publishes everything."""
-    ranked = sorted(records, key=notability, reverse=True)
-    keep = {r["tmdb_id"] for r in (ranked if limit is None else ranked[:limit])}
+def mark_featured(records: list[dict], limit: int | None, secretly_limit: int | None = None) -> None:
+    """The launch set: the `limit` best-known Christmas movies, plus the `secretly_limit` best-known
+    "Secretly Christmas" ones (those don't take spots from the main list). None publishes everything."""
+    keep: set[int] = set()
+    for group, n in ((False, limit), (True, secretly_limit if secretly_limit is not None else limit)):
+        ranked = sorted((r for r in records if bool(r.get("secretly")) == group), key=notability, reverse=True)
+        keep |= {r["tmdb_id"] for r in (ranked if n is None else ranked[:n])}
     for r in records:
         r["featured"] = r["tmdb_id"] in keep
 
 
-def fetch() -> list[dict]:
+def fetch() -> tuple[list[dict], dict]:
     cur = load_curation()
     tmdb = TMDB(os.environ.get("TMDB_TOKEN", ""), Http(CACHE / "tmdb", min_interval=0.03))
     omdb = OMDb(os.environ.get("OMDB_API_KEY", ""), Http(CACHE / "omdb", ttl_seconds=30 * 24 * 3600, min_interval=0.1))
@@ -93,14 +97,48 @@ def fetch() -> list[dict]:
     finalise(records, cur)
     log(f"done: {len(records)} movies, {sum(r['featured'] for r in records)} featured, "
         f"{tmdb.http.live_requests} TMDB + {omdb.http.live_requests} OMDb live requests")
-    return records
+    stats = {"tmdb_requests": tmdb.http.live_requests, "omdb_requests": omdb.http.live_requests,
+             "omdb": "ok" if omdb.enabled else ("stopped: " + omdb.stopped if omdb.stopped else "no key")}
+    return records, stats
 
 
 def finalise(records: list[dict], cur: dict) -> None:
     """Steps that need no network: curation overrides, scores, and the launch set."""
+    secretly = cur.get("secretly_christmas", {})
     for r in records:
         extra = cur.get("vibes", {}).get(str(r["tmdb_id"]))
         if extra:
             r["vibes"] = sorted(set(r["vibes"]) | set(extra))
+        r["secretly"] = str(r["tmdb_id"]) in secretly
     score_all(records)
-    mark_featured(records, cur.get("launch_limit"))
+    mark_featured(records, cur.get("launch_limit"), cur.get("secretly_launch_limit"))
+
+
+# -- run log ------------------------------------------------------------------------------------
+def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None = None, error: str | None = None) -> dict:
+    """One honest line per refresh: what ran, what changed, and anything that needed a human."""
+    from datetime import datetime, timezone
+    before, after = {r["tmdb_id"]: r for r in old}, {r["tmdb_id"]: r for r in new}
+    changed = sum(1 for k in before.keys() & after.keys()
+                  if (before[k].get("score"), before[k].get("providers")) != (after[k].get("score"), after[k].get("providers")))
+    if status is None:
+        status = "ok" if stats.get("omdb") == "ok" else "partial"
+    entry = {
+        "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "status": status,                      # ok | partial | failed
+        "movies": len(after),
+        "added": len(after.keys() - before.keys()),
+        "removed": len(before.keys() - after.keys()),
+        "changed": changed,                    # score or where-to-watch changed
+        "with_imdb": sum(1 for r in new if "imdb" in r.get("ratings", {})),
+        **stats,
+    }
+    if error:
+        entry["error"] = error
+    return entry
+
+
+def append_run(entry: dict) -> None:
+    RUNLOG.parent.mkdir(parents=True, exist_ok=True)
+    with RUNLOG.open("a") as f:
+        f.write(json.dumps(entry, ensure_ascii=False) + "\n")
