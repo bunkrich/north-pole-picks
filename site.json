@@ -2,8 +2,12 @@
  "_about": "Public site settings. Analytics IDs are public by design (they ship in every page). Empty = off.",
  "base_url": "https://northpolepicks.com",
  "analytics": {
-  "live_hosts": ["northpolepicks.com", "www.northpolepicks.com"],
+  "live_hosts": [
+   "northpolepicks.com",
+   "www.northpolepicks.com"
+  ],
   "cloudflare_token": "",
-  "umami_website_id": ""
+  "umami_website_id": "cfb9dce1-a6ac-41b5-8f97-0c982d277fe9",
+  "_note": "Umami site is shared across BUNKRICH projects (Clubhouse Tonight, North Pole Picks...); filter by hostname in the dashboard."
  }
 }
