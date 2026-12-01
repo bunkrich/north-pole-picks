@@ -6,7 +6,7 @@
    "northpolepicks.com",
    "www.northpolepicks.com"
   ],
-  "cloudflare_token": "",
+  "cloudflare_token": "840a0625f7af421caf7176fa6954c644",
   "umami_website_id": "cfb9dce1-a6ac-41b5-8f97-0c982d277fe9",
   "_note": "Umami site is shared across BUNKRICH projects (Clubhouse Tonight, North Pole Picks...); filter by hostname in the dashboard."
  }
