@@ -105,6 +105,33 @@ class MoviePage(unittest.TestCase):
         self.assertIn("Audience-only", site.movie_page(elf))
 
 
+class RatingsDisplay(unittest.TestCase):
+    """Only TMDB's rating is republished; IMDb, RT and Metacritic numbers stay out of every page."""
+
+    def test_only_tmdb_rating_is_shown(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        pipeline.finalise([elf], {"launch_limit": None})
+        r = elf["ratings"]
+        self.assertTrue({"imdb", "rt", "metacritic"} <= set(r))   # the fixture has all of them
+        html = site.movie_page(elf, "Dec 1, 2026")
+        self.assertIn(f'{r["tmdb"]["value"]:.1f}', html)
+        self.assertNotIn(f'{r["rt"]["value"]}%', html)
+        self.assertNotIn(f'<b>{r["metacritic"]["value"]}</b>', html)
+        self.assertNotIn(f'{r["imdb"]["votes"]:,}', html)
+        self.assertNotIn(f'<b>{r["imdb"]["value"]:.1f}', html)
+        self.assertNotIn("aggregateRating", html)
+
+    def test_built_site_leaks_no_raw_third_party_ratings(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        pipeline.finalise([elf], {"launch_limit": None})
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "dist"
+            site.build([elf], out, updated="Dec 1, 2026")
+            text = "".join(p.read_text() for p in out.rglob("*") if p.suffix in (".html", ".json", ".xml"))
+            self.assertNotIn(f'{elf["ratings"]["imdb"]["votes"]:,}', text)
+            self.assertNotIn(str(elf["ratings"]["imdb"]["votes"]), text)
+
+
 class CacheBusting(unittest.TestCase):
     def test_assets_carry_a_content_hash(self):
         html = site.page("t", "d", "/", "", scripts=f'<script src="{site.asset("app.js")}"></script>')

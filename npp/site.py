@@ -50,6 +50,10 @@ SERVICES = [  # (key, label, provider-name prefixes)
 ]
 SERVICE_LABELS = {k: label for k, label, _ in SERVICES} | {"free": "Free"}
 
+# Third-party ratings allowed to appear as raw numbers on the site. Add a source here only once its
+# terms (or a written grant) cover public display.
+PUBLIC_RATINGS = {"tmdb"}
+
 e = lambda s: escape(str(s), quote=True) if s is not None else ""
 
 
@@ -212,12 +216,15 @@ def provider_row(label: str, items: list[dict]) -> str:
 
 def movie_page(m: dict, updated: str = "") -> str:
     s, r, p = m.get("score") or {}, m.get("ratings", {}), m.get("providers", {})
+    # Only TMDB's rating is shown as a raw number: its API terms cover display with attribution.
+    # IMDb, Rotten Tomatoes and Metacritic feed the Picks Score but are never republished as-is
+    # until there's written permission to display them (see PUBLIC_RATINGS).
     src = []
-    if "rt" in r: src.append(("Rotten Tomatoes", f'{r["rt"]["value"]}%'))
-    if "metacritic" in r: src.append(("Metacritic", f'{r["metacritic"]["value"]}'))
-    if "imdb" in r: src.append(("IMDb", f'{r["imdb"]["value"]:.1f}<small> · {r["imdb"]["votes"]:,} votes</small>'))
-    if "tmdb" in r: src.append(("TMDB", f'{r["tmdb"]["value"]:.1f}<small> · {r["tmdb"]["votes"]:,} votes</small>'))
+    if "tmdb" in r and "tmdb" in PUBLIC_RATINGS:
+        src.append(("TMDB", f'{r["tmdb"]["value"]:.1f}<small> · {r["tmdb"]["votes"]:,} votes</small>'))
     srcs = "".join(f"<li><span>{n}</span><b>{v}</b></li>" for n, v in src)
+    note = ('<p class="muted small">The Picks Score also draws on IMDb, Rotten Tomatoes and Metacritic. '
+            '<a href="/about/">How we score</a></p>')
     sub = "".join(f'<li><span>{n}</span><b>{s[k]}</b></li>'
                   for n, k in (("Audience", "audience"), ("Critics", "critics"), ("Crowd", "crowd")) if s.get(k) is not None)
     only = ('<p class="muted aonly"><span class="badge">Audience-only</span> No critics score yet, so this one is '
@@ -260,15 +267,14 @@ def movie_page(m: dict, updated: str = "") -> str:
 </article>
 <section class="wrap two">
   <div><h2>Where to watch</h2>{watch}</div>
-  <div><h2>Ratings</h2><ul class="srcs">{srcs}</ul></div>
+  <div><h2>Ratings</h2><ul class="srcs">{srcs}</ul>{note}</div>
 </section>
 </main>"""
     ld = {"@context": "https://schema.org", "@type": "Movie", "name": m["title"], "datePublished": m.get("release_date"),
           "description": m["overview"], "image": f"{IMG}/w500{m['poster']}" if m.get("poster") else None,
           "url": f"{BASE_URL}/movie/{m['id']}/"}
-    if s.get("picks") is not None:
-        ld["aggregateRating"] = {"@type": "AggregateRating", "ratingValue": s["picks"], "bestRating": 100, "worstRating": 0,
-                                 "ratingCount": r.get("imdb", {}).get("votes") or r.get("tmdb", {}).get("votes") or 1}
+    # No aggregateRating: the Picks Score isn't ratings collected on this site, and the vote count
+    # would have republished IMDb's numbers in structured data.
     return page(f"{m['title']} ({m['year']}): Rating & Where to Watch · North Pole Picks", desc, f"/movie/{m['id']}/", body,
                 image=f"{IMG}/w780{m['backdrop']}" if m.get("backdrop") else None,
                 jsonld={k: v for k, v in ld.items() if v is not None})
