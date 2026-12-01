@@ -105,7 +105,14 @@ def services(m: dict) -> list[str]:
 
 def page(title: str, desc: str, path: str, body: str, *, image: str | None = None, jsonld: dict | None = None,
          scripts: str = "") -> str:
-    og = f'<meta property="og:image" content="{e(image)}">' if image else ""
+    # Pages without their own image (home, about, 404) use the site card from tools/share_image.py.
+    if image:
+        og = f'<meta property="og:image" content="{e(image)}">'
+    else:
+        og = (f'<meta property="og:image" content="{BASE_URL}/share.png"><meta property="og:image:width" content="1200">'
+              f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="North Pole Picks: '
+              f'every Christmas movie, ranked.">')
+    og += '<meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="North Pole Picks">'
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     return f"""<!doctype html>
 <html lang="en">

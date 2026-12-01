@@ -33,6 +33,16 @@ class SiteBuild(unittest.TestCase):
         pipeline.mark_featured(rs, 3)
         self.assertEqual({r["tmdb_id"] for r in rs if r["featured"]}, {7, 8, 9})
 
+    def test_share_card_on_pages_without_their_own_image(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "dist"
+            site.build([], out, updated="Dec 1, 2026")
+            self.assertTrue((out / "share.png").exists())
+            for f in ("index.html", "about/index.html"):
+                html = (out / f).read_text()
+                self.assertIn(f'og:image" content="{site.BASE_URL}/share.png"', html)
+                self.assertIn('twitter:card" content="summary_large_image"', html)
+
     def test_empty_catalog_builds(self):
         with tempfile.TemporaryDirectory() as d:
             self.assertEqual(site.build([], Path(d) / "dist"), 0)
