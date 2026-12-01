@@ -60,3 +60,49 @@ class RefreshTests(unittest.TestCase):
         _, updated, run = self.refresh(imdb_id="tt9999999")
         self.assertEqual(set(updated["ratings"]), {"tmdb"})
         self.assertEqual(run["ratings_retained"], 0)
+
+
+class FailedRunLog(unittest.TestCase):
+    """A rejected refresh publishes nothing but still leaves an honest line in the run log."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.log = Path(self.tmp.name) / "runs.jsonl"
+        self.patch = patch.object(pipeline, "RUNLOG", self.log)
+        self.patch.start()
+
+    def tearDown(self):
+        self.patch.stop()
+        self.tmp.cleanup()
+
+    def lines(self):
+        return [json.loads(x) for x in self.log.read_text().splitlines()]
+
+    def test_validation_failure_turns_this_runs_line_into_failed(self):
+        pipeline.append_run({"at": "2026-12-01T09:00:00+00:00", "status": "ok"})
+        pipeline.append_run({"at": "2026-12-02T09:00:00+00:00", "status": "partial", "changed": 5})
+        main(["fail", "validation failed"])
+        old, new = self.lines()
+        self.assertEqual(old["status"], "ok")                       # yesterday's run is untouched
+        self.assertEqual((new["status"], new["fetched_status"], new["error"], new["changed"]),
+                         ("failed", "partial", "validation failed", 5))
+
+    def test_already_failed_line_keeps_its_error(self):
+        pipeline.append_run({"status": "failed", "error": "HTTPError: 500"})
+        main(["fail", "validation failed"])
+        (entry,) = self.lines()
+        self.assertEqual(entry["error"], "HTTPError: 500; validation failed")
+
+    def test_new_adds_a_line_without_touching_the_previous_run(self):
+        pipeline.append_run({"at": "2026-12-01T09:00:00+00:00", "status": "ok"})
+        main(["fail", "--new", "publish failed"])
+        old, new = self.lines()
+        self.assertEqual(old, {"at": "2026-12-01T09:00:00+00:00", "status": "ok"})
+        self.assertEqual((new["status"], new["error"]), ("failed", "publish failed"))
+        self.assertIn("at", new)
+
+    def test_failed_runs_never_set_the_sites_updated_date(self):
+        pipeline.append_run({"at": "2026-12-01T09:00:00+00:00", "status": "ok"})
+        main(["fail", "--new", "publish failed"])
+        from npp import site
+        self.assertEqual(site.data_updated(self.log), "Dec 1, 2026")

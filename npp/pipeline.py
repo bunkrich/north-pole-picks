@@ -163,6 +163,30 @@ def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None 
     return entry
 
 
+def mark_last_failed(error: str, new: bool = False) -> dict:
+    """Record a refresh that was rejected after fetching (tests or build failed on the new data).
+
+    The fetch step already wrote an ok/partial line for this run; turn it into an honest "failed"
+    line. If the last line is already a failure (the fetch itself crashed), keep it and add the reason.
+    new=True: nothing was logged for this run, so append a fresh "failed" line instead.
+    """
+    from datetime import datetime, timezone
+    lines = RUNLOG.read_text().splitlines() if RUNLOG.exists() else []
+    if lines and not new:
+        entry = json.loads(lines[-1])
+        if entry.get("status") != "failed":
+            entry["fetched_status"] = entry.get("status")
+            entry["status"] = "failed"
+        entry["error"] = "; ".join(x for x in (entry.get("error"), error) if x)
+        lines[-1] = json.dumps(entry, ensure_ascii=False)
+    else:
+        # Nothing was logged for this run yet (it died before or during fetching): add its own line
+        entry = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "status": "failed", "error": error}
+        lines.append(json.dumps(entry, ensure_ascii=False))
+    RUNLOG.write_text("\n".join(lines) + "\n")
+    return entry
+
+
 def append_run(entry: dict) -> None:
     RUNLOG.parent.mkdir(parents=True, exist_ok=True)
     with RUNLOG.open("a") as f:
