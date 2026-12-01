@@ -93,3 +93,10 @@ class MoviePage(unittest.TestCase):
         self.assertNotIn("Audience-only", html)
         elf["score"]["audience_only"] = True
         self.assertIn("Audience-only", site.movie_page(elf))
+
+
+class CacheBusting(unittest.TestCase):
+    def test_assets_carry_a_content_hash(self):
+        html = site.page("t", "d", "/", "", scripts=f'<script src="{site.asset("app.js")}"></script>')
+        self.assertRegex(html, r'/style\.css\?v=[0-9a-f]{10}')
+        self.assertRegex(html, r'/app\.js\?v=[0-9a-f]{10}')

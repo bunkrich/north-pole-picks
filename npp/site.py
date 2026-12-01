@@ -23,6 +23,12 @@ SETTINGS = json.loads((ROOT / "site.json").read_text())
 BASE_URL = SETTINGS["base_url"]
 IMG = "https://image.tmdb.org/t/p"
 
+
+def asset(name: str) -> str:
+    """/app.js?v=<content hash>: CSS and JS are cached for a day, so every change gets a new URL."""
+    import hashlib
+    return f"/{name}?v={hashlib.sha256((SRC / name).read_bytes()).hexdigest()[:10]}"
+
 VIBE_LABELS = {
     "classic": "Classics", "comedy": "Comedy", "romance": "Romance", "family": "Family",
     "animated": "Animated", "hallmark": "Hallmark", "lifetime": "Lifetime", "netflix-original": "Netflix originals",
@@ -115,7 +121,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://image.tmdb.org">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="{asset("style.css")}">
 {ld}
 </head>
 <body>
@@ -134,7 +140,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
   <a href="https://www.wikidata.org">Wikidata</a>. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
 </div></footer>
 <script>window.NPP_ANALYTICS={json.dumps(SETTINGS["analytics"])}</script>
-<script src="/track.js" defer></script>
+<script src="{asset("track.js")}" defer></script>
 {scripts}
 </body>
 </html>
@@ -186,7 +192,7 @@ def index_page(movies: list[dict], updated: str) -> str:
 </main>"""
     return page("Best Christmas Movies Ranked, Plus Where to Stream · North Pole Picks",
                 "Every Christmas movie with one score from critics and audiences, and where to stream it.",
-                "/", body, scripts='<script src="/app.js" defer></script>')
+                "/", body, scripts=f'<script src="{asset("app.js")}" defer></script>')
 
 
 def provider_row(label: str, items: list[dict]) -> str:
