@@ -53,7 +53,7 @@ def mark_featured(records: list[dict], limit: int | None, secretly_limit: int | 
         r["featured"] = r["tmdb_id"] in keep
 
 
-def fetch() -> tuple[list[dict], dict]:
+def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     cur = load_curation()
     # .strip(): a stray space or newline pasted into a GitHub secret shouldn't break a run
     tmdb = TMDB(os.environ.get("TMDB_TOKEN", "").strip(), Http(CACHE / "tmdb", min_interval=0.03))
@@ -91,9 +91,9 @@ def fetch() -> tuple[list[dict], dict]:
         if o:
             records[i] = catalog.build_record(details[i], o)
     if omdb.stopped:
-        log(f"OMDb stopped early ({omdb.stopped}); remaining movies use cached/TMDB ratings only")
+        log(f"OMDb stopped early ({omdb.stopped}); using saved ratings where available")
     elif not omdb.enabled:
-        log("OMDb: no OMDB_API_KEY set; using TMDB ratings only")
+        log("OMDb: no OMDB_API_KEY set; using other sources and saved ratings")
 
     # Wikidata fills critics scores OMDb doesn't have (OMDb rarely returns Rotten Tomatoes now)
     extra = wiki.critics([r["imdb_id"] for r in records])
@@ -101,11 +101,26 @@ def fetch() -> tuple[list[dict], dict]:
     log(f"Wikidata: {added} critics scores added for {len(extra)} movies"
         + (f" (stopped early: {wiki.failed})" if wiki.failed else ""))
 
+    # Fill gaps only after both enrichment services have supplied their current values.
+    # A corrected IMDb match must never inherit ratings from the former match.
+    prior = {r["tmdb_id"]: r for r in previous}
+    retained = 0
+    for record in records:
+        old = prior.get(record["tmdb_id"])
+        if old is None:
+            continue
+        for source, rating in old.get("ratings", {}).items():
+            if source != "tmdb" and record["imdb_id"] and old.get("imdb_id") != record["imdb_id"]:
+                continue
+            if source not in record["ratings"]:
+                record["ratings"][source] = rating
+                retained += 1
+
     catalog.dedupe_ids(records)
     finalise(records, cur)
     log(f"done: {len(records)} movies, {sum(r['featured'] for r in records)} featured, "
         f"{tmdb.http.live_requests} TMDB + {omdb.http.live_requests} OMDb live requests")
-    stats = {"tmdb_requests": tmdb.http.live_requests, "omdb_requests": omdb.http.live_requests,
+    stats = {"ratings_retained": retained, "tmdb_requests": tmdb.http.live_requests, "omdb_requests": omdb.http.live_requests,
              "omdb": "ok" if omdb.enabled else ("stopped: " + omdb.stopped if omdb.stopped else "no key"),
              "wikidata_added": added, "wikidata": "failed: " + wiki.failed if wiki.failed else "ok"}
     return records, stats

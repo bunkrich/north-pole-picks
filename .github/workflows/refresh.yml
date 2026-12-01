@@ -38,7 +38,7 @@ jobs:
       - name: Tests still pass on fresh data
         run: python -m unittest discover -s tests -t . && python -m npp build
       - name: Commit data + run log
-        if: always()
+        if: success()
         run: |
           git diff --quiet data/ && { echo "No changes"; exit 0; }
           git config user.name "north-pole-bot"

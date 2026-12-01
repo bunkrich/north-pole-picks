@@ -15,7 +15,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.command in ("fetch", "all"):
         old = catalog.load(pipeline.CATALOG)
         try:
-            records, stats = pipeline.fetch()
+            records, stats = pipeline.fetch(old)
         except Exception as e:  # log the failure honestly, then fail the job
             pipeline.append_run(pipeline.run_entry(old, old, {}, status="failed", error=f"{type(e).__name__}: {e}"))
             raise
