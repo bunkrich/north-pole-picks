@@ -98,3 +98,4 @@ img{display:block;max-width:100%}
 @media(prefers-reduced-motion:reduce){.poster{transition:none}}
 .me{text-align:left}.me h1{margin-bottom:8px}
 button.btn{border:0;font:inherit;font-weight:650;cursor:pointer}
+.more{height:1px}

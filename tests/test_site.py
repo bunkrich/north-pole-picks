@@ -137,3 +137,19 @@ class CacheBusting(unittest.TestCase):
         html = site.page("t", "d", "/", "", scripts=f'<script src="{site.asset("app.js")}"></script>')
         self.assertRegex(html, r'/style\.css\?v=[0-9a-f]{10}')
         self.assertRegex(html, r'/app\.js\?v=[0-9a-f]{10}')
+
+
+class BigCatalog(unittest.TestCase):
+    def test_index_server_renders_only_the_top_cards(self):
+        base = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        records = [base | {"tmdb_id": i, "id": f"m-{i}", "popularity": i} for i in range(site.SSR_CARDS + 30)]
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "dist"
+            site.build(records, out, updated="Dec 1, 2026")
+            index = (out / "index.html").read_text()
+            grid = index.split('id="grid"')[1].split("</div>\n")[0]
+            self.assertEqual(grid.count('class="card"'), site.SSR_CARDS)
+            self.assertIn("data-svc-labels", index)
+            self.assertIn(f"browse all {len(records)}", index)            # no-JS note
+            self.assertEqual(len(json.loads((out / "movies.json").read_text())), len(records))  # JS gets them all
+            self.assertTrue((out / "movie" / "m-149" / "index.html").exists())                   # every page built

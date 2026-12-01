@@ -167,6 +167,11 @@ def card(m: dict) -> str:
             f'<h3>{e(m["title"])}</h3><p class="meta">{e(meta_line(m))}</p>{on}</a>')
 
 
+# The browse page server-renders this many top cards (fast first paint, works without JavaScript);
+# app.js draws the rest from /movies.json, which it loads anyway for search and filters.
+SSR_CARDS = 120
+
+
 def index_page(movies: list[dict], updated: str) -> str:
     main = [m for m in movies if not m.get("secretly")]
     secret = [m for m in movies if m.get("secretly")]
@@ -193,7 +198,8 @@ def index_page(movies: list[dict], updated: str) -> str:
   </div>
   <div class="pills vibes" role="group" aria-label="Filter by vibe">{pills}</div>
   <p class="count" id="count" aria-live="polite">{len(main)} movies</p>
-  <div class="grid" id="grid">{"".join(card(m) for m in main)}</div>
+  <div class="grid" id="grid" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
+  {f'<noscript><p class="muted">Showing the top {SSR_CARDS}. Turn on JavaScript to browse all {len(main)}.</p></noscript>' if len(main) > SSR_CARDS else ""}
 </section>
 <section id="secretly" class="wrap secretly">
   <h2>🎁 Secretly Christmas</h2>
