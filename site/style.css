@@ -36,6 +36,8 @@ img{display:block;max-width:100%}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .tools input,.tools select{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink)}
 .tools input{flex:1 1 260px}
+.ask{margin:0 0 8px;font-size:15px;font-weight:600}
+.svcs{margin-bottom:14px}
 .pills{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
 .pill{flex:none;font:inherit;font-size:14px;font-weight:600;min-height:36px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--mut);cursor:pointer}
 .pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -70,9 +72,12 @@ img{display:block;max-width:100%}
 .tagline{font-style:italic;color:var(--mut);margin:10px 0 0}
 .scorebox{display:flex;gap:14px;align-items:center;margin:20px 0}
 .scorebox h2{margin:0;font-size:15px}
-.sub{display:flex;gap:16px;list-style:none;padding:0;margin:2px 0}
+.sub{display:flex;flex-wrap:wrap;gap:2px 14px;list-style:none;padding:0;margin:2px 0}
 .sub li{font-size:14px;color:var(--mut)}.sub b{color:var(--ink);margin-left:4px;font-variant-numeric:tabular-nums}
 .conf{margin:2px 0 0}
+.aonly{margin:-6px 0 16px;font-size:14px}.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;border:1px solid var(--line);color:var(--ink);margin-right:6px}
+.small{font-size:13px}
+.tmdb{display:inline-block;vertical-align:middle;margin-right:8px}.tmdb img{display:block;height:12px;width:auto}
 .overview{max-width:66ch;font-size:17px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
 .tag{font-size:13px;font-weight:600;text-decoration:none;padding:4px 10px;border-radius:99px;background:var(--bg2);color:var(--mut)}

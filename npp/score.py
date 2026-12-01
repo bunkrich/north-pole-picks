@@ -1,26 +1,33 @@
-"""The Picks Score: one 0–100 number from every rating we can find.
+"""The Picks Score: one 0–100 number for "how good is this to watch at Christmas?"
 
-Why not just average the ratings? Three problems:
+It's built from three parts:
 
-1. Different scales. IMDb is out of 10, Rotten Tomatoes is a % of positive reviews,
-   Metacritic is a weighted 0–100. We map each onto 0–100 first.
-2. Small samples lie. A TV movie with 40 IMDb votes at 8.9 isn't better than Home Alone.
-   Vote-based sources are shrunk toward the catalog's average with a Bayesian prior
-   (the same idea as IMDb's own Top 250 formula):
+1. Audience: IMDb and TMDB ratings, each mapped onto 0–100. Vote-based ratings are shrunk
+   toward the catalog's average with a Bayesian prior (the same idea as IMDb's Top 250), so a
+   TV movie with 40 votes at 8.9 can't outrank Home Alone:
 
         adjusted = (v / (v + m)) * R  +  (m / (v + m)) * C
 
-   R = the movie's rating, v = its votes, C = the mean for that source across the whole
-   catalog, m = how many votes it takes to be trusted half way.
-3. Critics and audiences disagree, and both matter. We compute a Critics score and an
-   Audience score separately, then blend them. Missing sources simply drop out and the
-   remaining weights are renormalised.
+   R = the movie's rating, v = its votes, C = the mean for that source across the catalog,
+   m = how many votes it takes to be trusted half way.
+2. Critics: Rotten Tomatoes and Metacritic, already out of 100.
+3. Crowd: how many people have actually rated it, on a log scale (1,000 ratings = 0,
+   1,000,000+ = 100). Christmas movies are rewatched every year; a movie millions of people
+   keep coming back to is a better pick for tonight than one critics liked and nobody watches.
+
+Picks = 40% audience + 20% critics + 40% crowd. The weights were tuned against a hand-made
+benchmark (tests/test_benchmark.py): beloved crowd-pleasers like Elf and Christmas Vacation
+should be near the top, the classics should stay there, and bad sequels should sink.
+
+Missing parts drop out and the remaining weights renormalise. A movie with no critics score
+at all is flagged `audience_only` so the site can say so.
 
 Every number shown on the site comes out of this file, and tests/test_score.py pins the
 behaviour down.
 """
 from __future__ import annotations
 
+import math
 from statistics import mean
 
 # source → (group, weight within group, scale-to-100, prior votes m or None if not vote-based)
@@ -30,8 +37,10 @@ SOURCES = {
     "rt":         ("critics",  0.55, 1, None),
     "metacritic": ("critics",  0.45, 1, None),
 }
-GROUP_WEIGHTS = {"audience": 0.55, "critics": 0.45}
-DEFAULT_MEAN = 62.0   # used for C when a source has no data at all yet
+PART_WEIGHTS = {"audience": 0.40, "critics": 0.20, "crowd": 0.40}
+CROWD_RANGE = (3.0, 6.0)   # log10(votes): 1,000 ratings → 0, 1,000,000 → 100
+TMDB_VOTE_FACTOR = 8       # TMDB has ~1/8 of IMDb's voters; used when IMDb is missing
+DEFAULT_MEAN = 62.0        # used for C when a source has no data at all yet
 
 
 def catalog_means(records: list[dict]) -> dict[str, float]:
@@ -50,6 +59,21 @@ def normalise(src: str, rating: dict, means: dict[str, float]) -> float:
         return r
     v = rating.get("votes") or 0
     return (v / (v + m)) * r + (m / (v + m)) * means[src]
+
+
+def audience_votes(ratings: dict) -> int:
+    imdb = (ratings.get("imdb") or {}).get("votes") or 0
+    tmdb = (ratings.get("tmdb") or {}).get("votes") or 0
+    return max(imdb, tmdb * TMDB_VOTE_FACTOR)
+
+
+def crowd(ratings: dict) -> float | None:
+    """0–100 from how many people rated it, on a log scale. None if nobody has."""
+    v = audience_votes(ratings)
+    if v <= 0:
+        return None
+    lo, hi = CROWD_RANGE
+    return max(0.0, min(100.0, (math.log10(v) - lo) / (hi - lo) * 100))
 
 
 def _blend(parts: dict[str, float], weights: dict[str, float]) -> float | None:
@@ -74,11 +98,16 @@ def score(ratings: dict, means: dict[str, float]) -> dict:
         if src in SOURCES and rating.get("value") is not None:
             groups[SOURCES[src][0]][src] = normalise(src, rating, means)
     sub = {g: _blend(parts, {s: SOURCES[s][1] for s in parts}) for g, parts in groups.items()}
-    present = {g: v for g, v in sub.items() if v is not None}
-    picks = _blend(present, GROUP_WEIGHTS)
+    parts = {"audience": sub["audience"], "critics": sub["critics"]}
+    # crowd only means something next to an actual rating
+    if sub["audience"] is not None:
+        parts["crowd"] = crowd(ratings)
+    present = {k: v for k, v in parts.items() if v is not None}
+    picks = _blend(present, PART_WEIGHTS)
     rnd = lambda x: None if x is None else round(x)
     return {"picks": rnd(picks), "audience": rnd(sub["audience"]), "critics": rnd(sub["critics"]),
-            "confidence": confidence(ratings)}
+            "crowd": rnd(parts.get("crowd")), "confidence": confidence(ratings),
+            "audience_only": sub["critics"] is None and sub["audience"] is not None}
 
 
 def score_all(records: list[dict]) -> None:

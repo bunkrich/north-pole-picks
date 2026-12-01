@@ -11,8 +11,11 @@ from collections.abc import Iterator
 
 from .http import Http, HttpError
 
+import re
+
 TMDB_API = "https://api.themoviedb.org/3"
 OMDB_API = "https://www.omdbapi.com/"
+WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
 
 
 class TMDB:
@@ -78,3 +81,59 @@ class OMDb:
             self._stop(res["Error"])
             return None
         return res if res.get("Response") == "True" else None
+
+
+class Wikidata:
+    """Rotten Tomatoes Tomatometer + Metascore from Wikidata's review-score statements (P444)."""
+    ROTTEN_TOMATOES, METACRITIC, TOMATOMETER = "Q105584", "Q150248", "Q108403393"
+    BATCH = 100
+
+    def __init__(self, http: Http):
+        self.http = http
+        self.failed: str | None = None
+
+    def query(self, imdb_ids: list[str]) -> str:
+        values = " ".join(f'"{i}"' for i in imdb_ids if re.fullmatch(r"tt\d+", i or ""))
+        return f"""SELECT ?imdb ?by ?score ?method ?date WHERE {{
+  VALUES ?imdb {{ {values} }}
+  ?item wdt:P345 ?imdb ; p:P444 ?st .
+  ?st ps:P444 ?score ; pq:P447 ?by .
+  FILTER(?by IN (wd:{self.ROTTEN_TOMATOES}, wd:{self.METACRITIC}))
+  OPTIONAL {{ ?st pq:P459 ?method }}
+  OPTIONAL {{ ?st pq:P585 ?date }}
+}}"""
+
+    @classmethod
+    def parse(cls, res: dict) -> dict[str, dict]:
+        """SPARQL JSON → {imdb_id: {"rt": 94, "metacritic": 65}}, newest statement wins."""
+        best: dict[tuple[str, str], tuple[str, int]] = {}
+        for b in res.get("results", {}).get("bindings", []):
+            imdb, by = b["imdb"]["value"], b["by"]["value"].rsplit("/", 1)[-1]
+            raw, method = b["score"]["value"].strip(), b.get("method", {}).get("value", "").rsplit("/", 1)[-1]
+            date = b.get("date", {}).get("value", "")
+            if by == cls.ROTTEN_TOMATOES and (m := re.fullmatch(r"(\d{1,3})\s*%", raw)) and method in ("", cls.TOMATOMETER):
+                key, val = (imdb, "rt"), int(m.group(1))
+            elif by == cls.METACRITIC and (m := re.fullmatch(r"(\d{1,3})\s*/\s*100", raw)):
+                key, val = (imdb, "metacritic"), int(m.group(1))
+            else:
+                continue
+            if 0 <= val <= 100 and (key not in best or date > best[key][0]):
+                best[key] = (date, val)
+        out: dict[str, dict] = {}
+        for (imdb, src), (_, val) in best.items():
+            out.setdefault(imdb, {})[src] = val
+        return out
+
+    def critics(self, imdb_ids: list[str]) -> dict[str, dict]:
+        """Never raises: a Wikidata outage just means no extra critics scores this run."""
+        ids = sorted({i for i in imdb_ids if i})
+        out: dict[str, dict] = {}
+        for n in range(0, len(ids), self.BATCH):
+            try:
+                res = self.http.get_json(WIKIDATA_SPARQL, {"query": self.query(ids[n:n + self.BATCH]), "format": "json"},
+                                         {"Accept": "application/sparql-results+json"})
+            except Exception as e:  # network, HTTP or JSON error: keep what we have
+                self.failed = f"{type(e).__name__}: {str(e)[:120]}"
+                break
+            out.update(self.parse(res))
+        return out

@@ -14,7 +14,7 @@ the US right now.
 flowchart LR
   subgraph "GitHub Actions · daily in December"
     A[TMDB<br/>discover by keyword] --> B[TMDB details<br/>posters · providers · trailers]
-    B --> C[OMDb<br/>IMDb · RT · Metacritic]
+    B --> C[OMDb + Wikidata<br/>IMDb · RT · Metacritic]
     C --> D[score.py<br/>Picks Score]
     D --> E[(data/movies.json)]
   end
@@ -35,18 +35,23 @@ flowchart LR
 
 ## The Picks Score
 
-A plain average of ratings goes wrong in three ways, and the score fixes each one
-([`npp/score.py`](npp/score.py), explained for readers at [/about](https://northpolepicks.com/about/)):
+One number for "how good is this to watch at Christmas?" ([`npp/score.py`](npp/score.py), explained
+for readers at [/about](https://northpolepicks.com/about/)):
 
-1. **Different scales.** Each source is mapped onto 0–100.
-2. **Small samples lie.** Vote-based ratings are shrunk toward the catalog average with a Bayesian
-   prior, the same idea as IMDb's Top 250: `adjusted = v/(v+m)·R + m/(v+m)·C`.
-   A 40-vote TV movie at 8.9 can't outrank *Home Alone*.
-3. **Critics and audiences disagree.** A Critics score (Rotten Tomatoes, Metacritic) and an
-   Audience score (IMDb, TMDB) are computed separately, then blended 45/55. Missing sources drop
-   out and the remaining weights renormalise.
+| Part | Weight | From |
+|---|---|---|
+| **Audience** | 40% | IMDb (65%) + TMDB (35%), Bayesian-shrunk toward the catalog average: `adjusted = v/(v+m)·R + m/(v+m)·C`, so a 40-vote TV movie at 8.9 can't outrank *Home Alone* |
+| **Crowd** | 40% | how many people rated it, log-scaled: 1,000 ratings = 0, 1,000,000+ = 100. Christmas movies are rewatched every year, and that is the signal critics miss |
+| **Critics** | 20% | Rotten Tomatoes (55%) + Metacritic (45%), from OMDb and Wikidata. Also shown on its own |
 
-Each score carries a **confidence** level (high / medium / low) from the number of sources and votes.
+Missing parts drop out and the rest renormalise; movies with no critics score are flagged
+`audience_only`. Each score carries a **confidence** level (high / medium / low).
+
+**How the weights were chosen.** A plain critics-plus-audience blend ranked *Elf* #34 and
+*Christmas Vacation* #54. The weights were tuned against a benchmark
+([`tests/test_benchmark.py`](tests/test_benchmark.py)): ten crowd favorites should land in the top 30,
+eight classics in the top 20, and the duds at the bottom. At 40/40/20, 9 of 10 favorites make the
+top 25 and every classic stays in the top 18. The benchmark runs in CI and after every data refresh.
 
 ## Run it locally
 
@@ -95,8 +100,8 @@ One record per movie in `data/movies.json`:
 | `overview`, `tagline`, `director`, `genres` | | |
 | `vibes` | `["comedy","family"]` | browse filters, from genres, studios and keywords |
 | `poster`, `backdrop`, `trailer` | `/abc.jpg`, YouTube key | TMDB image paths |
-| `ratings` | `{"imdb":{"value":7.1,"votes":312345},"rt":{"value":85}}` | raw, per source |
-| `score` | `{"picks":79,"critics":76,"audience":81,"confidence":"high"}` | computed |
+| `ratings` | `{"imdb":{"value":7.1,"votes":349805},"rt":{"value":86,"via":"wikidata"}}` | raw, per source; `via` marks a second source |
+| `score` | `{"picks":77,"audience":69,"critics":77,"crowd":85,"confidence":"high","audience_only":false}` | computed |
 | `providers` | `{"flatrate":[…],"rent":[…],"buy":[…],"link":…}` | US, from JustWatch via TMDB |
 | `popularity`, `featured` | | `featured` = in the launch set |
 
@@ -127,5 +132,5 @@ Built by **Brent Unkrich** ([@bunkrich](https://github.com/bunkrich)) with Claud
 [Clubhouse Tonight](https://clubhousetonight.com).
 
 Movie data and images from [TMDB](https://www.themoviedb.org). Streaming availability from
-[JustWatch](https://www.justwatch.com). Ratings via [OMDb](https://www.omdbapi.com).
+[JustWatch](https://www.justwatch.com). Ratings via [OMDb](https://www.omdbapi.com) and [Wikidata](https://www.wikidata.org) (CC0).
 This product uses the TMDB API but is not endorsed or certified by TMDB.

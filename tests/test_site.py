@@ -68,3 +68,28 @@ class RunLog(unittest.TestCase):
         e = pipeline.run_entry(old, new, {"omdb": "ok"})
         self.assertEqual((e["status"], e["added"], e["removed"], e["changed"], e["with_imdb"]), ("ok", 1, 1, 1, 1))
         self.assertEqual(pipeline.run_entry(old, new, {"omdb": "no key"})["status"], "partial")
+
+
+class Services(unittest.TestCase):
+    def test_channel_variants_fold_into_one_service(self):
+        m = {"providers": {
+            "flatrate": [{"name": "Netflix Standard with Ads"}, {"name": "HBO Max Amazon Channel"},
+                         {"name": "Paramount+ Roku Premium Channel"}, {"name": "AMC Plus Apple TV channel"},
+                         {"name": "Shudder"}],
+            "ads": [{"name": "Amazon Prime Video Free with Ads"}, {"name": "Tubi TV"}], "free": []}}
+        self.assertEqual(site.services(m), ["netflix", "max", "paramount", "amc", "free"])
+
+    def test_no_streaming(self):
+        self.assertEqual(site.services({"providers": {}}), [])
+
+
+class MoviePage(unittest.TestCase):
+    def test_scores_badge_and_streaming_date(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        pipeline.finalise([elf], {"launch_limit": None})
+        html = site.movie_page(elf, "Dec 1, 2026")
+        self.assertIn("Crowd", html)
+        self.assertIn("as of Dec 1, 2026", html)
+        self.assertNotIn("Audience-only", html)
+        elf["score"]["audience_only"] = True
+        self.assertIn("Audience-only", site.movie_page(elf))

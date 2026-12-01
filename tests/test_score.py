@@ -1,6 +1,6 @@
 import unittest
 
-from npp.score import catalog_means, confidence, normalise, score
+from npp.score import catalog_means, confidence, crowd, normalise, score
 
 MEANS = {"imdb": 60.0, "tmdb": 60.0, "rt": 60.0, "metacritic": 60.0}
 
@@ -22,7 +22,24 @@ class Score(unittest.TestCase):
 
     def test_missing_sources_renormalise(self):
         s = score({"rt": {"value": 90}}, MEANS)
-        self.assertEqual((s["picks"], s["critics"], s["audience"]), (90, 90, None))
+        self.assertEqual((s["picks"], s["critics"], s["audience"], s["crowd"]), (90, 90, None, None))
+
+    def test_crowd_is_log_scaled_votes(self):
+        self.assertEqual(crowd({"imdb": {"value": 7, "votes": 1_000}}), 0)
+        self.assertAlmostEqual(crowd({"imdb": {"value": 7, "votes": 31_623}}), 50, delta=0.5)
+        self.assertEqual(crowd({"imdb": {"value": 7, "votes": 5_000_000}}), 100)
+        self.assertEqual(crowd({"tmdb": {"value": 7, "votes": 12_500}}), crowd({"imdb": {"value": 7, "votes": 100_000}}))
+        self.assertIsNone(crowd({}))
+
+    def test_a_crowd_pleaser_beats_a_film_class_pick(self):
+        # same audience rating; one has 20x the viewers and lukewarm critics
+        pleaser = score({"imdb": {"value": 7.1, "votes": 350_000}, "metacritic": {"value": 66}}, MEANS)
+        niche = score({"imdb": {"value": 7.1, "votes": 17_000}, "metacritic": {"value": 80}}, MEANS)
+        self.assertGreater(pleaser["picks"], niche["picks"])
+
+    def test_audience_only_is_flagged(self):
+        self.assertTrue(score({"imdb": {"value": 7, "votes": 9000}}, MEANS)["audience_only"])
+        self.assertFalse(score({"imdb": {"value": 7, "votes": 9000}, "rt": {"value": 80}}, MEANS)["audience_only"])
 
     def test_no_ratings(self):
         self.assertEqual(score({}, MEANS)["picks"], None)

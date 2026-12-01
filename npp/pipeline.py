@@ -18,7 +18,7 @@ from pathlib import Path
 from . import catalog
 from .http import Http
 from .score import score_all
-from .sources import TMDB, OMDb
+from .sources import TMDB, OMDb, Wikidata
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -55,8 +55,10 @@ def mark_featured(records: list[dict], limit: int | None, secretly_limit: int | 
 
 def fetch() -> tuple[list[dict], dict]:
     cur = load_curation()
-    tmdb = TMDB(os.environ.get("TMDB_TOKEN", ""), Http(CACHE / "tmdb", min_interval=0.03))
-    omdb = OMDb(os.environ.get("OMDB_API_KEY", ""), Http(CACHE / "omdb", ttl_seconds=30 * 24 * 3600, min_interval=0.1))
+    # .strip(): a stray space or newline pasted into a GitHub secret shouldn't break a run
+    tmdb = TMDB(os.environ.get("TMDB_TOKEN", "").strip(), Http(CACHE / "tmdb", min_interval=0.03))
+    omdb = OMDb(os.environ.get("OMDB_API_KEY", "").strip(), Http(CACHE / "omdb", ttl_seconds=30 * 24 * 3600, min_interval=0.1))
+    wiki = Wikidata(Http(CACHE / "wikidata", min_interval=1.0))
     exclude, include = set(cur["exclude"]), set(cur["include"])
 
     kw = tmdb.keyword_ids(cur["keywords"])
@@ -93,12 +95,19 @@ def fetch() -> tuple[list[dict], dict]:
     elif not omdb.enabled:
         log("OMDb: no OMDB_API_KEY set; using TMDB ratings only")
 
+    # Wikidata fills critics scores OMDb doesn't have (OMDb rarely returns Rotten Tomatoes now)
+    extra = wiki.critics([r["imdb_id"] for r in records])
+    added = sum(catalog.add_critics(r, extra.get(r["imdb_id"]), "wikidata") for r in records)
+    log(f"Wikidata: {added} critics scores added for {len(extra)} movies"
+        + (f" (stopped early: {wiki.failed})" if wiki.failed else ""))
+
     catalog.dedupe_ids(records)
     finalise(records, cur)
     log(f"done: {len(records)} movies, {sum(r['featured'] for r in records)} featured, "
         f"{tmdb.http.live_requests} TMDB + {omdb.http.live_requests} OMDb live requests")
     stats = {"tmdb_requests": tmdb.http.live_requests, "omdb_requests": omdb.http.live_requests,
-             "omdb": "ok" if omdb.enabled else ("stopped: " + omdb.stopped if omdb.stopped else "no key")}
+             "omdb": "ok" if omdb.enabled else ("stopped: " + omdb.stopped if omdb.stopped else "no key"),
+             "wikidata_added": added, "wikidata": "failed: " + wiki.failed if wiki.failed else "ok"}
     return records, stats
 
 
@@ -122,7 +131,7 @@ def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None 
     changed = sum(1 for k in before.keys() & after.keys()
                   if (before[k].get("score"), before[k].get("providers")) != (after[k].get("score"), after[k].get("providers")))
     if status is None:
-        status = "ok" if stats.get("omdb") == "ok" else "partial"
+        status = "ok" if stats.get("omdb") == "ok" and stats.get("wikidata", "ok") == "ok" else "partial"
     entry = {
         "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "status": status,                      # ok | partial | failed
@@ -131,6 +140,7 @@ def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None 
         "removed": len(before.keys() - after.keys()),
         "changed": changed,                    # score or where-to-watch changed
         "with_imdb": sum(1 for r in new if "imdb" in r.get("ratings", {})),
+        "with_critics": sum(1 for r in new if {"rt", "metacritic"} & r.get("ratings", {}).keys()),
         **stats,
     }
     if error:

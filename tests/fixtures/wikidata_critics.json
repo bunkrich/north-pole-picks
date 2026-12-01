@@ -1,0 +1,8 @@
+{"head":{"vars":["imdb","by","score","method","date"]},"results":{"bindings":[
+{"imdb":{"type":"literal","value":"tt0319343"},"by":{"type":"uri","value":"http://www.wikidata.org/entity/Q105584"},"score":{"type":"literal","value":"84%"},"method":{"type":"uri","value":"http://www.wikidata.org/entity/Q108403393"},"date":{"type":"literal","value":"2019-01-01T00:00:00Z"}},
+{"imdb":{"type":"literal","value":"tt0319343"},"by":{"type":"uri","value":"http://www.wikidata.org/entity/Q105584"},"score":{"type":"literal","value":"85%"},"method":{"type":"uri","value":"http://www.wikidata.org/entity/Q108403393"},"date":{"type":"literal","value":"2023-06-01T00:00:00Z"}},
+{"imdb":{"type":"literal","value":"tt0319343"},"by":{"type":"uri","value":"http://www.wikidata.org/entity/Q105584"},"score":{"type":"literal","value":"7.1/10"},"method":{"type":"uri","value":"http://www.wikidata.org/entity/Q108403540"},"date":{"type":"literal","value":"2023-06-01T00:00:00Z"}},
+{"imdb":{"type":"literal","value":"tt0319343"},"by":{"type":"uri","value":"http://www.wikidata.org/entity/Q150248"},"score":{"type":"literal","value":"66/100"}},
+{"imdb":{"type":"literal","value":"tt0099785"},"by":{"type":"uri","value":"http://www.wikidata.org/entity/Q105584"},"score":{"type":"literal","value":"66%"}},
+{"imdb":{"type":"literal","value":"tt0099785"},"by":{"type":"uri","value":"http://www.wikidata.org/entity/Q150248"},"score":{"type":"literal","value":"great"}}
+]}}

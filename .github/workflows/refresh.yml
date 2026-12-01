@@ -1,4 +1,4 @@
-# Pulls fresh data from TMDB + OMDb and commits data/movies.json if anything changed.
+# Pulls fresh data from TMDB + OMDb + Wikidata and commits data/movies.json if anything changed.
 # Netlify sees the commit and redeploys. Daily in December, weekly the rest of the year.
 name: Refresh data
 on:

@@ -84,6 +84,16 @@ def _omdb_ratings(omdb: dict | None) -> dict:
     return r
 
 
+def add_critics(record: dict, extra: dict | None, via: str) -> int:
+    """Fill in critics scores the record is missing from a second source. Returns how many were added."""
+    added = 0
+    for src, val in (extra or {}).items():
+        if src in ("rt", "metacritic") and src not in record["ratings"]:
+            record["ratings"][src] = {"value": val, "via": via}
+            added += 1
+    return added
+
+
 def vibes_for(details: dict) -> list[str]:
     v = {GENRE_VIBES[g["name"]] for g in details.get("genres", []) if g["name"] in GENRE_VIBES}
     for c in details.get("production_companies", []):
