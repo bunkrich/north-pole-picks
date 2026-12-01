@@ -1,0 +1,9 @@
+{
+ "_about": "Public site settings. Analytics IDs are public by design (they ship in every page). Empty = off.",
+ "base_url": "https://northpolepicks.com",
+ "analytics": {
+  "live_hosts": ["northpolepicks.com", "www.northpolepicks.com"],
+  "cloudflare_token": "",
+  "umami_website_id": ""
+ }
+}

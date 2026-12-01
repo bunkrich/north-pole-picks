@@ -60,6 +60,13 @@ export TMDB_TOKEN=... OMDB_API_KEY=...
 python -m npp fetch
 ```
 
+## Analytics
+
+Cookie-free and only on the live domain: Cloudflare Web Analytics counts visits, Umami counts taps
+(searches, filters, movie opens, trailer and where-to-watch clicks via `data-track` attributes). No
+cookie banner needed, nothing personal collected. IDs live in [`site.json`](site.json); empty means off.
+Visiting `/me` on a device stops counting it, so the owner's own browsing doesn't skew the numbers.
+
 ## Run log
 
 Every scheduled refresh appends one line to [`data/runs.jsonl`](data/runs.jsonl), even when nothing

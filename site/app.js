@@ -11,6 +11,8 @@
   const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, "");
   const state = { q: "", vibe: location.hash.slice(1), svc: "", sort: "picks" };
   let rows = [];
+  const track = (name, props) => window.nppTrack?.(name, props);
+  let searchTimer;
 
   const sorters = {
     picks: (a, b) => (b.s ?? -1) - (a.s ?? -1) || b.pop - a.pop,
@@ -44,13 +46,18 @@
     render();
   });
 
-  q.addEventListener("input", () => { state.q = q.value; render(); });
-  svc.addEventListener("change", () => { state.svc = svc.value; render(); });
-  sort.addEventListener("change", () => { state.sort = sort.value; render(); });
+  q.addEventListener("input", () => {
+    state.q = q.value; render();
+    clearTimeout(searchTimer);   // one event per finished search, not per keystroke
+    searchTimer = setTimeout(() => state.q.trim() && track("search", { q: state.q.trim().toLowerCase().slice(0, 40) }), 1200);
+  });
+  svc.addEventListener("change", () => { state.svc = svc.value; render(); track("filter-service", { service: svc.value || "any" }); });
+  sort.addEventListener("change", () => { state.sort = sort.value; render(); track("sort", { by: sort.value }); });
   document.querySelector(".pills").addEventListener("click", (ev) => {
     const b = ev.target.closest(".pill");
     if (!b) return;
     state.vibe = b.dataset.vibe;
+    track("filter-vibe", { vibe: state.vibe || "all" });
     history.replaceState(null, "", state.vibe ? `#${state.vibe}` : location.pathname);
     render();
   });

@@ -24,7 +24,8 @@ class SiteBuild(unittest.TestCase):
             self.assertIn('"@type": "Movie"', page)
             data = json.loads((out / "movies.json").read_text())
             self.assertEqual({r["id"] for r in data}, {r["id"] for r in records})
-            for f in ("about/index.html", "404.html", "sitemap.xml", "style.css", "app.js", "robots.txt"):
+            self.assertIn("NPP_ANALYTICS", index)
+            for f in ("about/index.html", "404.html", "sitemap.xml", "style.css", "app.js", "robots.txt", "track.js", "me/index.html"):
                 self.assertTrue((out / f).exists(), f)
 
     def test_featured_limit(self):

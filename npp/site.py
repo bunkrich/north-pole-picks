@@ -19,7 +19,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "site"
 DIST = ROOT / "dist"
-BASE_URL = "https://northpolepicks.com"
+SETTINGS = json.loads((ROOT / "site.json").read_text())
+BASE_URL = SETTINGS["base_url"]
 IMG = "https://image.tmdb.org/t/p"
 
 VIBE_LABELS = {
@@ -97,6 +98,8 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
   <a href="https://www.justwatch.com">JustWatch</a>. Ratings via <a href="https://www.omdbapi.com">OMDb</a>.
   This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
 </div></footer>
+<script>window.NPP_ANALYTICS={json.dumps(SETTINGS["analytics"])}</script>
+<script src="/track.js" defer></script>
 {scripts}
 </body>
 </html>
@@ -107,7 +110,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 def card(m: dict) -> str:
     sv = streams(m)
     on = f'<span class="on">{e(sv[0]["name"])}{" +" + str(len(sv) - 1) if len(sv) > 1 else ""}</span>' if sv else ""
-    return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}">'
+    return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="open-movie" data-movie="{e(m["id"])}">'
             f'<div class="art">{poster(m["poster"], m["title"])}{score_badge(m.get("score"))}</div>'
             f'<h3>{e(m["title"])}</h3><p class="meta">{e(meta_line(m))}</p>{on}</a>')
 
@@ -169,8 +172,10 @@ def movie_page(m: dict) -> str:
              + provider_row("Rent", p.get("rent", [])) + provider_row("Buy", p.get("buy", [])))
     watch = watch or '<p class="muted">Not streaming in the US right now.</p>'
     if p.get("link"):
-        watch += f'<p class="muted"><a href="{e(p["link"])}" rel="noopener">See all options on JustWatch</a></p>'
-    trailer = (f'<a class="btn" href="https://www.youtube.com/watch?v={e(m["trailer"])}" rel="noopener">▶ Watch trailer</a>'
+        watch += (f'<p class="muted"><a href="{e(p["link"])}" rel="noopener" data-track="where-to-watch" '
+                  f'data-movie="{e(m["id"])}">See all options on JustWatch</a></p>')
+    trailer = (f'<a class="btn" href="https://www.youtube.com/watch?v={e(m["trailer"])}" rel="noopener" '
+               f'data-track="trailer" data-movie="{e(m["id"])}">▶ Watch trailer</a>'
                if m.get("trailer") else "")
     backdrop = f' style="--bd:url({IMG}/w1280{e(m["backdrop"])})"' if m.get("backdrop") else ""
     tags = "".join(f'<a class="tag" href="/#{v}">{VIBE_LABELS[v]}</a>' for v in m["vibes"] if v in VIBE_LABELS)
