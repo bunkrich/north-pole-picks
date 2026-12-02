@@ -43,6 +43,35 @@ class SiteBuild(unittest.TestCase):
                 self.assertIn(f'og:image" content="{site.BASE_URL}/share.png"', html)
                 self.assertIn('twitter:card" content="summary_large_image"', html)
 
+    def test_drinking_game_and_similar_movies(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        twin = catalog.build_record(fixture("tmdb_elf.json") | {"id": 2, "title": "Elf Two"})
+        records = [elf, twin]
+        pipeline.finalise(records, {"launch_limit": None})
+        games = {"elf-2003": [["sip", "Buddy eats <syrup>"], ["finish", "the city sings"]]}
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "dist"
+            site.build(records, out, updated="Dec 1, 2026", games=games)
+            page = (out / "movie" / "elf-2003" / "index.html").read_text()
+            self.assertIn("The Elf drinking game", page)
+            self.assertIn("Buddy eats &lt;syrup&gt;", page)
+            self.assertIn("Finish your drink", page)
+            self.assertIn("More like this", page)
+            self.assertIn(f'href="/movie/{twin["id"]}/"', page)
+            self.assertIn('data-track="similar"', page)
+            other = (out / "movie" / twin["id"] / "index.html").read_text()
+            self.assertNotIn("drinking game</h2>", other)
+            hub = (out / "drinking-games" / "index.html").read_text()
+            self.assertIn("/movie/elf-2003/", hub)
+            self.assertNotIn(f"/movie/{twin['id']}/", hub)
+            self.assertIn("/drinking-games/", (out / "sitemap.xml").read_text())
+
+    def test_drinking_game_ids_exist(self):
+        """Every game in the committed rules should point at a real movie (typos would silently hide it)."""
+        ids = {m["id"] for m in catalog.load(site.ROOT / "data" / "movies.json")}
+        missing = set(site.load_games()) - ids
+        self.assertFalse(missing, f"drinking_games.json ids not in the dataset: {missing}")
+
     def test_empty_catalog_builds(self):
         with tempfile.TemporaryDirectory() as d:
             self.assertEqual(site.build([], Path(d) / "dist"), 0)

@@ -88,6 +88,18 @@ stay in the dataset but get their own "Secretly Christmas" section instead of th
 publishes the N best-known movies (`secretly_launch_limit` for that section); set them to `null`
 to publish everything.
 
+## More like this and drinking games
+
+Every movie page ends with **More like this**: six similar movies picked at build time, no API calls
+([`npp/similar.py`](npp/similar.py)). Shared TMDB keywords count most, weighted by how rare they are, so
+sharing "nutcracker" matters and sharing "christmas" doesn't; vibes, genres, the same director and the same
+series add to it, and the result is multiplied by the Picks Score so the suggestions are worth clicking.
+Family movies never suggest horror, and the main list never suggests "Secretly Christmas" picks.
+
+Some favorites also get a **drinking game**: original rules written for this site in
+[`data/drinking_games.json`](data/drinking_games.json), shown on the movie page and collected at
+[/drinking-games](https://northpolepicks.com/drinking-games/). A test checks every game points at a real movie.
+
 ## The dataset
 
 One record per movie in `data/movies.json`:
@@ -113,10 +125,11 @@ npp/
   sources.py    TMDB + OMDb clients
   catalog.py    raw API responses → clean records; load/save the dataset
   score.py      the Picks Score
+  similar.py    "More like this" on every movie page (keywords, vibes, director, franchise × quality)
   pipeline.py   discover → enrich → score → save
   site.py       static site generator
 site/           stylesheet, script and static files copied into dist/
-data/           movies.json (the dataset) and curation.json (the rules)
+data/           movies.json (the dataset), curation.json (the rules), drinking_games.json (hand-written games)
 tests/          unit tests with fixtures
 ```
 

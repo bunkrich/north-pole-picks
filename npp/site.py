@@ -16,6 +16,8 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
+from .similar import similar
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "site"
 DIST = ROOT / "dist"
@@ -138,7 +140,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="/">North Pole <b>Picks</b></a>
-  <nav><a href="/#browse">Browse</a><a href="/about/">How we score</a></nav>
+  <nav><a href="/#browse">Browse</a><a href="/drinking-games/" aria-label="Drinking games">🍻 Games</a><a href="/about/">How we score</a></nav>
 </div></header>
 {body}
 <footer class="foot"><div class="wrap">
@@ -159,10 +161,10 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 
 
 # -- pages --------------------------------------------------------------------------------------
-def card(m: dict) -> str:
+def card(m: dict, track: str = "open-movie") -> str:
     sv = [SERVICE_LABELS[k] for k in services(m)]
     on = f'<span class="on">{e(sv[0])}{" +" + str(len(sv) - 1) if len(sv) > 1 else ""}</span>' if sv else ""
-    return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="open-movie" data-movie="{e(m["id"])}">'
+    return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="{e(track)}" data-movie="{e(m["id"])}">'
             f'<div class="art">{poster(m["poster"], m["title"])}{score_badge(m.get("score"))}</div>'
             f'<h3>{e(m["title"])}</h3><p class="meta">{e(meta_line(m))}</p>{on}</a>')
 
@@ -220,7 +222,27 @@ def provider_row(label: str, items: list[dict]) -> str:
     return f'<div class="prow"><h3>{label}</h3><ul>{chips}</ul></div>'
 
 
-def movie_page(m: dict, updated: str = "") -> str:
+GAME_VERBS = {"sip": "Take a sip", "drink": "Drink", "finish": "Finish your drink"}
+GAME_NOTE = "Play responsibly: 21+ for the real thing, and hot cocoa works just as well."
+
+
+def game_box(m: dict, rules: list | None) -> str:
+    """The movie's drinking game card (data/drinking_games.json), or nothing."""
+    if not rules:
+        return ""
+    items = "".join(f'<li class="{e(do)}"><b>{GAME_VERBS.get(do, e(do).title())}</b> when {e(when)}</li>' for do, when in rules)
+    return (f'<section class="wrap game" id="drinking-game"><h2>🍻 The {e(m["title"])} drinking game</h2>'
+            f'<ul>{items}</ul><p class="muted small">{GAME_NOTE} <a href="/drinking-games/">More drinking games</a></p></section>')
+
+
+def similar_box(picks: list[dict]) -> str:
+    if not picks:
+        return ""
+    return (f'<section class="wrap alike"><h2>More like this</h2>'
+            f'<div class="grid row">{"".join(card(o, "similar") for o in picks)}</div></section>')
+
+
+def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None) -> str:
     s, r, p = m.get("score") or {}, m.get("ratings", {}), m.get("providers", {})
     # Only TMDB's rating is shown as a raw number: its API terms cover display with attribution.
     # IMDb, Rotten Tomatoes and Metacritic feed the Picks Score but are never republished as-is
@@ -273,13 +295,15 @@ def movie_page(m: dict, updated: str = "") -> str:
     <p class="overview">{e(m["overview"])}</p>
     {f'<p class="muted">Directed by {e(m["director"])}</p>' if m.get("director") else ""}
     <div class="tags">{tags}</div>
-    {trailer}
+    <div class="acts">{trailer}{'<a class="btn ghost" href="#drinking-game">🍻 Drinking game</a>' if game else ""}</div>
   </div>
 </article>
 <section class="wrap two">
   <div><h2>Where to watch</h2>{watch}</div>
   <div><h2>Ratings</h2><ul class="srcs">{srcs}</ul>{note}</div>
 </section>
+{game_box(m, game)}
+{similar_box(alike or [])}
 </main>"""
     ld = {"@context": "https://schema.org", "@type": "Movie", "name": m["title"], "datePublished": m.get("release_date"),
           "description": m["overview"], "image": f"{IMG}/w500{m['poster']}" if m.get("poster") else None,
@@ -325,6 +349,26 @@ Everything else is <b>low</b>, so treat it as a rough guide.</p>
                 "/about/", body)
 
 
+def games_page(movies: list[dict]) -> str:
+    grid = "".join(card(m, "open-game") for m in movies)
+    body = f"""<main class="wrap">
+<section class="hero"><h1>🍻 Christmas movie drinking games</h1>
+<p>A simple set of rules for {len(movies)} Christmas favorites. Pick a movie, pour something festive, and play along.
+{GAME_NOTE}</p></section>
+<div class="grid">{grid}</div>
+</main>"""
+    return page("Christmas Movie Drinking Games · North Pole Picks",
+                f"Drinking game rules for {len(movies)} Christmas movies, from Elf and Home Alone to Die Hard.",
+                "/drinking-games/", body)
+
+
+def load_games(path: Path = ROOT / "data" / "drinking_games.json") -> dict[str, list]:
+    try:
+        return json.loads(path.read_text()).get("games", {})
+    except (OSError, ValueError):
+        return {}
+
+
 def not_found_page() -> str:
     return page("Not found · North Pole Picks", "That page isn't on the list.", "/404",
                 '<main class="wrap prose"><h1>That one\'s not on the list.</h1><p><a href="/">Browse every Christmas movie →</a></p></main>')
@@ -354,10 +398,14 @@ def data_updated(runlog: Path = ROOT / "data" / "runs.jsonl") -> str | None:
     return None
 
 
-def build(records: list[dict], out: Path = DIST, updated: str | None = None) -> int:
+def build(records: list[dict], out: Path = DIST, updated: str | None = None, games: dict | None = None) -> int:
     movies = [m for m in records if m.get("featured", True)]
     movies.sort(key=lambda m: ((m.get("score") or {}).get("picks") or -1, m["popularity"]), reverse=True)
     updated = updated or data_updated() or date.today().strftime("%b %-d, %Y")
+    games = load_games() if games is None else games
+    by_id = {m["id"]: m for m in movies}
+    alike = similar(movies)
+    with_game = [m for m in movies if games.get(m["id"])]
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(SRC, out)
@@ -366,11 +414,13 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None) -> 
     (out / "about").mkdir(exist_ok=True)
     (out / "about" / "index.html").write_text(about_page())
     (out / "404.html").write_text(not_found_page())
+    (out / "drinking-games").mkdir(exist_ok=True)
+    (out / "drinking-games" / "index.html").write_text(games_page(with_game))
     for m in movies:
         d = out / "movie" / m["id"]
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(movie_page(m, updated))
-    urls = [f"{BASE_URL}/", f"{BASE_URL}/about/"] + [f"{BASE_URL}/movie/{m['id']}/" for m in movies]
+        (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"])))
+    urls = [f"{BASE_URL}/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"] + [f"{BASE_URL}/movie/{m['id']}/" for m in movies]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>\n")
     return len(movies)

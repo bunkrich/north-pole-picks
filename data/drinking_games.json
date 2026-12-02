@@ -1,0 +1,154 @@
+{
+ "_about": "Original drinking game rules, written for North Pole Picks (not copied from anywhere). Keyed by movie id (the URL slug). Each rule: sip / drink / finish + when. Keep rules about moments that really happen in the movie, keep them short, and avoid spoilers in the finish line. Ids not in the dataset are ignored at build time.",
+ "games": {
+  "elf-2003": [
+   ["sip", "Buddy eats something covered in sugar or syrup"],
+   ["sip", "someone gets a hug they didn't ask for"],
+   ["sip", "anyone says they don't believe in Santa"],
+   ["drink", "Buddy gets way too excited about something completely normal"],
+   ["finish", "the whole city starts singing"]
+  ],
+  "home-alone-1990": [
+   ["sip", "someone yells \"Kevin!\""],
+   ["sip", "Old Man Marley shows up"],
+   ["drink", "a booby trap lands on Harry or Marv"],
+   ["finish", "the family walks back through the front door"]
+  ],
+  "home-alone-2-lost-in-new-york-1992": [
+   ["sip", "the snooty hotel staff get suspicious of Kevin"],
+   ["sip", "the pigeon lady appears"],
+   ["drink", "a booby trap lands on Harry or Marv"],
+   ["finish", "Kevin and his mom find each other"]
+  ],
+  "national-lampoons-christmas-vacation-1989": [
+   ["sip", "the house lights don't work the way Clark wants"],
+   ["sip", "Cousin Eddie walks into a scene"],
+   ["sip", "an animal causes chaos in the house"],
+   ["drink", "Clark completely loses his temper"],
+   ["finish", "Clark gets his big Christmas moment outside"]
+  ],
+  "a-christmas-story-1983": [
+   ["sip", "someone warns Ralphie he'll shoot his eye out"],
+   ["sip", "the leg lamp is on screen"],
+   ["sip", "the Old Man battles the furnace"],
+   ["drink", "Ralphie daydreams"],
+   ["finish", "Ralphie finally fires the Red Ryder"]
+  ],
+  "how-the-grinch-stole-christmas-1966": [
+   ["sip", "the Grinch does his slow, evil grin"],
+   ["sip", "poor Max gets loaded down with something"],
+   ["drink", "the Grinch stuffs something up the chimney"],
+   ["finish", "his heart grows three sizes"]
+  ],
+  "how-the-grinch-stole-christmas-2000": [
+   ["sip", "the Grinch insults a Who"],
+   ["sip", "Cindy Lou asks a question nobody wants to answer"],
+   ["drink", "Max saves the day (or tries to)"],
+   ["finish", "his heart grows three sizes"]
+  ],
+  "the-grinch-2018": [
+   ["sip", "Max brings the Grinch something"],
+   ["sip", "the Grinch is annoyed by Christmas cheer"],
+   ["drink", "Fred the reindeer shows up"],
+   ["finish", "his heart grows three sizes"]
+  ],
+  "its-a-wonderful-life-1946": [
+   ["sip", "anyone mentions Mr. Potter"],
+   ["sip", "George talks about leaving Bedford Falls"],
+   ["sip", "Clarence brings up his wings"],
+   ["drink", "George gives up a dream for someone else"],
+   ["finish", "a bell rings"]
+  ],
+  "love-actually-2003": [
+   ["sip", "the movie jumps to a different couple"],
+   ["sip", "Billy Mack says something he shouldn't on air"],
+   ["drink", "someone confesses their feelings"],
+   ["finish", "the airport arrivals montage"]
+  ],
+  "the-holiday-2006": [
+   ["sip", "Amanda tries to cry and can't"],
+   ["sip", "Miles hums or plays a theme he's writing"],
+   ["sip", "someone gets lost on the way to the cottage"],
+   ["drink", "Arthur tells a story about old Hollywood"],
+   ["finish", "everyone ends up in the same house"]
+  ],
+  "the-polar-express-2004": [
+   ["sip", "the conductor punches a ticket"],
+   ["sip", "the train nearly goes off the rails"],
+   ["drink", "the hot chocolate number starts"],
+   ["finish", "the boy hears the bell"]
+  ],
+  "the-muppet-christmas-carol-1992": [
+   ["sip", "Gonzo or Rizzo talk straight to the camera"],
+   ["sip", "Rizzo gets hurt"],
+   ["drink", "a ghost appears"],
+   ["finish", "Scrooge sends for the biggest turkey"]
+  ],
+  "the-nightmare-before-christmas-1993": [
+   ["sip", "Zero's nose lights up"],
+   ["sip", "Sally escapes from Dr. Finkelstein"],
+   ["drink", "Oogie Boogie is on screen"],
+   ["finish", "Jack and Sally meet on the hill"]
+  ],
+  "rudolph-the-red-nosed-reindeer-1964": [
+   ["sip", "Rudolph's nose glows"],
+   ["sip", "Hermey says he wants to be a dentist"],
+   ["drink", "Yukon Cornelius licks his pickaxe"],
+   ["finish", "Rudolph leads the sleigh"]
+  ],
+  "a-charlie-brown-christmas-1965": [
+   ["sip", "Lucy's 5-cent advice booth is open"],
+   ["sip", "the gang breaks into their dance"],
+   ["drink", "someone calls Charlie Brown a blockhead"],
+   ["finish", "everyone sings around the tree"]
+  ],
+  "scrooged-1988": [
+   ["sip", "Frank yells at an employee"],
+   ["sip", "a ghost physically hurts Frank"],
+   ["drink", "Frank's TV special goes wrong on air"],
+   ["finish", "Frank gives his big speech to the camera"]
+  ],
+  "the-santa-clause-1994": [
+   ["sip", "Scott's body changes a little more into Santa"],
+   ["sip", "Bernard the head elf is fed up"],
+   ["drink", "an adult thinks Scott has lost it"],
+   ["finish", "the sleigh takes off with Charlie"]
+  ],
+  "klaus-2019": [
+   ["sip", "Jesper complains about Smeerensburg"],
+   ["sip", "the feuding families fight"],
+   ["drink", "a kid gets a toy"],
+   ["finish", "the whole town lights up"]
+  ],
+  "the-christmas-chronicles-2018": [
+   ["sip", "Santa tells someone what they wanted as a kid"],
+   ["sip", "the elves cause trouble"],
+   ["drink", "Santa starts a song"],
+   ["finish", "the sleigh is back in the air"]
+  ],
+  "arthur-christmas-2011": [
+   ["sip", "Grandsanta brags about the old days"],
+   ["sip", "a gadget fails"],
+   ["drink", "Arthur gets lost"],
+   ["finish", "the last present is delivered"]
+  ],
+  "white-christmas-1954": [
+   ["sip", "a new song starts"],
+   ["sip", "anyone mentions the General"],
+   ["drink", "someone complains that there's no snow"],
+   ["finish", "it snows"]
+  ],
+  "violent-night-2022": [
+   ["sip", "Santa talks to Trudy on the walkie-talkie"],
+   ["sip", "the family turns on each other"],
+   ["drink", "Santa uses a Christmas decoration as a weapon"],
+   ["finish", "Santa heads back to the North Pole"]
+  ],
+  "die-hard-1988": [
+   ["sip", "McClane talks to Al on the radio"],
+   ["sip", "Hans stays perfectly calm"],
+   ["drink", "McClane crawls through a vent"],
+   ["finish", "Holly and John are back together"]
+  ]
+ }
+}

@@ -99,3 +99,17 @@ img{display:block;max-width:100%}
 .me{text-align:left}.me h1{margin-bottom:8px}
 button.btn{border:0;font:inherit;font-weight:650;cursor:pointer}
 .more{height:1px}
+
+/* movie page extras: drinking game + more like this */
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.game{margin-top:40px}
+.game h2,.alike h2{font-size:20px;margin:0 0 12px;letter-spacing:-.01em}
+.game ul{list-style:none;padding:16px 18px;margin:0 0 10px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2);max-width:66ch}
+.game li{padding:6px 0}.game li+li{border-top:1px solid var(--line)}
+.game li.finish b{color:var(--red)}
+.alike{margin-top:40px}
+.grid.row{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media(max-width:900px){.grid.row{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(132px,40%);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}.grid.row .card{scroll-snap-align:start}}
+.brand,.top nav a{white-space:nowrap}
+@media(max-width:480px){.top nav{gap:0}.top nav a{padding:8px 7px;font-size:13.5px}}
