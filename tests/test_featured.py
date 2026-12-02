@@ -20,6 +20,15 @@ class MentionRule(unittest.TestCase):
         self.assertFalse(mentions_christmas(summer))
         self.assertTrue(mentions_christmas(xmas))
 
+    def test_winter_words_need_a_christmas_keyword(self):
+        """Run 13: Frozen got in on 'sleigh-pulling reindeer' (TMDB tags it 'reindeer', not 'christmas')."""
+        frozen = movie(109445, "Frozen", "She's joined by Kristoff, his sleigh-pulling reindeer Sven, and Olaf",
+                       keywords=["reindeer", "snowman", "sister"])
+        rudolph = movie(13382, "Rudolph the Red-Nosed Reindeer", "A reindeer with a glowing nose",
+                        keywords=["reindeer", "christmas", "santa claus"])
+        self.assertFalse(mentions_christmas(frozen))
+        self.assertTrue(mentions_christmas(rudolph))
+
     def test_no_false_matches_inside_words(self):
         self.assertFalse(mentions_christmas(movie(1, "Adventure Time", "They find themselves on a grand adventure",
                                                   keywords=["summer"])))

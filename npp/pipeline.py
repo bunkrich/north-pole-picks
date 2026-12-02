@@ -46,19 +46,19 @@ def notability(r: dict) -> int:
 # TMDB's "christmas" keyword is noisy (a single Christmas scene earns it), so the main list can require
 # the movie to actually be about Christmas: a Christmas word in its title or plot summary.
 CHRISTMAS_WORDS = re.compile(
-    r"christmas|x-?mas|\bsanta|\bnoel|\bnoël|\byule|\badvent\b|\bsleigh|\breindeer|mistletoe|nativity|"
-    r"scrooge|grinch|nutcracker|north pole|\bclaus\b|\bjingle|krampus|\belf\b|\belves\b", re.I)
-# "Holiday" alone is ambiguous (a "holiday romance" can be a summer vacation), so it only counts when the
-# movie also carries a Christmas-specific TMDB keyword.
-HOLIDAY_WORD = re.compile(r"\bholidays?\b", re.I)
-CHRISTMAS_KEYWORD = re.compile(r"christmas|x-?mas|santa|north pole|reindeer|nativity|advent", re.I)
+    r"christmas|x-?mas|\bsanta|\bnoel|\bnoël|\byule|\badvent\b|mistletoe|nativity|"
+    r"scrooge|grinch|nutcracker|\bclaus\b|\bjingle|krampus", re.I)
+# Winter words that aren't Christmas on their own ("a holiday romance" can be a summer vacation; Frozen has
+# "sleigh-pulling reindeer"): they only count when the movie also has a Christmas-specific TMDB keyword.
+WINTER_WORDS = re.compile(r"\bholidays?\b|\bsleigh|\breindeer|north pole|\belf\b|\belves\b", re.I)
+CHRISTMAS_KEYWORD = re.compile(r"christmas|x-?mas|santa|nativity", re.I)
 
 
 def mentions_christmas(r: dict) -> bool:
     text = f"{r.get('title') or ''}\n{r.get('overview') or ''}"
     if CHRISTMAS_WORDS.search(text):
         return True
-    return bool(HOLIDAY_WORD.search(text)) and any(CHRISTMAS_KEYWORD.search(k) for k in r.get("keywords", []))
+    return bool(WINTER_WORDS.search(text)) and any(CHRISTMAS_KEYWORD.search(k) for k in r.get("keywords", []))
 
 
 def mark_featured(records: list[dict], limit: int | None, secretly_limit: int | None = None,
