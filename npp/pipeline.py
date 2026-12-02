@@ -46,24 +46,29 @@ def notability(r: dict) -> int:
 # TMDB's "christmas" keyword is noisy (a single Christmas scene earns it), so the main list can require
 # the movie to actually be about Christmas: a Christmas word in its title or plot summary.
 CHRISTMAS_WORDS = re.compile(
-    r"christmas|x-?mas|\bsanta|\bnoel|\bno\u00ebl|\byule|\badvent\b|\bsleigh|\breindeer|mistletoe|nativity|"
-    r"scrooge|grinch|nutcracker|north pole|\bclaus\b|\bjingle|krampus|\belf\b|\belves\b|\bholidays?\b", re.I)
+    r"christmas|x-?mas|\bsanta|\bnoel|\bnoël|\byule|\badvent\b|\bsleigh|\breindeer|mistletoe|nativity|"
+    r"scrooge|grinch|nutcracker|north pole|\bclaus\b|\bjingle|krampus|\belf\b|\belves\b", re.I)
+# "Holiday" alone is ambiguous (a "holiday romance" can be a summer vacation), so it only counts when the
+# movie also carries a Christmas-specific TMDB keyword.
+HOLIDAY_WORD = re.compile(r"\bholidays?\b", re.I)
+CHRISTMAS_KEYWORD = re.compile(r"christmas|x-?mas|santa|north pole|reindeer|nativity|advent", re.I)
 
 
 def mentions_christmas(r: dict) -> bool:
-    return bool(CHRISTMAS_WORDS.search(r.get("title") or "") or CHRISTMAS_WORDS.search(r.get("overview") or ""))
+    text = f"{r.get('title') or ''}\n{r.get('overview') or ''}"
+    if CHRISTMAS_WORDS.search(text):
+        return True
+    return bool(HOLIDAY_WORD.search(text)) and any(CHRISTMAS_KEYWORD.search(k) for k in r.get("keywords", []))
 
 
 def mark_featured(records: list[dict], limit: int | None, secretly_limit: int | None = None,
-                  require_mention: bool = False, feature: set[int] | None = None, always_top: int = 0) -> None:
+                  require_mention: bool = False, feature: set[int] | None = None) -> None:
     """The launch set: the `limit` best-known Christmas movies, plus the `secretly_limit` best-known
     "Secretly Christmas" ones (those don't take spots from the main list). None publishes everything.
     require_mention: main-list movies must mention Christmas (see CHRISTMAS_WORDS) unless hand-picked
-    in `feature`, or among the `always_top` best-known (the reviewed launch list); the rest stay in the
-    dataset, unpublished, until someone reviews them."""
+    in `feature` (hand-picks plus the frozen approved launch list); the rest stay in the dataset,
+    unpublished, until someone reviews them."""
     feature = set(feature or ())
-    main = sorted((r for r in records if not r.get("secretly")), key=notability, reverse=True)
-    feature |= {r["tmdb_id"] for r in main[:always_top]}
     keep: set[int] = set()
     for group, n in ((False, limit), (True, secretly_limit if secretly_limit is not None else limit)):
         pool = (r for r in records if bool(r.get("secretly")) == group
@@ -157,8 +162,8 @@ def finalise(records: list[dict], cur: dict) -> None:
         r["secretly"] = str(r["tmdb_id"]) in secretly
     score_all(records)
     mark_featured(records, cur.get("launch_limit"), cur.get("secretly_launch_limit"),
-                  require_mention=cur.get("require_christmas_mention", False), feature={int(i) for i in cur.get("feature", {})},
-                  always_top=cur.get("always_feature_top", 0))
+                  require_mention=cur.get("require_christmas_mention", False),
+                  feature={int(i) for i in (*cur.get("feature", {}), *cur.get("approved", {}))})
 
 
 # -- run log ------------------------------------------------------------------------------------
