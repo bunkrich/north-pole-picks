@@ -209,10 +209,11 @@
   "495151": "Doctor Who: Twice Upon a Time",
   "91417": "Dragons: Gift of the Night Fury"
  },
- "include": [],
+ "include": [162],
  "exclude": [],
  "secretly_christmas": {
   "844": "2046",
+  "162": "Edward Scissorhands",
   "1958": "8 Women",
   "364": "Batman Returns",
   "492452": "Ben Is Back",
