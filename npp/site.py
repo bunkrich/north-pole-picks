@@ -140,7 +140,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="/">North Pole <b>Picks</b></a>
-  <nav><a href="/#browse">Browse</a><a href="/drinking-games/" aria-label="Drinking games">🍻 Games</a><a href="/about/">How we score</a></nav>
+  <nav><a href="/#browse">Browse</a><a href="/drinking-games/" aria-label="Drinking games">🍻 Games</a><a href="/about/"><span class="lg">How we score</span><span class="sm">Scoring</span></a></nav>
 </div></header>
 {body}
 <footer class="foot"><div class="wrap">
@@ -231,7 +231,7 @@ def game_box(m: dict, rules: list | None) -> str:
     if not rules:
         return ""
     items = "".join(f'<li class="{e(do)}"><b>{GAME_VERBS.get(do, e(do).title())}</b> when {e(when)}</li>' for do, when in rules)
-    return (f'<section class="wrap game" id="drinking-game"><h2>🍻 The {e(m["title"])} drinking game</h2>'
+    return (f'<section class="wrap game" id="drinking-game"><h2>🍻 Drinking game</h2>'
             f'<ul>{items}</ul><p class="muted small">{GAME_NOTE} <a href="/drinking-games/">More drinking games</a></p></section>')
 
 
@@ -286,20 +286,21 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
 <div class="backdrop"{backdrop}></div>
 <article class="wrap mv">
   <div class="mv-art">{poster(m["poster"], m["title"], "hero")}</div>
-  <div class="mv-info">
+  <div class="mv-head">
     <h1>{e(m["title"])}</h1>
     <p class="meta">{e(meta_line(m))}{" · " + e(", ".join(m["genres"][:3])) if m["genres"] else ""}</p>
     {f'<p class="tagline">{e(m["tagline"])}</p>' if m.get("tagline") else ""}
-    {scorebox}
-    {only}
+  </div>
+  <div class="mv-score">{scorebox}{only}</div>
+  <div class="mv-body">
+    <div class="acts">{trailer}<a class="btn ghost" href="#watch">📺 Where to watch</a>{'<a class="btn ghost" href="#drinking-game">🍻 Drinking game</a>' if game else ""}</div>
     <p class="overview">{e(m["overview"])}</p>
     {f'<p class="muted">Directed by {e(m["director"])}</p>' if m.get("director") else ""}
     <div class="tags">{tags}</div>
-    <div class="acts">{trailer}{'<a class="btn ghost" href="#drinking-game">🍻 Drinking game</a>' if game else ""}</div>
   </div>
 </article>
 <section class="wrap two">
-  <div><h2>Where to watch</h2>{watch}</div>
+  <div id="watch"><h2>Where to watch</h2>{watch}</div>
   <div><h2>Ratings</h2><ul class="srcs">{srcs}</ul>{note}</div>
 </section>
 {game_box(m, game)}

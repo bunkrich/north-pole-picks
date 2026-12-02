@@ -64,11 +64,23 @@ img{display:block;max-width:100%}
 
 /* movie page */
 .backdrop{height:clamp(160px,32vw,380px);background:var(--bd,none) center 25%/cover,var(--bg2);-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
-.mv{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(18px,4vw,40px);margin-top:clamp(-140px,-14vw,-60px);position:relative}
-.mv-art .poster{box-shadow:0 10px 40px rgba(0,0,0,.35)}
-.mv-info{padding-top:clamp(40px,10vw,120px)}
-.mv h1{margin:0;font-size:clamp(28px,4.5vw,44px);line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
-.mv .meta{color:var(--mut);margin:8px 0 0}
+/* mobile first: small poster beside the title, then score, buttons and story full width */
+.mv{display:grid;grid-template-columns:minmax(0,112px) minmax(0,1fr);grid-template-areas:"art head" "score score" "body body";column-gap:16px;margin-top:-72px;position:relative}
+.mv-art{grid-area:art}.mv-head{grid-area:head;align-self:end}.mv-score{grid-area:score}.mv-body{grid-area:body}
+.mv-art .poster{box-shadow:0 10px 40px rgba(0,0,0,.35);border-radius:10px}
+.mv h1{margin:0;font-size:24px;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+.mv .meta{color:var(--mut);margin:6px 0 0;font-size:14px}
+.mv .tagline{font-size:14px;margin-top:6px}
+.mv-score .scorebox{margin:18px 0 14px;padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2)}
+.mv-body .acts{margin:4px 0 6px}
+.mv-body .acts .btn{flex:1 1 auto;justify-content:center;font-size:15px;padding:0 14px}
+@media(min-width:720px){
+  .mv{grid-template-columns:minmax(0,260px) minmax(0,1fr);grid-template-rows:auto auto 1fr;grid-template-areas:"art head" "art score" "art body";column-gap:40px;margin-top:clamp(-140px,-14vw,-90px)}
+  .mv-head{padding-top:clamp(60px,9vw,120px);align-self:start}
+  .mv h1{font-size:clamp(30px,4.2vw,44px)}.mv .meta{font-size:16px}.mv .tagline{font-size:16px}
+  .mv-score .scorebox{display:inline-flex;margin:20px 0 14px;padding:0;border:0;background:none}
+  .mv-body .acts .btn{flex:none}
+}
 .tagline{font-style:italic;color:var(--mut);margin:10px 0 0}
 .scorebox{display:flex;gap:14px;align-items:center;margin:20px 0}
 .scorebox h2{margin:0;font-size:15px}
@@ -82,7 +94,7 @@ img{display:block;max-width:100%}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
 .tag{font-size:13px;font-weight:600;text-decoration:none;padding:4px 10px;border-radius:99px;background:var(--bg2);color:var(--mut)}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:650;text-decoration:none}
-@media(max-width:640px){.mv{grid-template-columns:minmax(0,140px) minmax(0,1fr);margin-top:-80px}.mv-info{padding-top:76px}.mv h1{font-size:24px}.overview,.tags,.btn{grid-column:1/-1}}
+@media(max-width:719px){.overview{font-size:16px}.backdrop{height:clamp(150px,44vw,240px)}.two{margin-top:28px;gap:24px}.game,.alike{margin-top:32px}}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px;margin-top:40px}
 .two h2{font-size:20px;margin:0 0 12px;letter-spacing:-.01em}
 .prow h3{font-size:13px;color:var(--mut);margin:14px 0 8px;font-weight:600}
@@ -112,4 +124,13 @@ button.btn{border:0;font:inherit;font-weight:650;cursor:pointer}
 .grid.row{grid-template-columns:repeat(6,minmax(0,1fr))}
 @media(max-width:900px){.grid.row{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(132px,40%);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}.grid.row .card{scroll-snap-align:start}}
 .brand,.top nav a{white-space:nowrap}
-@media(max-width:480px){.top nav{gap:0}.top nav a{padding:8px 7px;font-size:13.5px}}
+.top .sm{display:none}
+@media(max-width:480px){.top nav{gap:0}.top nav a{padding:8px 6px;font-size:13.5px}.brand{font-size:16.5px}.top .lg{display:none}.top .sm{display:inline}}
+.mv h1{text-shadow:0 1px 12px rgba(0,0,0,.35)}
+/* browse on phones: get to the posters faster */
+@media(max-width:600px){
+  .hero{padding:20px 0 0}.hero h1{font-size:30px}.hero p{font-size:15px;margin-top:8px}
+  #browse{padding-top:16px}.ask{font-size:14px;margin-bottom:6px}.svcs{margin-bottom:10px}
+  .tools{flex-wrap:nowrap}.tools input{flex:1 1 auto;min-width:0}.tools select{flex:none;width:auto;max-width:42%;padding:0 10px}
+  .pill{min-height:34px;padding:0 12px}.count{margin:6px 0 10px}
+}

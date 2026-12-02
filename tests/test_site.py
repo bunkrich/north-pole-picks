@@ -53,7 +53,7 @@ class SiteBuild(unittest.TestCase):
             out = Path(d) / "dist"
             site.build(records, out, updated="Dec 1, 2026", games=games)
             page = (out / "movie" / "elf-2003" / "index.html").read_text()
-            self.assertIn("The Elf drinking game", page)
+            self.assertIn("Drinking game</h2>", page)
             self.assertIn("Buddy eats &lt;syrup&gt;", page)
             self.assertIn("Finish your drink", page)
             self.assertIn("More like this", page)
