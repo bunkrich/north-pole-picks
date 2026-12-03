@@ -1,0 +1,118 @@
+"""New releases by Christmas season: what's coming, what just came out, and every past year.
+
+Nothing here is hard-coded to a year. The site always shows the *current* season at /new/ and
+keeps a rolling archive at /new/<year>/, so the page turns into "New for 2027" next summer
+without anyone touching the code:
+
+- The season flips on SEASON_STARTS (July 1). Christmas-in-July premieres count toward the
+  coming season, and in February /new/ still shows the Christmas that just happened.
+- A movie belongs to the calendar year of its US premiere (see catalog._premiere), falling
+  back to TMDB's release_date for records fetched before premieres were tracked.
+- "Today" is US Eastern time: the site is built around 4 AM ET, and a movie premiering at
+  8 PM tonight is still upcoming, not "out now".
+
+Pure functions on plain records, so tests pin the behaviour down and other lists
+(a "25 Days of Picks" calendar, a TikTok "this week" export) can reuse them.
+"""
+from __future__ import annotations
+
+from datetime import date, datetime, timedelta, timezone
+
+SEASON_STARTS = 7        # month the new Christmas season begins
+ARCHIVE_YEARS = 5        # past seasons kept as /new/<year>/ pages (a rolling window)
+MIN_ARCHIVE = 8          # a past season needs this many movies to get its own page
+
+
+def today_us() -> date:
+    """Today's date in US Eastern time, with a fixed-offset fallback if tz data is missing."""
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("America/New_York")).date()
+    except Exception:  # no system tz database: EST is close enough for a date
+        return datetime.now(timezone(timedelta(hours=-5))).date()
+
+
+def current_season(today: date) -> int:
+    return today.year if today.month >= SEASON_STARTS else today.year - 1
+
+
+def premiere_date(m: dict) -> date | None:
+    raw = (m.get("premiere") or {}).get("date") or m.get("release_date")
+    try:
+        return date.fromisoformat(raw[:10]) if raw else None
+    except ValueError:
+        return None
+
+
+def season_of(m: dict) -> int | None:
+    d = premiere_date(m)
+    return d.year if d else None
+
+
+def premiere_label(m: dict, today: date) -> str:
+    """'Tonight · Hallmark Channel', 'Dec 10 · Netflix', 'Nov 14' — the date line on a new-release card."""
+    d = premiere_date(m)
+    if d is None:
+        return ""
+    when = "Today" if d == today else "Tomorrow" if d == today + timedelta(days=1) else f"{d:%b} {d.day}"
+    if d.year != today.year:
+        when += f", {d.year}"
+    where = (m.get("premiere") or {}).get("where")
+    return f"{when} · {where}" if where else when
+
+
+def premiere_sentence(m: dict, today: date) -> str:
+    """'Premiered Nov 14, 2026 on Hallmark Channel.' for movie pages; '' when it's not a recent release."""
+    d = premiere_date(m)
+    if d is None or season_of(m) is None or season_of(m) < current_season(today) - 1:
+        return ""
+    p = m.get("premiere") or {}
+    verb = "Premieres" if d >= today else "Premiered"
+    how = {"tv": "on TV", "streaming": "on streaming", "theaters": "in theaters"}.get(p.get("how"), "")
+    where = f"on {p['where']}" if p.get("where") else how
+    return f"{verb} {d:%b} {d.day}, {d.year}{' ' + where if where else ''}."
+
+
+def us_relevant(m: dict) -> bool:
+    """Release lists are for US viewers: keep a movie that debuted in the US, streams in the US, or
+    is in English. A German TV movie with no US release stays in the catalog, just off /new/.
+    Records fetched before `premiere`/`lang` existed have neither field and are kept."""
+    if "premiere" not in m and "lang" not in m:
+        return True
+    p = m.get("providers") or {}
+    return bool(m.get("premiere") or m.get("lang") == "en"
+                or any(p.get(k) for k in ("flatrate", "free", "ads", "rent", "buy")))
+
+
+def split_season(movies: list[dict], season: int, today: date) -> tuple[list[dict], list[dict]]:
+    """(upcoming soonest first, out newest first) for one season. Today's premieres are upcoming."""
+    mine = [m for m in movies if season_of(m) == season and us_relevant(m)]
+    upcoming = sorted((m for m in mine if premiere_date(m) >= today), key=lambda m: (premiere_date(m), m["title"]))
+    out = sorted((m for m in mine if premiere_date(m) < today), key=lambda m: (premiere_date(m), m["title"]), reverse=True)
+    return upcoming, out
+
+
+def best_of(movies: list[dict], season: int) -> list[dict]:
+    """A finished season, best first. Low-confidence scores rank after real ones, so a movie with
+    three votes can't sit on top of a year just because the prior pulled it to the middle."""
+    def key(m):
+        s = m.get("score") or {}
+        trusted = s.get("confidence") in ("high", "medium")
+        return (trusted, s.get("picks") or -1, m.get("popularity") or 0)
+    return sorted((m for m in movies if season_of(m) == season and us_relevant(m)), key=key, reverse=True)
+
+
+def archive_seasons(movies: list[dict], today: date) -> list[int]:
+    """Past seasons that get a /new/<year>/ page: the last ARCHIVE_YEARS with enough movies."""
+    cur = current_season(today)
+    counts: dict[int, int] = {}
+    for m in movies:
+        if (y := season_of(m)) is not None:
+            counts[y] = counts.get(y, 0) + 1
+    return [y for y in range(cur - 1, cur - 1 - ARCHIVE_YEARS, -1) if counts.get(y, 0) >= MIN_ARCHIVE]
+
+
+def is_fresh(m: dict) -> bool:
+    """Too new for its score to mean much: show a 'New' tag instead of a number on release lists."""
+    s = m.get("score") or {}
+    return s.get("picks") is None or s.get("confidence") == "low"

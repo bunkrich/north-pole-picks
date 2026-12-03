@@ -5,6 +5,8 @@ No framework and no network. Every page is plain HTML that works without JavaScr
 
     dist/index.html                 the browse page, server-rendered
     dist/movie/<slug>/index.html    one page per movie ("is elf on netflix" searches land here)
+    dist/new/index.html             this season's new releases: upcoming + out now (npp/seasons.py)
+    dist/new/<year>/index.html      past seasons, best first (a rolling archive)
     dist/movies.json                compact data for the client-side filters
     dist/sitemap.xml, robots.txt, 404.html, assets
 """
@@ -16,6 +18,7 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
+from . import seasons
 from .similar import similar
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -140,7 +143,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="/">North Pole <b>Picks</b></a>
-  <nav><a href="/#browse">Browse</a><a href="/drinking-games/" aria-label="Drinking games">🍻 Games</a><a href="/about/"><span class="lg">How we score</span><span class="sm">Scoring</span></a></nav>
+  <nav><a href="/new/">🆕 New</a><a class="nb" href="/#browse">Browse</a><a href="/drinking-games/" aria-label="Drinking games">🍻 Games</a><a href="/about/"><span class="lg">How we score</span><span class="sm">Scoring</span></a></nav>
 </div></header>
 {body}
 <footer class="foot"><div class="wrap">
@@ -161,12 +164,19 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 
 
 # -- pages --------------------------------------------------------------------------------------
-def card(m: dict, track: str = "open-movie") -> str:
+def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: bool = False) -> str:
+    """meta replaces the year line (release lists show the premiere date); fresh swaps a
+    low-confidence score for a 'New' tag, since three votes say nothing about a movie yet."""
     sv = [SERVICE_LABELS[k] for k in services(m)]
     on = f'<span class="on">{e(sv[0])}{" +" + str(len(sv) - 1) if len(sv) > 1 else ""}</span>' if sv else ""
+    badge = '<span class="score new" title="Too new to score">New</span>' if fresh else score_badge(m.get("score"))
     return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="{e(track)}" data-movie="{e(m["id"])}">'
-            f'<div class="art">{poster(m["poster"], m["title"])}{score_badge(m.get("score"))}</div>'
-            f'<h3>{e(m["title"])}</h3><p class="meta">{e(meta_line(m))}</p>{on}</a>')
+            f'<div class="art">{poster(m["poster"], m["title"])}{badge}</div>'
+            f'<h3>{e(m["title"])}</h3><p class="meta">{e(meta_line(m) if meta is None else meta)}</p>{on}</a>')
+
+
+def release_card(m: dict, today: date, track: str = "open-new") -> str:
+    return card(m, track, meta=seasons.premiere_label(m, today), fresh=seasons.is_fresh(m))
 
 
 # The browse page server-renders this many top cards (fast first paint, works without JavaScript);
@@ -174,7 +184,20 @@ def card(m: dict, track: str = "open-movie") -> str:
 SSR_CARDS = 120
 
 
-def index_page(movies: list[dict], updated: str) -> str:
+def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
+    """Home page row: what's premiering next, then the newest arrivals."""
+    season = seasons.current_season(today)
+    upcoming, out = seasons.split_season(movies, season, today)
+    picks = (upcoming[:4] + out)[:n] if upcoming else out[:n]
+    if not picks:
+        return ""
+    return (f'<section class="wrap alike newstrip"><h2><a href="/new/">🆕 New for {season}</a></h2>'
+            f'<p class="muted small">{len(upcoming) + len(out)} new Christmas movies this season. '
+            f'<a href="/new/" data-track="open-new-page">See them all →</a></p>'
+            f'<div class="grid row">{"".join(release_card(m, today, "open-new-strip") for m in picks)}</div></section>')
+
+
+def index_page(movies: list[dict], updated: str, today: date | None = None) -> str:
     main = [m for m in movies if not m.get("secretly")]
     secret = [m for m in movies if m.get("secretly")]
     vibes = sorted({v for m in movies for v in m["vibes"] if v in VIBE_LABELS}, key=list(VIBE_LABELS).index)
@@ -190,6 +213,7 @@ def index_page(movies: list[dict], updated: str) -> str:
   <p>One score from audiences, critics and how many people actually watch it, plus where to stream it tonight.
   {len(main)} movies, updated {e(updated)}.</p>
 </section>
+{new_strip(movies, today or seasons.today_us())}
 <section id="browse" class="wrap">
   <p class="ask" id="svc-label">Where are you watching? <span class="muted">Pick all you have.</span></p>
   <div class="pills svcs" role="group" aria-labelledby="svc-label">{svc_pills}</div>
@@ -242,7 +266,8 @@ def similar_box(picks: list[dict]) -> str:
             f'<div class="grid row">{"".join(card(o, "similar") for o in picks)}</div></section>')
 
 
-def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None) -> str:
+def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None,
+               today: date | None = None) -> str:
     s, r, p = m.get("score") or {}, m.get("ratings", {}), m.get("providers", {})
     # Only TMDB's rating is shown as a raw number: its API terms cover display with attribution.
     # IMDb, Rotten Tomatoes and Metacritic feed the Picks Score but are never republished as-is
@@ -290,6 +315,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     <h1>{e(m["title"])}</h1>
     <p class="meta">{e(meta_line(m))}{" · " + e(", ".join(m["genres"][:3])) if m["genres"] else ""}</p>
     {f'<p class="tagline">{e(m["tagline"])}</p>' if m.get("tagline") else ""}
+    {f'<p class="premiere"><a href="/new/">🆕</a> {e(prem)}</p>' if (prem := seasons.premiere_sentence(m, today or seasons.today_us())) else ""}
   </div>
   <div class="mv-score">{scorebox}{only}</div>
   <div class="mv-body">
@@ -363,6 +389,65 @@ def games_page(movies: list[dict]) -> str:
                 "/drinking-games/", body)
 
 
+def season_nav(current: int, archive: list[int], here: int) -> str:
+    years = [current, *archive]
+    if len(years) < 2:
+        return ""
+    links = "".join(f'<a class="pill" aria-current="{"page" if y == here else "false"}" '
+                    f'href="{"/new/" if y == current else f"/new/{y}/"}">{y}</a>' for y in years)
+    return f'<nav class="pills seasons" aria-label="Seasons">{links}</nav>'
+
+
+def item_list(movies: list[dict], name: str) -> dict:
+    """schema.org ItemList, so search engines read a release list as a list of movies."""
+    return {"@context": "https://schema.org", "@type": "ItemList", "name": name, "itemListElement": [
+        {"@type": "ListItem", "position": i, "url": f"{BASE_URL}/movie/{m['id']}/"} for i, m in enumerate(movies[:100], 1)]}
+
+
+def new_page(movies: list[dict], today: date, archive: list[int]) -> str:
+    """/new/: this season. Upcoming (soonest first) on top, then everything out so far (newest first)."""
+    season = seasons.current_season(today)
+    upcoming, out = seasons.split_season(movies, season, today)
+    grid = lambda ms: f'<div class="grid">{"".join(release_card(m, today) for m in ms)}</div>'
+    soon = (f'<section class="wrap"><h2>📅 Coming up</h2><p class="muted small">Premiere dates are US dates. '
+            f'TV movies usually air at 8 PM on the network and stream later.</p>{grid(upcoming)}</section>' if upcoming else "")
+    now = (f'<section class="wrap"><h2>🍿 Out now</h2><p class="muted small">Newest first. Movies tagged <b>New</b> don\'t '
+           f'have enough ratings for a Picks Score yet.</p>{grid(out)}</section>' if out else "")
+    empty = "" if upcoming or out else f'<section class="wrap"><p class="muted">No {season} Christmas movies announced yet. Check back soon.</p></section>'
+    total = len(upcoming) + len(out)
+    body = f"""<main>
+<section class="hero wrap">
+  <h1>🆕 New Christmas movies {season}</h1>
+  <p>Every new Christmas movie this season, from Hallmark, Lifetime and Netflix to theaters: {total} so far,
+  {len(upcoming)} still to come. Each one shows when it premieres and where to stream it.</p>
+  {season_nav(season, archive, season)}
+</section>
+{soon}{now}{empty}
+</main>"""
+    title = f"New Christmas Movies {season}: Upcoming Premieres & Where to Watch · North Pole Picks"
+    desc = (f"All {total} new Christmas movies of {season}: premiere dates for what's coming, "
+            f"and where to stream the ones already out.")
+    return page(title, desc, "/new/", body, jsonld=item_list(upcoming + out, f"New Christmas movies {season}"))
+
+
+def season_page(movies: list[dict], season: int, current: int, archive: list[int]) -> str:
+    """/new/<year>/: a finished season, best first."""
+    ranked = seasons.best_of(movies, season)
+    grid = "".join(card(m, "open-new-archive", fresh=seasons.is_fresh(m)) for m in ranked)
+    body = f"""<main>
+<section class="hero wrap">
+  <h1>Best new Christmas movies of {season}</h1>
+  <p>All {len(ranked)} Christmas movies that premiered in {season}, ranked by Picks Score. Movies tagged <b>New</b>
+  still don't have enough ratings to score.</p>
+  {season_nav(current, archive, season)}
+</section>
+<section class="wrap"><div class="grid">{grid}</div></section>
+</main>"""
+    return page(f"Best New Christmas Movies of {season}, Ranked · North Pole Picks",
+                f"Every Christmas movie released in {season}, ranked, with where to stream each one.",
+                f"/new/{season}/", body, jsonld=item_list(ranked, f"Christmas movies of {season}"))
+
+
 def load_games(path: Path = ROOT / "data" / "drinking_games.json") -> dict[str, list]:
     try:
         return json.loads(path.read_text()).get("games", {})
@@ -399,10 +484,13 @@ def data_updated(runlog: Path = ROOT / "data" / "runs.jsonl") -> str | None:
     return None
 
 
-def build(records: list[dict], out: Path = DIST, updated: str | None = None, games: dict | None = None) -> int:
+def build(records: list[dict], out: Path = DIST, updated: str | None = None, games: dict | None = None,
+          today: date | None = None) -> int:
     movies = [m for m in records if m.get("featured", True)]
     movies.sort(key=lambda m: ((m.get("score") or {}).get("picks") or -1, m["popularity"]), reverse=True)
     updated = updated or data_updated() or date.today().strftime("%b %-d, %Y")
+    today = today or seasons.today_us()
+    season, archive = seasons.current_season(today), seasons.archive_seasons(movies, today)
     games = load_games() if games is None else games
     by_id = {m["id"]: m for m in movies}
     alike = similar(movies)
@@ -410,7 +498,12 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(SRC, out)
-    (out / "index.html").write_text(index_page(movies, updated))
+    (out / "index.html").write_text(index_page(movies, updated, today))
+    (out / "new").mkdir(exist_ok=True)
+    (out / "new" / "index.html").write_text(new_page(movies, today, archive))
+    for y in archive:
+        (out / "new" / str(y)).mkdir(parents=True, exist_ok=True)
+        (out / "new" / str(y) / "index.html").write_text(season_page(movies, y, season, archive))
     (out / "movies.json").write_text(client_json(movies))
     (out / "about").mkdir(exist_ok=True)
     (out / "about" / "index.html").write_text(about_page())
@@ -420,8 +513,9 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     for m in movies:
         d = out / "movie" / m["id"]
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"])))
-    urls = [f"{BASE_URL}/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"] + [f"{BASE_URL}/movie/{m['id']}/" for m in movies]
+        (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today))
+    urls = ([f"{BASE_URL}/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
+            + [f"{BASE_URL}/new/{y}/" for y in archive]) + [f"{BASE_URL}/movie/{m['id']}/" for m in movies]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>\n")
     return len(movies)

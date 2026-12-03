@@ -116,6 +116,16 @@ One record per movie in `data/movies.json`:
 | `score` | `{"picks":77,"audience":69,"critics":77,"crowd":85,"confidence":"high","audience_only":false}` | computed |
 | `providers` | `{"flatrate":[…],"rent":[…],"buy":[…],"link":…}` | US, from JustWatch via TMDB |
 | `popularity`, `featured` | | `featured` = in the launch set |
+| `premiere` | `{"date":"2026-11-14","how":"tv","where":"Hallmark Channel"}` | US debut from TMDB release dates (`tv` / `streaming` / `theaters`); `null` if TMDB has no dated US release |
+| `lang` | `en` | original language; release lists skip foreign movies with no US release or availability |
+
+## New releases
+
+`/new/` lists the current Christmas season: **Coming up** (soonest first) and **Out now** (newest first),
+each card showing its US premiere date and network. `/new/<year>/` keeps the last five seasons, best first.
+Nothing is hard-coded to a year ([`npp/seasons.py`](npp/seasons.py)): the season flips every July 1, "today" is
+US Eastern time, and the archive window rolls forward on its own. Movies too new to score show a **New** tag
+instead of a low-confidence number.
 
 ## Project layout
 
@@ -125,6 +135,7 @@ npp/
   sources.py    TMDB + OMDb clients
   catalog.py    raw API responses → clean records; load/save the dataset
   score.py      the Picks Score
+  seasons.py    new releases by season: upcoming vs out now, rolling yearly archive
   similar.py    "More like this" on every movie page (keywords, vibes, director, franchise × quality)
   pipeline.py   discover → enrich → score → save
   site.py       static site generator

@@ -53,6 +53,31 @@ def _certification(details: dict) -> str | None:
     return None
 
 
+# TMDB release types → how a movie reached US viewers. 1 (festival premiere) and 5 (disc) aren't how
+# people meet a new Christmas movie, so they never count as its premiere.
+RELEASE_HOW = {2: "theaters", 3: "theaters", 4: "streaming", 6: "tv"}
+
+
+def _premiere(details: dict) -> dict | None:
+    """The movie's US debut: {"date", "how", "where"}, from TMDB's US release dates.
+
+    TMDB's top-level release_date is the earliest release anywhere (often a foreign or festival
+    date), but a Hallmark movie's real debut is its US TV premiere. "where" is TMDB's free-text note
+    (usually the network, like "Hallmark Channel"), kept only for TV and streaming debuts.
+    None when TMDB has no dated US release; the site falls back to release_date.
+    """
+    best = None
+    for country in details.get("release_dates", {}).get("results", []):
+        if country.get("iso_3166_1") != US:
+            continue
+        for rel in country.get("release_dates", []):
+            how, day = RELEASE_HOW.get(rel.get("type")), (rel.get("release_date") or "")[:10]
+            if how and len(day) == 10 and (best is None or day < best["date"]):
+                note = (rel.get("note") or "").strip()
+                best = {"date": day, "how": how, "where": note[:40] if note and how != "theaters" else None}
+    return best
+
+
 def _trailer(details: dict) -> str | None:
     vids = [v for v in details.get("videos", {}).get("results", [])
             if v.get("site") == "YouTube" and v.get("type") == "Trailer"]
@@ -120,8 +145,10 @@ def build_record(details: dict, omdb: dict | None = None) -> dict:
         "imdb_id": details.get("external_ids", {}).get("imdb_id") or details.get("imdb_id"),
         "title": details["title"],
         "original_title": details.get("original_title"),
+        "lang": details.get("original_language") or None,
         "year": year,
         "release_date": details.get("release_date") or None,
+        "premiere": _premiere(details),
         "runtime": details.get("runtime") or None,
         "certification": _certification(details),
         "overview": (details.get("overview") or "").strip(),
