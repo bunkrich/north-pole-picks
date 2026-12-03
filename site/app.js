@@ -33,7 +33,9 @@
   const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, "");
   const params = new URLSearchParams(location.search);
   // Pills are multi-select: tap to add or remove; "All" / "Anywhere" clears that row.
-  // Services match ANY picked (the ones you pay for); vibes match ANY picked too.
+  // Services match ANY picked (the ones you pay for). Vibes narrow: a movie needs EVERY picked
+  // vibe (Comedy + Romance = rom-coms), except "where it's from" tags, where one is enough
+  // (Hallmark + Lifetime = either channel, since no movie is both).
   const known = (attr, v) => !!v && !!document.querySelector(`.pill[data-${attr}="${CSS.escape(v)}"]`);
   const pick = (attr, raw) => new Set((raw || "").split(",").filter((v) => known(attr, v)));
   const legacy = location.hash.slice(1);   // old links used /#comedy
@@ -61,6 +63,13 @@
   const track = (name, props) => window.nppTrack?.(name, props);
   let searchTimer;
 
+  const ORIGINS = new Set(["hallmark", "lifetime", "netflix-original"]);
+  const vibeMatch = (v) => {
+    if (!state.vibe.size) return true;
+    const picked = [...state.vibe], origins = picked.filter((x) => ORIGINS.has(x));
+    return picked.every((x) => ORIGINS.has(x) || v.includes(x)) && (!origins.length || origins.some((x) => v.includes(x)));
+  };
+
   const sorters = {
     picks: (a, b) => (b.s ?? -1) - (a.s ?? -1) || b.pop - a.pop,
     popular: (a, b) => b.pop - a.pop,
@@ -77,7 +86,7 @@
   function render() {
     const terms = fold(state.q).split(" ").filter(Boolean);
     const shown = rows
-      .filter((r) => (!state.vibe.size || r.v.some((v) => state.vibe.has(v)))
+      .filter((r) => vibeMatch(r.v)
         && (!state.svc.size || r.w.some((w) => state.svc.has(w)))
         && terms.every((t) => r.search.includes(t)))
       .sort(sorters[state.sort]);
