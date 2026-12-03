@@ -191,7 +191,7 @@ def index_page(movies: list[dict], updated: str) -> str:
   {len(main)} movies, updated {e(updated)}.</p>
 </section>
 <section id="browse" class="wrap">
-  <p class="ask" id="svc-label">Where are you watching?</p>
+  <p class="ask" id="svc-label">Where are you watching? <span class="muted">Pick all you have.</span></p>
   <div class="pills svcs" role="group" aria-labelledby="svc-label">{svc_pills}</div>
   <div class="tools">
     <input id="q" type="search" placeholder="Search {len(movies)} movies" aria-label="Search movies" autocomplete="off">

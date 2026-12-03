@@ -1,6 +1,6 @@
 // Browse page: service pills, vibe pills, search and sort on top of the server-rendered grid.
 // Without JavaScript the full grid still shows; this only re-orders and hides cards.
-// Filters live in the URL (/?svc=netflix&vibe=comedy) so a TikTok link can open a filtered view.
+// Filters live in the URL (/?svc=netflix,hulu&vibe=comedy,romance) so a TikTok link can open a filtered view.
 (() => {
   const $ = (s) => document.querySelector(s);
   const grid = $("#grid"), secretGrid = $("#grid-secretly"), count = $("#count");
@@ -32,18 +32,25 @@
   const cardFor = (r) => cards.get(r.id) ?? cards.set(r.id, makeCard(r)).get(r.id);
   const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, "");
   const params = new URLSearchParams(location.search);
+  // Pills are multi-select: tap to add or remove; "All" / "Anywhere" clears that row.
+  // Services match ANY picked (the ones you pay for); vibes match ANY picked too.
   const known = (attr, v) => !!v && !!document.querySelector(`.pill[data-${attr}="${CSS.escape(v)}"]`);
+  const pick = (attr, raw) => new Set((raw || "").split(",").filter((v) => known(attr, v)));
   const legacy = location.hash.slice(1);   // old links used /#comedy
+  const SAVED = "npp:svc";                 // remember "where are you watching" per browser
+  const saved = (() => { try { return localStorage.getItem(SAVED) || ""; } catch { return ""; } })();
   const state = {
     q: "", sort: "picks",
-    vibe: known("vibe", params.get("vibe")) ? params.get("vibe") : known("vibe", legacy) ? legacy : "",
-    svc: known("svc", params.get("svc")) ? params.get("svc") : "",
+    vibe: pick("vibe", params.get("vibe") ?? legacy),
+    svc: pick("svc", params.has("svc") ? params.get("svc") : saved),
   };
   const syncUrl = () => {
     const p = new URLSearchParams();
-    if (state.svc) p.set("svc", state.svc);
-    if (state.vibe) p.set("vibe", state.vibe);
-    history.replaceState(null, "", (p.toString() ? `?${p}` : location.pathname) + (location.hash === "#browse" ? "#browse" : ""));
+    if (state.svc.size) p.set("svc", [...state.svc].join(","));
+    if (state.vibe.size) p.set("vibe", [...state.vibe].join(","));
+    const qs = p.toString().replace(/%2C/g, ",");
+    history.replaceState(null, "", (qs ? `?${qs}` : location.pathname) + (location.hash === "#browse" ? "#browse" : ""));
+    try { localStorage.setItem(SAVED, [...state.svc].join(",")); } catch { /* private mode */ }
   };
   let rows = [];
   const PAGE = 120;              // cards drawn at a time; more load as you scroll
@@ -62,10 +69,16 @@
     az: (a, b) => a.key.localeCompare(b.key),
   };
 
+  const press = (row, key, set) => document.querySelectorAll(`${row} .pill`).forEach((p) =>
+    p.setAttribute("aria-pressed", String(p.dataset[key] ? set.has(p.dataset[key]) : set.size === 0)));
+  const pressPills = () => { press(".vibes", "vibe", state.vibe); press(".svcs", "svc", state.svc); };
+  pressPills();   // show restored / linked picks right away, before movies.json arrives
+
   function render() {
     const terms = fold(state.q).split(" ").filter(Boolean);
     const shown = rows
-      .filter((r) => (!state.vibe || r.v.includes(state.vibe)) && (!state.svc || r.w.includes(state.svc))
+      .filter((r) => (!state.vibe.size || r.v.some((v) => state.vibe.has(v)))
+        && (!state.svc.size || r.w.some((w) => state.svc.has(w)))
         && terms.every((t) => r.search.includes(t)))
       .sort(sorters[state.sort]);
     const main = shown.filter((r) => !r.x), secret = shown.filter((r) => r.x);
@@ -77,8 +90,7 @@
     }
     count.textContent = main.length ? `${main.length} ${main.length === 1 ? "movie" : "movies"}`
       : secret.length ? "Only in Secretly Christmas below." : "No movies match. Try another filter.";
-    document.querySelectorAll(".vibes .pill").forEach((p) => p.setAttribute("aria-pressed", String(p.dataset.vibe === state.vibe)));
-    document.querySelectorAll(".svcs .pill").forEach((p) => p.setAttribute("aria-pressed", String(p.dataset.svc === state.svc)));
+    pressPills();
   }
 
   fetch("/movies.json").then((r) => r.json()).then((data) => {
@@ -103,18 +115,15 @@
     searchTimer = setTimeout(() => state.q.trim() && track("search", { q: state.q.trim().toLowerCase().slice(0, 40) }), 1200);
   });
   sort.addEventListener("change", () => { state.sort = sort.value; limit = PAGE; render(); track("sort", { by: sort.value }); });
-  document.querySelector(".vibes").addEventListener("click", (ev) => {
+  // Tap a pill to toggle it; the first pill in each row ("All" / "Anywhere", empty value) clears the row
+  const toggle = (set, v) => { if (!v) set.clear(); else if (!set.delete(v)) set.add(v); };
+  const onPills = (row, key, event, prop) => document.querySelector(row).addEventListener("click", (ev) => {
     const b = ev.target.closest(".pill");
     if (!b) return;
-    state.vibe = b.dataset.vibe; limit = PAGE;
-    track("filter-vibe", { vibe: state.vibe || "all" });
+    toggle(state[key], b.dataset[key]); limit = PAGE;
+    track(event, { [prop]: state[key].size ? [...state[key]].sort().join(",") : (key === "svc" ? "any" : "all") });
     syncUrl(); render();
   });
-  document.querySelector(".svcs").addEventListener("click", (ev) => {
-    const b = ev.target.closest(".pill");
-    if (!b) return;
-    state.svc = b.dataset.svc; limit = PAGE;
-    track("filter-service", { service: state.svc || "any" });
-    syncUrl(); render();
-  });
+  onPills(".vibes", "vibe", "filter-vibe", "vibe");
+  onPills(".svcs", "svc", "filter-service", "service");
 })();
