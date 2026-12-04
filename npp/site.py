@@ -141,11 +141,12 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 {ld}
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="/">North Pole <b>Picks</b></a>
   <nav><a href="/new/">🆕 New</a><a class="nb" href="/#browse">Browse</a><a href="/drinking-games/" aria-label="Drinking games">🍻 Games</a><a href="/about/"><span class="lg">How we score</span><span class="sm">Scoring</span></a></nav>
 </div></header>
-{body}
+{body.replace('<main', '<main id="main"', 1)}
 <footer class="foot"><div class="wrap">
   <p>North Pole Picks is a free guide to Christmas movies. No cookies, no ads.</p>
   <p class="credits"><a class="tmdb" href="https://www.themoviedb.org" aria-label="The Movie Database (TMDB)"><img
@@ -210,7 +211,7 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
     body = f"""<main>
 <section class="hero wrap">
   <h1>Every Christmas movie, ranked.</h1>
-  <p>One score from audiences, critics and how many people actually watch it, plus where to stream it tonight.
+  <p>One score from audience ratings, critics and rating popularity, plus where to stream it in the US.
   {len(main)} movies, updated {e(updated)}.</p>
 </section>
 {new_strip(movies, today or seasons.today_us())}
@@ -219,11 +220,12 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
   <div class="pills svcs" role="group" aria-labelledby="svc-label">{svc_pills}</div>
   <div class="tools">
     <input id="q" type="search" placeholder="Search {len(movies)} movies" aria-label="Search movies" autocomplete="off">
-    <select id="sort" aria-label="Sort"><option value="picks">Top rated</option><option value="popular">Most popular</option>
+    <select id="sort" aria-label="Sort"><option value="picks">Picks Score</option><option value="popular">Most popular</option>
       <option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select>
   </div>
   <div class="pills vibes" role="group" aria-label="Filter by vibe">{pills}</div>
   <p class="count" id="count" aria-live="polite">{len(main)} movies</p>
+  <button class="btn ghost reset" id="reset" type="button" hidden>Clear filters</button>
   <div class="grid" id="grid" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
   {f'<noscript><p class="muted">Showing the top {SSR_CARDS}. Turn on JavaScript to browse all {len(main)}.</p></noscript>' if len(main) > SSR_CARDS else ""}
 </section>
@@ -241,8 +243,10 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
 def provider_row(label: str, items: list[dict]) -> str:
     if not items:
         return ""
-    chips = "".join(f'<li><img src="{IMG}/w92{e(p["logo"])}" width="36" height="36" alt="" loading="lazy">{e(p["name"])}</li>'
-                    for p in items if p.get("logo"))
+    chips = "".join(
+        '<li>' + (f'<img src="{IMG}/w92{e(p["logo"])}" width="36" height="36" alt="" loading="lazy">'
+                  if p.get("logo") else '') + e(p["name"]) + '</li>'
+        for p in items)
     return f'<div class="prow"><h3>{label}</h3><ul>{chips}</ul></div>'
 
 
@@ -289,13 +293,13 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
             'based on audience ratings alone.</p>' if s.get("audience_only") else "")
     watch = (provider_row("Stream", p.get("flatrate", [])) + provider_row("Free", p.get("free", []) + p.get("ads", []))
              + provider_row("Rent", p.get("rent", [])) + provider_row("Buy", p.get("buy", [])))
-    watch = watch or '<p class="muted">Not streaming in the US right now.</p>'
+    watch = watch or '<p class="muted">No US watch options listed yet. Check your streaming service for availability.</p>'
     if updated:
         watch += (f'<p class="muted small">US streaming availability as of {e(updated)}. Catalogs change often in December, '
                   'so check the service before you settle in.</p>')
     if p.get("link"):
         watch += (f'<p class="muted"><a href="{e(p["link"])}" rel="noopener" data-track="where-to-watch" '
-                  f'data-movie="{e(m["id"])}">See all options on JustWatch</a></p>')
+                  f'data-movie="{e(m["id"])}">Check watch options via TMDB / JustWatch</a></p>')
     trailer = (f'<a class="btn" href="https://www.youtube.com/watch?v={e(m["trailer"])}" rel="noopener" '
                f'data-track="trailer" data-movie="{e(m["id"])}">▶ Watch trailer</a>'
                if m.get("trailer") else "")
@@ -355,8 +359,9 @@ same idea IMDb uses for its Top 250:</p>
 <p>where <code>v</code> is the movie's vote count and <code>m</code> is 2,500 for IMDb and 150 for TMDB.</p>
 <h2>2. Crowd (40%)</h2>
 <p>How many people have actually rated it, on a log scale: 1,000 ratings scores 0 and a million or more scores 100.
-Christmas movies are rewatched every year. A movie millions of people keep coming back to is a safer pick for tonight than
-one critics loved and nobody watches. This is why <em>Elf</em> and <em>Christmas Vacation</em> rank where people expect.</p>
+It counts ratings, not views, but it's a good sign of how widely a movie is known and loved. Christmas movies get
+rewatched every year, and a movie millions of people have rated is a safer pick for tonight than one critics loved
+and almost nobody has seen. That's why <em>Elf</em> and <em>Christmas Vacation</em> rank where people expect.</p>
 <h2>3. Critics (20%)</h2>
 <p>Rotten Tomatoes (55%) and Metacritic (45%), from OMDb and Wikidata. Critics still count, and every movie page shows
 the Critics score on its own, so you can see where they disagree with everyone else. If a movie has no critics score
@@ -369,10 +374,10 @@ as a test every time the data refreshes, so the ranking can't quietly drift.</p>
 <h2>Confidence</h2>
 <p><b>High</b> means three or more rating sources and 5,000+ votes. <b>Medium</b> means two sources and 300+ votes.
 Everything else is <b>low</b>, so treat it as a rough guide.</p>
-<p class="muted">The code is open source: <a href="https://github.com/bunkrich/northpolepicks">github.com/bunkrich/northpolepicks</a>.</p>
+<p class="muted">Built by Brent Unkrich. Movie data and ratings are refreshed regularly throughout December.</p>
 </main>"""
     return page("How the Picks Score Works · North Pole Picks",
-                "How North Pole Picks combines audience ratings, critics and how many people watch each movie into one score.",
+                "How North Pole Picks combines audience ratings, critics and rating popularity into one score.",
                 "/about/", body)
 
 

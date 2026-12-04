@@ -16,6 +16,9 @@ img{display:block;max-width:100%}
 .wrap{width:min(var(--wrap),100% - 2*max(16px,4vw));margin-inline:auto}
 .muted{color:var(--mut);font-size:14px}
 :focus-visible{outline:2px solid var(--red);outline-offset:2px}
+[hidden]{display:none!important}
+.skip{position:fixed;top:8px;left:16px;z-index:10;padding:10px 16px;background:var(--ink);color:var(--bg);transform:translateY(-150%)}
+.skip:focus{transform:none}
 
 /* header / footer */
 .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
@@ -110,7 +113,9 @@ img{display:block;max-width:100%}
 @media(prefers-reduced-motion:reduce){.poster{transition:none}}
 .me{text-align:left}.me h1{margin-bottom:8px}
 button.btn{border:0;font:inherit;font-weight:650;cursor:pointer}
-.more{height:1px}
+.more{margin:24px 0 0}
+.reset{margin:0 0 16px}
+button:disabled,input:disabled,select:disabled{opacity:.65;cursor:not-allowed}
 
 /* movie page extras: drinking game + more like this */
 .acts{display:flex;flex-wrap:wrap;gap:8px}
@@ -143,3 +148,16 @@ main>section.wrap>h2+.muted{margin:0 0 14px}
 .newstrip{margin-top:20px}.newstrip h2 a{color:inherit;text-decoration:none}.newstrip p{margin:-6px 0 12px}
 .mv .premiere{margin:8px 0 0;font-size:14px;font-weight:600}.mv .premiere a{text-decoration:none}
 @media(max-width:400px){.top nav a.nb{display:none}}
+/* Keep the homepage release preview to one row at every width. */
+.newstrip .grid.row{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:calc((100% - 80px)/6);overflow-x:auto;scroll-snap-type:x proximity;padding:4px 0 8px}
+.newstrip .grid.row .card{scroll-snap-align:start}
+@media(max-width:900px){.newstrip .grid.row{grid-auto-columns:minmax(132px,40%)}}
+/* Bright dark-mode badge fills need dark text for legibility. */
+@media(prefers-color-scheme:dark){.score{color:#0e1116}}
+.pill{min-height:44px}
+@media(max-width:480px){
+  .top .wrap{flex-wrap:wrap;gap:0;padding:8px 0 4px}
+  .top nav{width:100%;justify-content:space-between}
+  .top nav a,.top nav a.nb{min-height:44px;display:inline-flex;align-items:center}
+  html{scroll-padding-top:112px}
+}

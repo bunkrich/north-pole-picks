@@ -123,6 +123,21 @@ class Services(unittest.TestCase):
 
 
 class MoviePage(unittest.TestCase):
+    def test_provider_without_logo_keeps_its_name(self):
+        html = site.provider_row("Stream", [{"name": "A & B", "logo": None}])
+        self.assertIn("A &amp; B", html)
+        self.assertNotIn("<img", html)
+
+    def test_missing_watch_data_does_not_claim_unavailability(self):
+        movie = catalog.build_record(fixture("tmdb_elf.json"))
+        movie["providers"] = {}
+        self.assertIn("No US watch options listed yet", site.movie_page(movie))
+
+    def test_skip_link_targets_main(self):
+        html = site.page("Title", "Description", "/", '<main class="wrap">Content</main>')
+        self.assertIn('href="#main">Skip to content', html)
+        self.assertIn('<main id="main" class="wrap">', html)
+
     def test_scores_badge_and_streaming_date(self):
         elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
         pipeline.finalise([elf], {"launch_limit": None})

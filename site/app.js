@@ -5,6 +5,7 @@
   const $ = (s) => document.querySelector(s);
   const grid = $("#grid"), secretGrid = $("#grid-secretly"), count = $("#count");
   const q = $("#q"), sort = $("#sort");
+  const reset = $("#reset");
   if (!grid) return;
 
   // "Secretly Christmas" movies (set at Christmas, not about it) live in their own grid below the main ranking
@@ -42,12 +43,17 @@
   const SAVED = "npp:svc";                 // remember "where are you watching" per browser
   const saved = (() => { try { return localStorage.getItem(SAVED) || ""; } catch { return ""; } })();
   const state = {
-    q: "", sort: "picks",
+    q: params.get("q") || "",
+    sort: [...sort.options].some((option) => option.value === params.get("sort")) ? params.get("sort") : "picks",
     vibe: pick("vibe", params.get("vibe") ?? legacy),
     svc: pick("svc", params.has("svc") ? params.get("svc") : saved),
   };
+  q.value = state.q;
+  sort.value = state.sort;
   const syncUrl = () => {
     const p = new URLSearchParams();
+    if (state.q) p.set("q", state.q);
+    if (state.sort !== "picks") p.set("sort", state.sort);
     if (state.svc.size) p.set("svc", [...state.svc].join(","));
     if (state.vibe.size) p.set("vibe", [...state.vibe].join(","));
     const qs = p.toString().replace(/%2C/g, ",");
@@ -55,10 +61,14 @@
     try { localStorage.setItem(SAVED, [...state.svc].join(",")); } catch { /* private mode */ }
   };
   let rows = [];
-  const PAGE = 120;              // cards drawn at a time; more load as you scroll
+  let loaded = false;
+  const PAGE = 120;              // cards drawn at a time; the button loads the next page
   let limit = PAGE;
-  const more = document.createElement("div");
-  more.className = "more"; more.setAttribute("aria-hidden", "true");
+  const more = document.createElement("button");
+  more.className = "btn more";
+  more.type = "button";
+  more.textContent = "Show more movies";
+  more.hidden = true;
   grid.after(more);
   const track = (name, props) => window.nppTrack?.(name, props);
   let searchTimer;
@@ -84,6 +94,9 @@
   pressPills();   // show restored / linked picks right away, before movies.json arrives
 
   function render() {
+    if (reset) reset.hidden = !(state.q || state.svc.size || state.vibe.size || state.sort !== "picks");
+    pressPills();
+    if (!loaded) return; // Keep the server-rendered cards while loading, including after a failure.
     const terms = fold(state.q).split(" ").filter(Boolean);
     const shown = rows
       .filter((r) => vibeMatch(r.v)
@@ -99,31 +112,43 @@
     }
     count.textContent = main.length ? `${main.length} ${main.length === 1 ? "movie" : "movies"}`
       : secret.length ? "Only in Secretly Christmas below." : "No movies match. Try another filter.";
-    pressPills();
   }
 
-  fetch("/movies.json").then((r) => r.json()).then((data) => {
+  fetch("/movies.json").then((r) => {
+    if (!r.ok) throw new Error("Catalog request failed");
+    return r.json();
+  }).then((data) => {
     rows = data.map((r) => ({
       ...r, key: fold(r.t).replace(/^(the|a|an) /, ""), search: fold(`${r.t} ${r.y ?? ""}`),
     }));
+    loaded = true;
     render();
-    // Infinite scroll: when the sentinel under the grid comes near the screen, draw the next page
-    new IntersectionObserver((entries) => {
-      if (!entries.some((x) => x.isIntersecting)) return;
-      const fill = () => {   // keep drawing while the sentinel is still near the screen (tall screens)
-        if (more.hidden || more.getBoundingClientRect().top > innerHeight + 1200) return;
-        limit += PAGE; render(); requestAnimationFrame(fill);
-      };
-      fill();
-    }, { rootMargin: "1200px 0px" }).observe(more);
+  }).catch(() => {
+    count.textContent = "The full catalog could not load. Showing the initial picks. Reload to try search and filters again.";
+    q.disabled = true;
+    sort.disabled = true;
+    document.querySelectorAll(".svcs .pill, .vibes .pill").forEach((pill) => { pill.disabled = true; });
+    if (reset) reset.hidden = true;
+  });
+  more.addEventListener("click", () => {
+    const previousCount = grid.children.length;
+    limit += PAGE;
+    render();
+    grid.children[previousCount]?.focus();
+  });
+  reset?.addEventListener("click", () => {
+    state.q = ""; state.sort = "picks";
+    state.svc.clear(); state.vibe.clear();
+    q.value = ""; sort.value = "picks"; limit = PAGE;
+    syncUrl(); render(); q.focus();
   });
 
   q.addEventListener("input", () => {
-    state.q = q.value; limit = PAGE; render();
+    state.q = q.value; limit = PAGE; syncUrl(); render();
     clearTimeout(searchTimer);   // one event per finished search, not per keystroke
     searchTimer = setTimeout(() => state.q.trim() && track("search", { q: state.q.trim().toLowerCase().slice(0, 40) }), 1200);
   });
-  sort.addEventListener("change", () => { state.sort = sort.value; limit = PAGE; render(); track("sort", { by: sort.value }); });
+  sort.addEventListener("change", () => { state.sort = sort.value; limit = PAGE; syncUrl(); render(); track("sort", { by: sort.value }); });
   // Tap a pill to toggle it; the first pill in each row ("All" / "Anywhere", empty value) clears the row
   const toggle = (set, v) => { if (!v) set.clear(); else if (!set.delete(v)) set.add(v); };
   const onPills = (row, key, event, prop) => document.querySelector(row).addEventListener("click", (ev) => {
