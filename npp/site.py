@@ -214,18 +214,20 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
   <p>One score from audience ratings, critics and rating popularity, plus where to stream it in the US.
   {len(main)} movies, updated {e(updated)}.</p>
 </section>
-{new_strip(movies, today or seasons.today_us())}
-<section id="browse" class="wrap">
-  <p class="ask" id="svc-label">Where are you watching? <span class="muted">Pick all you have.</span></p>
-  <div class="pills svcs" role="group" aria-labelledby="svc-label">{svc_pills}</div>
+<section id="browse" class="wrap finder">
   <div class="tools">
     <input id="q" type="search" placeholder="Search {len(movies)} movies" aria-label="Search movies" autocomplete="off">
     <select id="sort" aria-label="Sort"><option value="picks">Picks Score</option><option value="popular">Most popular</option>
       <option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select>
   </div>
+  <p class="ask" id="svc-label">Where are you watching? <span class="muted">Pick all you have.</span></p>
+  <div class="pills svcs" role="group" aria-labelledby="svc-label">{svc_pills}</div>
+</section>
+{new_strip(movies, today or seasons.today_us())}
+<section class="wrap results" aria-label="Movies">
   <div class="pills vibes" role="group" aria-label="Filter by vibe">{pills}</div>
-  <p class="count" id="count" aria-live="polite">{len(main)} movies</p>
-  <button class="btn ghost reset" id="reset" type="button" hidden>Clear filters</button>
+  <div class="countrow"><p class="count" id="count" aria-live="polite">{len(main)} movies</p>
+  <button class="btn ghost reset" id="reset" type="button" hidden>Clear filters</button></div>
   <div class="grid" id="grid" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
   {f'<noscript><p class="muted">Showing the top {SSR_CARDS}. Turn on JavaScript to browse all {len(main)}.</p></noscript>' if len(main) > SSR_CARDS else ""}
 </section>

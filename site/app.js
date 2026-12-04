@@ -94,7 +94,11 @@
   pressPills();   // show restored / linked picks right away, before movies.json arrives
 
   function render() {
-    if (reset) reset.hidden = !(state.q || state.svc.size || state.vibe.size || state.sort !== "picks");
+    const active = Boolean(state.q || state.svc.size || state.vibe.size || state.sort !== "picks");
+    if (reset) reset.hidden = !active;
+    // The New for 2026 strip sits between the search box and the results, so step aside while filtering
+    const strip = document.querySelector(".newstrip");
+    if (strip) strip.hidden = Boolean(state.q || state.vibe.size);
     pressPills();
     if (!loaded) return; // Keep the server-rendered cards while loading, including after a failure.
     const terms = fold(state.q).split(" ").filter(Boolean);

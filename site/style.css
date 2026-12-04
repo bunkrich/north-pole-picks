@@ -35,7 +35,7 @@ img{display:block;max-width:100%}
 .hero{padding:40px 0 8px}
 .hero h1{margin:0;font-size:clamp(30px,5vw,48px);line-height:1.05;letter-spacing:-.035em;text-wrap:balance}
 .hero p{margin:10px 0 0;color:var(--mut);max-width:60ch}
-#browse{padding-top:20px}
+#browse{padding-top:20px}.finder .tools{margin-bottom:14px}.results{padding-top:20px}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .tools input,.tools select{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink)}
 .tools input{flex:1 1 260px}
@@ -114,7 +114,7 @@ img{display:block;max-width:100%}
 .me{text-align:left}.me h1{margin-bottom:8px}
 button.btn{border:0;font:inherit;font-weight:650;cursor:pointer}
 .more{margin:24px 0 0}
-.reset{margin:0 0 16px}
+.countrow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.countrow .count{margin:0}.reset{margin:0;min-height:40px;padding:0 14px;font-size:14px}
 button:disabled,input:disabled,select:disabled{opacity:.65;cursor:not-allowed}
 
 /* movie page extras: drinking game + more like this */
@@ -134,8 +134,8 @@ button:disabled,input:disabled,select:disabled{opacity:.65;cursor:not-allowed}
 .mv h1{text-shadow:0 1px 12px rgba(0,0,0,.35)}
 /* browse on phones: get to the posters faster */
 @media(max-width:600px){
-  .hero{padding:20px 0 0}.hero h1{font-size:30px}.hero p{font-size:15px;margin-top:8px}
-  #browse{padding-top:16px}.ask{font-size:14px;margin-bottom:6px}.svcs{margin-bottom:10px}
+  .hero{padding:16px 0 0}.hero h1{font-size:28px}.hero p{font-size:14.5px;margin-top:6px}
+  #browse{padding-top:14px}.finder .tools{margin-bottom:10px}.results{padding-top:14px}.ask{font-size:14px;margin-bottom:6px}.svcs{margin-bottom:10px}
   .tools{flex-wrap:nowrap}.tools input{flex:1 1 auto;min-width:0}.tools select{flex:none;width:auto;max-width:42%;padding:0 10px}
   .pill{min-height:34px;padding:0 12px}.count{margin:6px 0 10px}
 }
