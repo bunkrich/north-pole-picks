@@ -22,6 +22,7 @@ class RefreshTests(unittest.TestCase):
             tempfile.TemporaryDirectory() as tmp,
             patch.object(pipeline, "CATALOG", Path(tmp) / "movies.json"),
             patch.object(pipeline, "RUNLOG", Path(tmp) / "runs.jsonl"),
+            patch.object(pipeline, "CHANGES", Path(tmp) / "changes.json"),
             patch.object(pipeline, "load_curation", return_value=curation),
             patch.object(pipeline, "TMDB") as tmdb,
             patch.object(pipeline, "OMDb") as omdb,

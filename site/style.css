@@ -165,3 +165,21 @@ main>section.wrap>h2+.muted{margin:0 0 14px}
 /* list-page links: pills that are links, wrapping instead of scrolling */
 a.pill{display:inline-flex;align-items:center;text-decoration:none}a.pill:hover{color:var(--ink);border-color:var(--ink)}
 .pills.wrapline{flex-wrap:wrap;overflow:visible}.lists{padding-top:28px}.lists h2{margin-bottom:4px}.lists .small{margin:14px 0 6px}
+/* Theaters + streaming changes (/new/ and movie pages) */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.card .on.th{color:var(--ink)}
+.howf{border:0;margin:14px 0 0;padding:0}
+.howf input{position:absolute;opacity:0;pointer-events:none}
+.howf label{display:inline-flex;align-items:center}
+.howf input:checked+label{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.howf input:focus-visible+label{outline:2px solid var(--hi);outline-offset:2px}
+main:has(#how-theaters:checked) .grid .card:not([data-how=theaters]),
+main:has(#how-tv:checked) .grid .card:not([data-how=tv]),
+main:has(#how-streaming:checked) .grid .card:not([data-how=streaming]){display:none}
+main:has(#how-theaters:checked) section.wrap:has(.grid):not(:has(.card[data-how=theaters])),
+main:has(#how-tv:checked) section.wrap:has(.grid):not(:has(.card[data-how=tv])),
+main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how=streaming])){display:none}
+.theaters{margin:0 0 12px;font-size:15px}
+.moves{list-style:none;padding:0;margin:0 0 12px;font-size:14px;font-weight:600}
+.moves li{margin:4px 0}.moves li .muted{font-weight:500}
+.moves.list{columns:2 300px;column-gap:28px}.moves.list li{break-inside:avoid}

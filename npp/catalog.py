@@ -66,15 +66,19 @@ def _premiere(details: dict) -> dict | None:
     (usually the network, like "Hallmark Channel"), kept only for TV and streaming debuts.
     None when TMDB has no dated US release; the site falls back to release_date.
     """
-    best = None
+    best, digital = None, None
     for country in details.get("release_dates", {}).get("results", []):
         if country.get("iso_3166_1") != US:
             continue
         for rel in country.get("release_dates", []):
             how, day = RELEASE_HOW.get(rel.get("type")), (rel.get("release_date") or "")[:10]
+            if how == "streaming" and len(day) == 10 and (digital is None or day < digital):
+                digital = day
             if how and len(day) == 10 and (best is None or day < best["date"]):
                 note = (rel.get("note") or "").strip()
                 best = {"date": day, "how": how, "where": note[:40] if note and how != "theaters" else None}
+    if best and best["how"] == "theaters" and digital and digital > best["date"]:
+        best["digital"] = digital   # when a theatrical movie goes to rent/stream: it has left "in theaters only"
     return best
 
 

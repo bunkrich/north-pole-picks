@@ -27,6 +27,7 @@ CATALOG = DATA / "movies.json"
 CURATION = DATA / "curation.json"
 CACHE = ROOT / ".cache"
 RUNLOG = DATA / "runs.jsonl"
+CHANGES = DATA / "changes.json"   # streaming arrivals/departures we observed (npp/changes.py)
 
 
 def log(msg: str) -> None:
@@ -82,7 +83,9 @@ def mark_featured(records: list[dict], limit: int | None, secretly_limit: int | 
 def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     cur = load_curation()
     # .strip(): a stray space or newline pasted into a GitHub secret shouldn't break a run
-    tmdb = TMDB(os.environ.get("TMDB_TOKEN", "").strip(), Http(CACHE / "tmdb", min_interval=0.03))
+    # TMDB is re-fetched every run (20h cache, so a same-day re-run is still free): where-to-watch changes daily in
+    # December, and with the default 6-day cache the site showed week-old streaming data and npp/changes.py saw nothing.
+    tmdb = TMDB(os.environ.get("TMDB_TOKEN", "").strip(), Http(CACHE / "tmdb", ttl_seconds=20 * 3600, min_interval=0.03))
     omdb = OMDb(os.environ.get("OMDB_API_KEY", "").strip(), Http(CACHE / "omdb", ttl_seconds=30 * 24 * 3600, min_interval=0.1))
     wiki = Wikidata(Http(CACHE / "wikidata", min_interval=1.0))
     exclude, include = set(cur["exclude"]), set(cur["include"])

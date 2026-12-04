@@ -17,8 +17,9 @@ import shutil
 from datetime import date
 from html import escape
 from pathlib import Path
+from urllib.parse import quote_plus
 
-from . import seasons
+from . import changes, seasons
 from .similar import similar
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -166,19 +167,26 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 
 
 # -- pages --------------------------------------------------------------------------------------
-def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: bool = False) -> str:
+def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: bool = False,
+         today: date | None = None) -> str:
     """meta replaces the year line (release lists show the premiere date); fresh swaps a
-    low-confidence score for a 'New' tag, since three votes say nothing about a movie yet."""
+    low-confidence score for a 'New' tag, since three votes say nothing about a movie yet.
+    today (release lists): mark movies playing in theaters, and tag the card with how it premiered."""
     sv = [SERVICE_LABELS[k] for k in services(m)]
     on = f'<span class="on">{e(sv[0])}{" +" + str(len(sv) - 1) if len(sv) > 1 else ""}</span>' if sv else ""
+    how = ""
+    if today is not None:
+        if seasons.in_theaters(m, today) == "now":
+            on = '<span class="on th">🎟️ In theaters now</span>'
+        how = f' data-how="{e((m.get("premiere") or {}).get("how") or "other")}"'
     badge = '<span class="score new" title="Too new to score">New</span>' if fresh else score_badge(m.get("score"))
-    return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="{e(track)}" data-movie="{e(m["id"])}">'
+    return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="{e(track)}" data-movie="{e(m["id"])}"{how}>'
             f'<div class="art">{poster(m["poster"], m["title"])}{badge}</div>'
             f'<h3>{e(m["title"])}</h3><p class="meta">{e(meta_line(m) if meta is None else meta)}</p>{on}</a>')
 
 
 def release_card(m: dict, today: date, track: str = "open-new") -> str:
-    return card(m, track, meta=seasons.premiere_label(m, today), fresh=seasons.is_fresh(m))
+    return card(m, track, meta=seasons.premiere_label(m, today), fresh=seasons.is_fresh(m), today=today)
 
 
 # The browse page server-renders this many top cards (fast first paint, works without JavaScript);
@@ -278,8 +286,37 @@ def similar_box(picks: list[dict]) -> str:
             f'<div class="grid row">{"".join(card(o, "similar") for o in picks)}</div></section>')
 
 
+def theater_row(m: dict, today: date) -> str:
+    """'In theaters now' (with a showtimes search) or 'In theaters Dec 25' at the top of Where to watch."""
+    state = seasons.in_theaters(m, today)
+    if state is None:
+        return ""
+    if state == "soon":
+        d = seasons.premiere_date(m)
+        return f'<p class="theaters">🎟️ <b>In theaters {d:%b} {d.day}</b></p>'
+    q = quote_plus(f"{m['title']} showtimes")
+    return (f'<p class="theaters">🎟️ <b>In theaters now</b> · <a href="https://www.google.com/search?q={q}" rel="noopener" '
+            f'data-track="showtimes" data-movie="{e(m["id"])}">Find showtimes</a></p>')
+
+
+def change_notes(events: list[dict]) -> str:
+    """'Arrived on Hulu Dec 2' / 'Left Netflix Dec 3': streaming changes we saw in our own daily data."""
+    if not events:
+        return ""
+    items = "".join(
+        f'<li class="{e(x["change"])}">{"🆕 Arrived on" if x["change"] == "added" else "👋 Left"} '
+        f'{e(SERVICE_LABELS.get(x["service"], x["service"]))} <span class="muted">{short_date(x["date"])}</span></li>'
+        for x in events)
+    return f'<ul class="moves">{items}</ul>'
+
+
+def short_date(iso: str) -> str:
+    d = date.fromisoformat(iso)
+    return f"{d:%b} {d.day}"
+
+
 def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None,
-               today: date | None = None) -> str:
+               today: date | None = None, moves: list[dict] | None = None) -> str:
     s, r, p = m.get("score") or {}, m.get("ratings", {}), m.get("providers", {})
     # Only TMDB's rating is shown as a raw number: its API terms cover display with attribution.
     # IMDb, Rotten Tomatoes and Metacritic feed the Picks Score but are never republished as-is
@@ -301,7 +338,9 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
             'based on audience ratings alone.</p>' if s.get("audience_only") else "")
     watch = (provider_row("Stream", p.get("flatrate", [])) + provider_row("Free", p.get("free", []) + p.get("ads", []))
              + provider_row("Rent", p.get("rent", [])) + provider_row("Buy", p.get("buy", [])))
-    watch = watch or '<p class="muted">No US watch options listed yet. Check your streaming service for availability.</p>'
+    theaters = theater_row(m, today or seasons.today_us())
+    watch = watch or ("" if theaters else '<p class="muted">No US watch options listed yet. Check your streaming service for availability.</p>')
+    watch = theaters + change_notes(moves or []) + watch
     if updated:
         watch += (f'<p class="muted small">US streaming availability as of {e(updated)}. Catalogs change often in December, '
                   'so check the service before you settle in.</p>')
@@ -418,7 +457,37 @@ def item_list(movies: list[dict], name: str) -> dict:
         {"@type": "ListItem", "position": i, "url": f"{BASE_URL}/movie/{m['id']}/"} for i, m in enumerate(movies[:100], 1)]}
 
 
-def new_page(movies: list[dict], today: date, archive: list[int]) -> str:
+HOW_FILTERS = [("all", "All"), ("theaters", "🎟️ Theaters"), ("tv", "📺 TV"), ("streaming", "🍿 Streaming")]
+
+
+def how_filter(movies: list[dict]) -> str:
+    """No-JavaScript filter chips for release lists: radio buttons + CSS (:has) hide the other cards."""
+    present = {(m.get("premiere") or {}).get("how") for m in movies}
+    opts = [(k, label) for k, label in HOW_FILTERS if k == "all" or k in present]
+    if len(opts) < 3:   # "All" plus one kind isn't a choice
+        return ""
+    return ('<fieldset class="howf pills"><legend class="vh">Show premieres</legend>' + "".join(
+        f'<input type="radio" name="how" id="how-{k}" value="{k}"{" checked" if k == "all" else ""}>'
+        f'<label class="pill" for="how-{k}" data-track="new-filter-{k}">{label}</label>' for k, label in opts) + '</fieldset>')
+
+
+def moves_section(events: list[dict], by_tmdb: dict[int, dict], n: int = 30) -> str:
+    """/new/: movies that just arrived on or left a big streaming service, from our own daily data."""
+    rows = [(x, by_tmdb[x["tmdb_id"]]) for x in events if x["tmdb_id"] in by_tmdb][:n]
+    if not rows:
+        return ""
+    items = "".join(
+        f'<li class="{e(x["change"])}"><span class="muted">{short_date(x["date"])}</span> '
+        f'<a href="/movie/{e(m["id"])}/" data-track="open-streaming-change">{e(m["title"])}</a> '
+        f'{"arrived on" if x["change"] == "added" else "left"} {e(SERVICE_LABELS.get(x["service"], x["service"]))}</li>'
+        for x, m in rows)
+    return (f'<section class="wrap"><h2>📺 Just added &amp; just left streaming</h2><p class="muted small">What changed on '
+            f'Netflix, Prime Video, Disney+, Hulu, Max, Peacock, Paramount+, AMC+ and Apple TV in the last '
+            f'{changes.SHOW_DAYS} days, from our daily US check (data from JustWatch). We only see a change once it happens, '
+            f'so this isn\'t a "leaving soon" list.</p><ul class="moves list">{items}</ul></section>')
+
+
+def new_page(movies: list[dict], today: date, archive: list[int], moves: list[dict] | None = None) -> str:
     """/new/: this season. Upcoming (soonest first) on top, then everything out so far (newest first)."""
     season = seasons.current_season(today)
     upcoming, out = seasons.split_season(movies, season, today)
@@ -435,8 +504,10 @@ def new_page(movies: list[dict], today: date, archive: list[int]) -> str:
   <p>Every new Christmas movie this season, from Hallmark, Lifetime and Netflix to theaters: {total} so far,
   {len(upcoming)} still to come. Each one shows when it premieres and where to stream it.</p>
   {season_nav(season, archive, season)}
+  {how_filter(upcoming + out)}
 </section>
 {soon}{now}{empty}
+{moves_section(moves or [], {m["tmdb_id"]: m for m in movies})}
 </main>"""
     title = f"New Christmas Movies {season}: Premieres & Where to Watch · North Pole Picks"
     desc = (f"All {total} new Christmas movies of {season}: premiere dates for what's coming, "
@@ -603,7 +674,11 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     shutil.copytree(SRC, out)
     (out / "index.html").write_text(index_page(movies, updated, today))
     (out / "new").mkdir(exist_ok=True)
-    (out / "new" / "index.html").write_text(new_page(movies, today, archive))
+    moves = changes.recent(changes.load(ROOT / "data" / "changes.json"), today)
+    moves_by: dict[int, list[dict]] = {}
+    for x in moves:
+        moves_by.setdefault(x["tmdb_id"], []).append(x)
+    (out / "new" / "index.html").write_text(new_page(movies, today, archive, moves))
     for y in archive:
         (out / "new" / str(y)).mkdir(parents=True, exist_ok=True)
         (out / "new" / str(y) / "index.html").write_text(season_page(movies, y, season, archive))
@@ -622,7 +697,8 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     for m in movies:
         d = out / "movie" / m["id"]
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today))
+        (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today,
+                                                 moves_by.get(m["tmdb_id"])))
     urls = ([f"{BASE_URL}/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
             + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in lists]
             + [f"{BASE_URL}/movie/{m['id']}/" for m in movies])

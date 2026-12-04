@@ -53,6 +53,18 @@ Missing parts drop out and the rest renormalise; movies with no critics score ar
 eight classics in the top 20, and the duds at the bottom. At 40/40/20, 9 of 10 favorites make the
 top 25 and every classic stays in the top 18. The benchmark runs in CI and after every data refresh.
 
+## Theaters and streaming changes
+
+- **In theaters.** A movie whose US premiere is theatrical (TMDB release type 2/3) shows *In theaters now*
+  for up to 75 days, until its US digital release (type 4) or until any US service streams, rents or sells it.
+  `/new/` has no-JavaScript filter chips (Theaters / TV / Streaming) built from radio buttons and CSS `:has()`.
+- **Just added / just left.** Each refresh compares where every movie streams with the last dataset
+  ([`npp/changes.py`](npp/changes.py)) and records arrivals and departures on the big services in
+  `data/changes.json` (kept 60 days, shown for 21). These are changes we observed, not advance
+  "leaving soon" dates, which only licensed sources have. A suspiciously large batch (over 25% of the
+  catalog at once) is treated as a data glitch, dropped, and noted in the run log. TMDB responses are
+  cached for 20 hours, so where-to-watch is re-checked every run.
+
 ## Run it locally
 
 ```bash

@@ -24,6 +24,11 @@ class Premiere(unittest.TestCase):
                          ("US", [(1, "2026-09-05", "TIFF"), (4, "2026-12-01", "Netflix"), (6, "2026-11-14", "Hallmark Channel")]))
         self.assertEqual(catalog.build_record(d)["premiere"], {"date": "2026-11-14", "how": "tv", "where": "Hallmark Channel"})
 
+    def test_theatrical_movie_remembers_its_digital_release(self):
+        d = self.details(("US", [(3, "2026-11-25", ""), (4, "2027-01-09", "")]))
+        self.assertEqual(catalog.build_record(d)["premiere"],
+                         {"date": "2026-11-25", "how": "theaters", "where": None, "digital": "2027-01-09"})
+
     def test_theatrical_note_is_dropped_and_missing_us_release_is_none(self):
         d = self.details(("US", [(3, "2026-11-25", "Wide")]))
         self.assertEqual(catalog.build_record(d)["premiere"], {"date": "2026-11-25", "how": "theaters", "where": None})
@@ -57,8 +62,10 @@ class Season(unittest.TestCase):
 
     def test_labels(self):
         today = date(2026, 12, 2)
-        self.assertEqual(seasons.premiere_label(movie(1, "2026-12-02", where="Lifetime"), today), "Today · Lifetime")
-        self.assertEqual(seasons.premiere_label(movie(1, "2026-12-03"), today), "Tomorrow")
+        # always a real date: the page is static, so "Today" would be wrong the next morning before the rebuild
+        self.assertEqual(seasons.premiere_label(movie(1, "2026-12-02", where="Lifetime"), today), "Dec 2 · Lifetime")
+        self.assertEqual(seasons.premiere_label(movie(1, "2026-12-03"), today), "Dec 3")
+        self.assertEqual(seasons.premiere_label(movie(1, "2026-12-25", how="theaters"), today), "Dec 25 · In theaters")
         self.assertEqual(seasons.premiere_label(movie(1, "2026-12-10", where="Netflix"), today), "Dec 10 · Netflix")
         self.assertEqual(seasons.premiere_label(movie(1, "2027-01-02"), today), "Jan 2, 2027")
         self.assertEqual(seasons.premiere_sentence(movie(1, "2026-11-14", where="Hallmark Channel"), today),
@@ -121,3 +128,25 @@ class Pages(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Theaters(unittest.TestCase):
+    today = date(2026, 12, 4)
+
+    def test_states(self):
+        th = lambda day, **kw: movie(1, day, how="theaters", **kw)
+        self.assertEqual(seasons.in_theaters(th("2026-12-25"), self.today), "soon")
+        self.assertEqual(seasons.in_theaters(th("2026-12-04"), self.today), "now")
+        self.assertIsNone(seasons.in_theaters(th("2026-08-01"), self.today))              # run is over
+        self.assertIsNone(seasons.in_theaters(movie(1, "2026-12-04"), self.today))         # a TV movie
+        rent = {"rent": [{"name": "Apple TV Store"}]}
+        self.assertIsNone(seasons.in_theaters(th("2026-11-20") | {"providers": rent}, self.today))   # gone digital
+        gone = th("2026-11-20")
+        gone["premiere"]["digital"] = "2026-12-01"
+        self.assertIsNone(seasons.in_theaters(gone, self.today))
+
+    def test_release_card_marks_theaters_and_how(self):
+        html = site.release_card(movie(1, "2026-12-04", how="theaters", poster=None), self.today)
+        self.assertIn('data-how="theaters"', html)
+        self.assertIn("In theaters now", html)
+        self.assertNotIn("data-how", site.card(movie(2, "2026-12-04", poster=None, year=2026, runtime=90)))   # browse grid cards stay as they were

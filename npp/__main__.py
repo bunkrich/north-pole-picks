@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import catalog, pipeline, site
+from . import catalog, changes, pipeline, seasons, site
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -21,6 +21,13 @@ def main(argv: list[str] | None = None) -> int:
         except Exception as e:  # log the failure honestly, then fail the job
             pipeline.append_run(pipeline.run_entry(old, old, {}, status="failed", error=f"{type(e).__name__}: {e}"))
             raise
+        # streaming changes ("left Netflix", "arrived on Hulu"), observed by comparing with the last dataset
+        day = seasons.today_us().isoformat()
+        events, dropped = changes.diff(old, records, day)
+        changes.save(pipeline.CHANGES, changes.merge(changes.load(pipeline.CHANGES), events, day))
+        stats["streaming_changes"] = len(events)
+        if dropped:
+            stats["streaming_changes_dropped"] = dropped
         entry = pipeline.run_entry(old, records, stats)
         pipeline.append_run(entry)
         catalog.save(pipeline.CATALOG, records)

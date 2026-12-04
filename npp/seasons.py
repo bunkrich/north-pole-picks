@@ -50,15 +50,42 @@ def season_of(m: dict) -> int | None:
 
 
 def premiere_label(m: dict, today: date) -> str:
-    """'Tonight · Hallmark Channel', 'Dec 10 · Netflix', 'Nov 14' — the date line on a new-release card."""
+    """'Dec 10 · Netflix', 'Dec 4 · In theaters', 'Nov 14' — the date line on a new-release card.
+
+    Always a real date, never "Today"/"Tomorrow": the page is static and built once a day, so a
+    relative word would be wrong for anyone reading it the next day before the next build."""
     d = premiere_date(m)
     if d is None:
         return ""
-    when = "Today" if d == today else "Tomorrow" if d == today + timedelta(days=1) else f"{d:%b} {d.day}"
+    when = f"{d:%b} {d.day}"
     if d.year != today.year:
         when += f", {d.year}"
-    where = (m.get("premiere") or {}).get("where")
+    p = m.get("premiere") or {}
+    where = p.get("where") or ("In theaters" if p.get("how") == "theaters" else None)
     return f"{when} · {where}" if where else when
+
+
+THEATER_RUN = 75   # days a wide theatrical release usually stays in theaters before it's only on rent/stream
+
+
+def in_theaters(m: dict, today: date) -> str | None:
+    """"now" while a theatrical premiere is plausibly still playing, "soon" before it opens, else None.
+
+    "Now" = opened in the last THEATER_RUN days, its US digital release (TMDB type 4) hasn't happened yet,
+    and no US service streams, rents or sells it. Once it's on rent/stream we say that instead, because
+    a limited release that has gone digital is no longer something to find in theaters."""
+    p = m.get("premiere") or {}
+    d = premiere_date(m)
+    if p.get("how") != "theaters" or d is None:
+        return None
+    if d > today:
+        return "soon"
+    pv = m.get("providers") or {}
+    if any(pv.get(k) for k in ("flatrate", "free", "ads", "rent", "buy")):
+        return None
+    if p.get("digital") and p["digital"] <= today.isoformat():
+        return None
+    return "now" if (today - d).days <= THEATER_RUN else None
 
 
 def premiere_sentence(m: dict, today: date) -> str:
