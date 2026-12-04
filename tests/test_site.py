@@ -209,3 +209,36 @@ class Unrated(unittest.TestCase):
         self.assertIn("Too new to score", html)
         self.assertNotIn("Picks Score None", html)
         self.assertNotIn('class="scorebox"', html)
+
+
+class ListPages(unittest.TestCase):
+    def test_clip_cuts_at_a_word(self):
+        self.assertEqual(site.clip("short"), "short")
+        out = site.clip("word " * 60)
+        self.assertLessEqual(len(out), 158)
+        self.assertTrue(out.endswith("word…"))
+
+    def test_list_pages_sitemap_and_404(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        records = [elf]
+        pipeline.finalise(records, {"launch_limit": None})
+        old = site.LIST_MIN
+        site.LIST_MIN = 1
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                out = Path(d) / "dist"
+                site.build(records, out, updated="Dec 1, 2026")
+                built = list((out / "best").glob("*/index.html")) + list((out / "streaming").glob("*/index.html"))
+                self.assertTrue(built)
+                page = built[0].read_text()
+                self.assertIn("/movie/elf-2003/", page)
+                self.assertIn('"@type": "BreadcrumbList"', page)
+                self.assertFalse((out / "best" / "netflix-original").exists())
+                sitemap = (out / "sitemap.xml").read_text()
+                self.assertIn("<lastmod>", sitemap)
+                self.assertIn("/best/", sitemap)
+                nf = (out / "404.html").read_text()
+                self.assertIn('content="noindex"', nf)
+                self.assertNotIn('rel="canonical"', nf)
+        finally:
+            site.LIST_MIN = old

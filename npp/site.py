@@ -112,8 +112,8 @@ def services(m: dict) -> list[str]:
     return out
 
 
-def page(title: str, desc: str, path: str, body: str, *, image: str | None = None, jsonld: dict | None = None,
-         scripts: str = "") -> str:
+def page(title: str, desc: str, path: str, body: str, *, image: str | None = None, jsonld: dict | list | None = None,
+         scripts: str = "", noindex: bool = False) -> str:
     # Pages without their own image (home, about, 404) use the site card from tools/share_image.py.
     if image:
         og = f'<meta property="og:image" content="{e(image)}">'
@@ -122,7 +122,8 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
               f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="North Pole Picks: '
               f'every Christmas movie, ranked.">')
     og += '<meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="North Pole Picks">'
-    ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
+    lds = jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else []
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -130,7 +131,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{BASE_URL}{path}">
+{'<meta name="robots" content="noindex">' if noindex else f'<link rel="canonical" href="{BASE_URL}{path}">'}
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{BASE_URL}{path}"><meta property="og:type" content="website">{og}
 <meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
@@ -231,15 +232,20 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
   <div class="grid" id="grid" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
   {f'<noscript><p class="muted">Showing the top {SSR_CARDS}. Turn on JavaScript to browse all {len(main)}.</p></noscript>' if len(main) > SSR_CARDS else ""}
 </section>
+{browse_links(movies)}
 <section id="secretly" class="wrap secretly">
   <h2>🎁 Secretly Christmas</h2>
   <p class="muted">Great movies that happen at Christmas but aren't really about it. Yes, Die Hard is here. Argue amongst yourselves.</p>
   <div class="grid" id="grid-secretly">{"".join(card(m) for m in secret)}</div>
 </section>
 </main>"""
-    return page("Best Christmas Movies Ranked, Plus Where to Stream · North Pole Picks",
-                "Every Christmas movie with one score from critics and audiences, and where to stream it.",
-                "/", body, scripts=f'<script src="{asset("app.js")}" defer></script>')
+    site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "North Pole Picks", "url": f"{BASE_URL}/",
+               "description": "Every Christmas movie, one score, and where to watch it."}
+    return page("Best Christmas Movies, Ranked + Where to Stream · North Pole Picks",
+                f"All {len(main)} Christmas movies ranked by one score from audiences and critics, with where to stream "
+                "each in the US: Netflix, Prime Video, Hulu, Disney+ and more.",
+                "/", body, scripts=f'<script src="{asset("app.js")}" defer></script>',
+                jsonld=[site_ld, item_list(main, "Best Christmas movies")])
 
 
 def provider_row(label: str, items: list[dict]) -> str:
@@ -306,13 +312,14 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
                f'data-track="trailer" data-movie="{e(m["id"])}">▶ Watch trailer</a>'
                if m.get("trailer") else "")
     backdrop = f' style="--bd:url({IMG}/w1280{e(m["backdrop"])})"' if m.get("backdrop") else ""
-    tags = "".join(f'<a class="tag" href="/?vibe={v}#browse">{VIBE_LABELS[v]}</a>' for v in m["vibes"] if v in VIBE_LABELS)
+    tags = "".join(f'<a class="tag" href="{vibe_path(v)}">{VIBE_LABELS[v]}</a>' if v in LIST_VIBES else
+                   f'<a class="tag" href="/?vibe={v}#browse">{VIBE_LABELS[v]}</a>' for v in m["vibes"] if v in VIBE_LABELS)
     if m.get("secretly"):
         tags = '<a class="tag" href="/#secretly">🎁 Secretly Christmas</a>' + tags
     sv = streams(m)
     where = f"Stream it on {', '.join(x['name'] for x in sv[:3])}." if sv else ""
     rated = f"Picks Score {s['picks']}." if s.get("picks") is not None else "New, not scored yet."
-    desc = f"{m['title']} ({m['year']}): {rated} {where} {m['overview'][:120]}".strip()
+    desc = clip(f"{m['title']} ({m['year']}): {rated} {where} {m['overview']}".strip())
     body = f"""<main class="movie">
 <div class="backdrop"{backdrop}></div>
 <article class="wrap mv">
@@ -431,7 +438,7 @@ def new_page(movies: list[dict], today: date, archive: list[int]) -> str:
 </section>
 {soon}{now}{empty}
 </main>"""
-    title = f"New Christmas Movies {season}: Upcoming Premieres & Where to Watch · North Pole Picks"
+    title = f"New Christmas Movies {season}: Premieres & Where to Watch · North Pole Picks"
     desc = (f"All {total} new Christmas movies of {season}: premiere dates for what's coming, "
             f"and where to stream the ones already out.")
     return page(title, desc, "/new/", body, jsonld=item_list(upcoming + out, f"New Christmas movies {season}"))
@@ -462,8 +469,97 @@ def load_games(path: Path = ROOT / "data" / "drinking_games.json") -> dict[str, 
         return {}
 
 
+# -- list pages: one crawlable, ranked page per vibe and per streaming service -----------------
+# These answer the searches people make in December ("best Hallmark Christmas movies",
+# "Christmas movies on Netflix"). Netflix originals stays a filter only until origin data is fixed.
+LIST_VIBES = [v for v in VIBE_LABELS if v != "netflix-original"]
+VIBE_TITLES = {"classic": "Classic Christmas Movies", "comedy": "Christmas Comedies", "romance": "Christmas Romance Movies",
+               "family": "Family Christmas Movies", "animated": "Animated Christmas Movies",
+               "hallmark": "Hallmark Christmas Movies", "lifetime": "Lifetime Christmas Movies",
+               "musical": "Christmas Musicals", "drama": "Christmas Drama Movies", "action": "Christmas Action Movies",
+               "horror": "Christmas Horror Movies", "magic": "Christmas Fantasy Movies"}
+LIST_MIN = 6     # skip a list page with fewer movies than this
+LIST_MAX = 100   # cards per list page; keeps every page light (the home page browses the rest)
+
+
+def clip(text: str, n: int = 158) -> str:
+    """Trim to n characters at a word boundary, so search snippets never end mid-word."""
+    text = " ".join(text.split())
+    if len(text) <= n:
+        return text
+    cut = text[:n - 1].rsplit(" ", 1)[0].rstrip(",;:-–")
+    return cut + "…"
+
+
+def vibe_path(v: str) -> str:
+    return f"/best/{v}/"
+
+
+def service_path(k: str) -> str:
+    return f"/streaming/{k}/"
+
+
+def list_targets(movies: list[dict]) -> list[tuple[str, str, list[dict]]]:
+    """(path, heading, movies best first) for every list page with enough movies."""
+    main = [m for m in movies if not m.get("secretly")]
+    out = [(vibe_path(v), VIBE_TITLES[v], [m for m in main if v in m["vibes"]]) for v in LIST_VIBES]
+    out += [(service_path(k), f"Christmas Movies on {label}", [m for m in main if k in services(m)])
+            for k, label in SERVICE_LABELS.items()]
+    return [t for t in out if len(t[2]) >= LIST_MIN]
+
+
+def browse_links(movies: list[dict]) -> str:
+    """Plain links to every list page, so search engines (and people without JS) can reach them."""
+    targets = list_targets(movies)
+    vibes = [(p, h) for p, h, _ in targets if p.startswith("/best/")]
+    svcs = [(p, SERVICE_LABELS[p.split("/")[2]]) for p, _, _ in targets if p.startswith("/streaming/")]
+    link = lambda p, t: f'<a class="pill" href="{p}">{e(t)}</a>'
+    return ('<section class="wrap lists"><h2>Christmas movie lists</h2>'
+            f'<p class="muted small">Streaming on</p><nav class="pills wrapline" aria-label="By streaming service">'
+            f'{"".join(link(p, t) for p, t in svcs)}</nav>'
+            f'<p class="muted small">Best by kind</p><nav class="pills wrapline" aria-label="By kind of movie">'
+            f'{"".join(link(p, VIBE_LABELS[p.split("/")[2]]) for p, _ in vibes)}</nav></section>')
+
+
+def list_page(path: str, heading: str, ranked: list[dict], updated: str, season: int) -> str:
+    is_svc = path.startswith("/streaming/")
+    if is_svc:
+        label = SERVICE_LABELS[path.split("/")[2]]
+        h1 = f"Christmas movies on {label}" if label != "Free" else "Free Christmas movies to stream"
+        title = (f"Best Christmas Movies on {label} ({season}), Ranked" if label != "Free"
+                 else f"Free Christmas Movies to Stream ({season}), Ranked")
+        lede = (f"All {len(ranked)} Christmas movies streaming on {label} in the US right now, best first. "
+                f"Checked {e(updated)}; December catalogs change fast, so check before you settle in."
+                if label != "Free" else
+                f"All {len(ranked)} Christmas movies you can stream free (with ads) in the US right now, best first. Checked {e(updated)}.")
+    else:
+        plain = " ".join(w if w in ("Christmas", "Hallmark", "Lifetime") else w.lower() for w in heading.split())
+        h1, title = f"Best {plain}", f"Best {heading}, Ranked ({season})"
+        lede = f"All {len(ranked)} {plain} ranked by Picks Score, with where to stream each one in the US."
+    top = ", ".join(m["title"] for m in ranked[:3])
+    desc = clip(f"{lede.split('.')[0]}. Top picks: {top}.")
+    grid = "".join(card(m, "open-list") for m in ranked[:LIST_MAX])
+    more = (f'<p class="muted small">Showing the top {LIST_MAX} of {len(ranked)}. '
+            f'<a href="/#browse">Search and filter all of them →</a></p>' if len(ranked) > LIST_MAX else "")
+    body = f"""<main>
+<section class="hero wrap">
+  <h1>{e(h1)}</h1>
+  <p>{lede}</p>
+</section>
+<section class="wrap"><div class="grid">{grid}</div>{more}</section>
+{browse_links_cache[0]}
+</main>"""
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},
+        {"@type": "ListItem", "position": 2, "name": h1, "item": f"{BASE_URL}{path}"}]}
+    return page(f"{title} · North Pole Picks", desc, path, body, jsonld=[item_list(ranked, h1), crumbs])
+
+
+browse_links_cache = [""]
+
+
 def not_found_page() -> str:
-    return page("Not found · North Pole Picks", "That page isn't on the list.", "/404",
+    return page("Not found · North Pole Picks", "That page isn't on the list.", "/404", noindex=True, body=
                 '<main class="wrap prose"><h1>That one\'s not on the list.</h1><p><a href="/">Browse every Christmas movie →</a></p></main>')
 
 
@@ -517,12 +613,20 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     (out / "404.html").write_text(not_found_page())
     (out / "drinking-games").mkdir(exist_ok=True)
     (out / "drinking-games" / "index.html").write_text(games_page(with_game))
+    browse_links_cache[0] = browse_links(movies)
+    lists = list_targets(movies)
+    for path, heading, ranked in lists:
+        d = out / path.strip("/")
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(list_page(path, heading, ranked, updated, season))
     for m in movies:
         d = out / "movie" / m["id"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today))
     urls = ([f"{BASE_URL}/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
-            + [f"{BASE_URL}/new/{y}/" for y in archive]) + [f"{BASE_URL}/movie/{m['id']}/" for m in movies]
+            + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in lists]
+            + [f"{BASE_URL}/movie/{m['id']}/" for m in movies])
+    stamp = today.isoformat()   # every page is rebuilt from the daily data refresh
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                     + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>\n")
+                                     + "".join(f"<url><loc>{u}</loc><lastmod>{stamp}</lastmod></url>" for u in urls) + "</urlset>\n")
     return len(movies)
