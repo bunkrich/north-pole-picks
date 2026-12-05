@@ -183,6 +183,20 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
 .moves{list-style:none;padding:0;margin:0 0 12px;font-size:14px;font-weight:600}
 .moves li{margin:4px 0}.moves li .muted{font-weight:500}
 .moves.list{columns:2 300px;column-gap:28px}.moves.list li{break-inside:avoid}
+/* Dec 4 polish: current section, Secretly jump, movie-page watch links, ranked lists */
+.top nav a[aria-current=page]{color:var(--ink);background:var(--bg2)}
+.countrow{flex-wrap:wrap}
+.jump{font-size:13px;font-weight:600;color:var(--mut);text-decoration:none;padding:6px 0;margin-left:auto}
+.jump:hover{color:var(--ink)}
+.mv h1{text-shadow:none}
+@media(prefers-color-scheme:dark){.mv h1{text-shadow:0 1px 12px rgba(0,0,0,.45)}}
+@media(min-width:720px){.backdrop{height:clamp(180px,24vw,320px)}.mv-head{padding-top:clamp(48px,6vw,96px)}}
+.backdrop:not([style]){height:clamp(110px,14vw,170px)}
+@media(max-width:719px){.mv-body .acts .btn:first-child{flex-basis:100%}}
+.prow li a{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 12px 4px 4px;border:1px solid var(--line);border-radius:12px;text-decoration:none;background:var(--bg)}
+.prow li a:hover{border-color:var(--mut)}
+.card h3 .rank{color:var(--mut);font-variant-numeric:tabular-nums}
+.hero+section.wrap{margin-top:24px}
 .prose details.sources{margin:.5rem 0 1.25rem}
 .prose details.sources summary{cursor:pointer;font-weight:600}
 .prose details.sources ul{columns:2;column-gap:2rem;padding-left:1.1rem;font-size:.92em}

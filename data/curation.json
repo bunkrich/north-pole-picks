@@ -1,5 +1,5 @@
 {
- "_about": "Hand-editable rules for what counts as a Christmas movie. TMDB keywords are matched by name at run time. include/exclude/vibes use TMDB movie ids. secretly_christmas: movies set at Christmas but not about it; they stay in the dataset and get their own list instead of the main ranking (id: title, the title is just for humans). require_christmas_mention: the main list only publishes movies whose title or plot mentions Christmas; feature hand-picks ones that don't (id: title); approved is the launch list Brent reviewed on Dec 1 (frozen ids, so famous non-Christmas movies can't slip in when they become well-known in the dataset). launch_limit null = no cap.",
+ "_about": "Hand-editable rules for what counts as a Christmas movie. TMDB keywords are matched by name at run time. include/exclude/vibes use TMDB movie ids. secretly_christmas: movies set at Christmas but not about it; they stay in the dataset and get their own list instead of the main ranking (id: title, the title is just for humans). require_christmas_mention: the main list only publishes movies whose title or plot mentions Christmas; feature hand-picks ones that don't (id: title); approved is the launch list Brent reviewed on Dec 1 (frozen ids, so famous non-Christmas movies can't slip in when they become well-known in the dataset). launch_limit null = no cap. vibes adds tags by TMDB id (e.g. Netflix originals that premiered in theaters first). aliases: extra search titles.",
  "keywords": [
   "christmas",
   "christmas party",
@@ -209,7 +209,9 @@
   "495151": "Doctor Who: Twice Upon a Time",
   "91417": "Dragons: Gift of the Night Fury"
  },
- "include": [162],
+ "include": [
+  162
+ ],
  "exclude": [],
  "secretly_christmas": {
   "844": "2046",
@@ -260,7 +262,28 @@
   "1621": "Trading Places",
   "34314": "Turbulence",
   "2064": "While You Were Sleeping",
-  "9489": "You've Got Mail"
+  "9489": "You've Got Mail",
+  "26319": "The Man Who Came to Dinner (1942)"
  },
- "vibes": {}
+ "vibes": {
+  "508965": [
+   "netflix-original"
+  ],
+  "622855": [
+   "netflix-original"
+  ],
+  "654028": [
+   "netflix-original"
+  ],
+  "645757": [
+   "netflix-original"
+  ]
+ },
+ "aliases": {
+  "_about": "Other titles people search for (tmdb id: [titles]). Indexed by site search, never displayed.",
+  "46959": [
+   "Deadly Games",
+   "3615 code Père Noël"
+  ]
+ }
 }

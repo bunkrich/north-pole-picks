@@ -56,3 +56,41 @@ class Helpers(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DerivedVibes(unittest.TestCase):
+    """Dec 4 catalog audit: origin shelves came from production-company names only."""
+
+    def rec(self, **kw):
+        base = {"title": "X", "genres": [], "keywords": [], "vibes": [], "premiere": None}
+        return base | kw
+
+    def test_premiere_network_sets_origin(self):
+        chron = self.rec(premiere={"date": "2018-11-22", "how": "streaming", "where": "Netflix"})
+        wraps = self.rec(premiere={"date": "2014-11-29", "how": "tv", "where": "Hallmark Channel"})
+        mm = self.rec(premiere={"date": "2014-11-29", "how": "tv", "where": "Hallmark Movies & Mysteries"})
+        pals = self.rec(premiere={"date": "2018-12-15", "how": "tv", "where": "Lifetime"})
+        self.assertIn("netflix-original", catalog.derived_vibes(chron))
+        self.assertIn("hallmark", catalog.derived_vibes(wraps))
+        self.assertIn("hallmark", catalog.derived_vibes(mm))
+        self.assertIn("lifetime", catalog.derived_vibes(pals))
+
+    def test_theatrical_note_or_streaming_offer_is_not_an_origin(self):
+        klaus = self.rec(premiere={"date": "2019-11-08", "how": "theaters", "where": None})
+        self.assertNotIn("netflix-original", catalog.derived_vibes(klaus))
+
+    def test_concerts_leave_musicals(self):
+        garth = self.rec(title="Garth & Trisha Live! A Holiday Concert Event", genres=["Music", "TV Movie"],
+                         keywords=["christmas", "holiday"], vibes=["musical"])
+        rieu = self.rec(title="André Rieu's 2024 Christmas Concert", genres=["Music"],
+                        keywords=["christmas concert"], vibes=["musical"])
+        self.assertEqual(catalog.derived_vibes(garth), ["concert"])
+        self.assertEqual(catalog.derived_vibes(rieu), ["concert"])
+
+    def test_real_musicals_stay_musicals(self):
+        white = self.rec(title="White Christmas", genres=["Comedy", "Music", "Romance"],
+                         keywords=["christmas", "musical", "floor show"], vibes=["musical", "comedy"])
+        muppet = self.rec(title="The Muppet Christmas Carol", genres=["Comedy", "Family", "Music"],
+                          keywords=["christmas carols", "charles dickens"], vibes=["musical", "family"])
+        self.assertIn("musical", catalog.derived_vibes(white))
+        self.assertIn("musical", catalog.derived_vibes(muppet))

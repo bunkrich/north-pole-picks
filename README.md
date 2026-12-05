@@ -147,6 +147,18 @@ Nothing is hard-coded to a year ([`npp/seasons.py`](npp/seasons.py)): the season
 US Eastern time, and the archive window rolls forward on its own. Movies too new to score show a **New** tag
 instead of a low-confidence number.
 
+## Ranked list pages (SEO)
+
+Every streaming service and every vibe also gets its own static, crawlable page: `/streaming/netflix/`,
+`/streaming/free/`, `/best/hallmark/`, `/best/netflix-original/`, `/best/comedy/` and so on, top 100 by Picks Score,
+with `ItemList` + `BreadcrumbList` structured data. Searches like "christmas movies on netflix" land on a real page
+instead of a filtered query string. Movie pages carry `Movie` schema with director, genre, runtime, rating and an
+IMDb `sameAs` link, plus breadcrumbs.
+
+Netflix original / Hallmark / Lifetime tags come from production companies *and* the US premiere network
+(`catalog.derived_vibes`, re-derivable offline with `python -m npp score`). Search also matches original titles
+(東京ゴッドファーザーズ) and the hand-written `aliases` in `curation.json`.
+
 ## Project layout
 
 ```

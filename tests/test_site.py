@@ -242,3 +242,61 @@ class ListPages(unittest.TestCase):
                 self.assertNotIn('rel="canonical"', nf)
         finally:
             site.LIST_MIN = old
+
+
+class SearchIndex(unittest.TestCase):
+    def test_original_titles_and_aliases_are_searchable(self):
+        tokyo = {"id": "tokyo-godfathers-2003", "tmdb_id": 13398, "title": "Tokyo Godfathers",
+                 "original_title": "東京ゴッドファーザーズ", "year": 2003, "runtime": 92, "poster": None,
+                 "popularity": 1, "vibes": [], "providers": {}}
+        dial = tokyo | {"id": "dial-code-santa-claus-1990", "tmdb_id": 46959, "title": "Dial Code Santa Claus",
+                        "original_title": "36.15 code Père Noël"}
+        elf = tokyo | {"id": "elf-2003", "tmdb_id": 10719, "title": "Elf", "original_title": "Elf"}
+        rows = {r["id"]: r for r in json.loads(site.client_json([tokyo, dial, elf], {"46959": ["Deadly Games"]}))}
+        self.assertEqual(rows["tokyo-godfathers-2003"]["a"], "東京ゴッドファーザーズ")
+        self.assertIn("Deadly Games", rows["dial-code-santa-claus-1990"]["a"])
+        self.assertNotIn("a", rows["elf-2003"])   # same title: nothing extra to ship
+
+    def test_curation_aliases_load(self):
+        self.assertIn("Deadly Games", site.load_aliases()["46959"])
+
+
+class OriginShelvesInData(unittest.TestCase):
+    """Regression cases from the Dec 4 audit, checked against the committed dataset."""
+
+    def test_audit_examples(self):
+        movies = {m["tmdb_id"]: m for m in catalog.load(pipeline.CATALOG)}
+        if not movies:
+            self.skipTest("no dataset")
+        expect = {508965: "netflix-original", 527435: "netflix-original", 810873: "netflix-original",
+                  299584: "hallmark", 299576: "hallmark", 550648: "lifetime"}
+        for tid, tag in expect.items():
+            if tid in movies:
+                self.assertIn(tag, movies[tid]["vibes"], movies[tid]["title"])
+        for tid in (778506, 1339702):   # filmed concerts are not musicals
+            if tid in movies:
+                self.assertNotIn("musical", movies[tid]["vibes"])
+        for tid in (13368, 10437):      # White Christmas, The Muppet Christmas Carol
+            if tid in movies:
+                self.assertIn("musical", movies[tid]["vibes"])
+
+
+class MovieSeo(unittest.TestCase):
+    def test_structured_data_escaping_nav_and_icons(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        evil = catalog.build_record(fixture("tmdb_elf.json") | {"id": 1, "title": "</script><b>x"})
+        records = [elf, evil]
+        pipeline.finalise(records, {"launch_limit": None})
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "dist"
+            site.build(records, out, updated="Dec 1, 2026")
+            movie = (out / "movie" / "elf-2003" / "index.html").read_text()
+            self.assertIn('"@type": "BreadcrumbList"', movie)
+            self.assertIn('"duration": "PT1H37M"', movie)
+            self.assertIn('og:type" content="video.movie"', movie)
+            self.assertIn("Stream on Max", movie)
+            evil_page = next((out / "movie").glob("script*")).joinpath("index.html").read_text()
+            self.assertNotIn("</script><b>", evil_page)
+            self.assertIn('aria-current="page"', (out / "about" / "index.html").read_text())
+            for f in ("site.webmanifest", "apple-touch-icon.png"):
+                self.assertTrue((out / f).exists(), f)

@@ -31,7 +31,9 @@
     return a;
   }
   const cardFor = (r) => cards.get(r.id) ?? cards.set(r.id, makeCard(r)).get(r.id);
-  const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, "");
+  // Accents fold away (Père → pere) but every script's letters stay, so 東京ゴッドファーザーズ finds
+  // Tokyo Godfathers instead of matching everything. Punctuation is dropped: "36.15" finds "3615".
+  const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, "").replace(/\s+/g, " ");
   const params = new URLSearchParams(location.search);
   // Pills are multi-select: tap to add or remove; "All" / "Anywhere" clears that row.
   // Services match ANY picked (the ones you pay for). Vibes narrow: a movie needs EVERY picked
@@ -102,10 +104,11 @@
     pressPills();
     if (!loaded) return; // Keep the server-rendered cards while loading, including after a failure.
     const terms = fold(state.q).split(" ").filter(Boolean);
+    const blank = state.q.trim() && !terms.length;   // only punctuation typed: match nothing, not everything
     const shown = rows
       .filter((r) => vibeMatch(r.v)
         && (!state.svc.size || r.w.some((w) => state.svc.has(w)))
-        && terms.every((t) => r.search.includes(t)))
+        && !blank && terms.every((t) => r.search.includes(t)))
       .sort(sorters[state.sort]);
     const main = shown.filter((r) => !r.x), secret = shown.filter((r) => r.x);
     grid.replaceChildren(...main.slice(0, limit).map(cardFor));
@@ -114,7 +117,7 @@
       secretGrid.replaceChildren(...secret.map(cardFor));
       secretGrid.parentElement.hidden = secret.length === 0;
     }
-    count.textContent = main.length ? `${main.length} ${main.length === 1 ? "movie" : "movies"}`
+    count.textContent = main.length ? `${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}`
       : secret.length ? "Only in Secretly Christmas below." : "No movies match. Try another filter.";
   }
 
@@ -123,7 +126,7 @@
     return r.json();
   }).then((data) => {
     rows = data.map((r) => ({
-      ...r, key: fold(r.t).replace(/^(the|a|an) /, ""), search: fold(`${r.t} ${r.y ?? ""}`),
+      ...r, key: fold(r.t).replace(/^(the|a|an) /, ""), search: fold(`${r.t} ${r.y ?? ""} ${r.a ?? ""}`),
     }));
     loaded = true;
     render();

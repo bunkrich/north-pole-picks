@@ -182,6 +182,7 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
     missing, on_a_list = lists.apply(records, listed)
     require = cur.get("require_christmas_mention", False)
     for r in records:
+        r["vibes"] = catalog.derived_vibes(r)
         extra = cur.get("vibes", {}).get(str(r["tmdb_id"]))
         if extra:
             r["vibes"] = sorted(set(r["vibes"]) | set(extra))

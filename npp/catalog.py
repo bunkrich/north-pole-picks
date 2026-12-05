@@ -136,6 +136,37 @@ def vibes_for(details: dict) -> list[str]:
     return sorted(v)
 
 
+# Where a movie first aired says more about "Hallmark movie" or "Netflix original" than the production
+# company does: Netflix commissions from independent studios (The Christmas Chronicles is 1492 Pictures),
+# and Hallmark's company credit is often missing. TMDB's US release note names the network.
+NETWORK_VIBES = (("netflix", "netflix-original"), ("hallmark", "hallmark"), ("lifetime", "lifetime"))
+CONCERT_WORDS = re.compile(r"\bconcert|\blive\b|\bspecial\b|\bshow\b", re.I)
+
+
+def is_concert(r: dict) -> bool:
+    """Filmed concerts, variety specials and music documentaries: TMDB files them under "Music",
+    which used to put Garth & Trisha Live! on the Musicals shelf next to White Christmas."""
+    if "musical" in r.get("keywords", []):
+        return False
+    kw = " ".join(r.get("keywords", [])).lower()
+    return ("Music" in r.get("genres", []) and
+            ("concert" in kw or "special" in kw or "Documentary" in r.get("genres", [])
+             or bool(CONCERT_WORDS.search(r.get("title") or ""))))
+
+
+def derived_vibes(r: dict) -> list[str]:
+    """Vibes that follow from fields already in the record, so they can be re-derived offline
+    (python -m npp score) without another API call. Origins only ever get added here."""
+    v = set(r.get("vibes", []))
+    where = ((r.get("premiere") or {}).get("where") or "").lower()
+    if (r.get("premiere") or {}).get("how") in ("tv", "streaming"):
+        v |= {tag for key, tag in NETWORK_VIBES if key in where}
+    if is_concert(r):
+        v.discard("musical")
+        v.add("concert")
+    return sorted(v)
+
+
 def build_record(details: dict, omdb: dict | None = None) -> dict:
     """One movie, flattened. Everything the site needs and nothing it doesn't."""
     year = _year(details.get("release_date"))

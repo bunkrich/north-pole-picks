@@ -36,9 +36,9 @@ def asset(name: str) -> str:
     return f"/{name}?v={hashlib.sha256((SRC / name).read_bytes()).hexdigest()[:10]}"
 
 VIBE_LABELS = {
-    "classic": "Classics", "comedy": "Comedy", "romance": "Romance", "family": "Family",
+    "classic": "Pre-1975 classics", "comedy": "Comedy", "romance": "Romance", "family": "Family",
     "animated": "Animated", "hallmark": "Hallmark", "lifetime": "Lifetime", "netflix-original": "Netflix originals",
-    "musical": "Musicals", "drama": "Drama", "action": "Action", "horror": "Horror", "magic": "Fantasy",
+    "musical": "Musicals", "concert": "Concerts & specials", "drama": "Drama", "action": "Action", "horror": "Horror", "magic": "Fantasy",
 }
 
 # Streaming services people actually pay for, as 1-tap filters. TMDB lists every channel variant
@@ -113,8 +113,24 @@ def services(m: dict) -> list[str]:
     return out
 
 
+NAV = (("/new/", "🆕 New", ""), ("/#browse", "Browse", ' class="nb"'), ("/drinking-games/", "🍻 Games", ' aria-label="Drinking games"'),
+       ("/about/", '<span class="lg">How we score</span><span class="sm">Scoring</span>', ""))
+
+
+def nav(path: str) -> str:
+    """The header links, with aria-current on the section you're in (styled as selected)."""
+    here = lambda href: path == "/" if href == "/#browse" else path.startswith(href)
+    cur = ' aria-current="page"'
+    return "".join(f'<a href="{href}"{extra}{cur if here(href) else ""}>{label}</a>' for href, label, extra in NAV)
+
+
+def ld_json(data: dict) -> str:
+    """JSON for a <script> block: "<" escaped so a title like "</script>" can't end the block."""
+    return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+
+
 def page(title: str, desc: str, path: str, body: str, *, image: str | None = None, jsonld: dict | list | None = None,
-         scripts: str = "", noindex: bool = False) -> str:
+         scripts: str = "", noindex: bool = False, og_type: str = "website") -> str:
     # Pages without their own image (home, about, 404) use the site card from tools/share_image.py.
     if image:
         og = f'<meta property="og:image" content="{e(image)}">'
@@ -124,7 +140,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
               f'every Christmas movie, ranked.">')
     og += '<meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="North Pole Picks">'
     lds = jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else []
-    ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
+    ld = "".join(f'<script type="application/ld+json">{ld_json(x)}</script>' for x in lds)
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -134,10 +150,12 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <meta name="description" content="{e(desc)}">
 {'<meta name="robots" content="noindex">' if noindex else f'<link rel="canonical" href="{BASE_URL}{path}">'}
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{BASE_URL}{path}"><meta property="og:type" content="website">{og}
+<meta property="og:url" content="{BASE_URL}{path}"><meta property="og:type" content="{og_type}">{og}
 <meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://image.tmdb.org">
 <link rel="stylesheet" href="{asset("style.css")}">
 {ld}
@@ -146,7 +164,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="/">North Pole <b>Picks</b></a>
-  <nav><a href="/new/">🆕 New</a><a class="nb" href="/#browse">Browse</a><a href="/drinking-games/" aria-label="Drinking games">🍻 Games</a><a href="/about/"><span class="lg">How we score</span><span class="sm">Scoring</span></a></nav>
+  <nav aria-label="Main">{nav(path)}</nav>
 </div></header>
 {body.replace('<main', '<main id="main"', 1)}
 <footer class="foot"><div class="wrap">
@@ -168,7 +186,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 
 # -- pages --------------------------------------------------------------------------------------
 def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: bool = False,
-         today: date | None = None) -> str:
+         today: date | None = None, rank: int | None = None) -> str:
     """meta replaces the year line (release lists show the premiere date); fresh swaps a
     low-confidence score for a 'New' tag, since three votes say nothing about a movie yet.
     today (release lists): mark movies playing in theaters, and tag the card with how it premiered."""
@@ -182,7 +200,7 @@ def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: boo
     badge = '<span class="score new" title="Too new to score">New</span>' if fresh else score_badge(m.get("score"))
     return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="{e(track)}" data-movie="{e(m["id"])}"{how}>'
             f'<div class="art">{poster(m["poster"], m["title"])}{badge}</div>'
-            f'<h3>{e(m["title"])}</h3><p class="meta">{e(meta_line(m) if meta is None else meta)}</p>{on}</a>')
+            f'<h3>{f"<span class=rank>{rank}.</span> " if rank else ""}{e(m["title"])}</h3><p class="meta">{e(meta_line(m) if meta is None else meta)}</p>{on}</a>')
 
 
 def release_card(m: dict, today: date, track: str = "open-new") -> str:
@@ -221,11 +239,11 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
 <section class="hero wrap">
   <h1>Every Christmas movie, ranked.</h1>
   <p>One score from audience ratings, critics, rating popularity and best-of lists, plus where to stream it in the US.
-  {len(main)} movies, updated {e(updated)}.</p>
+  {len(main):,} movies, updated {e(updated)}.</p>
 </section>
 <section id="browse" class="wrap finder">
   <div class="tools">
-    <input id="q" type="search" placeholder="Search {len(movies)} movies" aria-label="Search movies" autocomplete="off">
+    <input id="q" type="search" placeholder="Search {len(movies):,} movies" aria-label="Search movies" autocomplete="off">
     <select id="sort" aria-label="Sort"><option value="picks">Picks Score</option><option value="popular">Most popular</option>
       <option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select>
   </div>
@@ -235,7 +253,8 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
 {new_strip(movies, today or seasons.today_us())}
 <section class="wrap results" aria-label="Movies">
   <div class="pills vibes" role="group" aria-label="Filter by vibe">{pills}</div>
-  <div class="countrow"><p class="count" id="count" aria-live="polite">{len(main)} movies</p>
+  <div class="countrow"><p class="count" id="count" aria-live="polite">{len(main):,} movies</p>
+  {f'<a class="jump" href="#secretly" data-track="jump-secretly">🎁 Secretly Christmas ({len(secret)}) ↓</a>' if secret else ""}
   <button class="btn ghost reset" id="reset" type="button" hidden>Clear filters</button></div>
   <div class="grid" id="grid" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
   {f'<noscript><p class="muted">Showing the top {SSR_CARDS}. Turn on JavaScript to browse all {len(main)}.</p></noscript>' if len(main) > SSR_CARDS else ""}
@@ -256,13 +275,16 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
                 jsonld=[site_ld, item_list(main, "Best Christmas movies")])
 
 
-def provider_row(label: str, items: list[dict]) -> str:
+def provider_row(label: str, items: list[dict], link: str | None = None, movie: str = "") -> str:
     if not items:
         return ""
-    chips = "".join(
-        '<li>' + (f'<img src="{IMG}/w92{e(p["logo"])}" width="36" height="36" alt="" loading="lazy">'
-                  if p.get("logo") else '') + e(p["name"]) + '</li>'
-        for p in items)
+    def chip(p: dict) -> str:
+        inner = (f'<img src="{IMG}/w92{e(p["logo"])}" width="36" height="36" alt="" loading="lazy">' if p.get("logo") else '') + e(p["name"])
+        if link:   # TMDB's watch page holds JustWatch's deep links into each service
+            inner = (f'<a href="{e(link)}" rel="noopener" data-track="where-to-watch" data-movie="{e(movie)}" '
+                     f'data-provider="{e(p["name"])}">{inner}</a>')
+        return f'<li>{inner}</li>'
+    chips = "".join(chip(p) for p in items)
     return f'<div class="prow"><h3>{label}</h3><ul>{chips}</ul></div>'
 
 
@@ -315,6 +337,21 @@ def short_date(iso: str) -> str:
     return f"{d:%b} {d.day}"
 
 
+def watch_cta(m: dict, today: date) -> str:
+    """The movie page's main button: the first subscription service, else free / theaters / rent."""
+    p = m.get("providers", {})
+    sv = services(m)
+    if sv and sv[0] != "free":
+        return f"📺 Stream on {SERVICE_LABELS[sv[0]]}"
+    if sv:
+        return "📺 Watch free"
+    if seasons.in_theaters(m, today) == "now":
+        return "🎟️ In theaters now"
+    if p.get("rent") or p.get("buy"):
+        return "📺 Rent or buy"
+    return "📺 Where to watch"
+
+
 def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None,
                today: date | None = None, moves: list[dict] | None = None) -> str:
     s, r, p = m.get("score") or {}, m.get("ratings", {}), m.get("providers", {})
@@ -340,8 +377,9 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
                 'We\'ll score it once people start watching.</p>')
     only = ('<p class="muted aonly"><span class="badge">Audience-only</span> No critics score yet, so this one is '
             'based on audience ratings alone.</p>' if s.get("audience_only") else "")
-    watch = (provider_row("Stream", p.get("flatrate", [])) + provider_row("Free", p.get("free", []) + p.get("ads", []))
-             + provider_row("Rent", p.get("rent", [])) + provider_row("Buy", p.get("buy", [])))
+    row = lambda label, items: provider_row(label, items, p.get("link"), m["id"])
+    watch = (row("Stream with a subscription", p.get("flatrate", [])) + row("Free", p.get("free", []) + p.get("ads", []))
+             + row("Rent", p.get("rent", [])) + row("Buy", p.get("buy", [])))
     theaters = theater_row(m, today or seasons.today_us())
     watch = watch or ("" if theaters else '<p class="muted">No US watch options listed yet. Check your streaming service for availability.</p>')
     watch = theaters + change_notes(moves or []) + watch
@@ -351,7 +389,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     if p.get("link"):
         watch += (f'<p class="muted"><a href="{e(p["link"])}" rel="noopener" data-track="where-to-watch" '
                   f'data-movie="{e(m["id"])}">Check watch options via TMDB / JustWatch</a></p>')
-    trailer = (f'<a class="btn" href="https://www.youtube.com/watch?v={e(m["trailer"])}" rel="noopener" '
+    trailer = (f'<a class="btn ghost" href="https://www.youtube.com/watch?v={e(m["trailer"])}" rel="noopener" '
                f'data-track="trailer" data-movie="{e(m["id"])}">▶ Watch trailer</a>'
                if m.get("trailer") else "")
     backdrop = f' style="--bd:url({IMG}/w1280{e(m["backdrop"])})"' if m.get("backdrop") else ""
@@ -375,27 +413,35 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
   </div>
   <div class="mv-score">{scorebox}{only}</div>
   <div class="mv-body">
-    <div class="acts">{trailer}<a class="btn ghost" href="#watch">📺 Where to watch</a>{'<a class="btn ghost" href="#drinking-game">🍻 Drinking game</a>' if game else ""}</div>
+    <div class="acts"><a class="btn" href="#watch" data-track="watch-jump" data-movie="{e(m["id"])}">{e(watch_cta(m, today or seasons.today_us()))}</a>{trailer}{'<a class="btn ghost" href="#drinking-game">🍻 Drinking game</a>' if game else ""}</div>
     <p class="overview">{e(m["overview"])}</p>
     {f'<p class="muted">Directed by {e(m["director"])}</p>' if m.get("director") else ""}
     <div class="tags">{tags}</div>
   </div>
 </article>
 <section class="wrap two">
-  <div id="watch"><h2>Where to watch</h2>{watch}</div>
+  <div id="watch"><h2>Where to watch {e(m["title"])}</h2>{watch}</div>
   <div><h2>Ratings</h2><ul class="srcs">{srcs}</ul>{note}</div>
 </section>
 {game_box(m, game)}
 {similar_box(alike or [])}
 </main>"""
+    mins = m.get("runtime")
     ld = {"@context": "https://schema.org", "@type": "Movie", "name": m["title"], "datePublished": m.get("release_date"),
-          "description": m["overview"], "image": f"{IMG}/w500{m['poster']}" if m.get("poster") else None,
-          "url": f"{BASE_URL}/movie/{m['id']}/"}
+          "description": m["overview"] or None, "image": f"{IMG}/w500{m['poster']}" if m.get("poster") else None,
+          "url": f"{BASE_URL}/movie/{m['id']}/", "genre": m.get("genres") or None,
+          "duration": f"PT{mins // 60}H{mins % 60}M" if mins else None, "contentRating": m.get("certification"),
+          "inLanguage": m.get("lang"),
+          "director": {"@type": "Person", "name": m["director"]} if m.get("director") else None,
+          "sameAs": f"https://www.imdb.com/title/{m['imdb_id']}/" if m.get("imdb_id") else None}
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},
+        {"@type": "ListItem", "position": 2, "name": m["title"], "item": f"{BASE_URL}/movie/{m['id']}/"}]}
     # No aggregateRating: the Picks Score isn't ratings collected on this site, and the vote count
     # would have republished IMDb's numbers in structured data.
     return page(f"{m['title']} ({m['year']}): Rating & Where to Watch · North Pole Picks", desc, f"/movie/{m['id']}/", body,
-                image=f"{IMG}/w780{m['backdrop']}" if m.get("backdrop") else None,
-                jsonld={k: v for k, v in ld.items() if v is not None})
+                image=f"{IMG}/w780{m['backdrop']}" if m.get("backdrop") else None, og_type="video.movie",
+                jsonld=[{k: v for k, v in ld.items() if v is not None}, crumbs])
 
 
 def about_page() -> str:
@@ -559,9 +605,10 @@ def load_games(path: Path = ROOT / "data" / "drinking_games.json") -> dict[str, 
 
 # -- list pages: one crawlable, ranked page per vibe and per streaming service -----------------
 # These answer the searches people make in December ("best Hallmark Christmas movies",
-# "Christmas movies on Netflix"). Netflix originals stays a filter only until origin data is fixed.
-LIST_VIBES = [v for v in VIBE_LABELS if v != "netflix-original"]
-VIBE_TITLES = {"classic": "Classic Christmas Movies", "comedy": "Christmas Comedies", "romance": "Christmas Romance Movies",
+# "Christmas movies on Netflix"). Netflix originals come from the premiere network (catalog.derived_vibes).
+LIST_VIBES = list(VIBE_LABELS)
+VIBE_TITLES = {"classic": "Classic Christmas Movies (Before 1975)", "netflix-original": "Netflix Original Christmas Movies",
+               "concert": "Christmas Concerts and Specials", "comedy": "Christmas Comedies", "romance": "Christmas Romance Movies",
                "family": "Family Christmas Movies", "animated": "Animated Christmas Movies",
                "hallmark": "Hallmark Christmas Movies", "lifetime": "Lifetime Christmas Movies",
                "musical": "Christmas Musicals", "drama": "Christmas Drama Movies", "action": "Christmas Action Movies",
@@ -621,12 +668,12 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
                 if label != "Free" else
                 f"All {len(ranked)} Christmas movies you can stream free (with ads) in the US right now, best first. Checked {e(updated)}.")
     else:
-        plain = " ".join(w if w in ("Christmas", "Hallmark", "Lifetime") else w.lower() for w in heading.split())
+        plain = " ".join(w if w in ("Christmas", "Hallmark", "Lifetime", "Netflix") else w.lower() for w in heading.split())
         h1, title = f"Best {plain}", f"Best {heading}, Ranked ({season})"
         lede = f"All {len(ranked)} {plain} ranked by Picks Score, with where to stream each one in the US."
     top = ", ".join(m["title"] for m in ranked[:3])
     desc = clip(f"{lede.split('.')[0]}. Top picks: {top}.")
-    grid = "".join(card(m, "open-list") for m in ranked[:LIST_MAX])
+    grid = "".join(card(m, "open-list", rank=i) for i, m in enumerate(ranked[:LIST_MAX], 1))
     more = (f'<p class="muted small">Showing the top {LIST_MAX} of {len(ranked)}. '
             f'<a href="/#browse">Search and filter all of them →</a></p>' if len(ranked) > LIST_MAX else "")
     body = f"""<main>
@@ -651,11 +698,28 @@ def not_found_page() -> str:
                 '<main class="wrap prose"><h1>That one\'s not on the list.</h1><p><a href="/">Browse every Christmas movie →</a></p></main>')
 
 
-def client_json(movies: list[dict]) -> str:
-    """Only what the filters need: about 150 bytes a movie."""
-    rows = [{"id": m["id"], "t": m["title"], "y": m["year"], "rt": m["runtime"], "c": m.get("certification"),
-             "p": m["poster"], "s": (m.get("score") or {}).get("picks"), "pop": m["popularity"], "v": m["vibes"],
-             "w": services(m), "x": bool(m.get("secretly"))} for m in movies]
+def load_aliases(path: Path = ROOT / "data" / "curation.json") -> dict[str, list[str]]:
+    """Extra search titles by TMDB id (data/curation.json "aliases"): US release titles and the like."""
+    try:
+        raw = json.loads(path.read_text()).get("aliases", {})
+    except (OSError, ValueError):
+        return {}
+    return {k: v for k, v in raw.items() if not k.startswith("_") and isinstance(v, list)}
+
+
+def client_json(movies: list[dict], aliases: dict[str, list[str]] | None = None) -> str:
+    """Only what the filters need: about 150 bytes a movie. "a" holds other titles to search by
+    (the original-language title, e.g. 東京ゴッドファーザーズ, plus curated aliases); never shown."""
+    aliases = aliases or {}
+    rows = []
+    for m in movies:
+        other = [t for t in (m.get("original_title"), *aliases.get(str(m.get("tmdb_id")), [])) if t and t != m["title"]]
+        row = {"id": m["id"], "t": m["title"], "y": m["year"], "rt": m["runtime"], "c": m.get("certification"),
+               "p": m["poster"], "s": (m.get("score") or {}).get("picks"), "pop": m["popularity"], "v": m["vibes"],
+               "w": services(m), "x": bool(m.get("secretly"))}
+        if other:
+            row["a"] = " ".join(other)
+        rows.append(row)
     return json.dumps(rows, separators=(",", ":"), ensure_ascii=False)
 
 
@@ -699,7 +763,7 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     for y in archive:
         (out / "new" / str(y)).mkdir(parents=True, exist_ok=True)
         (out / "new" / str(y) / "index.html").write_text(season_page(movies, y, season, archive))
-    (out / "movies.json").write_text(client_json(movies))
+    (out / "movies.json").write_text(client_json(movies, load_aliases()))
     (out / "about").mkdir(exist_ok=True)
     (out / "about" / "index.html").write_text(about_page())
     (out / "404.html").write_text(not_found_page())
