@@ -43,6 +43,7 @@ for readers at [/about](https://northpolepicks.com/about/)):
 | **Audience** | 40% | IMDb (65%) + TMDB (35%), Bayesian-shrunk toward the catalog average: `adjusted = v/(v+m)·R + m/(v+m)·C`, so a 40-vote TV movie at 8.9 can't outrank *Home Alone* |
 | **Crowd** | 40% | how many people rated it, log-scaled: 1,000 ratings = 0, 1,000,000+ = 100. Christmas movies are rewatched every year, and that is the signal critics miss |
 | **Critics** | 20% | Rotten Tomatoes (55%) + Metacritic (45%), from OMDb and Wikidata. Also shown on its own |
+| **Buzz** | bonus, up to +10 | how many of the 23 editorial "best Christmas movies" lists in [`data/lists.json`](data/lists.json) name it, on a √ curve (all = +10, a quarter = +5, one = +2). Only ever adds, so unranked TV movies keep their score |
 
 Missing parts drop out and the rest renormalise; movies with no critics score are flagged
 `audience_only`. Each score carries a **confidence** level (high / medium / low).
@@ -100,6 +101,12 @@ stay in the dataset but get their own "Secretly Christmas" section instead of th
 publishes the N best-known movies (`secretly_launch_limit` for that section); set them to `null`
 to publish everything.
 
+**Best-of lists as a coverage check.** TMDB keywords miss Christmas movies nobody tagged. Every title in
+[`data/lists.json`](data/lists.json) that the keywords didn't find is looked up on TMDB by title and year and
+added (minimum runtime still applies, so cartoon shorts stay out). A listed movie whose plot summary never
+mentions Christmas goes to Secretly Christmas instead of staying unpublished. Titles still unmatched are
+named in the run log (`missing_titles`). Only titles and years are stored, never a list's text or order.
+
 ## More like this and drinking games
 
 Every movie page ends with **More like this**: six similar movies picked at build time, no API calls
@@ -126,6 +133,7 @@ One record per movie in `data/movies.json`:
 | `poster`, `backdrop`, `trailer` | `/abc.jpg`, YouTube key | TMDB image paths |
 | `ratings` | `{"imdb":{"value":7.1,"votes":349805},"rt":{"value":86,"via":"wikidata"}}` | raw, per source; `via` marks a second source |
 | `score` | `{"picks":77,"audience":69,"critics":77,"crowd":85,"confidence":"high","audience_only":false}` | computed |
+| `lists` | `["empire","variety",…]` | ids of the best-of lists naming it (absent if none); `score.buzz` = `{"lists":21,"of":23,"bonus":9.6}` |
 | `providers` | `{"flatrate":[…],"rent":[…],"buy":[…],"link":…}` | US, from JustWatch via TMDB |
 | `popularity`, `featured` | | `featured` = in the launch set |
 | `premiere` | `{"date":"2026-11-14","how":"tv","where":"Hallmark Channel"}` | US debut from TMDB release dates (`tv` / `streaming` / `theaters`); `null` if TMDB has no dated US release |
@@ -152,7 +160,7 @@ npp/
   pipeline.py   discover → enrich → score → save
   site.py       static site generator
 site/           stylesheet, script and static files copied into dist/
-data/           movies.json (the dataset), curation.json (the rules), drinking_games.json (hand-written games)
+data/           movies.json (the dataset), curation.json (the rules), lists.json (best-of lists), drinking_games.json (hand-written games)
 tests/          unit tests with fixtures
 ```
 

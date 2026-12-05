@@ -16,7 +16,7 @@ import os
 import sys
 from pathlib import Path
 
-from . import catalog
+from . import catalog, lists
 from .http import Http
 from .score import score_all
 from .sources import TMDB, OMDb, Wikidata
@@ -112,6 +112,23 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
         if i % 250 == 0:
             log(f"  details {i}/{len(candidates)}")
 
+    # Best-of list titles the keywords missed: look them up by title + year and add them as candidates.
+    # They still need the minimum runtime (a list's 9-minute cartoon short isn't a movie night).
+    listed = lists.load()
+    missing, _ = lists.apply([catalog.build_record(d) for d in details], listed)
+    from_lists, have = [], {d.get("id") for d in details}
+    for item in missing:
+        tid = item.get("tmdb") or lists.pick(tmdb.search(item["title"], item.get("year")), item["title"])
+        if not tid or tid in exclude or tid in candidates:
+            continue
+        candidates[tid] = {"id": tid}
+        d = tmdb.details(tid)
+        if d.get("id") not in have and (d.get("runtime") or 0) >= cur["min_runtime"]:
+            details.append(d)
+            have.add(d.get("id"))
+            from_lists.append(tid)
+    log(f"best-of lists: {len(missing)} titles not found by keyword, {len(from_lists)} added by title search")
+
     # build without OMDb first so we can rank by notability, then enrich best-known first
     records = [catalog.build_record(d) for d in details]
     order = sorted(range(len(details)), key=lambda i: notability(records[i]), reverse=True)
@@ -146,27 +163,36 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
                 retained += 1
 
     catalog.dedupe_ids(records)
-    finalise(records, cur)
+    still_missing = finalise(records, cur)
     log(f"done: {len(records)} movies, {sum(r['featured'] for r in records)} featured, "
         f"{tmdb.http.live_requests} TMDB + {omdb.http.live_requests} OMDb live requests")
     stats = {"ratings_retained": retained, "tmdb_requests": tmdb.http.live_requests, "omdb_requests": omdb.http.live_requests,
              "omdb": "ok" if omdb.enabled else ("stopped: " + omdb.stopped if omdb.stopped else "no key"),
-             "wikidata_added": added, "wikidata": "failed: " + wiki.failed if wiki.failed else "ok"}
+             "wikidata_added": added, "wikidata": "failed: " + wiki.failed if wiki.failed else "ok",
+             "list_titles_added": len(from_lists), **lists.summary(records, listed, still_missing)}
     return records, stats
 
 
-def finalise(records: list[dict], cur: dict) -> None:
-    """Steps that need no network: curation overrides, scores, and the launch set."""
+def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list[dict]:
+    """Steps that need no network: curation overrides, best-of lists, scores, and the launch set.
+    Returns the best-of list titles still missing from the catalog (for the run log)."""
+    listed = lists.load() if listed is None else listed
     secretly = cur.get("secretly_christmas", {})
+    feature = {int(i) for i in (*cur.get("feature", {}), *cur.get("approved", {}))}
+    missing, on_a_list = lists.apply(records, listed)
+    require = cur.get("require_christmas_mention", False)
     for r in records:
         extra = cur.get("vibes", {}).get(str(r["tmdb_id"]))
         if extra:
             r["vibes"] = sorted(set(r["vibes"]) | set(extra))
-        r["secretly"] = str(r["tmdb_id"]) in secretly
-    score_all(records)
+        r["secretly"] = str(r["tmdb_id"]) in secretly or (
+            # Critics and editors call it a Christmas movie but its plot summary never says so
+            # (Kiss Kiss Bang Bang, About a Boy): it belongs in Secretly Christmas, not unpublished.
+            require and r["tmdb_id"] in on_a_list and r["tmdb_id"] not in feature and not mentions_christmas(r))
+    score_all(records, total_lists=len(lists.scoring_lists(listed)))
     mark_featured(records, cur.get("launch_limit"), cur.get("secretly_launch_limit"),
-                  require_mention=cur.get("require_christmas_mention", False),
-                  feature={int(i) for i in (*cur.get("feature", {}), *cur.get("approved", {}))})
+                  require_mention=require, feature=feature)
+    return missing
 
 
 # -- run log ------------------------------------------------------------------------------------

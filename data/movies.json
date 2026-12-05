@@ -189,14 +189,32 @@
   },
   "secretly": true,
   "score": {
-   "picks": 84,
+   "picks": 91,
    "audience": 78,
    "critics": 83,
    "crowd": 92,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 11,
+    "of": 23,
+    "bonus": 6.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "cinemablend",
+   "empire",
+   "esquire",
+   "mental-floss",
+   "readers-digest",
+   "rotten-tomatoes",
+   "stacker-critics",
+   "time-out",
+   "today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "the-apartment-1960",
@@ -372,14 +390,29 @@
   },
   "secretly": true,
   "score": {
-   "picks": 83,
+   "picks": 89,
    "audience": 82,
    "critics": 94,
    "crowd": 78,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 8,
+    "of": 23,
+    "bonus": 5.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire",
+   "guardian",
+   "independent",
+   "mental-floss",
+   "rotten-tomatoes",
+   "stacker-critics",
+   "today",
+   "usa-today"
+  ]
  },
  {
   "id": "eyes-wide-shut-1999",
@@ -541,14 +574,24 @@
   },
   "secretly": true,
   "score": {
-   "picks": 80,
+   "picks": 83,
    "audience": 75,
    "critics": 73,
    "crowd": 88,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "dexerto",
+   "esquire",
+   "slashfilm"
+  ]
  },
  {
   "id": "batman-returns-1992",
@@ -712,14 +755,28 @@
   },
   "secretly": true,
   "score": {
-   "picks": 77,
+   "picks": 83,
    "audience": 70,
    "critics": 75,
    "crowd": 85,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 7,
+    "of": 23,
+    "bonus": 5.5
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "empire",
+   "esquire",
+   "rotten-tomatoes",
+   "slashfilm",
+   "telegraph",
+   "time-out",
+   "variety"
+  ]
  },
  {
   "id": "love-actually-2003",
@@ -880,14 +937,40 @@
   },
   "secretly": false,
   "score": {
-   "picks": 78,
+   "picks": 87,
    "audience": 73,
    "critics": 60,
    "crowd": 92,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 19,
+    "of": 23,
+    "bonus": 9.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "dexerto",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "heart",
+   "independent",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety"
+  ]
  },
  {
   "id": "die-hard-1988",
@@ -1054,14 +1137,43 @@
   },
   "secretly": true,
   "score": {
-   "picks": 89,
+   "picks": 99,
    "audience": 81,
    "critics": 84,
    "crowd": 100,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 22,
+    "of": 23,
+    "bonus": 9.8
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "cinemablend",
+   "dexerto",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "guardian",
+   "heart",
+   "independent",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "stacker-critics",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "bridget-joness-diary-2001",
@@ -1255,14 +1367,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 75,
+   "picks": 77,
    "audience": 68,
    "critics": 74,
    "crowd": 82,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "time-out"
+  ]
  },
  {
   "id": "home-alone-1990",
@@ -1414,14 +1534,41 @@
   },
   "secretly": false,
   "score": {
-   "picks": 82,
+   "picks": 91,
    "audience": 77,
    "critics": 65,
    "crowd": 96,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 20,
+    "of": 23,
+    "bonus": 9.3
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "dexerto",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "heart",
+   "independent",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety"
+  ]
  },
  {
   "id": "home-alone-2-lost-in-new-york-1992",
@@ -1565,14 +1712,28 @@
   },
   "secretly": false,
   "score": {
-   "picks": 71,
+   "picks": 76,
    "audience": 69,
    "critics": 40,
    "crowd": 89,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 7,
+    "of": 23,
+    "bonus": 5.5
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "cinemablend",
+   "dexerto",
+   "empire",
+   "independent",
+   "slashfilm",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "2046-2004",
@@ -1703,14 +1864,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 70,
+   "picks": 72,
    "audience": 73,
    "critics": 83,
    "crowd": 60,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "stacker-critics"
+  ]
  },
  {
   "id": "a-christmas-story-1983",
@@ -1887,14 +2056,40 @@
   },
   "secretly": false,
   "score": {
-   "picks": 77,
+   "picks": 86,
    "audience": 76,
    "critics": 84,
    "crowd": 75,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 19,
+    "of": 23,
+    "bonus": 9.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "dexerto",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "stacker-critics",
+   "studiobinder",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "sleepless-in-seattle-1993",
@@ -2218,14 +2413,34 @@
   },
   "secretly": true,
   "score": {
-   "picks": 68,
+   "picks": 76,
    "audience": 72,
    "critics": 97,
    "crowd": 50,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 13,
+    "of": 23,
+    "bonus": 7.5
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "empire",
+   "esquire",
+   "guardian",
+   "independent",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "telegraph",
+   "time-out",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "gremlins-1984",
@@ -2390,14 +2605,42 @@
   },
   "secretly": true,
   "score": {
-   "picks": 77,
+   "picks": 87,
    "audience": 72,
    "critics": 79,
    "crowd": 81,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 21,
+    "of": 23,
+    "bonus": 9.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "dexerto",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "guardian",
+   "heart",
+   "independent",
+   "purewow",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "stacker-critics",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "lethal-weapon-1987",
@@ -2540,14 +2783,25 @@
   },
   "secretly": true,
   "score": {
-   "picks": 78,
+   "picks": 82,
    "audience": 75,
    "critics": 75,
    "crowd": 83,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "cinemablend",
+   "empire",
+   "time-out",
+   "usa-today"
+  ]
  },
  {
   "id": "die-hard-2-1990",
@@ -2708,14 +2962,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 77,
+   "picks": 79,
    "audience": 71,
    "critics": 68,
    "crowd": 87,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "time-out"
+  ]
  },
  {
   "id": "the-holiday-2006",
@@ -2862,14 +3124,38 @@
   },
   "secretly": false,
   "score": {
-   "picks": 73,
+   "picks": 81,
    "audience": 70,
    "critics": 51,
    "crowd": 86,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 17,
+    "of": 23,
+    "bonus": 8.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "cinemablend",
+   "dexerto",
+   "entertainment-weekly",
+   "esquire",
+   "heart",
+   "independent",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "its-a-wonderful-life-1946",
@@ -3086,14 +3372,44 @@
   },
   "secretly": false,
   "score": {
-   "picks": 89,
+   "picks": 99,
    "audience": 85,
    "critics": 92,
    "crowd": 92,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 23,
+    "of": 23,
+    "bonus": 10.0
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "dexerto",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "guardian",
+   "heart",
+   "independent",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "stacker-critics",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "trading-places-1983",
@@ -3280,14 +3596,32 @@
   },
   "secretly": true,
   "score": {
-   "picks": 76,
+   "picks": 82,
    "audience": 74,
    "critics": 79,
    "crowd": 76,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 11,
+    "of": 23,
+    "bonus": 6.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "cinemablend",
+   "empire",
+   "entertainment-weekly",
+   "mental-floss",
+   "readers-digest",
+   "rotten-tomatoes",
+   "stacker-critics",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today"
+  ]
  },
  {
   "id": "superman-1978",
@@ -3530,14 +3864,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 63,
+   "picks": 65,
    "audience": 69,
    "critics": 72,
    "crowd": 52,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "time-out"
+  ]
  },
  {
   "id": "moonstruck-1987",
@@ -3905,14 +4247,28 @@
   },
   "secretly": true,
   "score": {
-   "picks": 70,
+   "picks": 76,
    "audience": 69,
    "critics": 75,
    "crowd": 70,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 7,
+    "of": 23,
+    "bonus": 5.5
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire",
+   "purewow",
+   "rotten-tomatoes",
+   "slashfilm",
+   "time-out",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "reindeer-games-2000",
@@ -4877,14 +5233,30 @@
   },
   "secretly": false,
   "score": {
-   "picks": 71,
+   "picks": 77,
    "audience": 66,
    "critics": 58,
    "crowd": 81,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 9,
+    "of": 23,
+    "bonus": 6.3
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "empire",
+   "esquire",
+   "heart",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "fred-claus-2007",
@@ -5038,14 +5410,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 52,
+   "picks": 54,
    "audience": 58,
    "critics": 30,
    "crowd": 57,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "redbook"
+  ]
  },
  {
   "id": "trancers-1984",
@@ -5368,14 +5748,39 @@
   },
   "secretly": false,
   "score": {
-   "picks": 74,
+   "picks": 83,
    "audience": 74,
    "critics": 62,
    "crowd": 80,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 18,
+    "of": 23,
+    "bonus": 8.8
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "heart",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety"
+  ]
  },
  {
   "id": "bettis-bescherung-2006",
@@ -5637,14 +6042,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 76,
+   "picks": 78,
    "audience": 79,
    "critics": 100,
    "crowd": 62,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "guardian"
+  ]
  },
  {
   "id": "the-family-man-2000",
@@ -5798,14 +6211,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 66,
+   "picks": 68,
    "audience": 69,
    "critics": 49,
    "crowd": 71,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "redbook",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "were-no-angels-1955",
@@ -6629,14 +7051,31 @@
   },
   "secretly": false,
   "score": {
-   "picks": 69,
+   "picks": 76,
    "audience": 65,
    "critics": 48,
    "crowd": 84,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 10,
+    "of": 23,
+    "bonus": 6.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "dexerto",
+   "empire",
+   "heart",
+   "purewow",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "a-christmas-tale-2008",
@@ -6767,14 +7206,31 @@
   },
   "secretly": false,
   "score": {
-   "picks": 55,
+   "picks": 62,
    "audience": 66,
    "critics": 85,
    "crowd": 29,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 10,
+    "of": 23,
+    "bonus": 6.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire",
+   "guardian",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "stacker-critics",
+   "studiobinder",
+   "time-out",
+   "today"
+  ]
  },
  {
   "id": "the-ice-harvest-2005",
@@ -6904,14 +7360,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 54,
+   "picks": 56,
    "audience": 61,
    "critics": 54,
    "crowd": 47,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "usa-today"
+  ]
  },
  {
   "id": "the-santa-clause-2-2002",
@@ -7048,14 +7512,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 59,
+   "picks": 62,
    "audience": 59,
    "critics": 52,
    "crowd": 62,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes",
+   "today"
+  ]
  },
  {
   "id": "the-family-stone-2005",
@@ -7207,14 +7680,31 @@
   },
   "secretly": false,
   "score": {
-   "picks": 62,
+   "picks": 69,
    "audience": 63,
    "critics": 54,
    "crowd": 65,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 10,
+    "of": 23,
+    "bonus": 6.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "dexerto",
+   "entertainment-weekly",
+   "esquire",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "time-out",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "home-for-the-holidays-1995",
@@ -7567,14 +8057,30 @@
   },
   "secretly": false,
   "score": {
-   "picks": 57,
+   "picks": 63,
    "audience": 59,
    "critics": 27,
    "crowd": 71,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 9,
+    "of": 23,
+    "bonus": 6.3
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "dexerto",
+   "empire",
+   "esquire",
+   "heart",
+   "mental-floss",
+   "readers-digest",
+   "redbook",
+   "slashfilm",
+   "today"
+  ]
  },
  {
   "id": "troublemakers-1994",
@@ -7953,14 +8459,42 @@
   },
   "secretly": false,
   "score": {
-   "picks": 84,
+   "picks": 94,
    "audience": 79,
    "critics": 89,
    "crowd": 87,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 21,
+    "of": 23,
+    "bonus": 9.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "dexerto",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "heart",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "stacker-critics",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "youve-got-mail-1998",
@@ -8108,14 +8642,23 @@
   },
   "secretly": true,
   "score": {
-   "picks": 72,
+   "picks": 75,
    "audience": 68,
    "critics": 65,
    "crowd": 80,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "time-out",
+   "variety"
+  ]
  },
  {
   "id": "little-women-1994",
@@ -8255,14 +8798,25 @@
   },
   "secretly": true,
   "score": {
-   "picks": 71,
+   "picks": 76,
    "audience": 72,
    "critics": 90,
    "crowd": 62,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire",
+   "rotten-tomatoes",
+   "slashfilm",
+   "stacker-critics"
+  ]
  },
  {
   "id": "scrooged-1988",
@@ -8427,14 +8981,38 @@
   },
   "secretly": false,
   "score": {
-   "picks": 67,
+   "picks": 75,
    "audience": 68,
    "critics": 57,
    "crowd": 70,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 17,
+    "of": 23,
+    "bonus": 8.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "heart",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety"
+  ]
  },
  {
   "id": "black-christmas-2006",
@@ -8907,14 +9485,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 51,
+   "picks": 53,
    "audience": 57,
    "critics": 28,
    "crowd": 55,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "redbook"
+  ]
  },
  {
   "id": "serendipity-2001",
@@ -9104,16 +9691,25 @@
     }
    ]
   },
-  "secretly": false,
+  "secretly": true,
   "score": {
-   "picks": 67,
+   "picks": 70,
    "audience": 69,
    "critics": 55,
    "crowd": 71,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": false
+  "featured": true,
+  "lists": [
+   "telegraph",
+   "today"
+  ]
  },
  {
   "id": "deck-the-halls-2006",
@@ -9267,14 +9863,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 46,
+   "picks": 49,
    "audience": 53,
    "critics": 16,
    "crowd": 53,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire",
+   "redbook"
+  ]
  },
  {
   "id": "just-friends-2005",
@@ -9408,14 +10013,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 62,
+   "picks": 66,
    "audience": 62,
    "critics": 44,
    "crowd": 71,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "dexerto",
+   "esquire",
+   "today"
+  ]
  },
  {
   "id": "bad-santa-2003",
@@ -9603,14 +10218,39 @@
   },
   "secretly": false,
   "score": {
-   "picks": 72,
+   "picks": 81,
    "audience": 68,
    "critics": 74,
    "crowd": 74,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 18,
+    "of": 23,
+    "bonus": 8.8
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "dexerto",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "heart",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "stacker-critics",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "friday-after-next-2002",
@@ -9895,14 +10535,42 @@
   },
   "secretly": false,
   "score": {
-   "picks": 70,
+   "picks": 80,
    "audience": 76,
    "critics": 71,
    "crowd": 64,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 21,
+    "of": 23,
+    "bonus": 9.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "dexerto",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "guardian",
+   "heart",
+   "independent",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "miracle-on-34th-street-1994",
@@ -10057,14 +10725,28 @@
   },
   "secretly": false,
   "score": {
-   "picks": 61,
+   "picks": 67,
    "audience": 67,
    "critics": 59,
    "crowd": 57,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 7,
+    "of": 23,
+    "bonus": 5.5
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "dexerto",
+   "heart",
+   "independent",
+   "readers-digest",
+   "rotten-tomatoes",
+   "telegraph",
+   "today"
+  ]
  },
  {
   "id": "elf-2003",
@@ -10243,14 +10925,42 @@
   },
   "secretly": false,
   "score": {
-   "picks": 77,
+   "picks": 87,
    "audience": 69,
    "critics": 77,
    "crowd": 85,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 21,
+    "of": 23,
+    "bonus": 9.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "dexerto",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "guardian",
+   "heart",
+   "independent",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety"
+  ]
  },
  {
   "id": "the-day-of-the-beast-1995",
@@ -10809,14 +11519,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 59,
+   "picks": 61,
    "audience": 67,
    "critics": 66,
    "crowd": 49,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "christmas-vacation-2-cousin-eddies-island-adventure-2003",
@@ -11249,14 +11967,37 @@
   },
   "secretly": false,
   "score": {
-   "picks": 68,
+   "picks": 77,
    "audience": 66,
    "critics": 65,
    "crowd": 72,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 16,
+    "of": 23,
+    "bonus": 8.3
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "heart",
+   "independent",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "time-out",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "the-long-kiss-goodnight-1996",
@@ -11407,14 +12148,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 64,
+   "picks": 67,
    "audience": 67,
    "critics": 57,
    "crowd": 66,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "guardian"
+  ]
  },
  {
   "id": "dead-end-2003",
@@ -11899,14 +12648,29 @@
   },
   "secretly": false,
   "score": {
-   "picks": 64,
+   "picks": 70,
    "audience": 74,
    "critics": 72,
    "crowd": 51,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 8,
+    "of": 23,
+    "bonus": 5.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "mental-floss",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "stacker-critics",
+   "studiobinder",
+   "today",
+   "usa-today"
+  ]
  },
  {
   "id": "miracle-on-34th-street-1947",
@@ -12072,14 +12836,39 @@
   },
   "secretly": false,
   "score": {
-   "picks": 73,
+   "picks": 81,
    "audience": 76,
    "critics": 92,
    "crowd": 59,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 18,
+    "of": 23,
+    "bonus": 8.8
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "mental-floss",
+   "purewow",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "stacker-critics",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "hogfather-2007",
@@ -12464,14 +13253,25 @@
   },
   "secretly": false,
   "score": {
-   "picks": 56,
+   "picks": 60,
    "audience": 58,
    "critics": 32,
    "crowd": 65,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "today"
+  ]
  },
  {
   "id": "calvaire-2005",
@@ -12969,14 +13769,36 @@
   },
   "secretly": false,
   "score": {
-   "picks": 73,
+   "picks": 81,
    "audience": 79,
    "critics": 94,
    "crowd": 57,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 15,
+    "of": 23,
+    "bonus": 8.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "scrooge-1951",
@@ -13092,14 +13914,31 @@
   },
   "secretly": false,
   "score": {
-   "picks": 67,
+   "picks": 74,
    "audience": 76,
    "critics": 85,
    "crowd": 49,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 10,
+    "of": 23,
+    "bonus": 6.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "esquire",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "telegraph",
+   "today",
+   "usa-today",
+   "vulture"
+  ]
  },
  {
   "id": "a-christmas-carol-1984",
@@ -13288,14 +14127,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 60,
+   "picks": 62,
    "audience": 74,
    "critics": null,
    "crowd": 45,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire"
+  ]
  },
  {
   "id": "a-garfield-christmas-1987",
@@ -13813,14 +14660,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 51,
+   "picks": 53,
    "audience": 61,
    "critics": 83,
    "crowd": 24,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "christmas-in-the-clouds-2001",
@@ -14247,14 +15102,40 @@
   },
   "secretly": false,
   "score": {
-   "picks": 66,
+   "picks": 75,
    "audience": 73,
    "critics": 67,
    "crowd": 59,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 19,
+    "of": 23,
+    "bonus": 9.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "empire",
+   "entertainment-weekly",
+   "esquire",
+   "heart",
+   "independent",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "millions-2005",
@@ -14681,14 +15562,30 @@
   },
   "secretly": false,
   "score": {
-   "picks": 76,
+   "picks": 82,
    "audience": 79,
    "critics": 100,
    "crowd": 61,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 9,
+    "of": 23,
+    "bonus": 6.3
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "entertainment-weekly",
+   "esquire",
+   "mental-floss",
+   "readers-digest",
+   "rotten-tomatoes",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "mickeys-twice-upon-a-christmas-2004",
@@ -15018,14 +15915,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 44,
+   "picks": 46,
    "audience": 62,
    "critics": 47,
    "crowd": 24,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "rudolph-the-red-nosed-reindeer-1964",
@@ -15122,14 +16027,34 @@
   },
   "secretly": false,
   "score": {
-   "picks": 71,
+   "picks": 79,
    "audience": 76,
    "critics": 95,
    "crowd": 54,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 13,
+    "of": 23,
+    "bonus": 7.5
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "entertainment-weekly",
+   "esquire",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "studiobinder",
+   "time-out",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "santa-claus-1959",
@@ -15500,14 +16425,26 @@
   },
   "secretly": false,
   "score": {
-   "picks": 64,
+   "picks": 69,
    "audience": 77,
    "critics": 80,
    "crowd": 43,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 5,
+    "of": 23,
+    "bonus": 4.7
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "empire",
+   "independent",
+   "studiobinder",
+   "time-out",
+   "variety"
+  ]
  },
  {
   "id": "the-year-without-a-santa-claus-1974",
@@ -15641,14 +16578,25 @@
   },
   "secretly": false,
   "score": {
-   "picks": 55,
+   "picks": 59,
    "audience": 72,
    "critics": null,
    "crowd": 38,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "entertainment-weekly",
+   "esquire",
+   "rotten-tomatoes",
+   "variety"
+  ]
  },
  {
   "id": "tokyo-godfathers-2003",
@@ -15771,14 +16719,25 @@
   },
   "secretly": false,
   "score": {
-   "picks": 71,
+   "picks": 75,
    "audience": 77,
    "critics": 84,
    "crowd": 58,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "redbook",
+   "rotten-tomatoes",
+   "stacker-critics"
+  ]
  },
  {
   "id": "robbie-the-reindeer-hooves-of-fire-1999",
@@ -15995,14 +16954,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 65,
+   "picks": 68,
    "audience": 72,
    "critics": 93,
    "crowd": 44,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "today"
+  ]
  },
  {
   "id": "barbie-in-a-christmas-carol-2008",
@@ -16449,14 +17417,26 @@
   },
   "secretly": false,
   "score": {
-   "picks": 62,
+   "picks": 67,
    "audience": 70,
    "critics": 86,
    "crowd": 43,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 5,
+    "of": 23,
+    "bonus": 4.7
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes",
+   "studiobinder",
+   "time-out",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "christmas-cottage-2008",
@@ -17049,14 +18029,34 @@
   },
   "secretly": false,
   "score": {
-   "picks": 58,
+   "picks": 66,
    "audience": 69,
    "critics": 78,
    "crowd": 38,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 13,
+    "of": 23,
+    "bonus": 7.5
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "entertainment-weekly",
+   "esquire",
+   "guardian",
+   "mental-floss",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "time-out",
+   "today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "christmas-with-the-kranks-2004",
@@ -17223,14 +18223,25 @@
   },
   "secretly": false,
   "score": {
-   "picks": 50,
+   "picks": 54,
    "audience": 58,
    "critics": 13,
    "crowd": 61,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "dexerto",
+   "readers-digest",
+   "redbook",
+   "today"
+  ]
  },
  {
   "id": "frosty-the-snowman-1969",
@@ -17324,14 +18335,25 @@
   },
   "secretly": false,
   "score": {
-   "picks": 58,
+   "picks": 62,
    "audience": 70,
    "critics": null,
    "crowd": 47,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "mental-floss",
+   "redbook",
+   "rotten-tomatoes",
+   "today"
+  ]
  },
  {
   "id": "the-happy-elf-2005",
@@ -18170,14 +19192,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 46,
+   "picks": 48,
    "audience": 63,
    "critics": 22,
    "crowd": 41,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "redbook"
+  ]
  },
  {
   "id": "scrooge-1970",
@@ -19098,14 +20128,25 @@
   },
   "secretly": false,
   "score": {
-   "picks": 59,
+   "picks": 63,
    "audience": 77,
    "critics": null,
    "crowd": 42,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "empire",
+   "rotten-tomatoes",
+   "time-out",
+   "vulture"
+  ]
  },
  {
   "id": "barbie-in-the-nutcracker-2001",
@@ -19554,14 +20595,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 51,
+   "picks": 53,
    "audience": 63,
    "critics": 59,
    "crowd": 35,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "redbook"
+  ]
  },
  {
   "id": "cosy-dens-1999",
@@ -19766,14 +20815,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 49,
+   "picks": 52,
    "audience": 69,
    "critics": 50,
    "crowd": 29,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "dexerto",
+   "today"
+  ]
  },
  {
   "id": "surviving-christmas-2004",
@@ -21109,14 +22167,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 53,
+   "picks": 55,
    "audience": 70,
    "critics": null,
    "crowd": 36,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "independent"
+  ]
  },
  {
   "id": "black-christmas-1974",
@@ -21396,14 +22462,35 @@
   },
   "secretly": false,
   "score": {
-   "picks": 65,
+   "picks": 73,
    "audience": 70,
    "critics": 68,
    "crowd": 59,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 14,
+    "of": 23,
+    "bonus": 7.8
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "dexerto",
+   "esquire",
+   "guardian",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "call-me-claus-2001",
@@ -21604,14 +22691,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 42,
+   "picks": 44,
    "audience": 57,
    "critics": 23,
    "crowd": 36,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "today"
+  ]
  },
  {
   "id": "houseguest-1995",
@@ -21963,14 +23058,27 @@
   },
   "secretly": true,
   "score": {
-   "picks": 60,
+   "picks": 65,
    "audience": 68,
    "critics": 54,
    "crowd": 55,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 6,
+    "of": 23,
+    "bonus": 5.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "dexerto",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "silent-night-2002",
@@ -22405,14 +23513,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 67,
+   "picks": 69,
    "audience": 68,
    "critics": 53,
    "crowd": 72,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "redbook"
+  ]
  },
  {
   "id": "unaccompanied-minors-2006",
@@ -22859,14 +23975,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 47,
+   "picks": 49,
    "audience": 66,
    "critics": null,
    "crowd": 29,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "bam-margera-presents-where-the-is-santa-2008",
@@ -23063,14 +24187,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 69,
+   "picks": 71,
    "audience": 75,
    "critics": 91,
    "crowd": 52,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire"
+  ]
  },
  {
   "id": "the-hebrew-hammer-2003",
@@ -23369,14 +24501,29 @@
   },
   "secretly": false,
   "score": {
-   "picks": 63,
+   "picks": 69,
    "audience": 72,
    "critics": 79,
    "crowd": 46,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 8,
+    "of": 23,
+    "bonus": 5.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "independent",
+   "mental-floss",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "today"
+  ]
  },
  {
   "id": "the-shop-around-the-corner-1940",
@@ -23523,14 +24670,36 @@
   },
   "secretly": false,
   "score": {
-   "picks": 73,
+   "picks": 81,
    "audience": 78,
    "critics": 98,
    "crowd": 55,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 15,
+    "of": 23,
+    "bonus": 8.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "esquire",
+   "guardian",
+   "mental-floss",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "telegraph",
+   "time-out",
+   "today",
+   "usa-today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "emmet-otters-jug-band-christmas-1977",
@@ -23727,14 +24896,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 47,
+   "picks": 50,
    "audience": 71,
    "critics": null,
    "crowd": 23,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "mental-floss",
+   "today"
+  ]
  },
  {
   "id": "mickeys-magical-christmas-snowed-in-at-the-house-of-mouse-2001",
@@ -24107,14 +25285,27 @@
   },
   "secretly": false,
   "score": {
-   "picks": 51,
+   "picks": 56,
    "audience": 59,
    "critics": 60,
    "crowd": 39,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 6,
+    "of": 23,
+    "bonus": 5.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "heart",
+   "purewow",
+   "readers-digest",
+   "rotten-tomatoes",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "a-chipmunk-christmas-1981",
@@ -25430,14 +26621,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 40,
+   "picks": 44,
    "audience": 55,
    "critics": 12,
    "crowd": 39,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire",
+   "redbook",
+   "today"
+  ]
  },
  {
   "id": "dearest-relatives-poisonous-relations-1992",
@@ -25719,14 +26920,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 39,
+   "picks": 42,
    "audience": 64,
    "critics": null,
    "crowd": 13,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "mental-floss",
+   "today"
+  ]
  },
  {
   "id": "tom-and-jerry-a-nutcracker-tale-2007",
@@ -26126,14 +27336,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 51,
+   "picks": 54,
    "audience": 67,
    "critics": 63,
    "crowd": 28,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "redbook",
+   "slashfilm",
+   "today"
+  ]
  },
  {
   "id": "prancer-1989",
@@ -26298,14 +27518,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 50,
+   "picks": 54,
    "audience": 63,
    "critics": 68,
    "crowd": 29,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "the-blackout-2009",
@@ -26476,14 +27706,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 55,
+   "picks": 57,
    "audience": 69,
    "critics": 75,
    "crowd": 30,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "guardian"
+  ]
  },
  {
   "id": "my-little-pony-a-very-minty-christmas-2005",
@@ -27292,14 +28530,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 58,
+   "picks": 60,
    "audience": 69,
    "critics": 87,
    "crowd": 32,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "time-out"
+  ]
  },
  {
   "id": "nothing-like-the-holidays-2008",
@@ -27433,14 +28679,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 44,
+   "picks": 47,
    "audience": 61,
    "critics": 52,
    "crowd": 24,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "conquest-of-space-1955",
@@ -28065,14 +29320,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 47,
+   "picks": 50,
    "audience": 58,
    "critics": 42,
    "crowd": 39,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "redbook"
+  ]
  },
  {
   "id": "a-boyfriend-for-christmas-2004",
@@ -28885,14 +30149,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 49,
+   "picks": 51,
    "audience": 66,
    "critics": 71,
    "crowd": 21,
    "confidence": "medium",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "today"
+  ]
  },
  {
   "id": "prep-landing-2009",
@@ -29440,14 +30712,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 38,
+   "picks": 40,
    "audience": 56,
    "critics": null,
    "crowd": 20,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "redbook"
+  ]
  },
  {
   "id": "the-12-dogs-of-christmas-2005",
@@ -30371,14 +31651,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 47,
+   "picks": 50,
    "audience": 57,
    "critics": 57,
    "crowd": 32,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "guardian",
+   "time-out"
+  ]
  },
  {
   "id": "the-small-one-1978",
@@ -31114,14 +32403,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 50,
+   "picks": 53,
    "audience": 59,
    "critics": 43,
    "crowd": 45,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire",
+   "slashfilm"
+  ]
  },
  {
   "id": "ad-bc-a-rock-opera-2004",
@@ -33350,14 +34648,26 @@
   },
   "secretly": false,
   "score": {
-   "picks": 58,
+   "picks": 63,
    "audience": 70,
    "critics": 90,
    "crowd": 31,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 5,
+    "of": 23,
+    "bonus": 4.7
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "guardian",
+   "redbook",
+   "today",
+   "vulture"
+  ]
  },
  {
   "id": "in-bed-with-santa-1999",
@@ -39460,14 +40770,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 44,
+   "picks": 46,
    "audience": 60,
    "critics": 28,
    "crowd": 36,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow"
+  ]
  },
  {
   "id": "elf-bowling-the-movie-2007",
@@ -42994,14 +44312,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 35,
+   "picks": 37,
    "audience": 65,
    "critics": null,
    "crowd": 6,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "mental-floss"
+  ]
  },
  {
   "id": "loup-2009",
@@ -43392,14 +44718,29 @@
   },
   "secretly": false,
   "score": {
-   "picks": 63,
+   "picks": 69,
    "audience": 64,
    "critics": 81,
    "crowd": 52,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 8,
+    "of": 23,
+    "bonus": 5.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "empire",
+   "independent",
+   "mental-floss",
+   "purewow",
+   "rotten-tomatoes",
+   "slashfilm",
+   "time-out",
+   "variety"
+  ]
  },
  {
   "id": "santa-and-the-three-bears-1970",
@@ -48079,14 +49420,31 @@
   },
   "secretly": false,
   "score": {
-   "picks": 69,
+   "picks": 76,
    "audience": 69,
    "critics": 82,
    "crowd": 62,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 10,
+    "of": 23,
+    "bonus": 6.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "cinemablend",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "telegraph",
+   "time-out",
+   "today",
+   "vulture"
+  ]
  },
  {
   "id": "prancer-returns-2001",
@@ -48453,14 +49811,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 32,
+   "picks": 34,
    "audience": 61,
    "critics": null,
    "crowd": 3,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "today"
+  ]
  },
  {
   "id": "placido-1962",
@@ -51294,14 +52660,26 @@
   },
   "secretly": false,
   "score": {
-   "picks": 53,
+   "picks": 57,
    "audience": 69,
    "critics": 66,
    "crowd": 30,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 5,
+    "of": 23,
+    "bonus": 4.7
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "esquire",
+   "redbook",
+   "today",
+   "vulture"
+  ]
  },
  {
   "id": "my-favorite-season-1993",
@@ -52211,14 +53589,26 @@
   },
   "secretly": false,
   "score": {
-   "picks": 63,
+   "picks": 67,
    "audience": 61,
    "critics": 65,
    "crowd": 63,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 5,
+    "of": 23,
+    "bonus": 4.7
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire",
+   "purewow",
+   "redbook",
+   "rotten-tomatoes",
+   "today"
+  ]
  },
  {
   "id": "spots-magical-christmas-1995",
@@ -63250,14 +64640,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 73,
+   "picks": 76,
    "audience": 72,
    "critics": 67,
    "crowd": 78,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "slashfilm",
+   "variety"
+  ]
  },
  {
   "id": "holiday-wishes-2006",
@@ -78975,14 +80374,29 @@
   },
   "secretly": false,
   "score": {
-   "picks": 56,
+   "picks": 62,
    "audience": 65,
    "critics": 66,
    "crowd": 42,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 8,
+    "of": 23,
+    "bonus": 5.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire",
+   "mental-floss",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "today",
+   "variety"
+  ]
  },
  {
   "id": "it-happened-one-christmas-1977",
@@ -85956,14 +87370,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 37,
+   "picks": 40,
    "audience": 55,
    "critics": 49,
    "crowd": 13,
    "confidence": "medium",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "redbook"
+  ]
  },
  {
   "id": "a-madea-christmas-2013",
@@ -86248,14 +87671,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 41,
+   "picks": 43,
    "audience": 59,
    "critics": 81,
    "crowd": 4,
    "confidence": "medium",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "sensuela-1973",
@@ -96465,14 +97896,27 @@
   },
   "secretly": false,
   "score": {
-   "picks": 50,
+   "picks": 55,
    "audience": 55,
    "critics": 73,
    "crowd": 32,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 6,
+    "of": 23,
+    "bonus": 5.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "independent",
+   "purewow",
+   "readers-digest",
+   "rotten-tomatoes",
+   "stacker-critics",
+   "today"
+  ]
  },
  {
   "id": "anything-but-christmas-2012",
@@ -99154,14 +100598,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 48,
+   "picks": 50,
    "audience": 62,
    "critics": 67,
    "crowd": 24,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "a-wonderful-christmas-2006",
@@ -100016,14 +101468,35 @@
   },
   "secretly": true,
   "score": {
-   "picks": 77,
+   "picks": 85,
    "audience": 73,
    "critics": 94,
    "crowd": 73,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 14,
+    "of": 23,
+    "bonus": 7.8
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "dexerto",
+   "esquire",
+   "guardian",
+   "independent",
+   "mental-floss",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "stacker-critics",
+   "time-out",
+   "today",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "bush-christmas-1983",
@@ -103325,14 +104798,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 42,
+   "picks": 45,
    "audience": 62,
    "critics": 77,
    "crowd": 6,
    "confidence": "medium",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "stacker-critics",
+   "today"
+  ]
  },
  {
   "id": "nicht-nur-zur-weihnachtszeit-1970",
@@ -103876,14 +105358,28 @@
   },
   "secretly": false,
   "score": {
-   "picks": 63,
+   "picks": 68,
    "audience": 62,
    "critics": 58,
    "crowd": 66,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 7,
+    "of": 23,
+    "bonus": 5.5
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "telegraph",
+   "time-out",
+   "variety"
+  ]
  },
  {
   "id": "jingle-all-the-way-2-2014",
@@ -104687,14 +106183,26 @@
   },
   "secretly": false,
   "score": {
-   "picks": 57,
+   "picks": 61,
    "audience": 60,
    "critics": 70,
    "crowd": 47,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 5,
+    "of": 23,
+    "bonus": 4.7
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm"
+  ]
  },
  {
   "id": "saturday-night-live-christmas-1999",
@@ -105033,14 +106541,25 @@
   },
   "secretly": false,
   "score": {
-   "picks": 64,
+   "picks": 68,
    "audience": 63,
    "critics": 64,
    "crowd": 65,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "il-mio-amico-babbo-natale-2-2006",
@@ -110890,14 +112409,27 @@
   },
   "secretly": true,
   "score": {
-   "picks": 68,
+   "picks": 73,
    "audience": 69,
    "critics": 92,
    "crowd": 55,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 6,
+    "of": 23,
+    "bonus": 5.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "guardian",
+   "rotten-tomatoes",
+   "stacker-critics",
+   "telegraph",
+   "variety",
+   "vulture"
+  ]
  },
  {
   "id": "the-christmas-tree-train-1983",
@@ -116879,14 +118411,26 @@
   },
   "secretly": true,
   "score": {
-   "picks": 82,
+   "picks": 87,
    "audience": 77,
    "critics": 93,
    "crowd": 82,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 5,
+    "of": 23,
+    "bonus": 4.7
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "dexerto",
+   "esquire",
+   "rotten-tomatoes",
+   "stacker-critics",
+   "studiobinder"
+  ]
  },
  {
   "id": "good-king-wenceslas-1994",
@@ -118120,14 +119664,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 48,
+   "picks": 50,
    "audience": 56,
    "critics": 30,
    "crowd": 50,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "today"
+  ]
  },
  {
   "id": "zombieland-double-tap-2019",
@@ -118706,14 +120258,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 48,
+   "picks": 51,
    "audience": 61,
    "critics": 52,
    "crowd": 32,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "redbook"
+  ]
  },
  {
   "id": "christmas-eve-2015",
@@ -119171,14 +120732,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 36,
+   "picks": 38,
    "audience": 63,
    "critics": null,
    "crowd": 8,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "telegraph"
+  ]
  },
  {
   "id": "another-wolfcop-2017",
@@ -121285,14 +122854,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 65,
+   "picks": 68,
    "audience": 65,
    "critics": 55,
    "crowd": 69,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "redbook",
+   "rotten-tomatoes",
+   "telegraph"
+  ]
  },
  {
   "id": "murder-she-baked-a-plum-pudding-mystery-2015",
@@ -122987,14 +124566,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 52,
+   "picks": 54,
    "audience": 55,
    "critics": 68,
    "crowd": 41,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "esquire"
+  ]
  },
  {
   "id": "thomas-friends-thomas-christmas-carol-2015",
@@ -131393,14 +132980,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 58,
+   "picks": 62,
    "audience": 58,
    "critics": 41,
    "crowd": 66,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "redbook",
+   "today"
+  ]
  },
  {
   "id": "funny-things-happen-down-under-1965",
@@ -133026,14 +134623,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 65,
+   "picks": 69,
    "audience": 65,
    "critics": 79,
    "crowd": 58,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "readers-digest",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "gawain-and-the-green-knight-1991",
@@ -144341,14 +145948,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 55,
+   "picks": 58,
    "audience": 59,
    "critics": 36,
    "crowd": 60,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "redbook",
+   "today"
+  ]
  },
  {
   "id": "a-royal-family-christmas-2015",
@@ -145893,14 +147510,27 @@
   },
   "secretly": false,
   "score": {
-   "picks": 60,
+   "picks": 65,
    "audience": 69,
    "critics": 70,
    "crowd": 45,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 6,
+    "of": 23,
+    "bonus": 5.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "mental-floss",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "today"
+  ]
  },
  {
   "id": "secret-santa-2018",
@@ -146936,14 +148566,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 56,
+   "picks": 59,
    "audience": 64,
    "critics": 51,
    "crowd": 50,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "elliot-the-littlest-reindeer-2018",
@@ -147786,14 +149426,25 @@
   },
   "secretly": false,
   "score": {
-   "picks": 55,
+   "picks": 59,
    "audience": 61,
    "critics": 71,
    "crowd": 42,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "rotten-tomatoes",
+   "slashfilm",
+   "today"
+  ]
  },
  {
   "id": "the-reindeer-people-2014",
@@ -148699,14 +150350,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 62,
+   "picks": 64,
    "audience": 60,
    "critics": 70,
    "crowd": 61,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "cinemablend"
+  ]
  },
  {
   "id": "the-sweetest-christmas-2017",
@@ -153610,14 +155269,25 @@
   },
   "secretly": false,
   "score": {
-   "picks": 57,
+   "picks": 61,
    "audience": 61,
    "critics": 73,
    "crowd": 46,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "redbook",
+   "telegraph",
+   "variety"
+  ]
  },
  {
   "id": "christmas-in-angel-falls-2017",
@@ -162072,14 +163742,32 @@
   },
   "secretly": false,
   "score": {
-   "picks": 81,
+   "picks": 88,
    "audience": 82,
    "critics": 82,
    "crowd": 80,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 11,
+    "of": 23,
+    "bonus": 6.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "cinemablend",
+   "entertainment-weekly",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "time-out",
+   "variety"
+  ]
  },
  {
   "id": "a-christmas-in-vienna-1997",
@@ -163201,14 +164889,27 @@
   },
   "secretly": false,
   "score": {
-   "picks": 65,
+   "picks": 70,
    "audience": 67,
    "critics": 76,
    "crowd": 56,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 6,
+    "of": 23,
+    "bonus": 5.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "usa-today",
+   "variety"
+  ]
  },
  {
   "id": "christmas-down-under-2021",
@@ -163889,14 +165590,28 @@
   },
   "secretly": false,
   "score": {
-   "picks": 67,
+   "picks": 72,
    "audience": 70,
    "critics": 61,
    "crowd": 66,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 7,
+    "of": 23,
+    "bonus": 5.5
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "av-club",
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "slashfilm",
+   "today"
+  ]
  },
  {
   "id": "holiday-in-the-wild-2019",
@@ -163971,14 +165686,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 50,
+   "picks": 52,
    "audience": 62,
    "critics": 38,
    "crowd": 43,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest"
+  ]
  },
  {
   "id": "hell-house-llc-ii-the-abaddon-hotel-2018",
@@ -166452,14 +168175,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 64,
+   "picks": 67,
    "audience": 67,
    "critics": 48,
    "crowd": 68,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "heart",
+   "purewow",
+   "redbook"
+  ]
  },
  {
   "id": "christmas-at-pemberley-manor-2018",
@@ -173360,14 +175093,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 45,
+   "picks": 47,
    "audience": 60,
    "critics": 33,
    "crowd": 37,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest"
+  ]
  },
  {
   "id": "this-is-our-christmas-2018",
@@ -173557,14 +175298,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 59,
+   "picks": 62,
    "audience": 64,
    "critics": 63,
    "crowd": 51,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "redbook",
+   "slashfilm",
+   "today"
+  ]
  },
  {
   "id": "elves-2018",
@@ -184382,14 +186133,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 55,
+   "picks": 58,
    "audience": 59,
    "critics": 71,
    "crowd": 44,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "another-happy-christmas-2020",
@@ -184963,14 +186723,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 61,
+   "picks": 63,
    "audience": 64,
    "critics": 44,
    "crowd": 65,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest"
+  ]
  },
  {
   "id": "a-boy-called-christmas-2021",
@@ -185055,14 +186823,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 59,
+   "picks": 63,
    "audience": 68,
    "critics": 61,
    "crowd": 50,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "redbook",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "sacred-music-a-christmas-history-2010",
@@ -185431,14 +187209,26 @@
   },
   "secretly": false,
   "score": {
-   "picks": 60,
+   "picks": 64,
    "audience": 64,
    "critics": 80,
    "crowd": 45,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 5,
+    "of": 23,
+    "bonus": 4.7
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "readers-digest",
+   "redbook",
+   "rotten-tomatoes",
+   "telegraph"
+  ]
  },
  {
   "id": "open-santa-claus-2007",
@@ -193170,14 +194960,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 33,
+   "picks": 35,
    "audience": 63,
    "critics": null,
    "crowd": 3,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow"
+  ]
  },
  {
   "id": "taydellinen-joulu-2019",
@@ -193439,14 +195237,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 63,
+   "picks": 66,
    "audience": 66,
    "critics": 63,
    "crowd": 59,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "redbook",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "3-bears-christmas-2019",
@@ -194882,14 +196690,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 37,
+   "picks": 39,
    "audience": 55,
    "critics": null,
    "crowd": 18,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest"
+  ]
  },
  {
   "id": "a-crazy-country-christmas-2014",
@@ -196452,14 +198268,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 51,
+   "picks": 53,
    "audience": 60,
    "critics": 56,
    "crowd": 40,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "mistletoe-menorahs-2019",
@@ -199171,14 +200995,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 58,
+   "picks": 62,
    "audience": 62,
    "critics": 59,
    "crowd": 54,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest",
+   "rotten-tomatoes",
+   "today"
+  ]
  },
  {
   "id": "a-new-christmas-2019",
@@ -202390,14 +204224,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 53,
+   "picks": 56,
    "audience": 63,
    "critics": 59,
    "crowd": 39,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "city-of-trees-2019",
@@ -202657,14 +204500,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 54,
+   "picks": 56,
    "audience": 59,
    "critics": 59,
    "crowd": 47,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "slashfilm"
+  ]
  },
  {
   "id": "the-gift-of-the-magi-1958",
@@ -205691,14 +207542,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 53,
+   "picks": 55,
    "audience": 63,
    "critics": 73,
    "crowd": 32,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "all-aboard-the-great-reindeer-migration-2018",
@@ -205966,14 +207825,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 60,
+   "picks": 63,
    "audience": 65,
    "critics": 46,
    "crowd": 61,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes",
+   "slashfilm",
+   "today"
+  ]
  },
  {
   "id": "the-christmas-ball-2020",
@@ -206451,14 +208320,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 55,
+   "picks": 57,
    "audience": 62,
    "critics": 63,
    "crowd": 45,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow"
+  ]
  },
  {
   "id": "one-royal-holiday-2020",
@@ -208006,14 +209883,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 49,
+   "picks": 51,
    "audience": 60,
    "critics": 47,
    "crowd": 38,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow"
+  ]
  },
  {
   "id": "a-new-york-christmas-wedding-2020",
@@ -208692,14 +210577,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 39,
+   "picks": 41,
    "audience": 60,
    "critics": 72,
    "crowd": 0,
    "confidence": "low",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "a-crafty-christmas-romance-2020",
@@ -209546,14 +211439,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 30,
+   "picks": 32,
    "audience": 60,
    "critics": null,
    "crowd": 0,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest"
+  ]
  },
  {
   "id": "homemade-christmas-2020",
@@ -211526,14 +213427,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 31,
+   "picks": 33,
    "audience": 62,
    "critics": null,
    "crowd": 0,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest"
+  ]
  },
  {
   "id": "the-christmas-house-2020",
@@ -213803,14 +215712,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 41,
+   "picks": 45,
    "audience": 57,
    "critics": 58,
    "crowd": 17,
    "confidence": "medium",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "readers-digest",
+   "today"
+  ]
  },
  {
   "id": "middleton-christmas-2020",
@@ -216177,14 +218096,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 53,
+   "picks": 55,
    "audience": 58,
    "critics": 65,
    "crowd": 41,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "the-farmer-and-the-belle-saving-santaland-2020",
@@ -217905,14 +219832,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 34,
+   "picks": 36,
    "audience": 61,
    "critics": null,
    "crowd": 7,
    "confidence": "medium",
-   "audience_only": true
+   "audience_only": true,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "readers-digest"
+  ]
  },
  {
   "id": "christmas-crossfire-2020",
@@ -221759,14 +223694,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 72,
+   "picks": 75,
    "audience": 69,
    "critics": 87,
    "crowd": 68,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "a-trash-truck-christmas-2020",
@@ -224928,14 +226871,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 60,
+   "picks": 64,
    "audience": 65,
    "critics": 76,
    "crowd": 47,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "redbook",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "northern-ballets-a-christmas-carol-1992",
@@ -225393,14 +227346,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 52,
+   "picks": 55,
    "audience": 62,
    "critics": 49,
    "crowd": 43,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "christmas-cars-2019",
@@ -226774,14 +228736,24 @@
   },
   "secretly": false,
   "score": {
-   "picks": 53,
+   "picks": 57,
    "audience": 56,
    "critics": 52,
    "crowd": 51,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 3,
+    "of": 23,
+    "bonus": 3.6
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow",
+   "redbook",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "nutcracker-on-ice",
@@ -227495,14 +229467,28 @@
   },
   "secretly": false,
   "score": {
-   "picks": 82,
+   "picks": 87,
    "audience": 78,
    "critics": 90,
    "crowd": 81,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 7,
+    "of": 23,
+    "bonus": 5.5
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "entertainment-weekly",
+   "esquire",
+   "rotten-tomatoes",
+   "slashfilm",
+   "studiobinder",
+   "time-out",
+   "usa-today"
+  ]
  },
  {
   "id": "see-you-next-christmas-2021",
@@ -243472,14 +245458,22 @@
   },
   "secretly": true,
   "score": {
-   "picks": 53,
+   "picks": 55,
    "audience": 56,
    "critics": 56,
    "crowd": 49,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "the-bitch-who-stole-christmas-2021",
@@ -244845,14 +246839,25 @@
   },
   "secretly": false,
   "score": {
-   "picks": 68,
+   "picks": 72,
    "audience": 68,
    "critics": 65,
    "crowd": 70,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 4,
+    "of": 23,
+    "bonus": 4.2
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "cinemablend",
+   "dexerto",
+   "redbook",
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "christmas-on-the-farm-2021",
@@ -246751,14 +248756,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 53,
+   "picks": 55,
    "audience": 64,
    "critics": 59,
    "crowd": 38,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "o-night-divine-2021",
@@ -248828,14 +250841,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 55,
+   "picks": 57,
    "audience": 65,
    "critics": 55,
    "crowd": 45,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "third-day-christmas-offerings-live-in-concert-2008",
@@ -252765,14 +254786,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 42,
+   "picks": 44,
    "audience": 51,
    "critics": 37,
    "crowd": 36,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow"
+  ]
  },
  {
   "id": "a-christmas-mystery-2022",
@@ -258206,14 +260235,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 51,
+   "picks": 53,
    "audience": 58,
    "critics": 47,
    "crowd": 46,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "purewow"
+  ]
  },
  {
   "id": "best-in-snow-2022",
@@ -270207,14 +272244,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 39,
+   "picks": 41,
    "audience": 57,
    "critics": 46,
    "crowd": 17,
    "confidence": "medium",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "the-christmas-challenge-2022",
@@ -277602,14 +279647,23 @@
   },
   "secretly": false,
   "score": {
-   "picks": 44,
+   "picks": 47,
    "audience": 58,
    "critics": 72,
    "crowd": 15,
    "confidence": "medium",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 2,
+    "of": 23,
+    "bonus": 2.9
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes",
+   "time-out"
+  ]
  },
  {
   "id": "the-arctic-66-5-degrees-north-2023",
@@ -300184,14 +302238,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 51,
+   "picks": 53,
    "audience": 65,
    "critics": 60,
    "crowd": 31,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "a-very-demi-holiday-special-2023",
@@ -317733,14 +319795,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 51,
+   "picks": 53,
    "audience": 59,
    "critics": 88,
    "crowd": 23,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "a-mouse-hunt-for-christmas-2025",
@@ -324638,14 +326708,22 @@
   },
   "secretly": false,
   "score": {
-   "picks": 41,
+   "picks": 43,
    "audience": 69,
    "critics": 46,
    "crowd": 9,
    "confidence": "low",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "rotten-tomatoes"
+  ]
  },
  {
   "id": "snowbound-for-the-holidays-2026",

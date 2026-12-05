@@ -8,6 +8,7 @@ import json
 import unittest
 from pathlib import Path
 
+from npp import lists
 from npp.pipeline import notability
 from npp.score import score_all
 
@@ -30,7 +31,8 @@ KNOWN_POOL = 150
 
 def main_ranking(known_only: int | None = None) -> dict[tuple[str, int], int]:
     records = json.loads((DATA / "movies.json").read_text())
-    score_all(records)
+    lists.apply(records, lists.load())
+    score_all(records, total_lists=len(lists.scoring_lists(lists.load())))
     main = [r for r in records if r.get("featured") and not r.get("secretly") and r["score"]["picks"] is not None]
     if known_only:
         main = sorted(main, key=notability, reverse=True)[:known_only]

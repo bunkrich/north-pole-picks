@@ -19,7 +19,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote_plus
 
-from . import changes, seasons
+from . import changes, lists, seasons
 from .similar import similar
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -220,7 +220,7 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
     body = f"""<main>
 <section class="hero wrap">
   <h1>Every Christmas movie, ranked.</h1>
-  <p>One score from audience ratings, critics and rating popularity, plus where to stream it in the US.
+  <p>One score from audience ratings, critics, rating popularity and best-of lists, plus where to stream it in the US.
   {len(main)} movies, updated {e(updated)}.</p>
 </section>
 <section id="browse" class="wrap finder">
@@ -329,6 +329,10 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
             '<a href="/about/">How we score</a></p>')
     sub = "".join(f'<li><span>{n}</span><b>{s[k]}</b></li>'
                   for n, k in (("Audience", "audience"), ("Critics", "critics"), ("Crowd", "crowd")) if s.get(k) is not None)
+    if s.get("buzz"):
+        b = s["buzz"]
+        sub += (f'<li title="Named on {b["lists"]} of the {b["of"]} best-of lists we track: +{b["bonus"]:g} points">'
+                f'<span>Best-of lists</span><b>{b["lists"]}/{b["of"]}</b></li>')
     scorebox = (f'<div class="scorebox">{score_badge(s, "big")}<div><h2>Picks Score</h2><ul class="sub">{sub}</ul>'
                 f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/about/">how it works</a></p></div></div>'
                 if s.get("picks") is not None else
@@ -395,10 +399,14 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
 
 
 def about_page() -> str:
+    listed = lists.load()
+    scoring = lists.scoring_lists(listed)
+    sources = "".join(f'<li><a href="{e(L["url"])}" rel="nofollow noopener" target="_blank">{e(L["publisher"])}</a>: '
+                      f'{e(L["title"])}</li>' for L in sorted(scoring, key=lambda L: L["publisher"].lower()))
     body = """<main class="wrap prose">
 <h1>How the Picks Score works</h1>
 <p>Every movie gets one number out of 100 that answers one question: <b>how good is this to watch at Christmas?</b>
-Not "is it great cinema", but "will you be glad you put it on". It's built from three parts.</p>
+Not "is it great cinema", but "will you be glad you put it on". It's built from three parts, plus a bonus.</p>
 <h2>1. Audience (40%)</h2>
 <p>IMDb and TMDB ratings, mapped onto 0–100. A TV movie with 40 votes averaging 8.9 shouldn't outrank <em>Home Alone</em>,
 so ratings are pulled toward the average Christmas movie until they have enough votes to stand on their own. It's the
@@ -414,6 +422,13 @@ and almost nobody has seen. That's why <em>Elf</em> and <em>Christmas Vacation</
 <p>Rotten Tomatoes (55%) and Metacritic (45%), from OMDb and Wikidata. Critics still count, and every movie page shows
 the Critics score on its own, so you can see where they disagree with everyone else. If a movie has no critics score
 yet, it's marked <b>Audience-only</b>.</p>
+<h2>4. Best-of lists (bonus, up to +10)</h2>
+<p>Critics and editors publish "best Christmas movies" lists every year. We track {nlists} of them, and a movie
+gets a bonus for every list that names it: on all of them is +10, on a quarter of them is +5, on one is +2. The first
+few mentions count the most. It only ever adds points, so a movie nobody has ranked yet keeps the score its ratings
+earned. We record only which movies each list names, never the lists' order or writing.</p>
+<details class="sources"><summary>The lists we track</summary><ul>{sources}</ul>
+<p class="muted small">Last checked {checked}.</p></details>
 <h2>How we checked it</h2>
 <p>The weights were tuned against a benchmark: crowd favorites like <em>Elf</em>, <em>Home Alone</em> and
 <em>The Muppet Christmas Carol</em> should rank near the top, classics like <em>It's a Wonderful Life</em> and
@@ -424,8 +439,10 @@ as a test every time the data refreshes, so the ranking can't quietly drift.</p>
 Everything else is <b>low</b>, so treat it as a rough guide.</p>
 <p class="muted">Built by Brent Unkrich. Movie data and ratings are refreshed regularly throughout December.</p>
 </main>"""
+    body = (body.replace("{nlists}", str(len(scoring))).replace("{sources}", sources)
+            .replace("{checked}", e(listed.get("checked", ""))))
     return page("How the Picks Score Works · North Pole Picks",
-                "How North Pole Picks combines audience ratings, critics and rating popularity into one score.",
+                "How North Pole Picks combines audience ratings, critics, rating popularity and best-of lists into one score.",
                 "/about/", body)
 
 
@@ -689,8 +706,8 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     (out / "drinking-games").mkdir(exist_ok=True)
     (out / "drinking-games" / "index.html").write_text(games_page(with_game))
     browse_links_cache[0] = browse_links(movies)
-    lists = list_targets(movies)
-    for path, heading, ranked in lists:
+    targets = list_targets(movies)
+    for path, heading, ranked in targets:
         d = out / path.strip("/")
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(list_page(path, heading, ranked, updated, season))
@@ -700,7 +717,7 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today,
                                                  moves_by.get(m["tmdb_id"])))
     urls = ([f"{BASE_URL}/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
-            + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in lists]
+            + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in targets]
             + [f"{BASE_URL}/movie/{m['id']}/" for m in movies])
     stamp = today.isoformat()   # every page is rebuilt from the daily data refresh
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

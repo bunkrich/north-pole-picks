@@ -15,7 +15,12 @@ It's built from three parts:
    1,000,000+ = 100). Christmas movies are rewatched every year; a movie millions of people
    keep coming back to is a better pick for tonight than one critics liked and nobody watches.
 
-Picks = 40% audience + 20% critics + 40% crowd. The weights were tuned against a hand-made
+4. Buzz (a bonus, up to +10): how many of the ~two dozen published "best Christmas movies" lists
+   in data/lists.json name it (npp/lists.py), on a square-root curve so the first few mentions
+   count most: on every list = +10, on a quarter of them = +5, on one = +2. It only ever adds,
+   so a movie no editor has ranked (most TV movies) keeps exactly the score it had.
+
+Picks = 40% audience + 20% critics + 40% crowd, plus the Buzz bonus (capped at 100). The weights were tuned against a hand-made
 benchmark (tests/test_benchmark.py): beloved crowd-pleasers like Elf and Christmas Vacation
 should be near the top, the classics should stay there, and bad sequels should sink.
 
@@ -41,6 +46,7 @@ PART_WEIGHTS = {"audience": 0.40, "critics": 0.20, "crowd": 0.40}
 CROWD_RANGE = (3.0, 6.0)   # log10(votes): 1,000 ratings → 0, 1,000,000 → 100
 TMDB_VOTE_FACTOR = 8       # TMDB has ~1/8 of IMDb's voters; used when IMDb is missing
 DEFAULT_MEAN = 62.0        # used for C when a source has no data at all yet
+BUZZ_MAX = 10              # Picks points for a movie on every best-of list
 
 
 def catalog_means(records: list[dict]) -> dict[str, float]:
@@ -92,7 +98,14 @@ def confidence(ratings: dict) -> str:
     return "low"
 
 
-def score(ratings: dict, means: dict[str, float]) -> dict:
+def buzz(on_lists: int, total_lists: int) -> float:
+    """The best-of-lists bonus in Picks points: BUZZ_MAX × √(share of lists naming the movie)."""
+    if total_lists <= 0 or on_lists <= 0:
+        return 0.0
+    return BUZZ_MAX * math.sqrt(min(on_lists, total_lists) / total_lists)
+
+
+def score(ratings: dict, means: dict[str, float], on_lists: int = 0, total_lists: int = 0) -> dict:
     groups: dict[str, dict[str, float]] = {"audience": {}, "critics": {}}
     for src, rating in ratings.items():
         if src in SOURCES and rating.get("value") is not None:
@@ -104,13 +117,20 @@ def score(ratings: dict, means: dict[str, float]) -> dict:
         parts["crowd"] = crowd(ratings)
     present = {k: v for k, v in parts.items() if v is not None}
     picks = _blend(present, PART_WEIGHTS)
+    bonus = buzz(on_lists, total_lists)
+    if picks is not None:   # no ratings, no score: list mentions alone don't make a number
+        picks = min(100.0, picks + bonus)
     rnd = lambda x: None if x is None else round(x)
-    return {"picks": rnd(picks), "audience": rnd(sub["audience"]), "critics": rnd(sub["critics"]),
-            "crowd": rnd(parts.get("crowd")), "confidence": confidence(ratings),
-            "audience_only": sub["critics"] is None and sub["audience"] is not None}
+    out = {"picks": rnd(picks), "audience": rnd(sub["audience"]), "critics": rnd(sub["critics"]),
+           "crowd": rnd(parts.get("crowd")), "confidence": confidence(ratings),
+           "audience_only": sub["critics"] is None and sub["audience"] is not None}
+    if on_lists and total_lists:
+        out["buzz"] = {"lists": min(on_lists, total_lists), "of": total_lists, "bonus": round(bonus, 1)}
+    return out
 
 
-def score_all(records: list[dict]) -> None:
+def score_all(records: list[dict], total_lists: int = 0) -> None:
+    """Score every record. total_lists = how many best-of lists count toward Buzz (0 = no bonus)."""
     means = catalog_means(records)
     for r in records:
-        r["score"] = score(r.get("ratings", {}), means)
+        r["score"] = score(r.get("ratings", {}), means, len(r.get("lists", [])), total_lists)

@@ -48,6 +48,16 @@ class TMDB:
             yield from res.get("results", [])
             page += 1
 
+    def search(self, title: str, year: int | None = None) -> list[dict]:
+        """TMDB's movie search results for a title, kept to that year ±1 (release years differ by
+        country). Used for best-of list titles TMDB's Christmas keywords never surfaced; the caller
+        checks the title really matches (a search for "The Dead" also returns Evil Dead II)."""
+        res = self.get("/search/movie", query=title, include_adult="false", language="en-US").get("results", [])
+        if year:
+            res = [m for m in res if (m.get("release_date") or "")[:4].isdigit()
+                   and abs(int(m["release_date"][:4]) - year) <= 1]
+        return res
+
     def details(self, tmdb_id: int) -> dict:
         return self.get(f"/movie/{tmdb_id}", language="en-US",
                         append_to_response="external_ids,keywords,release_dates,watch/providers,videos")
