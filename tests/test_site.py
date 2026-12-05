@@ -300,3 +300,40 @@ class MovieSeo(unittest.TestCase):
             self.assertIn('aria-current="page"', (out / "about" / "index.html").read_text())
             for f in ("site.webmanifest", "apple-touch-icon.png"):
                 self.assertTrue((out / f).exists(), f)
+
+
+class IndexablePages(unittest.TestCase):
+    def test_rank_box_and_ranked_description(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        pipeline.finalise([elf], {"launch_limit": None})
+        ranks = [("", "Christmas movies on North Pole Picks", 3, 2400), ("/streaming/max/", "Christmas movies on Max", 1, 90)]
+        html = site.movie_page(elf, "Dec 1, 2026", ranks=ranks)
+        self.assertIn("Where Elf ranks", html)
+        self.assertIn('<a href="/streaming/max/">Christmas movies on Max</a>', html)
+        self.assertIn("#3 of 2,400 Christmas movies", html)   # in the meta description
+        self.assertNotIn('name="robots"', html)
+
+    def test_movie_ranks_follow_scored_order(self):
+        a = {"id": "a", "score": {"picks": 90}}
+        b = {"id": "b", "score": {"picks": None}}
+        c = {"id": "c", "score": {"picks": 70}}
+        r = site.movie_ranks([a, b, c], [("/best/comedy/", "Christmas Comedies", [a, b, c])])
+        self.assertEqual(r["c"], [("", "Christmas movies on North Pole Picks", 2, 2), ("/best/comedy/", "Christmas Comedies", 2, 2)])
+        self.assertNotIn("b", r)
+
+    def test_empty_pages_are_noindexed_and_left_out_of_sitemap(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        bare = catalog.build_record(fixture("tmdb_elf.json") | {"id": 2, "title": "Nobody Saw This"})
+        records = [elf, bare]
+        pipeline.finalise(records, {"launch_limit": None})
+        bare["score"] = {"picks": None}
+        bare["providers"] = {}
+        self.assertTrue(site.thin(bare))
+        self.assertFalse(site.thin(elf))
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "dist"
+            site.build(records, out, updated="Dec 1, 2026")
+            self.assertIn('content="noindex"', (out / "movie" / bare["id"] / "index.html").read_text())
+            sm = (out / "sitemap.xml").read_text()
+            self.assertIn("/movie/elf-2003/", sm)
+            self.assertNotIn(f"/movie/{bare['id']}/", sm)

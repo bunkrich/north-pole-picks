@@ -126,6 +126,10 @@ button:disabled,input:disabled,select:disabled{opacity:.65;cursor:not-allowed}
 .game li{padding:6px 0}.game li+li{border-top:1px solid var(--line)}
 .game li.finish b{color:var(--red)}
 .alike{margin-top:40px}
+.ranks{margin-top:40px}.ranks h2{font-size:20px;margin:0 0 12px;letter-spacing:-.01em}
+.rk{list-style:none;padding:0;margin:0;columns:2 320px;column-gap:32px}
+.rk li{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--line)}.rk b{font-variant-numeric:tabular-nums;margin-right:2px}
+@media(max-width:719px){.ranks{margin-top:32px}}
 .grid.row{grid-template-columns:repeat(6,minmax(0,1fr))}
 @media(max-width:900px){.grid.row{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(132px,40%);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}.grid.row .card{scroll-snap-align:start}}
 .brand,.top nav a{white-space:nowrap}

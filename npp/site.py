@@ -352,8 +352,27 @@ def watch_cta(m: dict, today: date) -> str:
     return "📺 Where to watch"
 
 
+def thin(m: dict, today: date | None = None) -> bool:
+    """Nothing to show yet: no score, nowhere to watch, not in theaters. These pages stay up for visitors
+    but are kept out of Google (noindex, not in the sitemap) until they have something to offer."""
+    p = m.get("providers") or {}
+    return ((m.get("score") or {}).get("picks") is None
+            and not any(p.get(k) for k in ("flatrate", "free", "ads", "rent", "buy"))
+            and not theater_row(m, today or seasons.today_us()))
+
+
+def rank_box(m: dict, ranks: list[tuple[str, str, int, int]] | None) -> str:
+    """Where this movie stands: overall and on each list page it appears on, with links (our own data, our own words)."""
+    if not ranks:
+        return ""
+    items = "".join(f'<li><b>#{n:,}</b> of {t:,} · ' + (f'<a href="{e(path)}">{e(label)}</a>' if path else e(label)) + '</li>'
+                    for path, label, n, t in ranks)
+    return f'<section class="wrap ranks"><h2>Where {e(m["title"])} ranks</h2><ul class="rk">{items}</ul></section>'
+
+
 def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None,
-               today: date | None = None, moves: list[dict] | None = None) -> str:
+               today: date | None = None, moves: list[dict] | None = None,
+               ranks: list[tuple[str, str, int, int]] | None = None) -> str:
     s, r, p = m.get("score") or {}, m.get("ratings", {}), m.get("providers", {})
     # Only TMDB's rating is shown as a raw number: its API terms cover display with attribution.
     # IMDb, Rotten Tomatoes and Metacritic feed the Picks Score but are never republished as-is
@@ -400,6 +419,8 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     sv = streams(m)
     where = f"Stream it on {', '.join(x['name'] for x in sv[:3])}." if sv else ""
     rated = f"Picks Score {s['picks']}." if s.get("picks") is not None else "New, not scored yet."
+    if ranks and not ranks[0][0]:   # first entry is the overall rank
+        rated = f"Picks Score {s['picks']}, #{ranks[0][2]:,} of {ranks[0][3]:,} Christmas movies."
     desc = clip(f"{m['title']} ({m['year']}): {rated} {where} {m['overview']}".strip())
     body = f"""<main class="movie">
 <div class="backdrop"{backdrop}></div>
@@ -423,6 +444,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
   <div id="watch"><h2>Where to watch {e(m["title"])}</h2>{watch}</div>
   <div><h2>Ratings</h2><ul class="srcs">{srcs}</ul>{note}</div>
 </section>
+{rank_box(m, ranks)}
 {game_box(m, game)}
 {similar_box(alike or [])}
 </main>"""
@@ -439,7 +461,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
         {"@type": "ListItem", "position": 2, "name": m["title"], "item": f"{BASE_URL}/movie/{m['id']}/"}]}
     # No aggregateRating: the Picks Score isn't ratings collected on this site, and the vote count
     # would have republished IMDb's numbers in structured data.
-    return page(f"{m['title']} ({m['year']}): Rating & Where to Watch · North Pole Picks", desc, f"/movie/{m['id']}/", body,
+    return page(f"{m['title']} ({m['year']}): Rating & Where to Watch · North Pole Picks", desc, f"/movie/{m['id']}/", body, noindex=thin(m, today),
                 image=f"{IMG}/w780{m['backdrop']}" if m.get("backdrop") else None, og_type="video.movie",
                 jsonld=[{k: v for k, v in ld.items() if v is not None}, crumbs])
 
@@ -739,6 +761,22 @@ def data_updated(runlog: Path = ROOT / "data" / "runs.jsonl") -> str | None:
     return None
 
 
+def movie_ranks(movies: list[dict], lists: list[tuple[str, str, list[dict]]]) -> dict[str, list[tuple[str, str, int, int]]]:
+    """movie id -> [("", "Christmas movies on North Pole Picks", rank, total), (list path, list name, rank, total), ...].
+    Only scored movies are ranked; list ranks follow each list page's own order."""
+    scored = [m for m in movies if (m.get("score") or {}).get("picks") is not None]
+    out: dict[str, list] = {m["id"]: [("", "Christmas movies on North Pole Picks", i, len(scored))] for i, m in enumerate(scored, 1)}
+    for path, heading, ranked in lists:
+        rs = [m for m in ranked if (m.get("score") or {}).get("picks") is not None]
+        label = (f"Christmas movies on {SERVICE_LABELS[path.split('/')[2]]}" if path.startswith("/streaming/") else heading)
+        if label == "Christmas movies on Free":
+            label = "Free Christmas movies to stream"
+        for i, m in enumerate(rs, 1):
+            if m["id"] in out:
+                out[m["id"]].append((path, label, i, len(rs)))
+    return out
+
+
 def build(records: list[dict], out: Path = DIST, updated: str | None = None, games: dict | None = None,
           today: date | None = None) -> int:
     movies = [m for m in records if m.get("featured", True)]
@@ -775,14 +813,15 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         d = out / path.strip("/")
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(list_page(path, heading, ranked, updated, season))
+    ranks = movie_ranks(movies, targets)
     for m in movies:
         d = out / "movie" / m["id"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today,
-                                                 moves_by.get(m["tmdb_id"])))
+                                                 moves_by.get(m["tmdb_id"]), ranks.get(m["id"])))
     urls = ([f"{BASE_URL}/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
             + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in targets]
-            + [f"{BASE_URL}/movie/{m['id']}/" for m in movies])
+            + [f"{BASE_URL}/movie/{m['id']}/" for m in movies if not thin(m, today)])
     stamp = today.isoformat()   # every page is rebuilt from the daily data refresh
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + "".join(f"<url><loc>{u}</loc><lastmod>{stamp}</lastmod></url>" for u in urls) + "</urlset>\n")
