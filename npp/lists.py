@@ -85,8 +85,7 @@ def apply(records: list[dict], data: dict) -> tuple[list[dict], set[int]]:
     Returns (in-scope entries that matched nothing, TMDB ids of every record named on any list)."""
     by_id, idx = {r["tmdb_id"]: r for r in records}, _index(records)
     counted = {L["id"] for L in scoring_lists(data)}
-    for r in records:
-        r.pop("lists", None)
+    found: dict[int, set[str]] = defaultdict(set)
     missing, matched = [], set()
     for item in wanted(data):
         r = match(item, by_id, idx)
@@ -94,9 +93,12 @@ def apply(records: list[dict], data: dict) -> tuple[list[dict], set[int]]:
             missing.append(item)
             continue
         matched.add(r["tmdb_id"])
-        ids = sorted(set(r.get("lists", [])) | (set(item["lists"]) & counted))
-        if ids:
-            r["lists"] = ids
+        found[r["tmdb_id"]] |= set(item["lists"]) & counted
+    for r in records:   # assign in place so a re-score doesn't reorder fields (quieter data diffs)
+        if found.get(r["tmdb_id"]):
+            r["lists"] = sorted(found[r["tmdb_id"]])
+        else:
+            r.pop("lists", None)
     return missing, matched
 
 

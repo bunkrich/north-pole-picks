@@ -31549,7 +31549,7 @@
   "lists": [
    "time-out"
   ],
-  "secretly": true,
+  "secretly": false,
   "score": {
    "picks": 60,
    "audience": 66,
@@ -37578,7 +37578,7 @@
    "mental-floss",
    "vulture"
   ],
-  "secretly": true,
+  "secretly": false,
   "score": {
    "picks": 61,
    "audience": 67,
@@ -38375,7 +38375,7 @@
   "lists": [
    "vulture"
   ],
-  "secretly": true,
+  "secretly": false,
   "score": {
    "picks": 53,
    "audience": 63,
@@ -40159,7 +40159,7 @@
    "readers-digest",
    "today"
   ],
-  "secretly": true,
+  "secretly": false,
   "score": {
    "picks": 46,
    "audience": 60,
@@ -45692,7 +45692,7 @@
   "lists": [
    "mental-floss"
   ],
-  "secretly": true,
+  "secretly": false,
   "score": {
    "picks": 44,
    "audience": 61,
