@@ -1,0 +1,1343 @@
+{
+ "_about": "TV airings typed in by hand from a network's own press release or announcement. Facts only, in our words, with the page it came from in 'source'. Never copied from a TV-listings site and never scraped. time_et is the East Coast feed clock time (24h); leave it out for 'time TBC'. Fields: title, network, date (YYYY-MM-DD), time_et, year (optional, picks the right remake), premiere (true for a first airing), runtime (minutes, optional), source.",
+ "airings": [
+  {
+   "title": "Cricket on the Hearth",
+   "network": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Buddies: The Legend of Santa Paws",
+   "network": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "08:00",
+   "movie": "santa-buddies-2009",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Search for Santa Paws",
+   "network": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "10:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Paws 2: The Santa Pups",
+   "network": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "12:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Arthur Christmas",
+   "network": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "14:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "network": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "16:05",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Frosty the Snowman",
+   "network": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "17:10",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "network": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "17:45",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "18:50",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "21:20",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 3",
+   "network": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Buddies: The Legend of Santa Paws",
+   "network": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "07:00",
+   "movie": "santa-buddies-2009",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "11:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "13:55",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause",
+   "network": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "16:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 2",
+   "network": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "18:35",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "A Very Jonas Christmas Movie",
+   "network": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "21:00",
+   "premiere": true,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Ice Age: Continental Drift",
+   "network": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Search for Santa Paws",
+   "network": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Legend of Frosty the Snowman",
+   "network": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "10:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Mickey's Once Upon a Christmas",
+   "network": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "12:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "network": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "13:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "network": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "15:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "network": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "17:10",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "network": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "18:15",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "20:20",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Ice Age: Collision Course",
+   "network": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Paws 2: The Santa Pups",
+   "network": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Kung Fu Panda Holiday",
+   "network": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "10:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Cricket on the Hearth",
+   "network": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "11:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "network": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "12:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "13:05",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "15:45",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "18:15",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "network": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "20:55",
+   "year": 2009,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 3",
+   "network": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "network": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Little Drummer Boy",
+   "network": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "10:30",
+   "year": 1968,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "11:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "13:25",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "network": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "16:00",
+   "year": 2009,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Frozen",
+   "network": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "18:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Frozen II",
+   "network": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "20:25",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Olaf's Frozen Adventure",
+   "network": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "22:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "network": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "00:00",
+   "year": 1998,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause",
+   "network": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 2",
+   "network": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "09:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "network": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "11:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause",
+   "network": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "13:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 2",
+   "network": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "15:05",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "network": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "17:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause",
+   "network": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "19:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 2",
+   "network": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "21:35",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "network": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Ice Age",
+   "network": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Ice Age: The Meltdown",
+   "network": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "08:55",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Ice Age: Dawn of the Dinosaurs",
+   "network": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "11:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Ice Age: A Mammoth Christmas",
+   "network": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "13:05",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Noelle",
+   "network": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "13:35",
+   "year": 2019,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Miracle on 34th Street",
+   "network": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "15:40",
+   "year": 1994,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "18:15",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "20:45",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "23:25",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Merry Madagascar",
+   "network": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "07:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "10:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause",
+   "network": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "12:35",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 2",
+   "network": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "14:40",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "network": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "17:10",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "19:15",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "network": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "21:55",
+   "year": 2009,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "network": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Snow",
+   "network": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "07:00",
+   "year": 2004,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 3",
+   "network": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "10:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Cricket on the Hearth",
+   "network": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "12:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Toy Story That Time Forgot",
+   "network": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "13:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Miracle on 34th Street",
+   "network": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "14:00",
+   "year": 1994,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "network": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "16:35",
+   "year": 2009,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "network": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "18:40",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "20:20",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause",
+   "network": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Snow 2: Brain Freeze",
+   "network": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Toy Story That Time Forgot",
+   "network": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "10:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "network": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "11:00",
+   "year": 1998,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "13:05",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "15:45",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "18:15",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Noelle",
+   "network": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "20:55",
+   "year": 2019,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "network": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Prep & Landing",
+   "network": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "08:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Mickey's Twice Upon a Christmas",
+   "network": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "08:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Buddies: The Legend of Santa Paws",
+   "network": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "10:00",
+   "movie": "santa-buddies-2009",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Search for Santa Paws",
+   "network": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "12:05",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Paws 2: The Santa Pups",
+   "network": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "14:10",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "A Very Jonas Christmas Movie",
+   "network": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "16:10",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause",
+   "network": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "18:10",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 2",
+   "network": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "20:20",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "network": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "22:50",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Legend of Frosty the Snowman",
+   "network": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "00:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Legend of Frosty the Snowman",
+   "network": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Mariah Carey's All I Want for Christmas Is You",
+   "network": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "08:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "network": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "10:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Miracle on 34th Street",
+   "network": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "12:30",
+   "year": 1994,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "network": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "15:05",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "16:45",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "network": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "19:20",
+   "year": 2009,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "network": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "21:25",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "23:30",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 3",
+   "network": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "09:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "11:25",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "14:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "16:25",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "19:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "21:25",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 3",
+   "network": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "network": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Arthur Christmas",
+   "network": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "09:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Mickey's Once Upon a Christmas",
+   "network": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "11:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Mickey's Twice Upon a Christmas",
+   "network": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "12:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Mickey's Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "14:00",
+   "premiere": true,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "network": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "14:35",
+   "year": 2009,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "16:40",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause",
+   "network": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "19:20",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 2",
+   "network": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "21:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Arthur Christmas",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "09:05",
+   "year": 1998,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "11:05",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "13:45",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "16:15",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "18:55",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "20:35",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Frosty the Snowman",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "21:40",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "22:15",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "23:20",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "network": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Ice Age: A Mammoth Christmas",
+   "network": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "10:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Mickey's Twice Upon a Christmas",
+   "network": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "11:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "12:30",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "network": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "15:10",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Frosty the Snowman",
+   "network": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "16:15",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "network": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "16:50",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "17:55",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "20:25",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "network": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "00:00",
+   "year": 2009,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "network": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "07:00",
+   "year": 1998,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Olaf's Frozen Adventure",
+   "network": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "11:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Miracle on 34th Street",
+   "network": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "12:00",
+   "year": 1994,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "network": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "14:35",
+   "year": 2009,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause",
+   "network": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "16:40",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 2",
+   "network": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "18:50",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "network": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "21:20",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Frosty the Snowman",
+   "network": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "22:25",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Richie Rich's Christmas Wish",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Merry Madagascar",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "10:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Toy Story That Time Forgot",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "11:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Mickey's Once Upon a Christmas",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "11:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Mickey's Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "13:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Frosty the Snowman",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "13:35",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "14:10",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "15:15",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "17:45",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "20:20",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "network": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "network": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "07:00",
+   "year": 2009,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Toy Story That Time Forgot",
+   "network": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "10:30",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause",
+   "network": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "11:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 2",
+   "network": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "13:05",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "network": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "15:35",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "17:40",
+   "year": 2000,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Frosty the Snowman",
+   "network": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "20:15",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "network": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "20:50",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "network": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "21:55",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Arthur Christmas",
+   "network": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "00:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Arthur Christmas",
+   "network": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "07:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "The Little Drummer Boy",
+   "network": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "10:30",
+   "year": 1968,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "network": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "11:00",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "network": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "14:00",
+   "year": 2009,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Frosty the Snowman",
+   "network": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "16:10",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "network": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "16:45",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone",
+   "network": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "17:50",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "20:20",
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "network": "Freeform",
+   "date": "2026-12-26",
+   "time_et": "00:00",
+   "year": 1998,
+   "source": "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+  }
+ ]
+}

@@ -1,15 +1,15 @@
-"""Command line: python -m npp {fetch|score|build|all|fail}"""
+"""Command line: python -m npp {fetch|score|build|all|fail|airings}"""
 from __future__ import annotations
 
 import argparse
 import sys
 
-from . import catalog, changes, pipeline, seasons, site
+from . import airings, catalog, changes, pipeline, seasons, site
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="npp", description=__doc__)
-    ap.add_argument("command", choices=["fetch", "score", "build", "all", "fail"])
+    ap.add_argument("command", choices=["fetch", "score", "build", "all", "fail", "airings"])
     ap.add_argument("reason", nargs="?", default="validation failed", help="for fail: why the run was rejected")
     ap.add_argument("--new", action="store_true", help="for fail: this run has no log line yet, add one")
     args = ap.parse_intermixed_args(argv)   # "fail --new <reason>": options between positionals (Python 3.11)
@@ -39,6 +39,11 @@ def main(argv: list[str] | None = None) -> int:
         pipeline.log(f"re-scored {len(records)} movies")
     if args.command == "fail":
         pipeline.log(f"run log: {pipeline.mark_last_failed(args.reason, new=args.new)}")
+    if args.command == "airings":
+        entry = airings.run()
+        pipeline.log(f"airings run log: {entry}")
+        if entry["status"] == "failed":
+            return 1
     if args.command in ("build", "all"):
         n = site.build(catalog.load(pipeline.CATALOG))
         pipeline.log(f"built {n} movie pages into {site.DIST}")

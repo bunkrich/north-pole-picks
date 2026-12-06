@@ -150,7 +150,7 @@ def services(m: dict) -> list[str]:
     return out
 
 
-NAV = (("/new/", "🆕 New", ""), ("/#browse", "Browse", ' class="nb"'), ("/drinking-games/", "🍻 Games", ' aria-label="Drinking games"'),
+NAV = (("/on-tv/", '📺 <span class="lg">On TV now</span><span class="sm">On TV</span>', ""), ("/new/", "🆕 New", ""), ("/#browse", "Browse", ' class="nb"'), ("/drinking-games/", "🍻 Games", ' aria-label="Drinking games"'),
        ("/about/", '<span class="lg">How we score</span><span class="sm">Scoring</span>', ""))
 
 
@@ -1157,6 +1157,9 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     for k, ms in groups.items():
         (out / "movies" / k).mkdir(exist_ok=True)
         (out / "movies" / k / "index.html").write_text(az_page(k, ms, groups))
+    from . import airings, ontv   # the "on TV right now" page (data/airings.json, refreshed twice a day)
+    (out / "on-tv").mkdir(exist_ok=True)
+    (out / "on-tv" / "index.html").write_text(ontv.ontv_page(movies, airings.load(), today))
     ranks = movie_ranks(movies, targets)
     extras = research.build(movies, today=today)
     hubs = research.place_pages(movies, extras)
@@ -1175,7 +1178,7 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today,
                                                  moves_by.get(m["tmdb_id"]), ranks.get(m["id"]), extras.get(m["id"]),
                                                  places, tv_checked))
-    urls = ([f"{BASE_URL}/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
+    urls = ([f"{BASE_URL}/", f"{BASE_URL}/on-tv/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
             + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in targets]
             + [f"{BASE_URL}/movies/"] + [f"{BASE_URL}/movies/{k}/" for k in groups]
             + ([f"{BASE_URL}/set-in/"] + [f"{BASE_URL}/set-in/{s}/" for s, _, _ in summary] if summary else [])

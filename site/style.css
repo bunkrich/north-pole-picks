@@ -169,7 +169,7 @@ button:disabled,input:disabled,select:disabled{opacity:.65;cursor:not-allowed}
 @media(max-width:900px){.grid.row{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(132px,40%);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}.grid.row .card{scroll-snap-align:start}}
 .brand,.top nav a{white-space:nowrap}
 .top .sm{display:none}
-@media(max-width:480px){.top nav{gap:0}.top nav a{padding:8px 6px;font-size:13.5px}.brand{font-size:16.5px}.top .lg{display:none}.top .sm{display:inline}}
+@media(max-width:560px){.top nav{gap:0}.top nav a{padding:8px 6px;font-size:13.5px}.brand{font-size:16.5px}.top .lg{display:none}.top .sm{display:inline}}
 .mv h1{text-shadow:0 1px 12px rgba(0,0,0,.35)}
 /* browse on phones: get to the posters faster */
 @media(max-width:600px){
@@ -194,10 +194,10 @@ main>section.wrap>h2+.muted{margin:0 0 14px}
 /* Bright dark-mode badge fills need dark text for legibility. */
 @media(prefers-color-scheme:dark){.score{color:#0e1116}}
 .pill{min-height:44px}
-@media(max-width:480px){
+@media(max-width:560px){
   .top .wrap{flex-wrap:wrap;gap:0;padding:8px 0 4px}
   .top nav{width:100%;justify-content:space-between}
-  .top nav a,.top nav a.nb{min-height:44px;display:inline-flex;align-items:center}
+  .top nav a,.top nav a.nb{min-height:44px;display:inline-flex;align-items:center;gap:.3em}
   html{scroll-padding-top:112px}
 }
 
@@ -265,6 +265,38 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
   .scroller>.pills,.scroller>.grid.row{padding-inline:max(16px,4vw);scroll-padding-inline:max(16px,4vw)}
   .tag{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;font-size:14px}
 }
+
+/* /on-tv/: what's on right now (site/ontv.js shifts times to the visitor's zone) */
+.ontv .tz{border:0;margin:16px 0 0;padding:0;flex-wrap:wrap}
+.ontv .tz legend{padding:0;margin:0 0 8px;width:100%}
+.ontv .tz .pill{display:inline-flex;align-items:center;gap:6px}
+.ontv .tz input{position:absolute;opacity:0;pointer-events:none}
+.ontv .tz .pill:has(input:checked){background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ontv .tz .pill:has(input:focus-visible){outline:2px solid var(--red);outline-offset:2px}
+.ontv .tz-note{margin:8px 0 0;max-width:70ch}
+.ontv .now{margin-top:28px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2)}
+.ontv .now h2{margin:0 0 6px;font-size:20px}
+.ontv .now p{margin:6px 0}
+.tv-day{margin-top:28px}.tv-day h2{font-size:18px;margin:0 0 4px;background:var(--bg);padding:8px 0}
+@media(min-width:561px){.tv-day h2{position:sticky;top:57px;z-index:1}}
+.tvlist{list-style:none;padding:0;margin:0}
+.air{display:grid;grid-template-columns:92px 56px 1fr;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.now .air{border-color:color-mix(in srgb,var(--line) 70%,transparent)}
+.air .when{font-weight:700;font-variant-numeric:tabular-nums;font-size:15px}
+.air[data-tbc] .when{color:var(--mut);font-weight:600;font-size:13.5px}
+.now .air .when{color:var(--red);font-size:13.5px}
+.tv-art .poster{width:56px;border-radius:8px;box-shadow:none}
+.tv-art .poster.ph{padding:6px 4px;gap:0}.tv-art .ph-t{font-size:8px;line-height:1.1}.tv-art .ph-y,.tv-art .ph-b{display:none}
+.air h3{margin:0;font-size:16px;line-height:1.3}.air h3 a{text-decoration:none}.air h3 a:hover{text-decoration:underline}
+.air h3 small{color:var(--mut);font-weight:500;font-size:13px}
+.air .net{margin:2px 0;font-size:14px;color:var(--mut);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.air .on{font-size:13px;font-weight:600;color:var(--hi)}.air .muted{font-size:13px}
+.air .bdg{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 7px;border-radius:6px;background:var(--bg2);color:var(--ink);border:1px solid var(--line)}
+.air .bdg.prem{background:var(--red);color:#fff;border-color:var(--red)}
+.air .bdg.sc{font-variant-numeric:tabular-nums}
+.tv-about{padding-top:24px}.tv-about h2{font-size:18px}.tv-about p{color:var(--mut);font-size:14.5px}
+@media(max-width:600px){.air{grid-template-columns:64px 48px 1fr;gap:10px}.tv-art .poster{width:48px}.air .when{font-size:14px}.air h3{font-size:15px}}
+
 /* behind the scenes: researched facts, each linked to its source */
 .bts{margin-top:40px}.bts h2{font-size:20px;margin:0 0 12px;letter-spacing:-.01em}
 .bts h3{font-size:16px;margin:22px 0 8px}
