@@ -1,0 +1,2985 @@
+{
+ "meta": {
+  "checked_at": "2026-12-06",
+  "how": "Every published item re-read against its own source page by a separate checker: ok, fix (corrected to what the page says) or drop (unsupported, unreliable source, or copied wording).",
+  "batches": {
+   "top300": {
+    "items": 2071,
+    "ok": 1813,
+    "fix": 189,
+    "drop": 69
+   }
+  }
+ },
+ "movies": [
+  68,
+  162,
+  245,
+  284,
+  345,
+  364,
+  411,
+  508,
+  562,
+  634,
+  639,
+  671,
+  771,
+  772,
+  844,
+  850,
+  858,
+  909,
+  927,
+  941,
+  1573,
+  1581,
+  1585,
+  1621,
+  1958,
+  2006,
+  2064,
+  2155,
+  2252,
+  2334,
+  2447,
+  2609,
+  3529,
+  5236,
+  5255,
+  5375,
+  5825,
+  5961,
+  5994,
+  5996,
+  8321,
+  8871,
+  8892,
+  9005,
+  9021,
+  9043,
+  9089,
+  9279,
+  9430,
+  9479,
+  9489,
+  9587,
+  9647,
+  9656,
+  9714,
+  9745,
+  9778,
+  9969,
+  10033,
+  10147,
+  10426,
+  10437,
+  10510,
+  10719,
+  10722,
+  10872,
+  11326,
+  11395,
+  11412,
+  11421,
+  11427,
+  11520,
+  11661,
+  11881,
+  11910,
+  11982,
+  12193,
+  12517,
+  12536,
+  12591,
+  13187,
+  13188,
+  13189,
+  13247,
+  13313,
+  13352,
+  13368,
+  13373,
+  13376,
+  13377,
+  13382,
+  13394,
+  13396,
+  13397,
+  13398,
+  13400,
+  13474,
+  13485,
+  13644,
+  13669,
+  13673,
+  13675,
+  13764,
+  13765,
+  13767,
+  14645,
+  14813,
+  15167,
+  15250,
+  15387,
+  15389,
+  15400,
+  15566,
+  15749,
+  16274,
+  16342,
+  16716,
+  16938,
+  17037,
+  17379,
+  17979,
+  18147,
+  18846,
+  18988,
+  19490,
+  20334,
+  21539,
+  21868,
+  23719,
+  23908,
+  24070,
+  24446,
+  24863,
+  24951,
+  25338,
+  25472,
+  25842,
+  25898,
+  26319,
+  26386,
+  27230,
+  27318,
+  27414,
+  29244,
+  29617,
+  29822,
+  31388,
+  32307,
+  32612,
+  32764,
+  34314,
+  36865,
+  38939,
+  39507,
+  41171,
+  48395,
+  49522,
+  50393,
+  50719,
+  51052,
+  52744,
+  52844,
+  55465,
+  58013,
+  79113,
+  79218,
+  81188,
+  81393,
+  81440,
+  91417,
+  134375,
+  139455,
+  146304,
+  154030,
+  174311,
+  175555,
+  244534,
+  250535,
+  256835,
+  258480,
+  286532,
+  287903,
+  295151,
+  295884,
+  296100,
+  299584,
+  308084,
+  311539,
+  315623,
+  317190,
+  323262,
+  331482,
+  333348,
+  338964,
+  340402,
+  355547,
+  360603,
+  360920,
+  363483,
+  364067,
+  367544,
+  371759,
+  384682,
+  396940,
+  406994,
+  410314,
+  413990,
+  419680,
+  426543,
+  431530,
+  449755,
+  450322,
+  451500,
+  454467,
+  460793,
+  461928,
+  474764,
+  483104,
+  485504,
+  492452,
+  495151,
+  505063,
+  507903,
+  508965,
+  520172,
+  525041,
+  527435,
+  531438,
+  539181,
+  549053,
+  550385,
+  551808,
+  555850,
+  556803,
+  576920,
+  587693,
+  602211,
+  606117,
+  611207,
+  615665,
+  615666,
+  622855,
+  632856,
+  643882,
+  645757,
+  654028,
+  654974,
+  656968,
+  662546,
+  664574,
+  716612,
+  732670,
+  734265,
+  736918,
+  738646,
+  755339,
+  758879,
+  762079,
+  762469,
+  774752,
+  785533,
+  798021,
+  801937,
+  802217,
+  807196,
+  810873,
+  833097,
+  840430,
+  845781,
+  865559,
+  890116,
+  891699,
+  899112,
+  916053,
+  929340,
+  936960,
+  942609,
+  956920,
+  987490,
+  1001865,
+  1005331,
+  1019836,
+  1022964,
+  1034541,
+  1050266,
+  1064137,
+  1097870,
+  1104171,
+  1113278,
+  1189198,
+  1192745,
+  1202584,
+  1206617,
+  1218762,
+  1234811,
+  1261825,
+  1290287,
+  1290486,
+  1323475,
+  1441563
+ ],
+ "changes": [
+  {
+   "tmdb_id": 162,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Johnny Depp's costume and prosthetic makeup took an hour and 45 minutes to put on.",
+    "source": "https://en.wikipedia.org/wiki/Edward_Scissorhands"
+   },
+   "reason": "Page gives the 1h45 application time but doesn't say it was daily."
+  },
+  {
+   "tmdb_id": 245,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "By this film Hugh Grant, then 41, had slimmed down and dropped his trademark floppy hair.",
+    "source": "https://en.wikipedia.org/wiki/About_a_Boy_(film)"
+   },
+   "reason": "Page notes the weight loss and dropped hairstyle but doesn't tie them to playing Will."
+  },
+  {
+   "tmdb_id": 284,
+   "field": "facts",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page mentions the tennis racket and that Lemmon improvised two scenes, but not that the racket was his idea."
+  },
+  {
+   "tmdb_id": 364,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Robin was cut from the final script, even though Marlon Wayans had already been cast in the part.",
+    "source": "https://en.wikipedia.org/wiki/Batman_Returns"
+   },
+   "reason": "Page supports Robin's removal and Wayans' casting but not that it was late."
+  },
+  {
+   "tmdb_id": 411,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "New Zealand refused entry to twelve reindeer meant to pull the White Witch's sledge, so the crew built animatronic reindeer instead.",
+    "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+   },
+   "reason": "Real reindeer were for the White Witch's sledge, not Father Christmas's; four animatronics were for standing shots."
+  },
+  {
+   "tmdb_id": 411,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Putting the Pevensies' home in Finchley was inspired by Anna Popplewell, who comes from there.",
+    "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
+   },
+   "reason": "Page says it was inspired by Popplewell being from Finchley, not that she grew up there."
+  },
+  {
+   "tmdb_id": 508,
+   "field": "set_in",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "place": "France (Jamie's cottage)",
+    "country": "FR",
+    "fictional": false,
+    "source": "https://en.wikipedia.org/wiki/Love_Actually"
+   },
+   "reason": "Page says a cottage in France; no region named."
+  },
+  {
+   "tmdb_id": 562,
+   "field": "box_office",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "worldwide_usd": 140000000,
+    "budget_usd": null,
+    "source": "https://en.wikipedia.org/wiki/Die_Hard"
+   },
+   "reason": "Worldwide ~$140M ok; page gives budget only as a $25-35M range, no $28M figure."
+  },
+  {
+   "tmdb_id": 562,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The production shot almost entirely at Century City's Fox Plaza, which was still being built at the time.",
+    "source": "https://en.wikipedia.org/wiki/Die_Hard"
+   },
+   "reason": "Page confirms Fox Plaza filming but never equates it with Nakatomi Plaza."
+  },
+  {
+   "tmdb_id": 634,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Renee Zellweger gained 20 pounds and, at the producers' request, worked at London publisher Picador to prepare.",
+    "source": "https://en.wikipedia.org/wiki/Bridget_Jones%27s_Diary_(film)"
+   },
+   "reason": "Page says she worked there at the producers' request, not undercover."
+  },
+  {
+   "tmdb_id": 639,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "adapted_as",
+    "title": "When Harry Met Sally (London stage play, Theatre Royal Haymarket)",
+    "year": 2004,
+    "source": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
+   },
+   "reason": "Page names the Theatre Royal Haymarket production, early 2004, not 'West End'."
+  },
+  {
+   "tmdb_id": 639,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The script first ended with Harry and Sally staying just friends rather than becoming a couple.",
+    "source": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
+   },
+   "reason": "Page doesn't link the changed ending to Reiner meeting his wife as stated."
+  },
+  {
+   "tmdb_id": 639,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Manhattan",
+    "region": "New York",
+    "country": "US",
+    "source": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
+   },
+   "reason": "Page confirms Manhattan shooting but doesn't say the deli scene was filmed at Katz's."
+  },
+  {
+   "tmdb_id": 671,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The Privet Drive scenes were filmed on Picket Post Close in Bracknell, Berkshire.",
+    "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)"
+   },
+   "reason": "Page says filming happened there, not that the house is located there."
+  },
+  {
+   "tmdb_id": 671,
+   "field": "set_in",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Page never names Little Whinging or Surrey."
+  },
+  {
+   "tmdb_id": 771,
+   "field": "connections",
+   "index": 4,
+   "verdict": "fix",
+   "fixed": {
+    "type": "sequel",
+    "title": "Home Sweet Home Alone",
+    "year": 2021,
+    "source": "https://en.wikipedia.org/wiki/Home_Alone"
+   },
+   "reason": "Page counts it among five sequels; 'remake' not stated."
+  },
+  {
+   "tmdb_id": 772,
+   "field": "set_in",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Chicago",
+    "region": "Illinois",
+    "country": "US",
+    "fictional": false,
+    "source": "https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+   },
+   "reason": "Page says the family is 'in Chicago', not suburbs."
+  },
+  {
+   "tmdb_id": 844,
+   "field": "box_office",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "worldwide_usd": 19271312,
+    "budget_usd": 12000000,
+    "source": "https://en.wikipedia.org/wiki/2046_(film)"
+   },
+   "reason": "Budget ok; page does give a worldwide gross of $19,271,312."
+  },
+  {
+   "tmdb_id": 927,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "prequel",
+    "title": "Gremlins (animated prequel series; season 1 subtitled Secrets of the Mogwai)",
+    "year": 2023,
+    "source": "https://en.wikipedia.org/wiki/Gremlins"
+   },
+   "reason": "Page: series is titled Gremlins; Secrets of the Mogwai is its first season's subtitle."
+  },
+  {
+   "tmdb_id": 1573,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Plans to film the snowy airport in Denver were scrapped because of warm weather; outdoor scenes were shot in northern Michigan.",
+    "source": "https://en.wikipedia.org/wiki/Die_Hard_2"
+   },
+   "reason": "Page says Denver was dropped over warm weather but doesn't say Michigan was chosen as the direct fix."
+  },
+  {
+   "tmdb_id": 1581,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Iris's cottage wasn't real: the crew built its exterior in a field next to St James's Church in Shere, since the genuine cottage they found was too far from London.",
+    "source": "https://en.wikipedia.org/wiki/The_Holiday"
+   },
+   "reason": "Page doesn't use the name Rosehill; reason was one real cottage being too far from the crew's base."
+  },
+  {
+   "tmdb_id": 1581,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Dustin Hoffman makes an uncredited cameo in a video rental store.",
+    "source": "https://en.wikipedia.org/wiki/The_Holiday"
+   },
+   "reason": "Uncredited is supported, but the page conflicts on whether it was unplanned (Meyers scripted a short scene)."
+  },
+  {
+   "tmdb_id": 1585,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The studio developed a new 'chemical snow' from soap flakes, foamite, sugar and water, replacing the untoasted cornflakes used before.",
+    "source": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life"
+   },
+   "reason": "Ingredients supported; 'quiet' and 'crunchy' not confirmed on page."
+  },
+  {
+   "tmdb_id": 1958,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The film features eight songs, sung by its eight title characters.",
+    "source": "https://en.wikipedia.org/wiki/8_Women"
+   },
+   "reason": "Page: eight songs by the title characters, but the opener is credited to Catherine and Company, not a solo."
+  },
+  {
+   "tmdb_id": 2006,
+   "field": "facts",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page says the main cat belonged to trainer Frank Inn (given to Novak later) and up to 12 cats were used."
+  },
+  {
+   "tmdb_id": 2155,
+   "field": "facts",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Claim is on the page but tagged citation needed, so not reliably sourced."
+  },
+  {
+   "tmdb_id": 2155,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "After test screenings, some scenes were reshot and the release moved from Christmas 1999 to February 2000.",
+    "source": "https://en.wikipedia.org/wiki/Reindeer_Games"
+   },
+   "reason": "Page gives reshoots and the delay but doesn't say the screenings caused the delay or call them mixed."
+  },
+  {
+   "tmdb_id": 2155,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page only says Rudy wants to go home to Sidnaw; no scenes stated as set there."
+  },
+  {
+   "tmdb_id": 2252,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "London (Farringdon, Hackney, Brompton Cemetery)",
+    "region": "England",
+    "country": "GB",
+    "source": "https://en.wikipedia.org/wiki/Eastern_Promises"
+   },
+   "reason": "Page names Farringdon, Broadway Market Hackney and Brompton Cemetery; Fitzrovia not given as a filming site."
+  },
+  {
+   "tmdb_id": 2334,
+   "field": "box_office",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "worldwide_usd": 64500000,
+    "budget_usd": 14500000,
+    "source": "https://en.wikipedia.org/wiki/Taxi_3"
+   },
+   "reason": "Worldwide ok; page gives a $14.5M budget."
+  },
+  {
+   "tmdb_id": 2447,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "based_on",
+    "title": "Nativity of Jesus (biblical account)",
+    "source": "https://en.wikipedia.org/wiki/The_Nativity_Story"
+   },
+   "reason": "Page says it is based on the nativity of Jesus; it does not name the Gospels of Matthew and Luke."
+  },
+  {
+   "tmdb_id": 5255,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Motion capture cost about $1 million per minute of footage, and its $165-170 million budget was a record for an animated feature at the time.",
+    "source": "https://en.wikipedia.org/wiki/The_Polar_Express_(film)"
+   },
+   "reason": "Page gives $1M per minute; the record is for the $165-170M budget, not caused by motion capture cost alone."
+  },
+  {
+   "tmdb_id": 5825,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "series",
+    "title": "National Lampoon's European Vacation",
+    "year": 1985,
+    "source": "https://en.wikipedia.org/wiki/National_Lampoon%27s_Christmas_Vacation"
+   },
+   "reason": "European Vacation is the previous film in the series, not a prequel."
+  },
+  {
+   "tmdb_id": 5825,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Filming started in Colorado's Summit County before moving to a Warner Bros. backlot in Burbank, where the Griswold house and street set stands.",
+    "source": "https://en.wikipedia.org/wiki/National_Lampoon%27s_Christmas_Vacation"
+   },
+   "reason": "Page says filming began in Summit County, Colorado and moved to the Burbank backlot; it does not tie the tree-hunting scenes to Colorado."
+  },
+  {
+   "tmdb_id": 5825,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Chicago area",
+    "region": "Illinois",
+    "country": "US",
+    "fictional": false,
+    "source": "https://en.wikipedia.org/wiki/National_Lampoon%27s_Christmas_Vacation"
+   },
+   "reason": "Page says the Griswolds are Chicago-area residents, not specifically suburbs."
+  },
+  {
+   "tmdb_id": 5996,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Sam and Bella Spewack, who adapted the play for Broadway as My Three Angels, sued Paramount four months after the film came out.",
+    "source": "https://en.wikipedia.org/wiki/We%27re_No_Angels_(1955_film)"
+   },
+   "reason": "Page says the Spewacks sued Paramount four months after release; it does not give their argument."
+  },
+  {
+   "tmdb_id": 8871,
+   "field": "connections",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Page calls the film the second adaptation of the book after the 1966 special, not a remake of it."
+  },
+  {
+   "tmdb_id": 8871,
+   "field": "connections",
+   "index": 2,
+   "verdict": "drop",
+   "reason": "Page mentions the 2018 Illumination film only in a related-links list as another adaptation, not as a remake."
+  },
+  {
+   "tmdb_id": 9279,
+   "field": "box_office",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "worldwide_usd": 129800000,
+    "budget_usd": null,
+    "source": "https://en.wikipedia.org/wiki/Jingle_All_the_Way"
+   },
+   "reason": "Worldwide $129.8M matches; page gives budget as a $60-75M range, so a single $75M figure overstates certainty."
+  },
+  {
+   "tmdb_id": 9489,
+   "field": "connections",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page says the film is inspired by the play Parfumerie, which was earlier adapted as The Shop Around the Corner; it does not call it a remake."
+  },
+  {
+   "tmdb_id": 9489,
+   "field": "connections",
+   "index": 2,
+   "verdict": "drop",
+   "reason": "Page says In the Good Old Summertime was an earlier adaptation of the same play, not that this film remakes it."
+  },
+  {
+   "tmdb_id": 9489,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Kathleen's bookshop was filmed at 106 West 69th Street, then a cheese and antiques shop.",
+    "source": "https://en.wikipedia.org/wiki/You%27ve_Got_Mail"
+   },
+   "reason": "Page names the cheese and antique shop at 106 West 69th Street but does not describe dressing it up."
+  },
+  {
+   "tmdb_id": 9647,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Plot section never names New York City; page only mentions NYC as a filming location."
+  },
+  {
+   "tmdb_id": 9745,
+   "field": "box_office",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "worldwide_usd": null,
+    "budget_usd": null,
+    "source": "https://en.wikipedia.org/wiki/Jack_Frost_(1998_film)"
+   },
+   "reason": "Page gives budget as a wide $40-85M range; $85M is only the top end."
+  },
+  {
+   "tmdb_id": 10033,
+   "field": "facts",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page lists filming in LA and Saskatchewan but does not say which scenes were shot where."
+  },
+  {
+   "tmdb_id": 10722,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Much of the action plays out at Madrid landmarks such as the Gran Via and the leaning Torres KIO towers.",
+    "source": "https://www.ecartelera.com/noticias/oda-el-dia-de-la-bestia-consagracion-alex-de-la-iglesia-57126/"
+   },
+   "reason": "Page names Gran Via and Torres KIO as locations but doesn't say the climax happens at the towers."
+  },
+  {
+   "tmdb_id": 10872,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Only source is a personal blog (ctmq.org); Wikipedia gives no filming location."
+  },
+  {
+   "tmdb_id": 10872,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Connecticut",
+    "region": "Connecticut",
+    "country": "US",
+    "source": "https://en.wikipedia.org/wiki/The_Ref"
+   },
+   "reason": "ctmq.org is a personal blog; Wikipedia only says an affluent Connecticut hamlet, unnamed, and nothing calls Old Baybrook fictional."
+  },
+  {
+   "tmdb_id": 11326,
+   "field": "awards",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Ann-Margret won the Golden Globe for Best Actress in a Musical or Comedy",
+    "source": "https://en.wikipedia.org/wiki/Tommy_(1975_film)"
+   },
+   "reason": "Win confirmed; page gives no ceremony year, so year removed."
+  },
+  {
+   "tmdb_id": 11326,
+   "field": "awards",
+   "index": 3,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for the Golden Globe for Best Motion Picture, Musical or Comedy",
+    "source": "https://en.wikipedia.org/wiki/Tommy_(1975_film)"
+   },
+   "reason": "Nomination confirmed; page gives no ceremony year, so year removed."
+  },
+  {
+   "tmdb_id": 11395,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Lakeside",
+    "region": "Illinois",
+    "country": "US",
+    "source": "https://en.wikipedia.org/wiki/The_Santa_Clause"
+   },
+   "reason": "Lakeside, Illinois confirmed; page doesn't say it's fictional, so flag removed."
+  },
+  {
+   "tmdb_id": 11412,
+   "field": "set_in",
+   "index": 2,
+   "verdict": "drop",
+   "reason": "New Jersey appears only as backstory (where she was found years earlier), not where the story takes place."
+  },
+  {
+   "tmdb_id": 11427,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Though it's in English, it is a French production made for about $900,000.",
+    "source": "https://en.wikipedia.org/wiki/Dead_End_(2003_film)"
+   },
+   "reason": "Page confirms French, English-language, $900K budget, but doesn't call the cast American."
+  },
+  {
+   "tmdb_id": 11661,
+   "field": "awards",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for the Oscar for Best Foreign Language Film at the 78th Academy Awards",
+    "source": "https://en.wikipedia.org/wiki/Joyeux_No%C3%ABl"
+   },
+   "reason": "Nomination confirmed at the 78th Academy Awards; page gives no calendar year, so year removed."
+  },
+  {
+   "tmdb_id": 11661,
+   "field": "awards",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for the Golden Globe for Best Foreign Language Film",
+    "source": "https://en.wikipedia.org/wiki/Joyeux_No%C3%ABl"
+   },
+   "reason": "Nomination confirmed; page gives no ceremony year, so year removed."
+  },
+  {
+   "tmdb_id": 11661,
+   "field": "awards",
+   "index": 2,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for the BAFTA for Best Film Not in the English Language",
+    "source": "https://en.wikipedia.org/wiki/Joyeux_No%C3%ABl"
+   },
+   "reason": "Nomination confirmed; page gives no ceremony year, so year removed."
+  },
+  {
+   "tmdb_id": 11661,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Seven of the twelve shooting weeks were in Romania, and the producer said red-haired men to play British soldiers were very hard to find.",
+    "source": "https://cineuropa.org/en/interview/56674"
+   },
+   "reason": "Interview says British soldiers, not Scots, and doesn't tie the casting trouble to Romania."
+  },
+  {
+   "tmdb_id": 11661,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Western Front, occupied northern France",
+    "country": "FR",
+    "source": "https://en.wikipedia.org/wiki/Joyeux_No%C3%ABl"
+   },
+   "reason": "Page puts the trenches in occupied France; it mentions Lens only as a soldier's memory, not as the front's location."
+  },
+  {
+   "tmdb_id": 11881,
+   "field": "awards",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Edmund Gwenn won the Oscar for Best Supporting Actor",
+    "source": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street"
+   },
+   "reason": "Win confirmed; page gives no ceremony year, so year removed."
+  },
+  {
+   "tmdb_id": 11881,
+   "field": "awards",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Won Oscars for Best Original Story and Best Screenplay",
+    "source": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street"
+   },
+   "reason": "Wins confirmed; page gives no ceremony year, so year removed."
+  },
+  {
+   "tmdb_id": 11881,
+   "field": "awards",
+   "index": 3,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for the Oscar for Best Picture",
+    "source": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street"
+   },
+   "reason": "Nomination confirmed (lost to Gentleman's Agreement); no ceremony year on page, so year removed."
+  },
+  {
+   "tmdb_id": 11910,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "based_on",
+    "title": "Hogfather (Terry Pratchett novel)",
+    "source": "https://en.wikipedia.org/wiki/Hogfather_(TV_film)"
+   },
+   "reason": "Based on the novel; page gives no publication year, so year removed."
+  },
+  {
+   "tmdb_id": 11910,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "series",
+    "title": "Terry Pratchett's The Colour of Magic",
+    "source": "https://en.wikipedia.org/wiki/Hogfather_(TV_film)"
+   },
+   "reason": "Page mentions the later Colour of Magic adaptation but gives no year, so year removed."
+  },
+  {
+   "tmdb_id": 11982,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "series",
+    "title": "Look Who's Talking",
+    "source": "https://en.wikipedia.org/wiki/Look_Who%27s_Talking_Now"
+   },
+   "reason": "Third installment in the Look Who's Talking franchise; page gives no year for the first film, so year removed."
+  },
+  {
+   "tmdb_id": 12193,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a listicle-style entertainment site (Distractify); Wikipedia names no filming locations."
+  },
+  {
+   "tmdb_id": 12193,
+   "field": "filmed_in",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Source is a listicle-style entertainment site (Distractify); Wikipedia names no filming locations."
+  },
+  {
+   "tmdb_id": 12193,
+   "field": "filmed_in",
+   "index": 2,
+   "verdict": "drop",
+   "reason": "Source is a listicle-style entertainment site (Distractify); Wikipedia names no filming locations."
+  },
+  {
+   "tmdb_id": 12536,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "None of the original actors came back; returning characters, Kevin included, were all recast.",
+    "source": "https://en.wikipedia.org/wiki/Home_Alone_4"
+   },
+   "reason": "Page confirms no original cast and that returning characters like Kevin are played by new actors; Marv not confirmed in what was read."
+  },
+  {
+   "tmdb_id": 12591,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Hell Township",
+    "source": "https://en.wikipedia.org/wiki/Santa's_Slay"
+   },
+   "reason": "Hell Township is where the plot happens, but the page doesn't say it's fictional, so flag removed."
+  },
+  {
+   "tmdb_id": 13188,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Alastair Sim was director Brian Desmond Hurst's first choice for Scrooge.",
+    "source": "https://en.wikipedia.org/wiki/Scrooge_(1951_film)"
+   },
+   "reason": "Page confirms Sim was Hurst's first choice but says nothing about it being his one widely seen US film."
+  },
+  {
+   "tmdb_id": 13313,
+   "field": "awards",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for the Annie Award for Outstanding Music (\"As Long as There's Christmas\")",
+    "source": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast:_The_Enchanted_Christmas"
+   },
+   "reason": "Nomination confirmed; page gives no award year (1998 is only inferred from a citation date), so year removed."
+  },
+  {
+   "tmdb_id": 13313,
+   "field": "awards",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for Annie Awards for directing and for voice acting (Tim Curry, Jerry Orbach)",
+    "source": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast:_The_Enchanted_Christmas"
+   },
+   "reason": "Nominations confirmed (director Andrew Knight; Curry and Orbach); no award year on page, so year removed."
+  },
+  {
+   "tmdb_id": 13313,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "series",
+    "title": "Belle's Magical World",
+    "source": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast:_The_Enchanted_Christmas"
+   },
+   "reason": "Page lists Belle's Magical World but gives no year for it, so year removed."
+  },
+  {
+   "tmdb_id": 13352,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "A background photo mural made before 9/11 means the Twin Towers still show in one scene.",
+    "source": "https://en.wikipedia.org/wiki/It%27s_a_Very_Merry_Muppet_Christmas_Movie"
+   },
+   "reason": "Page says a photo background mural made before the attacks, not a painted wall mural."
+  },
+  {
+   "tmdb_id": 13368,
+   "field": "awards",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Count Your Blessings (Instead of Sheep) was nominated for the Oscar for Best Original Song",
+    "source": "https://www.paramountplus.com/sneak-peak/white-christmas-1954-movie-history/"
+   },
+   "reason": "Oscar nomination for original song confirmed; page gives no year, so year removed."
+  },
+  {
+   "tmdb_id": 13373,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "adapted_as",
+    "title": "Millions (novel by Frank Cottrell-Boyce)",
+    "source": "https://en.wikipedia.org/wiki/Millions_(2004_film)"
+   },
+   "reason": "Novel confirmed, but page gives no publication year, so year removed."
+  },
+  {
+   "tmdb_id": 13376,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Dukesberry",
+    "region": "New Hampshire",
+    "country": "US",
+    "source": "https://en.wikipedia.org/wiki/Eight_Crazy_Nights"
+   },
+   "reason": "Dukesberry, New Hampshire confirmed as hometown; page doesn't say it's fictional, so flag removed."
+  },
+  {
+   "tmdb_id": 13377,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "remake",
+    "title": "How the Grinch Stole Christmas (2000 film)",
+    "year": 2000,
+    "source": "https://en.wikipedia.org/wiki/How_the_Grinch_Stole_Christmas!_(TV_special)"
+   },
+   "reason": "Page mentions the 2000 film of the same name but doesn't call it live-action or a remake of the special."
+  },
+  {
+   "tmdb_id": 13382,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page (plot and re-check) never names the North Pole or Christmastown as the setting."
+  },
+  {
+   "tmdb_id": 13396,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The boy is named James on a present tag, a touch animator Joanna Harrison added using her boyfriend's name.",
+    "source": "https://en.wikipedia.org/wiki/The_Snowman_(film)"
+   },
+   "reason": "Page says the name is on his present tag, added by Joanna Harrison after her boyfriend; it does not say 'only'."
+  },
+  {
+   "tmdb_id": 13398,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Satoshi Kon was inspired by the 1948 American film 3 Godfathers.",
+    "source": "https://en.wikipedia.org/wiki/Tokyo_Godfathers"
+   },
+   "reason": "Page says Kon was inspired by the 1948 film 3 Godfathers; the outlaws-and-baby detail is not on the page."
+  },
+  {
+   "tmdb_id": 13474,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Fourteen copies of Angela's white dress were made, each at a different stage of dirt and wear.",
+    "source": "https://en.wikipedia.org/wiki/P2_(film)"
+   },
+   "reason": "Page: fourteen white dresses at various stages of dirt and decay; it doesn't say each was progressively worse."
+  },
+  {
+   "tmdb_id": 13474,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It was filmed only at night, mostly inside a real, operating Toronto parking garage.",
+    "source": "https://en.wikipedia.org/wiki/P2_(film)"
+   },
+   "reason": "Page: filmed only at night; the real working garage was used for most, not all, of the shoot."
+  },
+  {
+   "tmdb_id": 13485,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "This film introduced 'White Christmas'; Irving Berlin came up with the tune in 1935 on the set of Top Hat.",
+    "source": "https://en.wikipedia.org/wiki/Holiday_Inn_(film)"
+   },
+   "reason": "Page says Berlin conceived the tune on the Top Hat set in 1935 and hummed it to Astaire and Sandrich; 'first hummed' isn't stated."
+  },
+  {
+   "tmdb_id": 13485,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page does not name Paramount's Hollywood studio as a filming location."
+  },
+  {
+   "tmdb_id": 13669,
+   "field": "set_in",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Page only says she is a New Yorker; it never states the story is set in New York City."
+  },
+  {
+   "tmdb_id": 13675,
+   "field": "connections",
+   "index": 4,
+   "verdict": "drop",
+   "reason": "Page says Frosty Returns is not truly a sequel (a CBS production) and never calls it a spin-off; link type unsupported."
+  },
+  {
+   "tmdb_id": 13675,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page doesn't describe the town setting."
+  },
+  {
+   "tmdb_id": 13765,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Albert Finney got the lead after Richard Harris and Rex Harrison fell through; he first said no, then changed his mind after reading the script.",
+    "source": "https://en.wikipedia.org/wiki/Scrooge_(1970_film)"
+   },
+   "reason": "Page: Finney first turned it down, then read the script and said he wanted to do it."
+  },
+  {
+   "tmdb_id": 13765,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Many of its Shepperton Studios sets were reused from the 1968 musical Oliver!",
+    "source": "https://en.wikipedia.org/wiki/Scrooge_(1970_film)"
+   },
+   "reason": "Page: follow-up to Oliver!, many Shepperton sets reused; it doesn't single out the Victorian street sets."
+  },
+  {
+   "tmdb_id": 13765,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Shepperton Studios",
+    "region": "England",
+    "country": "GB",
+    "source": "https://en.wikipedia.org/wiki/Scrooge_(1970_film)"
+   },
+   "reason": "Page names Shepperton Studios but not Surrey."
+  },
+  {
+   "tmdb_id": 13767,
+   "field": "connections",
+   "index": 2,
+   "verdict": "fix",
+   "fixed": {
+    "type": "sequel",
+    "title": "The Santa Clauses (Disney+ series)",
+    "year": null,
+    "source": "https://en.wikipedia.org/wiki/The_Santa_Clause_3:_The_Escape_Clause"
+   },
+   "reason": "Page confirms the Disney+ sequel series but gives no release year (2022 only appears as a source's announcement date)."
+  },
+  {
+   "tmdb_id": 13767,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Jack Frost got a new velvet, zoot-suit-style costume because the director wanted him to seem more threatening.",
+    "source": "https://en.wikipedia.org/wiki/The_Santa_Clause_3:_The_Escape_Clause"
+   },
+   "reason": "Page: Ingrid Ferrin made Frost a new velvet zoot-suit costume because his threat level was too low; 'mid-development' not stated."
+  },
+  {
+   "tmdb_id": 14645,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "remake",
+    "title": "Mixed Nuts (loose US version using its basic plot)",
+    "year": 1994,
+    "source": "https://en.wikipedia.org/wiki/Santa_Claus_Is_a_Stinker"
+   },
+   "reason": "Page doesn't call it a remake; says Nora Ephron used the basic plot for Mixed Nuts."
+  },
+  {
+   "tmdb_id": 15167,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Germany (1890s)",
+    "country": "DE",
+    "fictional": false,
+    "source": "https://en.wikipedia.org/wiki/Barbie_in_the_Nutcracker"
+   },
+   "reason": "Page says 1890s Germany; no unnamed town is described."
+  },
+  {
+   "tmdb_id": 15250,
+   "field": "box_office",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "worldwide_usd": null,
+    "budget_usd": 13000000,
+    "source": "https://en.wikipedia.org/wiki/This_Christmas_(2007_film)"
+   },
+   "reason": "Page gives only a domestic gross ($49,121,934), no worldwide figure; budget $13 million is right."
+  },
+  {
+   "tmdb_id": 15387,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The story runs from Christmas 1967 to the 1968 Warsaw Pact invasion, following neighbouring families on opposite sides politically.",
+    "source": "https://en.wikipedia.org/wiki/Cosy_Dens"
+   },
+   "reason": "Page: Christmas 1967 to the 1968 Prague Spring, ending with the Warsaw Pact invasion; families are neighbours, no villa mentioned."
+  },
+  {
+   "tmdb_id": 15400,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The 'Stuck on Christmas' segment, where Christmas Day keeps repeating, was inspired by an 1892 William Dean Howells story.",
+    "source": "https://en.wikipedia.org/wiki/Mickey%27s_Once_Upon_a_Christmas"
+   },
+   "reason": "Page names the segment 'Stuck on Christmas' and says it was inspired by the Howells story."
+  },
+  {
+   "tmdb_id": 15566,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Ben Affleck was in talks to star as early as May 2001, when the project was still at Columbia Pictures.",
+    "source": "https://en.wikipedia.org/wiki/Surviving_Christmas"
+   },
+   "reason": "Page: in May 2001 Affleck was in talks to star while the project was at Columbia; nothing on DreamWorks."
+  },
+  {
+   "tmdb_id": 15566,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "unreliable source: uncited filming-location roundup with hedged wording; it says the story takes place in Chicago, not that it was filmed there."
+  },
+  {
+   "tmdb_id": 15566,
+   "field": "filmed_in",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "unreliable source: uncited filming-location roundup with hedged wording."
+  },
+  {
+   "tmdb_id": 15566,
+   "field": "filmed_in",
+   "index": 2,
+   "verdict": "drop",
+   "reason": "unreliable source: uncited filming-location roundup with hedged wording; Glendale is given as 'most likely' chosen."
+  },
+  {
+   "tmdb_id": 15566,
+   "field": "filmed_in",
+   "index": 3,
+   "verdict": "drop",
+   "reason": "unreliable source: uncited filming-location roundup with hedged wording."
+  },
+  {
+   "tmdb_id": 15566,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a 'best Chicago Christmas films' listicle; Wikipedia names no setting."
+  },
+  {
+   "tmdb_id": 16274,
+   "field": "awards",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for the Oscar for Best Art Direction",
+    "year": null,
+    "source": "https://en.wikipedia.org/wiki/Holiday_(1938_film)"
+   },
+   "reason": "Page confirms the Best Art Direction nomination but gives no year."
+  },
+  {
+   "tmdb_id": 16274,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page never names New York City as the setting (Park Avenue mansion is covered by the next item)."
+  },
+  {
+   "tmdb_id": 16342,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The country house scenes were shot at Cookhill Priory, a former Cistercian nunnery in Worcestershire.",
+    "source": "https://en.wikipedia.org/wiki/The_Children_(2008_film)"
+   },
+   "reason": "Page says former Cistercian nunnery in Worcestershire; 'Midlands' not stated."
+  },
+  {
+   "tmdb_id": 16716,
+   "field": "awards",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for SAG Award for Outstanding Performance by a Male Actor in a Miniseries or TV Movie (Patrick Stewart)",
+    "year": 2000,
+    "source": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(1999_film)"
+   },
+   "reason": "Page uses the category 'Male Actor in a Miniseries or Television Movie' (2000); the line carries a citation-needed tag."
+  },
+  {
+   "tmdb_id": 17037,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Shot around British Columbia from April to June 1998, with BC locations doubling for California, New York, Nebraska and Wisconsin.",
+    "source": "https://604now.com/ill-be-home-for-christmas-vancouver/"
+   },
+   "reason": "Source says filmed around British Columbia April to June 1998, not 'mostly around Vancouver'."
+  },
+  {
+   "tmdb_id": 17037,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Richmond's Fantasy Gardens played the outside of the Studelstrasse Inn on the road trip.",
+    "source": "https://604now.com/ill-be-home-for-christmas-vancouver/"
+   },
+   "reason": "Source names it the Studelstrasse Inn; 'Bavarian-style' is not stated."
+  },
+  {
+   "tmdb_id": 18846,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The original 35mm negative went missing during a transfer of the film's elements, and a 16mm print was later located."
+   },
+   "reason": "Page says the 35mm negative went missing during a transfer and a 16mm print was found; it gives no 1998 date for the loss and doesn't say restorations relied on the 16mm print."
+  },
+  {
+   "tmdb_id": 19490,
+   "field": "awards",
+   "index": 3,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for Oscars for Best Film Editing and Best Scoring of a Dramatic or Comedy Picture",
+    "year": 1948
+   },
+   "reason": "Page names the score category Best Scoring of a Dramatic or Comedy Picture."
+  },
+  {
+   "tmdb_id": 19490,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Goldwyn retitled it Cary and the Bishop's Wife in some U.S. markets, which reportedly lifted business by as much as 25%."
+   },
+   "reason": "Page says Goldwyn retitled it for certain US markets and business rose up to 25%; the 'too religious' motive and theaters doing the renaming weren't confirmed."
+  },
+  {
+   "tmdb_id": 21539,
+   "field": "awards",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for the Grammy for Best R&B Album",
+    "year": null
+   },
+   "reason": "Page lists the Best R&B Album Grammy nomination but gives no year."
+  },
+  {
+   "tmdb_id": 21868,
+   "field": "filmed_in",
+   "index": 2,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Rathcoran House, Baltinglass",
+    "region": "County Wicklow",
+    "country": "IE"
+   },
+   "reason": "Page spells it Rathcoran House."
+  },
+  {
+   "tmdb_id": 23719,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Written and directed by George Gallo, it was panned on release but has since picked up a cult following."
+   },
+   "reason": "Page: written and directed by Gallo, extremely negative reviews, later cult following; it doesn't call it a box-office flop."
+  },
+  {
+   "tmdb_id": 23908,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "based_on",
+    "title": "A Midnight Clear (William Wharton novel)",
+    "year": null
+   },
+   "reason": "Page says based on Wharton's novel but gives no publication year."
+  },
+  {
+   "tmdb_id": 23908,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page sets it in the early Battle of the Bulge, Dec 1944, but never names the Ardennes."
+  },
+  {
+   "tmdb_id": 24070,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Though set in Venice, Los Angeles, its interiors were shot in New York City because a stagehands' union strike was looming."
+   },
+   "reason": "Page: interiors moved to NYC due to an impending IATSE (stagehands' union) strike; doesn't say Venice Beach or an LA-specific strike."
+  },
+  {
+   "tmdb_id": 24863,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "RKO recorded a $300,000 loss on the film."
+   },
+   "reason": "Page confirms the $300,000 loss but the 'later holiday-classic status' framing wasn't confirmed."
+  },
+  {
+   "tmdb_id": 24951,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The reindeer that played Prancer, named Boo, was pregnant during the shoot, so she held on to her antlers until filming wrapped."
+   },
+   "reason": "Page: Boo was pregnant and pregnant reindeer keep antlers longer, so she wouldn't shed them before filming ended; 'late winter' isn't stated."
+  },
+  {
+   "tmdb_id": 25338,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It was the first film Carolco Pictures produced, and John Candy turns up in the cast as Simonson."
+   },
+   "reason": "Page confirms first Carolco production and lists Candy as Simonson, but doesn't describe the part as supporting."
+  },
+  {
+   "tmdb_id": 25338,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page only says it was shot entirely in Toronto; the story's setting isn't stated in what was quoted."
+  },
+  {
+   "tmdb_id": 25472,
+   "field": "awards",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Won an Annie Award for storyboarding in a TV production",
+    "year": null
+   },
+   "reason": "Page confirms the Annie win for Storyboarding in a Television Production but gives no year."
+  },
+  {
+   "tmdb_id": 25472,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "spin_off",
+    "title": "Madagascar (film series)",
+    "year": null
+   },
+   "reason": "Page says it stars characters from the Madagascar film series; it doesn't tie it to the 2005 film specifically."
+  },
+  {
+   "tmdb_id": 26319,
+   "field": "box_office",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "worldwide_usd": 2565000,
+    "budget_usd": 1100000,
+    "source": "https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner_(1942_film)"
+   },
+   "reason": "Budget $1.1M confirmed; page also gives a worldwide total of $2,565,000, so worldwide shouldn't be null."
+  },
+  {
+   "tmdb_id": 26319,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "adapted_as",
+    "title": "The Man Who Came to Dinner (TV adaptation with Orson Welles)",
+    "year": null
+   },
+   "reason": "Page says Welles played Whiteside about 30 years later in a TV adaptation but gives no exact year."
+  },
+  {
+   "tmdb_id": 27414,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Utah (opening nursing-home scenes)",
+    "region": "Utah",
+    "country": "US",
+    "fictional": false
+   },
+   "reason": "Page places only the opening Christmas Eve 1971 nursing-home visit in Utah; it doesn't set the whole film there."
+  },
+  {
+   "tmdb_id": 29244,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "An earlier silent version of the story, Marked Men (1919), starring Harry Carey Sr., is thought to be lost."
+   },
+   "reason": "Page confirms the 1919 silent Marked Men is thought lost, but the quoted text ties it to Harry Carey Sr. starring, not to Ford directing."
+  },
+  {
+   "tmdb_id": 29617,
+   "field": "set_in",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Indiana",
+    "region": "Indiana",
+    "country": "US"
+   },
+   "reason": "Page ties the story to Indiana (both leads are Hoosiers) but never calls it rural."
+  },
+  {
+   "tmdb_id": 36865,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "based_on",
+    "title": "The Disappearance of Haruhi Suzumiya (Nagaru Tanigawa light novel)",
+    "source": "https://en.wikipedia.org/wiki/The_Disappearance_of_Haruhi_Suzumiya"
+   },
+   "reason": "Novel and author stated, but the page gives no 2004 year"
+  },
+  {
+   "tmdb_id": 36865,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "series",
+    "title": "The Melancholy of Haruhi Suzumiya (TV anime)",
+    "source": "https://en.wikipedia.org/wiki/The_Disappearance_of_Haruhi_Suzumiya"
+   },
+   "reason": "TV series named, but the page gives no 2006 year (only a 2009 re-airing)"
+  },
+  {
+   "tmdb_id": 36865,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Fun Japan article ties the series to Nishinomiya but never mentions the 2010 film"
+  },
+  {
+   "tmdb_id": 39507,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "based_on",
+    "title": "The Dead (James Joyce short story)",
+    "year": 1914,
+    "source": "https://en.wikipedia.org/wiki/The_Dead_(1987_film)"
+   },
+   "reason": "Page gives Joyce's 1914 short story but doesn't mention Dubliners"
+  },
+  {
+   "tmdb_id": 39507,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Interiors were shot on a soundstage in California, while a second unit filmed exteriors on location in Dublin.",
+    "source": "https://en.wikipedia.org/wiki/The_Dead_(1987_film)"
+   },
+   "reason": "Page says the second unit shot exterior location footage, not specifically street scenes"
+  },
+  {
+   "tmdb_id": 39507,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "California Institute of the Arts soundstage",
+    "region": "California",
+    "country": "US",
+    "source": "https://en.wikipedia.org/wiki/The_Dead_(1987_film)"
+   },
+   "reason": "Page says CalArts soundstage but doesn't name Valencia"
+  },
+  {
+   "tmdb_id": 48395,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The feature grew out of a 2003 online short film and its 2005 follow-up, both from the Finnish production company Woodpecker Film.",
+    "source": "https://en.wikipedia.org/wiki/Rare_Exports:_A_Christmas_Tale"
+   },
+   "reason": "Page credits the 2003 online short and 2005 sequel short to Woodpecker Film; doesn't tie them to Helander in the text checked"
+  },
+  {
+   "tmdb_id": 48395,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It was shot at FilmCamp in Malselv, northern Norway, a former army base converted into a film production site.",
+    "source": "https://www.thebarentsobserver.com/news/success-for-dark-santa-movie/383284"
+   },
+   "reason": "Article confirms the Norway army-camp shoot but doesn't mention the Lapland setting"
+  },
+  {
+   "tmdb_id": 49522,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Debbie Isitt wrote and directed it, and parts of the film were improvised.",
+    "source": "https://en.wikipedia.org/wiki/Nativity!"
+   },
+   "reason": "Page says written by director Isitt and partially improvised; 'much of the dialogue' overstates it"
+  },
+  {
+   "tmdb_id": 50393,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "spin_off",
+    "title": "Kung Fu Panda",
+    "source": "https://en.wikipedia.org/wiki/Kung_Fu_Panda_Holiday"
+   },
+   "reason": "Page calls it a franchise spinoff set after the first film but gives no 2008 year"
+  },
+  {
+   "tmdb_id": 52744,
+   "field": "set_in",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Page names Dobbs Ferry only as a filming location, not as where the story is set"
+  },
+  {
+   "tmdb_id": 52844,
+   "field": "awards",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for the Oscar for Best Story",
+    "source": "https://en.wikipedia.org/wiki/It_Happened_on_5th_Avenue"
+   },
+   "reason": "Nomination for Best Story stated, but the page gives no ceremony year"
+  },
+  {
+   "tmdb_id": 58013,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Giovanni's repeated trips into Switzerland were filmed at the border crossing in Bizzarone, near Como.",
+    "source": "https://italyformovies.com/film-serie-tv-games/detail/6867/la-banda-dei-babbi-natale"
+   },
+   "reason": "Page shows Giovanni crossing the real Bizzarone border on his trips to Switzerland; it doesn't say it stood in for anything"
+  },
+  {
+   "tmdb_id": 79113,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "In August 2008, writer-director Michael Damian said he was writing a screenplay called Christmas at Castlebury Hall.",
+    "source": "https://en.wikipedia.org/wiki/A_Princess_for_Christmas"
+   },
+   "reason": "Page only says Damian told OK Magazine in Aug 2008 he was writing a screenplay with that title; 'first floated' overstates"
+  },
+  {
+   "tmdb_id": 79113,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Peleș Castle",
+    "region": "Prahova",
+    "country": "RO",
+    "source": "https://en.wikipedia.org/wiki/A_Princess_for_Christmas"
+   },
+   "reason": "Page names Peles Castle but not the town of Sinaia"
+  },
+  {
+   "tmdb_id": 79113,
+   "field": "filmed_in",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "place": "MediaPro Studios, Bucharest; Bragadiru Palace",
+    "region": "Bucharest",
+    "country": "RO",
+    "source": "https://en.wikipedia.org/wiki/A_Princess_for_Christmas"
+   },
+   "reason": "Page puts MediaPro Studios in Bucharest and lists Bragadiru Palace separately without a city"
+  },
+  {
+   "tmdb_id": 79218,
+   "field": "awards",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Nominated for the Annie Award for Best Animated Special Production (39th Annie Awards)",
+    "source": "https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas"
+   },
+   "reason": "Annie nomination stated; text gives no year (only links the 39th Annie Awards)"
+  },
+  {
+   "tmdb_id": 79218,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "series",
+    "title": "Ice Age: Dawn of the Dinosaurs",
+    "source": "https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas"
+   },
+   "reason": "Page places it between the third and fourth films (linked) but gives no years"
+  },
+  {
+   "tmdb_id": 79218,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "series",
+    "title": "Ice Age: Continental Drift",
+    "source": "https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas"
+   },
+   "reason": "Page places it between the third and fourth films (linked) but gives no years"
+  },
+  {
+   "tmdb_id": 81188,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page only says DreamWorks Animation is Glendale-based; doesn't say the film was made there"
+  },
+  {
+   "tmdb_id": 81393,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The production broke the story into 12 sections, one for each repeated date.",
+    "source": "https://scifivision.com/interviews/496-smart-a-gosselaar-on-q12-dates-of-christmasq"
+   },
+   "reason": "Interview confirms the 12-section breakdown but the continuity motive isn't stated"
+  },
+  {
+   "tmdb_id": 81393,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page never names Brooklyn or New York; only a passing Prospect Park scene"
+  },
+  {
+   "tmdb_id": 81440,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "based_on",
+    "title": "Good Luck Charlie (TV series)",
+    "source": "https://en.wikipedia.org/wiki/Good_Luck_Charlie,_It%27s_Christmas!"
+   },
+   "reason": "Page says it's based on the TV series (set between seasons 2 and 3) but gives no 2010 year"
+  },
+  {
+   "tmdb_id": 134375,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Article text never says where it was filmed; Winnipeg appears only in a cited headline"
+  },
+  {
+   "tmdb_id": 139455,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Cryer",
+    "region": "Wisconsin",
+    "country": "US",
+    "source": "https://en.wikipedia.org/wiki/Silent_Night_(2012_film)"
+   },
+   "reason": "Page sets it in the small town of Cryer, Wisconsin but doesn't say the town is fictional"
+  },
+  {
+   "tmdb_id": 154030,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The director drew on The Towering Inferno and on first seeing Seoul's 63 Building as a middle-school student.",
+    "source": "https://en.wikipedia.org/wiki/The_Tower_(2012_South_Korean_film)"
+   },
+   "reason": "Page says he first saw the 63 Building as a middle school student, not 'teenage'"
+  },
+  {
+   "tmdb_id": 174311,
+   "field": "filmed_in",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Page only says the opening 'appears to have been shot' in Quebec, inferred from road signs; too hedged"
+  },
+  {
+   "tmdb_id": 175555,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "based_on",
+    "title": "A Madea Christmas (by Tyler Perry)",
+    "source": "https://en.wikipedia.org/wiki/A_Madea_Christmas_(film)"
+   },
+   "reason": "Infobox says based on A Madea Christmas by Tyler Perry, but doesn't call it a stage play"
+  },
+  {
+   "tmdb_id": 256835,
+   "field": "facts",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Supported, but copies the page's wording (9+ words in a row); needs rewording"
+  },
+  {
+   "tmdb_id": 287903,
+   "field": "connections",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page lists the graphic novel as a tie-in release, not as a prequel"
+  },
+  {
+   "tmdb_id": 295884,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "At the 2015 Golden Raspberry Awards it won four of its six nominations, including Worst Picture and Worst Actor for Kirk Cameron.",
+    "source": "https://en.wikipedia.org/wiki/Saving_Christmas"
+   },
+   "reason": "Won 4 of 6 Razzie nominations incl. Worst Picture and Worst Actor; 'swept' overstates"
+  },
+  {
+   "tmdb_id": 299584,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Its November 29, 2014 telecast drew 5.8 million viewers, a Hallmark Channel record at the time.",
+    "source": "https://www.nexttv.com/news/christmas-under-wraps-sets-hallmark-ratings-mark-385958"
+   },
+   "reason": "Article calls it the Nov. 29 movie and a network record 5.8M; does not say premiere"
+  },
+  {
+   "tmdb_id": 299584,
+   "field": "facts",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Source is a sponsored listicle relying on IMDb; not reliable"
+  },
+  {
+   "tmdb_id": 299584,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Sponsored listicle citing IMDb locations; not reliable"
+  },
+  {
+   "tmdb_id": 299584,
+   "field": "filmed_in",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Sponsored listicle citing IMDb locations; not reliable"
+  },
+  {
+   "tmdb_id": 299584,
+   "field": "filmed_in",
+   "index": 2,
+   "verdict": "drop",
+   "reason": "Sponsored listicle citing IMDb locations; not reliable"
+  },
+  {
+   "tmdb_id": 299584,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a sponsored listicle, not a reliable source"
+  },
+  {
+   "tmdb_id": 311539,
+   "field": "set_in",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Page does not name the North Pole; Santa segment gives no location"
+  },
+  {
+   "tmdb_id": 315623,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Arwell family home, Britain (1941)",
+    "country": "GB",
+    "fictional": true,
+    "source": "https://en.wikipedia.org/wiki/The_Doctor,_the_Widow_and_the_Wardrobe"
+   },
+   "reason": "Page says 1941 Britain, not England specifically"
+  },
+  {
+   "tmdb_id": 333348,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "CMU page says it was filmed in Pittsburgh and shows landmarks, but does not clearly state the story is set there"
+  },
+  {
+   "tmdb_id": 355547,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The Jim Henson Company first developed the script in the late 1990s, partly prompted by the success of the 1995 film Babe.",
+    "source": "https://en.wikipedia.org/wiki/The_Star_(2017_film)"
+   },
+   "reason": "Page says development was partly inspired by the success of Babe (1995), not by the movie itself"
+  },
+  {
+   "tmdb_id": 360603,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Its story came from former 1980s pop singer Michael Damian, who also wrote the royal holiday movies A Princess for Christmas and A Royal Christmas.",
+    "source": "https://en.wikipedia.org/wiki/Crown_for_Christmas"
+   },
+   "reason": "Page calls them royalty-themed Christmas movies; does not say Hallmark"
+  },
+  {
+   "tmdb_id": 360603,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It was filmed in Europe, in Romania and Slovenia.",
+    "source": "https://en.wikipedia.org/wiki/Crown_for_Christmas"
+   },
+   "reason": "Page says shot in Romania and Slovenia; the comparison with usual Canadian locations is not on the page"
+  },
+  {
+   "tmdb_id": 360920,
+   "field": "connections",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Page calls it the third adaptation of the book after the 1966 special, not a remake of it"
+  },
+  {
+   "tmdb_id": 360920,
+   "field": "connections",
+   "index": 2,
+   "verdict": "drop",
+   "reason": "Page calls it the third adaptation of the book after the 2000 film, not a remake of it"
+  },
+  {
+   "tmdb_id": 363483,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Donna Mills plays Joyce Rehnquist, mother of the male lead Marc, played by Aaron O'Connell.",
+    "source": "https://en.wikipedia.org/wiki/12_Gifts_of_Christmas"
+   },
+   "reason": "Mills plays Marc's mother; GH background only in a cited headline and Marc as the executive is not stated outright"
+  },
+  {
+   "tmdb_id": 367544,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Each year the ghostly innkeeper Daniel takes human form twelve days before Christmas.",
+    "source": "https://mylifetime.com/movies/the-spirit-of-christmas"
+   },
+   "reason": "Page says he takes human form twelve days before Christmas each year; 'only' and the duration are not stated"
+  },
+  {
+   "tmdb_id": 413990,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Pottersville",
+    "country": "US",
+    "source": "https://en.wikipedia.org/wiki/Pottersville_(film)"
+   },
+   "reason": "Page names the town Pottersville but does not say it is fictional (a real Pottersville, NY exists)"
+  },
+  {
+   "tmdb_id": 419680,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "At the theater the families watch Missile Tow, a holiday action comedy starring Liam Neeson.",
+    "source": "https://en.wikipedia.org/wiki/Daddy%27s_Home_2"
+   },
+   "reason": "Page says they see Missile Tow, a holiday action comedy starring Liam Neeson; 'fake' and 'as himself' not stated"
+  },
+  {
+   "tmdb_id": 426543,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Joe Johnston directed reshoots when Lasse Hallstrom was unavailable, and the two agreed to share directing credit.",
+    "source": "https://en.wikipedia.org/wiki/The_Nutcracker_and_the_Four_Realms"
+   },
+   "reason": "Page says Johnston did reshoots when Hallstrom was unavailable and the two chose to share credit; credit not stated as caused by reshoots"
+  },
+  {
+   "tmdb_id": 450322,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It was filmed in Ireland, at Ardmore Studios in County Wicklow and on location around Dublin, including Henrietta Street.",
+    "source": "https://en.wikipedia.org/wiki/The_Man_Who_Invented_Christmas_(film)"
+   },
+   "reason": "Page confirms Ardmore and Dublin streets but does not say 'Georgian streets' or describe recreating Victorian London."
+  },
+  {
+   "tmdb_id": 450322,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Dan Stevens said he wanted to avoid portraying Dickens as an old, bearded sage.",
+    "source": "https://en.wikipedia.org/wiki/The_Man_Who_Invented_Christmas_(film)"
+   },
+   "reason": "Page quote is about not playing a 'bearded old sage'; 'elder statesman of later portraits' is embellished."
+  },
+  {
+   "tmdb_id": 451500,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Louise Chabat plays all of the female elves, while Bruno Sanches plays Magnus and the other male elves.",
+    "source": "https://fr.wikipedia.org/wiki/Santa_et_Cie"
+   },
+   "reason": "Cast list credits her with all the female elves only; Bruno Sanches plays the other elves. Page fetch did not confirm the daughter relation."
+  },
+  {
+   "tmdb_id": 460793,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "First announced as a TV special, it was released in theaters instead; Mexican cinemas pulled it after audiences complained about its length.",
+    "source": "https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure"
+   },
+   "reason": "Page supports TV origin, theatrical release and the Mexico pull; the fetch did not confirm the 'before Coco' detail."
+  },
+  {
+   "tmdb_id": 483104,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Other scenes were shot in Bucharest, about two hours from Sinaia, at places such as Bragadiru Palace and the Cotroceni National Museum.",
+    "source": "https://en.wikipedia.org/wiki/A_Christmas_Prince"
+   },
+   "reason": "Page names the Bucharest sites and distance but does not say they were palace interiors."
+  },
+  {
+   "tmdb_id": 492452,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Filming began on December 5, 2017, in New York towns including Yonkers, Larchmont, Haverstraw and New City.",
+    "source": "https://en.wikipedia.org/wiki/Ben_Is_Back"
+   },
+   "reason": "Page gives the start date and towns but does not name Westchester or Rockland counties in the text."
+  },
+  {
+   "tmdb_id": 507903,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Christmas marks key moments: Kit first shows signs of illness around the couple's thirteenth Christmas, and they later share a final Christmas together.",
+    "source": "https://en.wikipedia.org/wiki/Spoiler_Alert_(film)"
+   },
+   "reason": "Page mentions the thirteenth and last Christmases; 'recurring milestone tracking the years' is an overreach."
+  },
+  {
+   "tmdb_id": 508965,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It's traditionally hand-drawn animation, with volumetric lighting and texture layered on for a distinctive look.",
+    "source": "https://en.wikipedia.org/wiki/Klaus_(film)"
+   },
+   "reason": "Page confirms hand-drawn with volumetric lighting/texturing but does not say it looks 3D or mention special in-house tools."
+  },
+  {
+   "tmdb_id": 527435,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "In a jailhouse scene, Kurt Russell sings lead on a cover of Elvis's 'Santa Claus Is Back in Town', backed by Little Steven and the Disciples of Soul.",
+    "source": "https://en.wikipedia.org/wiki/The_Christmas_Chronicles"
+   },
+   "reason": "Song is Santa Claus Is Back in Town, an Elvis cover; 'jailhouse rock number' could be misread as Jailhouse Rock."
+  },
+  {
+   "tmdb_id": 539181,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a filming-location listicle site (The Cinemaholic), not a reliable source; Wikipedia page does not mention Melbourne."
+  },
+  {
+   "tmdb_id": 539181,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a filming-location listicle site (The Cinemaholic), not a reliable source; Wikipedia page names no setting."
+  },
+  {
+   "tmdb_id": 550385,
+   "field": "facts",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Only source is a Republic World filming-locations roundup (unreliable); text also describes the article rather than the film."
+  },
+  {
+   "tmdb_id": 550385,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Only source is a Republic World filming-locations roundup, not a reliable source for this; not used."
+  },
+  {
+   "tmdb_id": 550385,
+   "field": "filmed_in",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Only source is a Republic World filming-locations roundup, not a reliable source for this; not used."
+  },
+  {
+   "tmdb_id": 556803,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The palace scenes were filmed at Karolyi Castle in Carei, Romania, where most of the movie was shot.",
+    "source": "https://en.wikipedia.org/wiki/The_Princess_Switch"
+   },
+   "reason": "Page supports the castle and Carei but does not call Carei a small town."
+  },
+  {
+   "tmdb_id": 576920,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The young lead, who had played ice hockey since age three, spent three months learning figure skating and did almost all of his own stunts.",
+    "source": "https://en.wikipedia.org/wiki/The_Silver_Skates_(film)"
+   },
+   "reason": "Page says he played hockey from age three; it does not call him a former hockey player."
+  },
+  {
+   "tmdb_id": 576920,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Saint Petersburg (Peter and Paul Fortress, Yusupov Palace)",
+    "region": "Saint Petersburg",
+    "country": "RU",
+    "source": "https://en.wikipedia.org/wiki/The_Silver_Skates_(film)"
+   },
+   "reason": "Page names the fortress and Yusupov Palace; the frozen Moyka River was a set built in a studio pavilion, not a location."
+  },
+  {
+   "tmdb_id": 587693,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "prequel",
+    "title": "A Christmas Prince",
+    "year": 2017,
+    "source": "https://en.wikipedia.org/wiki/A_Christmas_Prince:_The_Royal_Baby"
+   },
+   "reason": "This film follows A Christmas Prince, so that film is a prequel, not a sequel."
+  },
+  {
+   "tmdb_id": 587693,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "prequel",
+    "title": "A Christmas Prince: The Royal Wedding",
+    "year": 2018,
+    "source": "https://en.wikipedia.org/wiki/A_Christmas_Prince:_The_Royal_Baby"
+   },
+   "reason": "This film follows The Royal Wedding, so that film is a prequel, not a sequel."
+  },
+  {
+   "tmdb_id": 611207,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Its modern-day 'Bracebridge, Ohio' was filmed in Ontario, in the real town of Bracebridge as well as Orillia.",
+    "source": "https://en.wikipedia.org/wiki/The_Knight_Before_Christmas"
+   },
+   "reason": "Page says filming was in both Orillia and Bracebridge, so 'actually shot in the real Bracebridge' leaves out Orillia."
+  },
+  {
+   "tmdb_id": 611207,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Ireland's Charleville Castle stood in for the castle in the 14th-century Norwich scenes.",
+    "source": "https://en.wikipedia.org/wiki/The_Knight_Before_Christmas"
+   },
+   "reason": "Page says the Norwich castle scenes used Charleville Castle; it does not call it the knight's home."
+  },
+  {
+   "tmdb_id": 622855,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "adapted_as",
+    "title": "The Square Root of Possible: A Jingle Jangle Story (picture book)",
+    "year": 2020,
+    "source": "https://en.wikipedia.org/wiki/Jingle_Jangle:_A_Christmas_Journey"
+   },
+   "reason": "Page gives the book's full title; year 2020 confirmed."
+  },
+  {
+   "tmdb_id": 622855,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Talbert and his wife Lyn Sisson-Talbert wrote a companion picture book, The Square Root of Possible: A Jingle Jangle Story, released in December 2020.",
+    "source": "https://en.wikipedia.org/wiki/Jingle_Jangle:_A_Christmas_Journey"
+   },
+   "reason": "Page confirms the book and its December 2020 release but doesn't say the song inspired it or that it came later."
+  },
+  {
+   "tmdb_id": 622855,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Unnamed town in industrial England",
+    "region": "England",
+    "country": "GB",
+    "fictional": true,
+    "source": "https://en.wikipedia.org/wiki/Jingle_Jangle:_A_Christmas_Journey"
+   },
+   "reason": "Page says set in industrial England; it never calls it Victorian."
+  },
+  {
+   "tmdb_id": 643882,
+   "field": "connections",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Fetched page refers only to 'the first film'; it doesn't name or date it."
+  },
+  {
+   "tmdb_id": 643882,
+   "field": "connections",
+   "index": 2,
+   "verdict": "fix",
+   "fixed": {
+    "type": "crossover",
+    "title": "A Christmas Prince",
+    "source": "https://en.wikipedia.org/wiki/The_Princess_Switch:_Switched_Again"
+   },
+   "reason": "Crossover characters confirmed, but the page gives no 2017 year."
+  },
+  {
+   "tmdb_id": 643882,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Vanessa Hudgens plays three look-alikes this time, adding Margaret's immature, greedy cousin Lady Fiona.",
+    "source": "https://en.wikipedia.org/wiki/The_Princess_Switch:_Switched_Again"
+   },
+   "reason": "Page calls Fiona immature and greedy, not a party girl."
+  },
+  {
+   "tmdb_id": 654974,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Devin Ratray returns as Buzz McCallister, Kevin's oldest brother from the first two films, now a police officer.",
+    "source": "https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+   },
+   "reason": "Page doesn't call Buzz a bully; it says he's the oldest brother, now a cop."
+  },
+  {
+   "tmdb_id": 656968,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Bustle never names London as the setting (only Victorian England feel); entertainment listicle."
+  },
+  {
+   "tmdb_id": 662546,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "When the COVID-19 shutdown stopped filming, one sequence was made as animation instead, by 40 Studio AKA animators working remotely.",
+    "source": "https://en.wikipedia.org/wiki/Godmothered"
+   },
+   "reason": "Page confirms 40 remote animators but not 'hand-drawn' or that it was the ending."
+  },
+  {
+   "tmdb_id": 662546,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Fetched page confirms filming in Boston but no sentence on the story's setting."
+  },
+  {
+   "tmdb_id": 664574,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Country estate",
+    "country": "GB",
+    "fictional": true,
+    "source": "https://en.wikipedia.org/wiki/Silent_Night_(2021_film)"
+   },
+   "reason": "Page says a country estate with a British government backdrop; it never says England."
+  },
+  {
+   "tmdb_id": 716612,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Cinematographer Claire Mathon shot it on a mix of Kodak Super 16mm and 35mm film.",
+    "source": "https://en.wikipedia.org/wiki/Spencer_(film)"
+   },
+   "reason": "Page says both formats were used; it doesn't say 'mostly' 16mm or 'a few' 35mm scenes."
+  },
+  {
+   "tmdb_id": 732670,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "series",
+    "title": "Lego Star Wars: Terrifying Tales",
+    "source": "https://en.wikipedia.org/wiki/The_Lego_Star_Wars_Holiday_Special"
+   },
+   "reason": "Page only lists it as related; no year or spin-off wording."
+  },
+  {
+   "tmdb_id": 732670,
+   "field": "connections",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "type": "series",
+    "title": "Lego Star Wars: Summer Vacation",
+    "source": "https://en.wikipedia.org/wiki/The_Lego_Star_Wars_Holiday_Special"
+   },
+   "reason": "Page only lists it as related; no year or spin-off wording."
+  },
+  {
+   "tmdb_id": 734265,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "British Columbia's Boundary Bay Airport played the part of the Lake Placid airport.",
+    "source": "https://en.wikipedia.org/wiki/Love_Hard"
+   },
+   "reason": "Page names the airport but doesn't call it small or near Vancouver."
+  },
+  {
+   "tmdb_id": 734265,
+   "field": "filmed_in",
+   "index": 2,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Boundary Bay Airport",
+    "region": "British Columbia",
+    "country": "CA",
+    "source": "https://en.wikipedia.org/wiki/Love_Hard"
+   },
+   "reason": "Airport confirmed; page doesn't mention Delta."
+  },
+  {
+   "tmdb_id": 738646,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Loosely based on Operation Christmas Drop, a real US Air Force humanitarian mission.",
+    "source": "https://en.wikipedia.org/wiki/Operation_Christmas_Drop_(film)"
+   },
+   "reason": "Page confirms the mission but doesn't describe airdrops to remote Pacific islands each Christmas."
+  },
+  {
+   "tmdb_id": 758879,
+   "field": "connections",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "type": "crossover",
+    "title": "The Princess Switch",
+    "source": "https://en.wikipedia.org/wiki/A_Castle_for_Christmas"
+   },
+   "reason": "Crossover confirmed but page gives no 2018 year."
+  },
+  {
+   "tmdb_id": 762079,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The horror film is a co-production between France and Belgium.",
+    "source": "https://cineuropa.org/film/413970"
+   },
+   "reason": "Cineuropa lists France and Belgium but gives no percentage split."
+  },
+  {
+   "tmdb_id": 762469,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Filming took place at Birdsall House in September 2020 and had wrapped by November.",
+    "source": "https://en.wikipedia.org/wiki/Father_Christmas_Is_Back"
+   },
+   "reason": "Wikipedia gives the dates but says nothing about the pandemic or the house being closed."
+  },
+  {
+   "tmdb_id": 762469,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Yorkshire mansion",
+    "region": "England",
+    "country": "GB",
+    "source": "https://en.wikipedia.org/wiki/Father_Christmas_Is_Back"
+   },
+   "reason": "Page says a Yorkshire mansion; no mention of countryside."
+  },
+  {
+   "tmdb_id": 785533,
+   "field": "connections",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page only calls it the third installment; it doesn't name or date the first film."
+  },
+  {
+   "tmdb_id": 785533,
+   "field": "connections",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Page only calls it the third installment; it doesn't name or date the second film."
+  },
+  {
+   "tmdb_id": 785533,
+   "field": "connections",
+   "index": 2,
+   "verdict": "fix",
+   "fixed": {
+    "type": "crossover",
+    "title": "A Christmas Prince",
+    "source": "https://en.wikipedia.org/wiki/The_Princess_Switch_3"
+   },
+   "reason": "Count Simon Duxbury from the A Christmas Prince franchise appears; no 2017 year on page."
+  },
+  {
+   "tmdb_id": 801937,
+   "field": "connections",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "It isn't a remake of the 2012 film; page only mentions a 2012 reimagining of the same original, without naming it."
+  },
+  {
+   "tmdb_id": 801937,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It's the second remake of the 1984 slasher, following a 2012 reimagining.",
+    "source": "https://en.wikipedia.org/wiki/Silent_Night,_Deadly_Night_(2025_film)"
+   },
+   "reason": "Page says second remake behind the 2012 reimagining; it doesn't name that film's title."
+  },
+  {
+   "tmdb_id": 801937,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Rohan Campbell was cast as Billy Chapman in April 2025, the same month filming began in Winnipeg.",
+    "source": "https://en.wikipedia.org/wiki/Silent_Night,_Deadly_Night_(2025_film)"
+   },
+   "reason": "Page doesn't say Campbell replaced an announced actor; Robert Brian Wilson only played Billy in 1984."
+  },
+  {
+   "tmdb_id": 802217,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "A major Toronto street was dressed up to pass for 1980s Chicago.",
+    "source": "https://en.wikipedia.org/wiki/8-Bit_Christmas"
+   },
+   "reason": "Page cites a Toronto street turned into 80s Chicago but says nothing on cost savings or downtown."
+  },
+  {
+   "tmdb_id": 802217,
+   "field": "set_in",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Chicago area",
+    "region": "Illinois",
+    "country": "US",
+    "fictional": false,
+    "source": "https://www.fox32chicago.com/news/new-movie-streaming-on-hbo-max-written-by-batavia-native"
+   },
+   "reason": "Fox 32 says it takes place in the Chicago area, not the city itself."
+  },
+  {
+   "tmdb_id": 833097,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It was Lindsay Lohan's first role in a major production in more than ten years, and she took on a producing role too.",
+    "source": "https://en.wikipedia.org/wiki/Falling_for_Christmas"
+   },
+   "reason": "Page confirms the comeback and a producer role; the exact executive producer credit wasn't quoted."
+  },
+  {
+   "tmdb_id": 840430,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Barton Academy (New England prep school)",
+    "region": "New England",
+    "country": "US",
+    "fictional": true,
+    "source": "https://en.wikipedia.org/wiki/The_Holdovers"
+   },
+   "reason": "Page calls Barton a New England boarding school; it doesn't put it in Massachusetts specifically."
+  },
+  {
+   "tmdb_id": 845781,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Dwayne Johnson pushed for an IMAX release after watching Oppenheimer in IMAX.",
+    "source": "https://en.wikipedia.org/wiki/Red_One_(film)"
+   },
+   "reason": "Page doesn't say this happened during production (filming wrapped Feb 2023)."
+  },
+  {
+   "tmdb_id": 865559,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The soundtrack features British artists including Sam Ryder, Maisie Peters and Birdy.",
+    "source": "https://en.wikipedia.org/wiki/Your_Christmas_or_Mine%3F"
+   },
+   "reason": "Page lists the artists but doesn't say they recorded Christmas covers."
+  },
+  {
+   "tmdb_id": 865559,
+   "field": "set_in",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Fetched page confirms London only as a filming area, not as a story setting."
+  },
+  {
+   "tmdb_id": 890116,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The story is set in 1980s Bombay and kicks off on Christmas Eve.",
+    "source": "https://en.wikipedia.org/wiki/Merry_Christmas_(2024_film)"
+   },
+   "reason": "Page says it starts on Christmas Eve but continues into the next day, so not a single night."
+  },
+  {
+   "tmdb_id": 891699,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The action film has almost no spoken dialogue; images, music and sound carry the story.",
+    "source": "https://en.wikipedia.org/wiki/Silent_Night_(2023_film)"
+   },
+   "reason": "Page lead says minimal spoken dialogue, not none at all."
+  },
+  {
+   "tmdb_id": 916053,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page body does not state where it was filmed; only a reference title hints at it."
+  },
+  {
+   "tmdb_id": 929340,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The crew had exact replicas of the original film's house made, with Hungary standing in for Hohman, Indiana.",
+    "source": "https://en.wikipedia.org/wiki/A_Christmas_Story_Christmas"
+   },
+   "reason": "Page mentions replicas of the house only, not the street."
+  },
+  {
+   "tmdb_id": 936960,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "upstate New York",
+    "region": "New York",
+    "country": "US",
+    "source": "https://en.wikipedia.org/wiki/Christmas_with_You_(film)"
+   },
+   "reason": "Page says the family lives in upstate New York; it does not call it a small town."
+  },
+  {
+   "tmdb_id": 942609,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Page gives a Victorian setting but never names London."
+  },
+  {
+   "tmdb_id": 987490,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It debuted at number one on Netflix, with about 16.3 million views.",
+    "source": "https://en.wikipedia.org/wiki/Best._Christmas._Ever!"
+   },
+   "reason": "Page says it debuted at No. 1 with 16.3M views; it doesn't say US-only or first week."
+  },
+  {
+   "tmdb_id": 987490,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a home-tour blog, not a reliable source."
+  },
+  {
+   "tmdb_id": 987490,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a travel/filming-locations blog, not a reliable source."
+  },
+  {
+   "tmdb_id": 1001865,
+   "field": "facts",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It is an animated remake of the 1970 film Scrooge.",
+    "source": "https://en.wikipedia.org/wiki/Scrooge:_A_Christmas_Carol"
+   },
+   "reason": "Page calls the 1970 work a film, not a musical."
+  },
+  {
+   "tmdb_id": 1034541,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "fix",
+   "fixed": {
+    "place": "New York (additional scenes)",
+    "region": "New York",
+    "country": "US",
+    "source": "https://en.wikipedia.org/wiki/Terrifier_3"
+   },
+   "reason": "Page only says additional scenes were completed in New York; main shoot location not given."
+  },
+  {
+   "tmdb_id": 1097870,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Post Malone plays himself, credited under his real name Austin Post, and Ben Stiller has an uncredited part as Satan, also called Lucifer.",
+    "source": "https://en.wikipedia.org/wiki/Dear_Santa_(2024_film)"
+   },
+   "reason": "Page lists Stiller as Satan aka Lucifer; 'another version' isn't stated."
+  },
+  {
+   "tmdb_id": 1104171,
+   "field": "facts",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Source is a personal blog, not a reliable source."
+  },
+  {
+   "tmdb_id": 1104171,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a personal blog, not a reliable source."
+  },
+  {
+   "tmdb_id": 1206617,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "The studio moved the release up a week so it wouldn't open against another Christmas film, Red One.",
+    "source": "https://en.wikipedia.org/wiki/The_Best_Christmas_Pageant_Ever_(film)"
+   },
+   "reason": "Page describes Red One as another Christmas film, not an action comedy."
+  },
+  {
+   "tmdb_id": 1218762,
+   "field": "facts",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a personal-site mirror of Wikipedia, not a reliable original source."
+  },
+  {
+   "tmdb_id": 1218762,
+   "field": "facts",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Source is a personal-site mirror of Wikipedia, not a reliable original source."
+  },
+  {
+   "tmdb_id": 1218762,
+   "field": "filmed_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a personal-site mirror of Wikipedia, not a reliable original source."
+  },
+  {
+   "tmdb_id": 1218762,
+   "field": "set_in",
+   "index": 0,
+   "verdict": "drop",
+   "reason": "Source is a personal-site mirror of Wikipedia, not a reliable original source."
+  },
+  {
+   "tmdb_id": 1234811,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "It puts Lohan and her Mean Girls co-star Tim Meadows on screen together again, 20 years after that film came out.",
+    "source": "https://www.netflix.com/tudum/articles/our-little-secret-release-date-photos-news"
+   },
+   "reason": "Article says they reunite 20 years after Mean Girls but not that it's their first pairing since."
+  },
+  {
+   "tmdb_id": 1290486,
+   "field": "filmed_in",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "place": "Elks Lodge #2790, Van Nuys-Reseda, Los Angeles (likely)",
+    "region": "California",
+    "country": "US",
+    "source": "https://www.thewrap.com/where-was-the-merry-gentlemen-netflix-filmed-los-angeles"
+   },
+   "reason": "Article only says it appears the club interior was shot there, based on a credits thank-you."
+  },
+  {
+   "tmdb_id": 1323475,
+   "field": "facts",
+   "index": 1,
+   "verdict": "fix",
+   "fixed": {
+    "text": "Director Mark Steven Johnson previously directed Netflix's Love in the Villa (2022).",
+    "source": "https://www.whats-on-netflix.com/news/champagne-problems-minka-kelly-rom-com-movie-everything-we-know-so-far/"
+   },
+   "reason": "Article credits Johnson as director; it doesn't say he wrote it."
+  },
+  {
+   "tmdb_id": 1441563,
+   "field": "facts",
+   "index": 1,
+   "verdict": "drop",
+   "reason": "Source is an article about Our Little Secret; it never mentions My Secret Santa."
+  }
+ ]
+}

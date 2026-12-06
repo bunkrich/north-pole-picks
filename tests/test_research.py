@@ -44,5 +44,14 @@ class ResearchTest(unittest.TestCase):
         self.assertEqual(x["a-2-2002"]["set_in"][0]["source"], "https://www.wikidata.org/wiki/Q2")
 
 
+    def test_checked_movies_get_no_unchecked_fill_ins(self):
+        movies = [{"id": "a-2000", "tmdb_id": 1, "imdb_id": "tt1", "title": "A", "year": 2000}]
+        wd = {"1": {"wikidata": "Q1", "set_in": [{"name": "Boston", "within": "Massachusetts", "cc": "US"}]}}
+        base = {"wikidata": wd, "pageviews": {}, "tv": {}}
+        x = research.build(movies, dict(base, web={"1": {}}), today=date(2026, 12, 6))
+        y = research.build(movies, dict(base, web={"1": {"checked": True}}), today=date(2026, 12, 6))
+        self.assertTrue(x["a-2000"].get("set_in"))
+        self.assertFalse((y.get("a-2000") or {}).get("set_in"))
+
 if __name__ == "__main__":
     unittest.main()

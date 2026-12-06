@@ -111,6 +111,51 @@ def apply_fixes(web: dict, path: Path) -> int:
     return n
 
 
+def apply_checks(web: dict, path: Path) -> dict:
+    """Second-pass fact check (data/research/checks.json): every item of a checked movie was re-read against its
+    own source. Non-ok items are fixed or dropped here; checked movies are flagged so the site doesn't fill
+    their gaps from unchecked data."""
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text())
+    for tid in data["movies"]:
+        if str(tid) in web:
+            web[str(tid)]["checked"] = True
+    by: dict[tuple, list[dict]] = {}
+    for c in data["changes"]:
+        by.setdefault((str(c["tmdb_id"]), c["field"]), []).append(c)
+    n = {"fix": 0, "drop": 0}
+    for (tid, field), cs in by.items():
+        r = web.get(tid)
+        if not r:
+            continue
+        if field == "box_office":
+            c = cs[0]
+            bo = None
+            if c["verdict"] == "fix":
+                bo = {k: c["fixed"].get(k) for k in ("worldwide_usd", "budget_usd")}
+                bo["source"] = canon_source(c["fixed"].get("source")) or (r.get("box_office") or {}).get("source")
+                if bo["worldwide_usd"] is None and bo["budget_usd"] is None:
+                    bo = None
+            r["box_office"] = bo
+            n[c["verdict"]] += 1
+            continue
+        items = list(r.get(field) or [])
+        for c in cs:
+            if c["verdict"] == "fix" and 0 <= c["index"] < len(items):
+                old = items[c["index"]]
+                new = {k: v for k, v in c["fixed"].items() if k not in ("evidence",)}
+                new["source"] = canon_source(new.get("source")) or old.get("source")
+                items[c["index"]] = {k: v for k, v in new.items() if v not in (None, "") or k == "year"}
+                n["fix"] += 1
+        for c in sorted((c for c in cs if c["verdict"] == "drop"), key=lambda c: -c["index"]):
+            if 0 <= c["index"] < len(items):
+                items.pop(c["index"])
+                n["drop"] += 1
+        r[field] = items
+    return n
+
+
 def main(src: Path) -> None:
     movies = [m for m in json.loads((ROOT / "data" / "movies.json").read_text()) if m.get("featured", True)]
     web = {}
@@ -118,6 +163,7 @@ def main(src: Path) -> None:
         for r in json.loads(f.read_text()):
             web[str(r["tmdb_id"])] = clean(r)
     fixed = apply_fixes(web, OUT / "corrections.json")
+    checked = apply_checks(web, OUT / "checks.json")
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "web.json").write_text(json.dumps(
         {"meta": {"researched_at": "2026-12-06", "movies": len(web),
@@ -148,7 +194,7 @@ def main(src: Path) -> None:
     (OUT / "tv-2026.json").write_text(json.dumps(
         {"checked_at": tv.get("checked_at"), "sources": [s | {"url": canon_source(s.get("url"))} for s in tv.get("sources", [])],
          "gaps": tv.get("gaps", []), "airings": airings}, indent=1, ensure_ascii=False) + "\n")
-    print(json.dumps({"fixed": fixed, "web": len(web), "researched": sum(r["researched"] for r in web.values()),
+    print(json.dumps({"fixed": fixed, "checked": checked, "web": len(web), "researched": sum(r["researched"] for r in web.values()),
                       "airings": len(airings), "matched": matched, "ambiguous": ambiguous,
                       "movies_on_tv": len({a["tmdb_id"] for a in airings if a.get("tmdb_id")})}))
 

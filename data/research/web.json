@@ -53,7 +53,8 @@
    ],
    "confidence": "high",
    "notes": "Only a US gross ($9.9M) is reported, so worldwide left null. UK filming locations not named on page read.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "162": {
    "id": "edward-scissorhands-1990",
@@ -93,7 +94,7 @@
      "source": "https://en.wikipedia.org/wiki/Edward_Scissorhands"
     },
     {
-     "text": "Johnny Depp's costume and makeup took about an hour and 45 minutes to put on each day.",
+     "text": "Johnny Depp's costume and prosthetic makeup took an hour and 45 minutes to put on.",
      "source": "https://en.wikipedia.org/wiki/Edward_Scissorhands"
     }
    ],
@@ -133,7 +134,8 @@
    ],
    "confidence": "high",
    "notes": "Award years not stated on the page read; ceremony years supplied from the ceremony dates.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "245": {
    "id": "about-a-boy-2002",
@@ -150,7 +152,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "Hugh Grant slimmed down and gave up his famous floppy hairstyle to play Will.",
+     "text": "By this film Hugh Grant, then 41, had slimmed down and dropped his trademark floppy hair.",
      "source": "https://en.wikipedia.org/wiki/About_a_Boy_(film)"
     },
     {
@@ -199,7 +201,8 @@
    ],
    "confidence": "medium",
    "notes": "Filming locations not stated on Wikipedia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "284": {
    "id": "the-apartment-1960",
@@ -216,10 +219,6 @@
    ],
    "filmed_in": [],
    "facts": [
-    {
-     "text": "Jack Lemmon came up with draining spaghetti through a tennis racket himself.",
-     "source": "https://en.wikipedia.org/wiki/The_Apartment"
-    },
     {
      "text": "The giant insurance office used forced perspective to look like it stretched on forever.",
      "source": "https://en.wikipedia.org/wiki/The_Apartment"
@@ -261,7 +260,8 @@
    ],
    "confidence": "high",
    "notes": "Reported box office $24.6M is not clearly worldwide; left null. Filming locations not listed on page read. Award years are ceremony years (Wikipedia labels them 1960).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "345": {
    "id": "eyes-wide-shut-1999",
@@ -332,7 +332,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Fetch summary claimed a Golden Globe score nomination; could not confirm, so left out.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "364": {
    "id": "batman-returns-1992",
@@ -362,7 +363,7 @@
    ],
    "facts": [
     {
-     "text": "Robin was written out late in development, even though Marlon Wayans had already been cast in the part.",
+     "text": "Robin was cut from the final script, even though Marlon Wayans had already been cast in the part.",
      "source": "https://en.wikipedia.org/wiki/Batman_Returns"
     },
     {
@@ -413,7 +414,8 @@
    ],
    "confidence": "high",
    "notes": "Budget reported as $50-80M; Warner Bros. cited $55M.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "411": {
    "id": "the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-2005",
@@ -467,11 +469,11 @@
    ],
    "facts": [
     {
-     "text": "Twelve real reindeer were refused entry into New Zealand, so the crew used four animatronic ones for Father Christmas's sleigh.",
+     "text": "New Zealand refused entry to twelve reindeer meant to pull the White Witch's sledge, so the crew built animatronic reindeer instead.",
      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
     },
     {
-     "text": "The Pevensies' London home was put in Finchley because actress Anna Popplewell grew up there.",
+     "text": "Putting the Pevensies' home in Finchley was inspired by Anna Popplewell, who comes from there.",
      "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe"
     }
    ],
@@ -528,7 +530,8 @@
    ],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "508": {
    "id": "love-actually-2003",
@@ -543,7 +546,7 @@
      "source": "https://en.wikipedia.org/wiki/Love_Actually"
     },
     {
-     "place": "Southern France",
+     "place": "France (Jamie's cottage)",
      "country": "FR",
      "fictional": false,
      "source": "https://en.wikipedia.org/wiki/Love_Actually"
@@ -615,7 +618,8 @@
    ],
    "confidence": "high",
    "notes": "Worldwide gross varies on Wikipedia ($250.2M-$252.6M); budget $40-45M. Several foreign films (e.g. Russia's Yolki) borrowed its format.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "562": {
    "id": "die-hard-1988",
@@ -644,7 +648,7 @@
      "source": "https://en.wikipedia.org/wiki/Die_Hard"
     },
     {
-     "text": "The fictional Nakatomi Plaza is really Fox Plaza in Century City, where nearly the whole movie was filmed.",
+     "text": "The production shot almost entirely at Century City's Fox Plaza, which was still being built at the time.",
      "source": "https://en.wikipedia.org/wiki/Die_Hard"
     }
    ],
@@ -686,7 +690,7 @@
    },
    "box_office": {
     "worldwide_usd": 140000000,
-    "budget_usd": 28000000,
+    "budget_usd": null,
     "source": "https://en.wikipedia.org/wiki/Die_Hard"
    },
    "awards": [
@@ -698,7 +702,8 @@
    ],
    "confidence": "high",
    "notes": "Wikipedia gives a budget range of $25-35M and worldwide gross of about $139-141.5M; rounded values used.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "634": {
    "id": "bridget-joness-diary-2001",
@@ -741,7 +746,7 @@
    ],
    "facts": [
     {
-     "text": "Renee Zellweger put on about 20 pounds and worked undercover in a London publisher's publicity office to prepare.",
+     "text": "Renee Zellweger gained 20 pounds and, at the producers' request, worked at London publisher Picador to prepare.",
      "source": "https://en.wikipedia.org/wiki/Bridget_Jones%27s_Diary_(film)"
     },
     {
@@ -803,7 +808,8 @@
    ],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "639": {
    "id": "when-harry-met-sally-1989",
@@ -827,7 +833,7 @@
    ],
    "filmed_in": [
     {
-     "place": "Manhattan (incl. Katz's Delicatessen)",
+     "place": "Manhattan",
      "region": "New York",
      "country": "US",
      "source": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
@@ -839,14 +845,14 @@
      "source": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
     },
     {
-     "text": "Rob Reiner's first ending kept the pair as friends; he changed it after meeting his future wife.",
+     "text": "The script first ended with Harry and Sally staying just friends rather than becoming a couple.",
      "source": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
     }
    ],
    "connections": [
     {
      "type": "adapted_as",
-     "title": "When Harry Met Sally (West End stage play)",
+     "title": "When Harry Met Sally (London stage play, Theatre Royal Haymarket)",
      "year": 2004,
      "source": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
     }
@@ -879,7 +885,8 @@
    ],
    "confidence": "high",
    "notes": "Worldwide gross is approximate ('close to $193M').",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "671": {
    "id": "harry-potter-and-the-philosophers-stone-2001",
@@ -888,13 +895,6 @@
    "set_in": [
     {
      "place": "Hogwarts",
-     "country": "GB",
-     "fictional": true,
-     "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)"
-    },
-    {
-     "place": "Little Whinging (Privet Drive)",
-     "region": "Surrey",
      "country": "GB",
      "fictional": true,
      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)"
@@ -938,7 +938,7 @@
      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)"
     },
     {
-     "text": "The Dursleys' Privet Drive house is actually on a quiet close in Bracknell, Berkshire.",
+     "text": "The Privet Drive scenes were filmed on Picket Post Close in Bracknell, Berkshire.",
      "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)"
     }
    ],
@@ -995,7 +995,8 @@
    ],
    "confidence": "high",
    "notes": "Worldwide gross includes re-releases (~$974M original run).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "771": {
    "id": "home-alone-1990",
@@ -1066,7 +1067,7 @@
      "source": "https://en.wikipedia.org/wiki/Home_Alone"
     },
     {
-     "type": "remake",
+     "type": "sequel",
      "title": "Home Sweet Home Alone",
      "year": 2021,
      "source": "https://en.wikipedia.org/wiki/Home_Alone"
@@ -1095,7 +1096,8 @@
    ],
    "confidence": "high",
    "notes": "Story's town is not named in the film; filmed in Winnetka on Chicago's North Shore.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "772": {
    "id": "home-alone-2-lost-in-new-york-1992",
@@ -1110,7 +1112,7 @@
      "source": "https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
     },
     {
-     "place": "Chicago suburbs",
+     "place": "Chicago",
      "region": "Illinois",
      "country": "US",
      "fictional": false,
@@ -1192,7 +1194,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "844": {
    "id": "2046-2004",
@@ -1240,14 +1243,15 @@
     "why": "Key scenes fall on Christmas Eve and The Christmas Song recurs, but it's not a holiday film."
    },
    "box_office": {
-    "worldwide_usd": null,
+    "worldwide_usd": 19271312,
     "budget_usd": 12000000,
     "source": "https://en.wikipedia.org/wiki/2046_(film)"
    },
    "awards": [],
    "confidence": "medium",
    "notes": "Competed for the Palme d'Or (2004), not won. Worldwide gross conflicts slightly ($19.5M vs $19.27M). Christmas Eve detail is general knowledge, not confirmed in sources read.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "850": {
    "id": "a-christmas-story-1983",
@@ -1336,7 +1340,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Fictional Hohman is modeled on Hammond, Indiana. Won two Canadian Genie Awards (1984) and entered the National Film Registry in 2012 - not in the major-awards list. Box office figure may be domestic only.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "858": {
    "id": "sleepless-in-seattle-1993",
@@ -1445,7 +1450,8 @@
    ],
    "confidence": "high",
    "notes": "Budget conflicts on Wikipedia: $21M in infobox, $25M in body.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "909": {
    "id": "meet-me-in-st-louis-1944",
@@ -1523,7 +1529,8 @@
    ],
    "confidence": "high",
    "notes": "Filmed on the MGM backlot (no city named). Budget conflicts ($1.9M infobox vs about $1.8M text). Original-release gross $6.6M not labeled worldwide. In National Film Registry (1994).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "927": {
    "id": "gremlins-1984",
@@ -1570,7 +1577,7 @@
     },
     {
      "type": "prequel",
-     "title": "Gremlins: Secrets of the Mogwai (animated series)",
+     "title": "Gremlins (animated prequel series; season 1 subtitled Secrets of the Mogwai)",
      "year": 2023,
      "source": "https://en.wikipedia.org/wiki/Gremlins"
     }
@@ -1587,7 +1594,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Gremlins 3 reportedly set for 2027.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "941": {
    "id": "lethal-weapon-1987",
@@ -1645,7 +1653,8 @@
    ],
    "confidence": "medium",
    "notes": "Filming locations not listed on the Wikipedia page read. Two later sequels (1992, 1998) not dated on that page.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1573": {
    "id": "die-hard-2-1990",
@@ -1682,7 +1691,7 @@
    ],
    "facts": [
     {
-     "text": "The crew meant to shoot the snowy airport in Denver, but a warm spell forced a move to northern Michigan.",
+     "text": "Plans to film the snowy airport in Denver were scrapped because of warm weather; outdoor scenes were shot in northern Michigan.",
      "source": "https://en.wikipedia.org/wiki/Die_Hard_2"
     },
     {
@@ -1728,7 +1737,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia says the story is set during Christmas week, not explicitly Christmas Eve (TMDB overview says Christmas Eve). Budget reported as $60-70M, disputed by studio; left null.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1581": {
    "id": "the-holiday-2006",
@@ -1785,11 +1795,11 @@
    ],
    "facts": [
     {
-     "text": "Iris's Rosehill Cottage wasn't real: the crew built its front in a field beside a church in Shere, since true cottages were too far from London.",
+     "text": "Iris's cottage wasn't real: the crew built its exterior in a field next to St James's Church in Shere, since the genuine cottage they found was too far from London.",
      "source": "https://en.wikipedia.org/wiki/The_Holiday"
     },
     {
-     "text": "Dustin Hoffman's video-store cameo was unplanned and uncredited.",
+     "text": "Dustin Hoffman makes an uncredited cameo in a video rental store.",
      "source": "https://en.wikipedia.org/wiki/The_Holiday"
     }
    ],
@@ -1806,7 +1816,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Sequel rumors (2022) were denied by Meyers and Winslet.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1585": {
    "id": "its-a-wonderful-life-1946",
@@ -1837,7 +1848,7 @@
    ],
    "facts": [
     {
-     "text": "The studio invented a new quiet 'chemical snow' from soap flakes, foamite, sugar and water instead of the usual crunchy cornflakes.",
+     "text": "The studio developed a new 'chemical snow' from soap flakes, foamite, sugar and water, replacing the untoasted cornflakes used before.",
      "source": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life"
     },
     {
@@ -1888,7 +1899,8 @@
    ],
    "confidence": "high",
    "notes": "Box office figure is the original-release take reported on Wikipedia; it lost money for RKO at the time.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1621": {
    "id": "trading-places-1983",
@@ -1985,7 +1997,8 @@
    ],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1958": {
    "id": "8-women-2002",
@@ -2002,7 +2015,7 @@
    ],
    "facts": [
     {
-     "text": "Each of the eight leading actresses performs her own musical number, one song per character.",
+     "text": "The film features eight songs, sung by its eight title characters.",
      "source": "https://en.wikipedia.org/wiki/8_Women"
     },
     {
@@ -2030,7 +2043,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Story is set in a 1950s snowbound country manor; Wikipedia does not name the country. Won a Berlin Silver Bear and a European Film Award (shared by the cast); 12 Cesar nominations.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "2006": {
    "id": "bell-book-and-candle-1958",
@@ -2047,10 +2061,6 @@
    ],
    "filmed_in": [],
    "facts": [
-    {
-     "text": "The witch's cat Pyewacket was mostly played by Kim Novak's own Siamese cat, with a few feline stand-ins.",
-     "source": "https://en.wikipedia.org/wiki/Bell%2C_Book_and_Candle"
-    },
     {
      "text": "James Stewart came aboard through a swap deal, since Paramount had borrowed Novak for Vertigo.",
      "source": "https://en.wikipedia.org/wiki/Bell%2C_Book_and_Candle"
@@ -2088,7 +2098,8 @@
    ],
    "confidence": "medium",
    "notes": "Page gives no ceremony years; 1959 assumed from the film's release. Only ~$2.5M US/Canada rentals reported.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "2064": {
    "id": "while-you-were-sleeping-1995",
@@ -2139,19 +2150,14 @@
    ],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "2155": {
    "id": "reindeer-games-2000",
    "title": "Reindeer Games",
    "year": 2000,
    "set_in": [
-    {
-     "place": "Sidnaw",
-     "region": "Michigan",
-     "country": "US",
-     "source": "https://en.wikipedia.org/wiki/Reindeer_Games"
-    },
     {
      "place": "Iron Mountain",
      "region": "Michigan",
@@ -2175,11 +2181,7 @@
    ],
    "facts": [
     {
-     "text": "Vin Diesel was first cast as one of the robbers but walked away after disagreeing with director John Frankenheimer.",
-     "source": "https://en.wikipedia.org/wiki/Reindeer_Games"
-    },
-    {
-     "text": "Mixed test screenings led to reshoots that pushed its release from Christmas 1999 to February 2000.",
+     "text": "After test screenings, some scenes were reshot and the release moved from Christmas 1999 to February 2000.",
      "source": "https://en.wikipedia.org/wiki/Reindeer_Games"
     }
    ],
@@ -2196,7 +2198,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Story is set in Michigan's Upper Peninsula but was shot in British Columbia. Worldwide gross is rounded ($32.2M).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "2252": {
    "id": "eastern-promises-2007",
@@ -2213,7 +2216,7 @@
    ],
    "filmed_in": [
     {
-     "place": "London (Farringdon, Hackney, Brompton Cemetery, Fitzrovia)",
+     "place": "London (Farringdon, Hackney, Brompton Cemetery)",
      "region": "England",
      "country": "GB",
      "source": "https://en.wikipedia.org/wiki/Eastern_Promises"
@@ -2258,7 +2261,8 @@
    ],
    "confidence": "medium",
    "notes": "Wikipedia page does not mention Christmas; holiday timing from the film itself (story ends around New Year's). A planned sequel was cancelled in 2012.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "2334": {
    "id": "taxi-3-2003",
@@ -2334,13 +2338,14 @@
    },
    "box_office": {
     "worldwide_usd": 64500000,
-    "budget_usd": null,
+    "budget_usd": 14500000,
     "source": "https://en.wikipedia.org/wiki/Taxi_3"
    },
    "awards": [],
    "confidence": "high",
    "notes": "Budget ($14.5M) unsourced on Wikipedia, left empty.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "2447": {
    "id": "the-nativity-story-2006",
@@ -2370,7 +2375,7 @@
    "connections": [
     {
      "type": "based_on",
-     "title": "Gospels of Matthew and Luke (Bible)",
+     "title": "Nativity of Jesus (biblical account)",
      "source": "https://en.wikipedia.org/wiki/The_Nativity_Story"
     }
    ],
@@ -2386,7 +2391,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Ancient setting, so no modern country code given. Filming locations (widely reported as Italy and Morocco) could not be verified before the research budget ran out.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "2609": {
    "id": "planes-trains-and-automobiles-1987",
@@ -2467,7 +2473,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Thanksgiving film, not Christmas. Only US gross known (~$49.5M); worldwide not given. A Will Smith/Kevin Hart remake was reported in 2020 but reportedly fell apart.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "3529": {
    "id": "the-thin-man-1934",
@@ -2557,7 +2564,8 @@
    ],
    "confidence": "high",
    "notes": "Budget conflicts on Wikipedia ($231,000 infobox vs $226,408 text). Only theater rentals ($1.42M) given. Sixth sequel: Song of the Thin Man (1947). In National Film Registry (1997).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "5236": {
    "id": "kiss-kiss-bang-bang-2005",
@@ -2617,7 +2625,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Christmas setting is from the film itself; the Wikipedia page read does not mention it.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "5255": {
    "id": "the-polar-express-2004",
@@ -2651,7 +2660,7 @@
      "source": "https://en.wikipedia.org/wiki/The_Polar_Express_(film)"
     },
     {
-     "text": "Motion capture cost about $1 million per minute of footage, making it the priciest animated film yet at the time.",
+     "text": "Motion capture cost about $1 million per minute of footage, and its $165-170 million budget was a record for an animated feature at the time.",
      "source": "https://en.wikipedia.org/wiki/The_Polar_Express_(film)"
     }
    ],
@@ -2697,7 +2706,8 @@
    ],
    "confidence": "high",
    "notes": "Worldwide gross includes re-releases (~$286M first run). Budget reported $165-170M.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "5375": {
    "id": "fred-claus-2007",
@@ -2753,7 +2763,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Chicago filming from a 2007 local news report (Wicker Park, Michigan Ave); other filming sites not confirmed.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "5825": {
    "id": "national-lampoons-christmas-vacation-1989",
@@ -2761,7 +2772,7 @@
    "year": 1989,
    "set_in": [
     {
-     "place": "Chicago suburbs",
+     "place": "Chicago area",
      "region": "Illinois",
      "country": "US",
      "fictional": false,
@@ -2790,7 +2801,7 @@
    ],
    "facts": [
     {
-     "text": "The snowy tree-hunting scenes were shot in Colorado's Summit County, while the Griswold house sat on a Burbank backlot.",
+     "text": "Filming started in Colorado's Summit County before moving to a Warner Bros. backlot in Burbank, where the Griswold house and street set stands.",
      "source": "https://en.wikipedia.org/wiki/National_Lampoon%27s_Christmas_Vacation"
     },
     {
@@ -2806,7 +2817,7 @@
      "source": "https://en.wikipedia.org/wiki/National_Lampoon%27s_Christmas_Vacation"
     },
     {
-     "type": "prequel",
+     "type": "series",
      "title": "National Lampoon's European Vacation",
      "year": 1985,
      "source": "https://en.wikipedia.org/wiki/National_Lampoon%27s_Christmas_Vacation"
@@ -2836,7 +2847,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia says only 'Chicago area'; the exact suburb isn't named.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "5961": {
    "id": "fanny-and-alexander-1982",
@@ -2909,7 +2921,8 @@
    ],
    "confidence": "high",
    "notes": "The town is never named on screen; critics identify it as Uppsala. Only North American gross ($6.78M) known.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "5994": {
    "id": "the-family-man-2000",
@@ -2966,7 +2979,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Only Saturn Award recognition (Tea Leoni won Best Actress) - not a major award.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "5996": {
    "id": "were-no-angels-1955",
@@ -2991,7 +3005,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "The writers of the Broadway play My Three Angels sued Paramount months after release, saying the film followed their version.",
+     "text": "Sam and Bella Spewack, who adapted the play for Broadway as My Three Angels, sued Paramount four months after the film came out.",
      "source": "https://en.wikipedia.org/wiki/We%27re_No_Angels_(1955_film)"
     },
     {
@@ -3021,7 +3035,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Set in 1895. Only US/Canada rentals (~$3M) reported. Filming studio not stated on the page read. Year 1953 refers to the Broadway adaptation.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "8321": {
    "id": "in-bruges-2008",
@@ -3083,7 +3098,8 @@
    ],
    "confidence": "high",
    "notes": "Christmas-season timing is from the film itself; the Wikipedia page read does not mention it.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "8871": {
    "id": "how-the-grinch-stole-christmas-2000",
@@ -3125,18 +3141,6 @@
      "title": "How the Grinch Stole Christmas! (Dr. Seuss book)",
      "year": 1957,
      "source": "https://en.wikipedia.org/wiki/How_the_Grinch_Stole_Christmas_(2000_film)"
-    },
-    {
-     "type": "remake_of",
-     "title": "How the Grinch Stole Christmas! (animated TV special)",
-     "year": 1966,
-     "source": "https://en.wikipedia.org/wiki/How_the_Grinch_Stole_Christmas_(2000_film)"
-    },
-    {
-     "type": "remake",
-     "title": "The Grinch (Illumination animated film)",
-     "year": 2018,
-     "source": "https://en.wikipedia.org/wiki/How_the_Grinch_Stole_Christmas_(2000_film)"
     }
    ],
    "christmas_level": {
@@ -3167,7 +3171,8 @@
    ],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "8892": {
    "id": "a-christmas-tale-2008",
@@ -3224,7 +3229,8 @@
    ],
    "confidence": "high",
    "notes": "Budget was €6.36M, left out of the USD field. It won the 2009 César for Best Supporting Actor (Jean-Paul Roussillon) out of nine nominations. César isn't on the major list, so it's noted here. It competed for the Palme d'Or at Cannes in 2008. The Critics Choice year is assumed to be the 2009 ceremony.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9005": {
    "id": "the-ice-harvest-2005",
@@ -3277,7 +3283,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Budget (~$16M, 'reported') comes from Reel Chicago, not Wikipedia. Reel Chicago says Wichita Falls; Wikipedia and the novel say Wichita, Kansas.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9021": {
    "id": "the-santa-clause-2-2002",
@@ -3340,7 +3347,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9043": {
    "id": "the-family-stone-2005",
@@ -3401,7 +3409,8 @@
    ],
    "confidence": "high",
    "notes": "State not named. Director said in Nov 2025 he's been working on a sequel.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9089": {
    "id": "home-for-the-holidays-1995",
@@ -3453,7 +3462,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Set at Thanksgiving, not Christmas.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9279": {
    "id": "jingle-all-the-way-1996",
@@ -3517,13 +3527,14 @@
    },
    "box_office": {
     "worldwide_usd": 129800000,
-    "budget_usd": 75000000,
+    "budget_usd": null,
     "source": "https://en.wikipedia.org/wiki/Jingle_All_the_Way"
    },
    "awards": [],
    "confidence": "high",
    "notes": "Budget given as $60-75M; $75M used. The parade was shot in California. Minneapolis and Saint Paul are treated as one city in the film. Sequel is a stand-alone direct-to-DVD film.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9430": {
    "id": "go-1999",
@@ -3580,7 +3591,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Budget conflicts on Wikipedia ($20M infobox vs about $5M in text), so left empty.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9479": {
    "id": "the-nightmare-before-christmas-1993",
@@ -3659,7 +3671,8 @@
    ],
    "confidence": "high",
    "notes": "Wikipedia gives a total gross of about $108.5-109M including re-releases but it's unclear whether that is worldwide; left null.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9489": {
    "id": "youve-got-mail-1998",
@@ -3684,7 +3697,7 @@
    ],
    "facts": [
     {
-     "text": "Kathleen's bookshop was really a cheese and antiques store on West 69th Street dressed up for the film.",
+     "text": "Kathleen's bookshop was filmed at 106 West 69th Street, then a cheese and antiques shop.",
      "source": "https://en.wikipedia.org/wiki/You%27ve_Got_Mail"
     },
     {
@@ -3694,21 +3707,9 @@
    ],
    "connections": [
     {
-     "type": "remake_of",
-     "title": "The Shop Around the Corner",
-     "year": 1940,
-     "source": "https://en.wikipedia.org/wiki/You%27ve_Got_Mail"
-    },
-    {
      "type": "based_on",
      "title": "Parfumerie (Miklos Laszlo play)",
      "year": 1937,
-     "source": "https://en.wikipedia.org/wiki/You%27ve_Got_Mail"
-    },
-    {
-     "type": "remake_of",
-     "title": "In the Good Old Summertime",
-     "year": 1949,
      "source": "https://en.wikipedia.org/wiki/You%27ve_Got_Mail"
     }
    ],
@@ -3730,7 +3731,8 @@
    ],
    "confidence": "high",
    "notes": "Source play dated 1937 (one source says 1936).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9587": {
    "id": "little-women-1994",
@@ -3810,20 +3812,14 @@
    ],
    "confidence": "high",
    "notes": "Budget given as a $15-18M range, left empty. BAFTA year assumed from release timing.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9647": {
    "id": "scrooged-1988",
    "title": "Scrooged",
    "year": 1988,
-   "set_in": [
-    {
-     "place": "New York City",
-     "region": "New York",
-     "country": "US",
-     "source": "https://en.wikipedia.org/wiki/Scrooged"
-    }
-   ],
+   "set_in": [],
    "filmed_in": [
     {
      "place": "Hollywood (studio sets)",
@@ -3874,7 +3870,8 @@
    ],
    "confidence": "medium",
    "notes": "Wikipedia doesn't name the city outright; New York is implied by the Seagram Building exteriors and the NY Christmas Eve ending.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9656": {
    "id": "black-christmas-2006",
@@ -3933,7 +3930,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9714": {
    "id": "home-alone-3-1997",
@@ -4003,7 +4001,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Nominated for a Razzie (Worst Remake or Sequel) - not a major award. Opening heist set in Silicon Valley.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9745": {
    "id": "jack-frost-1998",
@@ -4041,15 +4040,12 @@
     "value": 4,
     "why": "A Christmas-time snowman story about a dad getting a second chance with his son."
    },
-   "box_office": {
-    "worldwide_usd": null,
-    "budget_usd": 85000000,
-    "source": "https://en.wikipedia.org/wiki/Jack_Frost_(1998_film)"
-   },
+   "box_office": null,
    "awards": [],
    "confidence": "medium",
    "notes": "Only North American gross ($34.6M) found. Wikipedia gives budget as a $40-85M range; $85M used. Filming source only says California (no town).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9778": {
    "id": "serendipity-2001",
@@ -4116,7 +4112,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "A TV series based on the film was reported in development at NBC in 2019, with no news since.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "9969": {
    "id": "deck-the-halls-2006",
@@ -4168,7 +4165,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Received three Razzie nominations (not counted as major).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "10033": {
    "id": "just-friends-2005",
@@ -4210,10 +4208,6 @@
    ],
    "facts": [
     {
-     "text": "The New Jersey hometown scenes were largely shot in Saskatchewan, Canada.",
-     "source": "https://en.wikipedia.org/wiki/Just_Friends_(film)"
-    },
-    {
      "text": "Alanis Morissette shot a cameo as herself that was cut and only appears on the DVD.",
      "source": "https://en.wikipedia.org/wiki/Just_Friends_(film)"
     }
@@ -4231,7 +4225,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Hometown town name not stated on sources read. Budget not stated.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "10147": {
    "id": "bad-santa-2003",
@@ -4301,7 +4296,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "10426": {
    "id": "friday-after-next-2002",
@@ -4357,7 +4353,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Setting taken from the franchise page (series is set in South Central LA). Filming locations not found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "10437": {
    "id": "the-muppet-christmas-carol-1992",
@@ -4414,7 +4411,8 @@
    ],
    "confidence": "high",
    "notes": "Wikipedia gives about $27.2-27.3M gross, apparently North American only, so worldwide left empty.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "10510": {
    "id": "miracle-on-34th-street-1994",
@@ -4466,7 +4464,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "10719": {
    "id": "elf-2003",
@@ -4542,7 +4541,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "10722": {
    "id": "the-day-of-the-beast-1995",
@@ -4560,7 +4560,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "The climax plays out at Madrid's leaning Gate of Europe towers (Torres KIO), and much of the action runs along the Gran Via.",
+     "text": "Much of the action plays out at Madrid landmarks such as the Gran Via and the leaning Torres KIO towers.",
      "source": "https://www.ecartelera.com/noticias/oda-el-dia-de-la-bestia-consagracion-alex-de-la-iglesia-57126/"
     },
     {
@@ -4577,7 +4577,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Spanish-Italian co-production; budget 300 million pesetas and gross about EUR 4.37M (non-USD, left null). Goya wins aren't on the major-awards list. Sources describe Madrid as the story setting but don't explicitly confirm shooting sites.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "10872": {
    "id": "the-ref-1994",
@@ -4585,21 +4586,13 @@
    "year": 1994,
    "set_in": [
     {
-     "place": "Old Baybrook",
+     "place": "Connecticut",
      "region": "Connecticut",
      "country": "US",
-     "fictional": true,
-     "source": "https://www.ctmq.org/the-ref-1994/"
+     "source": "https://en.wikipedia.org/wiki/The_Ref"
     }
    ],
-   "filmed_in": [
-    {
-     "place": "Ontario",
-     "region": "Ontario",
-     "country": "CA",
-     "source": "https://www.ctmq.org/the-ref-1994/"
-    }
-   ],
+   "filmed_in": [],
    "facts": [
     {
      "text": "Test audiences disliked the original ending, so a new one was shot in January 1994, shortly before release.",
@@ -4623,7 +4616,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Domestic gross about $11.4M; no worldwide figure found. Setting/filming come from a Connecticut movie-trivia site, not a primary source.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "11326": {
    "id": "tommy-1975",
@@ -4682,7 +4676,6 @@
    "awards": [
     {
      "text": "Ann-Margret won the Golden Globe for Best Actress in a Musical or Comedy",
-     "year": 1976,
      "source": "https://en.wikipedia.org/wiki/Tommy_(1975_film)"
     },
     {
@@ -4697,13 +4690,13 @@
     },
     {
      "text": "Nominated for the Golden Globe for Best Motion Picture, Musical or Comedy",
-     "year": 1976,
      "source": "https://en.wikipedia.org/wiki/Tommy_(1975_film)"
     }
    ],
    "confidence": "medium",
    "notes": "Award years given as ceremony year (1976), inferred; Wikipedia summary didn't state them. Box office figure not labeled worldwide explicitly. Story spans 1945 to mid-1970s with no single named town.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "11395": {
    "id": "the-santa-clause-1994",
@@ -4714,7 +4707,6 @@
      "place": "Lakeside",
      "region": "Illinois",
      "country": "US",
-     "fictional": true,
      "source": "https://en.wikipedia.org/wiki/The_Santa_Clause"
     },
     {
@@ -4785,7 +4777,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Worldwide gross given as ~$190.3-190.5M on Wikipedia. Lakeside treated as fictional (not confirmed on page read).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "11412": {
    "id": "the-long-kiss-goodnight-1996",
@@ -4801,11 +4794,6 @@
     {
      "place": "Niagara Falls",
      "region": "New York",
-     "country": "US",
-     "source": "https://en.wikipedia.org/wiki/The_Long_Kiss_Goodnight"
-    },
-    {
-     "place": "New Jersey",
      "country": "US",
      "source": "https://en.wikipedia.org/wiki/The_Long_Kiss_Goodnight"
     }
@@ -4841,7 +4829,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Only one filming site named on Wikipedia (a fire broke out there during the shoot). Niagara Falls region assumed New York side; not confirmed.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "11421": {
    "id": "c-r-a-z-y-2005",
@@ -4892,7 +4881,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Story set in Quebec (city not named on Wikipedia). Budget figures conflict ($6.5M infobox vs $7.3M text). Won 11 Genie Awards (not in major list); Moroccan scenes stand in for Jerusalem.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "11427": {
    "id": "dead-end-2003",
@@ -4909,7 +4899,7 @@
    ],
    "facts": [
     {
-     "text": "Though in English with an American cast, it is a French production made for about $900,000.",
+     "text": "Though it's in English, it is a French production made for about $900,000.",
      "source": "https://en.wikipedia.org/wiki/Dead_End_(2003_film)"
     },
     {
@@ -4930,7 +4920,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Story setting is an unnamed forest road. Wikipedia lists gross as 800,000 with no currency, so left empty.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "11520": {
    "id": "grumpy-old-men-1993",
@@ -4994,7 +4985,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Interiors at Paisley Park Studios; ice-fishing scenes on Lake Rebecca.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "11661": {
    "id": "joyeux-noel-2005",
@@ -5002,8 +4994,7 @@
    "year": 2005,
    "set_in": [
     {
-     "place": "Western Front near Lens",
-     "region": "Pas-de-Calais",
+     "place": "Western Front, occupied northern France",
      "country": "FR",
      "source": "https://en.wikipedia.org/wiki/Joyeux_No%C3%ABl"
     },
@@ -5037,7 +5028,7 @@
      "source": "https://en.wikipedia.org/wiki/Joyeux_No%C3%ABl"
     },
     {
-     "text": "Most of the shoot (seven weeks) took place in Romania, where finding red-haired extras to play Scots proved tricky.",
+     "text": "Seven of the twelve shooting weeks were in Romania, and the producer said red-haired men to play British soldiers were very hard to find.",
      "source": "https://cineuropa.org/en/interview/56674"
     }
    ],
@@ -5066,24 +5057,22 @@
    },
    "awards": [
     {
-     "text": "Nominated for the Oscar for Best Foreign Language Film",
-     "year": 2006,
+     "text": "Nominated for the Oscar for Best Foreign Language Film at the 78th Academy Awards",
      "source": "https://en.wikipedia.org/wiki/Joyeux_No%C3%ABl"
     },
     {
      "text": "Nominated for the Golden Globe for Best Foreign Language Film",
-     "year": 2006,
      "source": "https://en.wikipedia.org/wiki/Joyeux_No%C3%ABl"
     },
     {
      "text": "Nominated for the BAFTA for Best Film Not in the English Language",
-     "year": 2006,
      "source": "https://en.wikipedia.org/wiki/Joyeux_No%C3%ABl"
     }
    ],
    "confidence": "high",
    "notes": "Wikipedia gives worldwide gross as a range ($17.7-23.1M), so left empty. Producer interview cites an 18M EUR budget vs $22M on Wikipedia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "11881": {
    "id": "miracle-on-34th-street-1947",
@@ -5159,12 +5148,10 @@
    "awards": [
     {
      "text": "Edmund Gwenn won the Oscar for Best Supporting Actor",
-     "year": 1948,
      "source": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street"
     },
     {
      "text": "Won Oscars for Best Original Story and Best Screenplay",
-     "year": 1948,
      "source": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street"
     },
     {
@@ -5174,13 +5161,13 @@
     },
     {
      "text": "Nominated for the Oscar for Best Picture",
-     "year": 1948,
      "source": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street"
     }
    ],
    "confidence": "high",
    "notes": "Only US rentals ($2.7M) known. Oscar year from ceremony timing.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "11910": {
    "id": "hogfather-2007",
@@ -5216,13 +5203,11 @@
     {
      "type": "based_on",
      "title": "Hogfather (Terry Pratchett novel)",
-     "year": 1996,
      "source": "https://en.wikipedia.org/wiki/Hogfather_(TV_film)"
     },
     {
      "type": "series",
      "title": "Terry Pratchett's The Colour of Magic",
-     "year": 2008,
      "source": "https://en.wikipedia.org/wiki/Hogfather_(TV_film)"
     }
    ],
@@ -5240,7 +5225,8 @@
    ],
    "confidence": "high",
    "notes": "Two-part Sky1 TV film first aired 17-18 Dec 2006 (batch lists 2007/theaters); no box office. Years for the novel and The Colour of Magic are from general knowledge, not stated on the page.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "11982": {
    "id": "look-whos-talking-now-1993",
@@ -5268,7 +5254,6 @@
     {
      "type": "series",
      "title": "Look Who's Talking",
-     "year": 1989,
      "source": "https://en.wikipedia.org/wiki/Look_Who%27s_Talking_Now"
     },
     {
@@ -5290,7 +5275,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Gross of $10.3M not labeled worldwide. Filming only confirmed as Canada (a B.C. SPCA rep monitored animals). Story city not named.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "12193": {
    "id": "four-christmases-2008",
@@ -5304,26 +5290,7 @@
      "source": "https://en.wikipedia.org/wiki/Four_Christmases"
     }
    ],
-   "filmed_in": [
-    {
-     "place": "San Francisco",
-     "region": "California",
-     "country": "US",
-     "source": "https://www.distractify.com/p/four-christmases-filming-locations"
-    },
-    {
-     "place": "Long Beach",
-     "region": "California",
-     "country": "US",
-     "source": "https://www.distractify.com/p/four-christmases-filming-locations"
-    },
-    {
-     "place": "Topanga",
-     "region": "California",
-     "country": "US",
-     "source": "https://www.distractify.com/p/four-christmases-filming-locations"
-    }
-   ],
+   "filmed_in": [],
    "facts": [
     {
      "text": "Shooting started in December 2007 in the middle of the Writers Guild strike, so the script couldn't be rewritten on set.",
@@ -5347,7 +5314,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Filming locations come from an entertainment site citing TheCinemaholic, not a primary source.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "12517": {
    "id": "calvaire-2005",
@@ -5392,7 +5360,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia doesn't name the story's region; TMDB overview places it in the Hautes Fagnes. Won several Amsterdam Fantastic Film Festival prizes (not major list).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "12536": {
    "id": "home-alone-4-2002",
@@ -5413,7 +5382,7 @@
      "source": "https://en.wikipedia.org/wiki/Home_Alone_4"
     },
     {
-     "text": "None of the original actors came back; every role, including Kevin and Marv, was recast.",
+     "text": "None of the original actors came back; returning characters, Kevin included, were all recast.",
      "source": "https://en.wikipedia.org/wiki/Home_Alone_4"
     }
    ],
@@ -5439,7 +5408,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Batch lists premiere as theaters, but Wikipedia says it was a TV movie (ABC, Nov 3, 2002). Story city not named on Wikipedia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "12591": {
    "id": "santas-slay-2005",
@@ -5448,7 +5418,6 @@
    "set_in": [
     {
      "place": "Hell Township",
-     "fictional": true,
      "source": "https://en.wikipedia.org/wiki/Santa's_Slay"
     },
     {
@@ -5477,7 +5446,8 @@
    "awards": [],
    "confidence": "low",
    "notes": "Sources conflict on the town's region (one reads it as an Alberta town); an Edmonton festival page implies Edmonton-area filming but does not confirm it. Limited theatrical release; no box office figures found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13187": {
    "id": "a-charlie-brown-christmas-1965",
@@ -5527,7 +5497,8 @@
    ],
    "confidence": "high",
    "notes": "Animated TV special; setting is the unnamed Peanuts neighborhood. Peabody year not stated.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13188": {
    "id": "scrooge-1951",
@@ -5556,7 +5527,7 @@
      "source": "https://en.wikipedia.org/wiki/Scrooge_(1951_film)"
     },
     {
-     "text": "Director Brian Desmond Hurst wanted Alastair Sim for Scrooge from the start, and it became Sim's one widely seen film in America.",
+     "text": "Alastair Sim was director Brian Desmond Hurst's first choice for Scrooge.",
      "source": "https://en.wikipedia.org/wiki/Scrooge_(1951_film)"
     }
    ],
@@ -5576,7 +5547,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "No box office figures found; it was a hit in Britain but underperformed in U.S. theaters before becoming a TV perennial.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13189": {
    "id": "a-christmas-carol-1984",
@@ -5631,7 +5603,8 @@
    ],
    "confidence": "high",
    "notes": "Made-for-TV in the U.S. (CBS), theatrical in the UK; no box office figures.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13247": {
    "id": "a-muppet-family-christmas-1987",
@@ -5681,7 +5654,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "TV special (ABC, Dec 16, 1987). Story set at Fozzie's mother's farmhouse; its location isn't named.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13313": {
    "id": "beauty-and-the-beast-the-enchanted-christmas-1997",
@@ -5715,7 +5689,6 @@
     {
      "type": "series",
      "title": "Belle's Magical World",
-     "year": 1998,
      "source": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast:_The_Enchanted_Christmas"
     }
    ],
@@ -5727,18 +5700,17 @@
    "awards": [
     {
      "text": "Nominated for the Annie Award for Outstanding Music (\"As Long as There's Christmas\")",
-     "year": 1998,
      "source": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast:_The_Enchanted_Christmas"
     },
     {
      "text": "Nominated for Annie Awards for directing and for voice acting (Tim Curry, Jerry Orbach)",
-     "year": 1998,
      "source": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast:_The_Enchanted_Christmas"
     }
    ],
    "confidence": "high",
    "notes": "Direct-to-video (Nov 11, 1997); no box office. A midquel set during the 1991 film. Annie year inferred from a Nov 1998 citation. Belle's Magical World year from general knowledge.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13352": {
    "id": "its-a-very-merry-muppet-christmas-movie-2002",
@@ -5752,7 +5724,7 @@
      "source": "https://en.wikipedia.org/wiki/It%27s_a_Very_Merry_Muppet_Christmas_Movie"
     },
     {
-     "text": "A wall mural painted before 9/11 still shows the Twin Towers in one background shot.",
+     "text": "A background photo mural made before 9/11 means the Twin Towers still show in one scene.",
      "source": "https://en.wikipedia.org/wiki/It%27s_a_Very_Merry_Muppet_Christmas_Movie"
     }
    ],
@@ -5772,7 +5744,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "TV movie (NBC, Nov 29, 2002). The theatre's city is not named in the source; filming locations not found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13368": {
    "id": "white-christmas-1954",
@@ -5831,13 +5804,13 @@
    "awards": [
     {
      "text": "Count Your Blessings (Instead of Sheep) was nominated for the Oscar for Best Original Song",
-     "year": 1955,
      "source": "https://www.paramountplus.com/sneak-peak/white-christmas-1954-movie-history/"
     }
    ],
    "confidence": "high",
    "notes": "Wikipedia lists $32.8M box office without saying if worldwide. Shot entirely in Los Angeles; no scenes in New England.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13373": {
    "id": "millions-2005",
@@ -5874,7 +5847,6 @@
     {
      "type": "adapted_as",
      "title": "Millions (novel by Frank Cottrell-Boyce)",
-     "year": 2004,
      "source": "https://en.wikipedia.org/wiki/Millions_(2004_film)"
     }
    ],
@@ -5890,7 +5862,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia frames the novel as the basis, but also says the screenplay came first and the novel was written alongside it; listed as adapted_as. Novel year assumed 2004 is uncertain. Won a British Independent Film Award for screenplay (not on major list).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13376": {
    "id": "eight-crazy-nights-2002",
@@ -5901,7 +5874,6 @@
      "place": "Dukesberry",
      "region": "New Hampshire",
      "country": "US",
-     "fictional": true,
      "source": "https://en.wikipedia.org/wiki/Eight_Crazy_Nights"
     }
    ],
@@ -5929,7 +5901,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Animated, so no filming locations. Primarily a Hanukkah film.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13377": {
    "id": "how-the-grinch-stole-christmas-1966",
@@ -5962,7 +5935,7 @@
     },
     {
      "type": "remake",
-     "title": "How the Grinch Stole Christmas (live-action film)",
+     "title": "How the Grinch Stole Christmas (2000 film)",
      "year": 2000,
      "source": "https://en.wikipedia.org/wiki/How_the_Grinch_Stole_Christmas!_(TV_special)"
     },
@@ -5993,18 +5966,14 @@
    ],
    "confidence": "high",
    "notes": "Animated TV special, no filming locations or box office.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13382": {
    "id": "rudolph-the-red-nosed-reindeer-1964",
    "title": "Rudolph the Red-Nosed Reindeer",
    "year": 1964,
    "set_in": [
-    {
-     "place": "North Pole",
-     "fictional": true,
-     "source": "https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_(TV_special)"
-    },
     {
      "place": "Island of Misfit Toys",
      "fictional": true,
@@ -6063,7 +6032,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "TV special first aired on NBC, Dec 6, 1964. Animation done at MOM Productions in Tokyo; score recorded in England.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13394": {
    "id": "shrek-the-halls-2007",
@@ -6108,7 +6078,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Aired on ABC, November 28, 2007.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13396": {
    "id": "the-snowman-1982",
@@ -6131,7 +6102,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "The boy's name, James, appears only on a gift tag, added by an animator who borrowed her boyfriend's name.",
+     "text": "The boy is named James on a present tag, a touch animator Joanna Harrison added using her boyfriend's name.",
      "source": "https://en.wikipedia.org/wiki/The_Snowman_(film)"
     },
     {
@@ -6178,7 +6149,8 @@
    ],
    "confidence": "high",
    "notes": "TV premiere on Channel 4, 26 December 1982.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13397": {
    "id": "the-year-without-a-santa-claus-1974",
@@ -6237,7 +6209,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Stop-motion TV special that aired on ABC on 10 Dec 1974; no filming location applies.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13398": {
    "id": "tokyo-godfathers-2003",
@@ -6253,7 +6226,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "Satoshi Kon drew inspiration from the 1948 Western 3 Godfathers, about outlaws who find a baby.",
+     "text": "Satoshi Kon was inspired by the 1948 American film 3 Godfathers.",
      "source": "https://en.wikipedia.org/wiki/Tokyo_Godfathers"
     },
     {
@@ -6274,7 +6247,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Animated (Madhouse). Box office figure likely partial.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13400": {
    "id": "santa-claus-is-comin-to-town-1970",
@@ -6319,7 +6293,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "First aired on ABC, December 13, 1970.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13474": {
    "id": "p2-2007",
@@ -6343,11 +6318,11 @@
    ],
    "facts": [
     {
-     "text": "Costume staff made fourteen copies of the heroine's white dress, each one dirtier and more torn than the last.",
+     "text": "Fourteen copies of Angela's white dress were made, each at a different stage of dirt and wear.",
      "source": "https://en.wikipedia.org/wiki/P2_(film)"
     },
     {
-     "text": "It was shot entirely at night inside a real, working parking garage.",
+     "text": "It was filmed only at night, mostly inside a real, operating Toronto parking garage.",
      "source": "https://en.wikipedia.org/wiki/P2_(film)"
     }
    ],
@@ -6364,7 +6339,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13485": {
    "id": "holiday-inn-1942",
@@ -6388,12 +6364,6 @@
    ],
    "filmed_in": [
     {
-     "place": "Paramount Pictures studios, Hollywood",
-     "region": "California",
-     "country": "US",
-     "source": "https://en.wikipedia.org/wiki/Holiday_Inn_(film)"
-    },
-    {
      "place": "Monte Rio",
      "region": "California",
      "country": "US",
@@ -6402,7 +6372,7 @@
    ],
    "facts": [
     {
-     "text": "This film introduced 'White Christmas'; Irving Berlin first hummed the tune years earlier on the set of Top Hat.",
+     "text": "This film introduced 'White Christmas'; Irving Berlin came up with the tune in 1935 on the set of Top Hat.",
      "source": "https://en.wikipedia.org/wiki/Holiday_Inn_(film)"
     },
     {
@@ -6443,7 +6413,8 @@
    ],
    "confidence": "high",
    "notes": "Box office reported only as $3.75M US/Canada rentals; no budget listed. White Christmas (1954) is a very loose remake.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13644": {
    "id": "all-i-want-for-christmas-1991",
@@ -6495,7 +6466,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Story is set in New York but filmed largely on Los Angeles-area studio lots per a studio-history fan site. Gross likely domestic.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13669": {
    "id": "christmas-in-connecticut-1945",
@@ -6505,13 +6477,6 @@
     {
      "place": "Connecticut",
      "region": "Connecticut",
-     "country": "US",
-     "fictional": false,
-     "source": "https://en.wikipedia.org/wiki/Christmas_in_Connecticut"
-    },
-    {
-     "place": "New York City",
-     "region": "New York",
      "country": "US",
      "fictional": false,
      "source": "https://en.wikipedia.org/wiki/Christmas_in_Connecticut"
@@ -6554,7 +6519,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Shot by Warner Bros.; specific filming locations not given. Worldwide figure = $3.273M domestic + $859K overseas.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13673": {
    "id": "christmas-with-the-kranks-2004",
@@ -6612,19 +6578,14 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13675": {
    "id": "frosty-the-snowman-1969",
    "title": "Frosty the Snowman",
    "year": 1969,
    "set_in": [
-    {
-     "place": "Unnamed small town",
-     "country": "US",
-     "fictional": true,
-     "source": "https://en.wikipedia.org/wiki/Frosty_the_Snowman_(TV_special)"
-    },
     {
      "place": "North Pole",
      "fictional": true,
@@ -6666,12 +6627,6 @@
      "title": "The Legend of Frosty the Snowman",
      "year": 2005,
      "source": "https://en.wikipedia.org/wiki/Frosty_the_Snowman_(TV_special)"
-    },
-    {
-     "type": "spin_off",
-     "title": "Frosty Returns",
-     "year": 1992,
-     "source": "https://en.wikipedia.org/wiki/Frosty_the_Snowman_(TV_special)"
     }
    ],
    "christmas_level": {
@@ -6682,7 +6637,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Animated Rankin/Bass TV special; animation by Mushi Production in Tokyo. Frosty Returns is only loosely tied to the original.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13764": {
    "id": "santa-claus-the-movie-1985",
@@ -6729,7 +6685,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "US gross $23.7M (no worldwide total). Budget given as a $30-50M range, so left null.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13765": {
    "id": "scrooge-1970",
@@ -6746,7 +6703,7 @@
    ],
    "filmed_in": [
     {
-     "place": "Shepperton Studios, Surrey",
+     "place": "Shepperton Studios",
      "region": "England",
      "country": "GB",
      "source": "https://en.wikipedia.org/wiki/Scrooge_(1970_film)"
@@ -6760,11 +6717,11 @@
    ],
    "facts": [
     {
-     "text": "Albert Finney got the lead after Richard Harris and Rex Harrison fell through; Finney had read the script and asked for the part.",
+     "text": "Albert Finney got the lead after Richard Harris and Rex Harrison fell through; he first said no, then changed his mind after reading the script.",
      "source": "https://en.wikipedia.org/wiki/Scrooge_(1970_film)"
     },
     {
-     "text": "Many of its Victorian street sets were recycled from the 1968 musical Oliver!",
+     "text": "Many of its Shepperton Studios sets were reused from the 1968 musical Oliver!",
      "source": "https://en.wikipedia.org/wiki/Scrooge_(1970_film)"
     }
    ],
@@ -6816,7 +6773,8 @@
    ],
    "confidence": "high",
    "notes": "Only US/Canada rentals (~$3M) reported; no worldwide gross.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "13767": {
    "id": "the-santa-clause-3-the-escape-clause-2006",
@@ -6839,7 +6797,7 @@
    ],
    "facts": [
     {
-     "text": "Jack Frost's costume was redesigned mid-development into a velvet, zoot-suit-inspired look to make him feel more menacing.",
+     "text": "Jack Frost got a new velvet, zoot-suit-style costume because the director wanted him to seem more threatening.",
      "source": "https://en.wikipedia.org/wiki/The_Santa_Clause_3:_The_Escape_Clause"
     },
     {
@@ -6863,7 +6821,7 @@
     {
      "type": "sequel",
      "title": "The Santa Clauses (Disney+ series)",
-     "year": 2022,
+     "year": null,
      "source": "https://en.wikipedia.org/wiki/The_Santa_Clause_3:_The_Escape_Clause"
     }
    ],
@@ -6879,7 +6837,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Budget not found on Wikipedia. Earned six Razzie nominations (not counted as major awards).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "14645": {
    "id": "santa-claus-is-a-stinker-1982",
@@ -6910,7 +6869,7 @@
     },
     {
      "type": "remake",
-     "title": "Mixed Nuts",
+     "title": "Mixed Nuts (loose US version using its basic plot)",
      "year": 1994,
      "source": "https://en.wikipedia.org/wiki/Santa_Claus_Is_a_Stinker"
     }
@@ -6927,7 +6886,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Filming locations not found. Wikipedia's box office figure ($10.3M) is not labeled worldwide; an odd unsourced claim about pastries on the page was skipped.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "14813": {
    "id": "mickeys-christmas-carol-1983",
@@ -6981,7 +6941,8 @@
    ],
    "confidence": "high",
    "notes": "Released theatrically as a short alongside a reissue of The Rescuers; no box office figures of its own.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "15167": {
    "id": "barbie-in-the-nutcracker-2001",
@@ -6989,9 +6950,9 @@
    "year": 2001,
    "set_in": [
     {
-     "place": "Unnamed town",
+     "place": "Germany (1890s)",
      "country": "DE",
-     "fictional": true,
+     "fictional": false,
      "source": "https://en.wikipedia.org/wiki/Barbie_in_the_Nutcracker"
     }
    ],
@@ -7028,7 +6989,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Released on VHS/DVD (Oct 2001), not theatrically; story set in 1890s Germany, no town named. Animated by Mainframe Entertainment.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "15250": {
    "id": "this-christmas-2007",
@@ -7073,14 +7035,15 @@
     "why": "A family reunion comedy-drama centered on the Christmas holiday."
    },
    "box_office": {
-    "worldwide_usd": 49800000,
+    "worldwide_usd": null,
     "budget_usd": 13000000,
     "source": "https://en.wikipedia.org/wiki/This_Christmas_(2007_film)"
    },
    "awards": [],
    "confidence": "medium",
    "notes": "Los Angeles setting is inferred from a Los Angeles River reference on Wikipedia, not stated outright. Filming sites come from a lower-tier site (Cinemaholic). $49.8M is the infobox total; domestic was about $49.1M.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "15387": {
    "id": "cosy-dens-1999",
@@ -7110,7 +7073,7 @@
    ],
    "facts": [
     {
-     "text": "The story runs from Christmas 1967 to the 1968 Soviet-led invasion, with two families split by politics living in one villa.",
+     "text": "The story runs from Christmas 1967 to the 1968 Warsaw Pact invasion, following neighbouring families on opposite sides politically.",
      "source": "https://en.wikipedia.org/wiki/Cosy_Dens"
     },
     {
@@ -7133,7 +7096,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia does not name the story's city; Prague inferred from filming article (set_in uses that, medium confidence). Box office given only in Czech crowns (~80M Kč), so omitted. Filming source is a Slovak property magazine.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "15389": {
    "id": "metropolitan-1990",
@@ -7191,7 +7155,8 @@
    ],
    "confidence": "medium",
    "notes": "Filming locations not stated on page read. Oscar year derived from the 63rd Academy Awards ceremony.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "15400": {
    "id": "mickeys-once-upon-a-christmas-1999",
@@ -7205,7 +7170,7 @@
      "source": "https://en.wikipedia.org/wiki/Mickey%27s_Once_Upon_a_Christmas"
     },
     {
-     "text": "The Donald Duck segment, where Christmas Day keeps repeating, takes its idea from an 1892 William Dean Howells story.",
+     "text": "The 'Stuck on Christmas' segment, where Christmas Day keeps repeating, was inspired by an 1892 William Dean Howells story.",
      "source": "https://en.wikipedia.org/wiki/Mickey%27s_Once_Upon_a_Christmas"
     }
    ],
@@ -7243,50 +7208,18 @@
    ],
    "confidence": "high",
    "notes": "Direct-to-video release (Nov 1999). Settings are the characters' unnamed hometown, so set_in left empty.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "15566": {
    "id": "surviving-christmas-2004",
    "title": "Surviving Christmas",
    "year": 2004,
-   "set_in": [
-    {
-     "place": "Chicago suburbs",
-     "region": "Illinois",
-     "country": "US",
-     "fictional": false,
-     "source": "https://chicagocritic.com/best-chicago-christmas-films/"
-    }
-   ],
-   "filmed_in": [
-    {
-     "place": "Chicago",
-     "region": "Illinois",
-     "country": "US",
-     "source": "https://fictionhorizon.com/surviving-christmas-all-known-filming-locations/"
-    },
-    {
-     "place": "Orange",
-     "region": "California",
-     "country": "US",
-     "source": "https://fictionhorizon.com/surviving-christmas-all-known-filming-locations/"
-    },
-    {
-     "place": "Glendale",
-     "region": "California",
-     "country": "US",
-     "source": "https://fictionhorizon.com/surviving-christmas-all-known-filming-locations/"
-    },
-    {
-     "place": "Mammoth Mountain",
-     "region": "California",
-     "country": "US",
-     "source": "https://fictionhorizon.com/surviving-christmas-all-known-filming-locations/"
-    }
-   ],
+   "set_in": [],
+   "filmed_in": [],
    "facts": [
     {
-     "text": "Ben Affleck was attached to star back in 2001, when the project was still set up at Columbia Pictures before DreamWorks released it.",
+     "text": "Ben Affleck was in talks to star as early as May 2001, when the project was still at Columbia Pictures.",
      "source": "https://en.wikipedia.org/wiki/Surviving_Christmas"
     },
     {
@@ -7307,7 +7240,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Filming list comes from a lower-reliability locations article; a Chicago critic site says it was mostly shot outside Chicagoland, so most shooting appears to be in California.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "15749": {
    "id": "while-she-was-out-2008",
@@ -7351,20 +7285,14 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Story's suburb is unnamed, so set_in left empty. Wikipedia conflicts on shoot date (2006 vs January 2007). Bryant's story was earlier adapted as a 1993 episode of The Hidden Room. BOM gross is international only.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "16274": {
    "id": "holiday-1938",
    "title": "Holiday",
    "year": 1938,
    "set_in": [
-    {
-     "place": "New York City",
-     "region": "New York",
-     "country": "US",
-     "fictional": false,
-     "source": "https://en.wikipedia.org/wiki/Holiday_(1938_film)"
-    },
     {
      "place": "New York City (Park Avenue mansion)",
      "region": "New York",
@@ -7406,13 +7334,14 @@
    "awards": [
     {
      "text": "Nominated for the Oscar for Best Art Direction",
-     "year": 1939,
+     "year": null,
      "source": "https://en.wikipedia.org/wiki/Holiday_(1938_film)"
     }
    ],
    "confidence": "medium",
    "notes": "NYC inferred from the Park Avenue mansion setting; page does not name the city outright. Box office figures not available.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "16342": {
    "id": "the-children-2008",
@@ -7435,7 +7364,7 @@
    ],
    "facts": [
     {
-     "text": "The country house scenes were shot at Cookhill Priory, a former Cistercian nunnery in the English Midlands.",
+     "text": "The country house scenes were shot at Cookhill Priory, a former Cistercian nunnery in Worcestershire.",
      "source": "https://en.wikipedia.org/wiki/The_Children_(2008_film)"
     },
     {
@@ -7452,7 +7381,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Setting is an unnamed snowy rural area (British production). Only UK opening weekend gross available (about GBP 98,000).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "16716": {
    "id": "a-christmas-carol-1999",
@@ -7498,14 +7428,15 @@
      "source": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(1999_film)"
     },
     {
-     "text": "Nominated for SAG Award for Outstanding Male Actor in a TV Movie (Patrick Stewart)",
+     "text": "Nominated for SAG Award for Outstanding Performance by a Male Actor in a Miniseries or TV Movie (Patrick Stewart)",
      "year": 2000,
      "source": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(1999_film)"
     }
    ],
    "confidence": "medium",
    "notes": "TNT TV movie (aired 5 Dec 1999). Filming locations not found before research budget ran out. SAG nomination is flagged as uncited on Wikipedia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "16938": {
    "id": "black-christmas-1974",
@@ -7556,7 +7487,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Story town not named in sources read. Sorority house was 6 Clarendon Crescent in Toronto; extra scenes on the University of Toronto campus. Won two Canadian Film Awards (1975).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "17037": {
    "id": "ill-be-home-for-christmas-1998",
@@ -7600,11 +7532,11 @@
    ],
    "facts": [
     {
-     "text": "Shot mostly around Vancouver in spring 1998, with BC towns doubling for California, New York, Nebraska and Wisconsin.",
+     "text": "Shot around British Columbia from April to June 1998, with BC locations doubling for California, New York, Nebraska and Wisconsin.",
      "source": "https://604now.com/ill-be-home-for-christmas-vancouver/"
     },
     {
-     "text": "Richmond's Fantasy Gardens stood in for the outside of a Bavarian-style inn on the road trip.",
+     "text": "Richmond's Fantasy Gardens played the outside of the Studelstrasse Inn on the road trip.",
      "source": "https://604now.com/ill-be-home-for-christmas-vancouver/"
     }
    ],
@@ -7621,7 +7553,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Gross reported only as ~$12.2M total (likely domestic). Road trip passes through several states.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "17379": {
    "id": "last-holiday-2006",
@@ -7679,7 +7612,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "US filming locations not confirmed.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "17979": {
    "id": "a-christmas-carol-2009",
@@ -7724,7 +7658,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Performance-capture animated film; capture stage location not given on Wikipedia. Budget reported as $175-200M (range, left null). Disney's third take on the novella after Mickey's Christmas Carol (1983) and The Muppet Christmas Carol (1992).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "18147": {
    "id": "unaccompanied-minors-2006",
@@ -7777,7 +7712,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia also lists Scotland among filming places; not verified, so omitted.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "18846": {
    "id": "the-little-drummer-boy-1968",
@@ -7798,7 +7734,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "The original 35mm negative was lost during a 1998 transfer, so later restorations had to rely on a 16mm print.",
+     "text": "The original 35mm negative went missing during a transfer of the film's elements, and a 16mm print was later located.",
      "source": "https://en.wikipedia.org/wiki/The_Little_Drummer_Boy_(TV_special)"
     },
     {
@@ -7827,7 +7763,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Ancient Holy Land setting; country codes left blank. Stop-motion production credited to the US and Japan; no specific studio town given.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "18988": {
    "id": "the-lion-in-winter-1968",
@@ -7918,7 +7855,8 @@
    ],
    "confidence": "high",
    "notes": "Also filmed at Carcassonne, Marloes Sands (Wales) and Saone-et-Loire. Box office figure not labeled worldwide.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "19490": {
    "id": "the-bishops-wife-1947",
@@ -7939,7 +7877,7 @@
      "source": "https://en.wikipedia.org/wiki/The_Bishop%27s_Wife"
     },
     {
-     "text": "Worried it looked too religious, some U.S. theaters renamed it Cary and the Bishop's Wife, reportedly lifting business by up to 25%.",
+     "text": "Goldwyn retitled it Cary and the Bishop's Wife in some U.S. markets, which reportedly lifted business by as much as 25%.",
      "source": "https://en.wikipedia.org/wiki/The_Bishop%27s_Wife"
     }
    ],
@@ -7979,14 +7917,15 @@
      "source": "https://en.wikipedia.org/wiki/The_Bishop%27s_Wife"
     },
     {
-     "text": "Nominated for Oscars for Best Film Editing and Best Dramatic Score",
+     "text": "Nominated for Oscars for Best Film Editing and Best Scoring of a Dramatic or Comedy Picture",
      "year": 1948,
      "source": "https://en.wikipedia.org/wiki/The_Bishop%27s_Wife"
     }
    ],
    "confidence": "high",
    "notes": "Story city isn't named on Wikipedia. Only U.S. rentals (~$3M) known, so no gross listed.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "20334": {
    "id": "the-shop-around-the-corner-1940",
@@ -8048,7 +7987,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Made at MGM; no specific filming location named. Added to the National Film Registry in 1999.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "21539": {
    "id": "the-preachers-wife-1996",
@@ -8130,13 +8070,14 @@
     },
     {
      "text": "Nominated for the Grammy for Best R&B Album",
-     "year": 1998,
+     "year": null,
      "source": "https://en.wikipedia.org/wiki/The_Preacher%27s_Wife"
     }
    ],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "21868": {
    "id": "evelyn-2002",
@@ -8163,7 +8104,7 @@
      "source": "https://en.wikipedia.org/wiki/Evelyn_(2002_film)"
     },
     {
-     "place": "Rathcorn House, Baltinglass",
+     "place": "Rathcoran House, Baltinglass",
      "region": "County Wicklow",
      "country": "IE",
      "source": "https://en.wikipedia.org/wiki/Evelyn_(2002_film)"
@@ -8195,7 +8136,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia was read via its Wikiwand mirror. It doesn't name the city, though the real case was in Dublin. Box office figures weren't retrieved because the web-fetch budget ran out. The Bray location of Ardmore Studios is general knowledge.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "23719": {
    "id": "trapped-in-paradise-1994",
@@ -8213,7 +8155,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "Written and directed by George Gallo, it flopped on release but later picked up a cult following.",
+     "text": "Written and directed by George Gallo, it was panned on release but has since picked up a cult following.",
      "source": "https://en.wikipedia.org/wiki/Trapped_in_Paradise"
     }
    ],
@@ -8230,20 +8172,14 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Unclear whether the movie's Paradise is the real Lancaster County village. Filming locations not found in reliable sources.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "23908": {
    "id": "a-midnight-clear-1992",
    "title": "A Midnight Clear",
    "year": 1992,
-   "set_in": [
-    {
-     "place": "Ardennes",
-     "region": "Ardennes",
-     "fictional": false,
-     "source": "https://en.wikipedia.org/wiki/A_Midnight_Clear"
-    }
-   ],
+   "set_in": [],
    "filmed_in": [
     {
      "place": "Park City",
@@ -8266,7 +8202,7 @@
     {
      "type": "based_on",
      "title": "A Midnight Clear (William Wharton novel)",
-     "year": 1982,
+     "year": null,
      "source": "https://en.wikipedia.org/wiki/A_Midnight_Clear"
     }
    ],
@@ -8282,7 +8218,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia places it near German lines during the Battle of the Bulge (Ardennes) without naming a country; TMDB overview says France. Box office is likely US-only. Novel year from general knowledge. Independent Spirit screenplay nomination (1993) not in the major-awards list.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "24070": {
    "id": "mixed-nuts-1994",
@@ -8307,7 +8244,7 @@
    ],
    "facts": [
     {
-     "text": "Though set in sunny Venice Beach, the interiors were shot in New York City because of a possible crew-union strike in LA.",
+     "text": "Though set in Venice, Los Angeles, its interiors were shot in New York City because a stagehands' union strike was looming.",
      "source": "https://en.wikipedia.org/wiki/Mixed_Nuts"
     },
     {
@@ -8335,7 +8272,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Only a domestic gross (~$6.8M) is reported; worldwide left null.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "24446": {
    "id": "holiday-in-handcuffs-2007",
@@ -8369,7 +8307,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "TV movie with a reported $5M budget. The family's hometown and the cabin's location aren't named.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "24863": {
    "id": "holiday-affair-1949",
@@ -8391,7 +8330,7 @@
      "source": "https://en.wikipedia.org/wiki/Holiday_Affair"
     },
     {
-     "text": "Despite its later holiday-classic status, RKO recorded a $300,000 loss on the film.",
+     "text": "RKO recorded a $300,000 loss on the film.",
      "source": "https://en.wikipedia.org/wiki/Holiday_Affair"
     }
    ],
@@ -8416,7 +8355,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Gross and budget not found; only a reported $300,000 loss. Filming locations not found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "24951": {
    "id": "prancer-1989",
@@ -8459,7 +8399,7 @@
    ],
    "facts": [
     {
-     "text": "The reindeer that played Prancer, named Boo, was pregnant during the shoot, which let her keep her antlers into late winter.",
+     "text": "The reindeer that played Prancer, named Boo, was pregnant during the shoot, so she held on to her antlers until filming wrapped.",
      "source": "https://en.wikipedia.org/wiki/Prancer_(film)"
     },
     {
@@ -8493,20 +8433,14 @@
    "awards": [],
    "confidence": "high",
    "notes": "Box office figure is as listed on Wikipedia (likely domestic).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "25338": {
    "id": "the-silent-partner-1978",
    "title": "The Silent Partner",
    "year": 1978,
-   "set_in": [
-    {
-     "place": "Toronto",
-     "region": "Ontario",
-     "country": "CA",
-     "source": "https://en.wikipedia.org/wiki/The_Silent_Partner_(1978_film)"
-    }
-   ],
+   "set_in": [],
    "filmed_in": [
     {
      "place": "Eaton Centre, Toronto",
@@ -8527,7 +8461,7 @@
      "source": "https://en.wikipedia.org/wiki/The_Silent_Partner_(1978_film)"
     },
     {
-     "text": "It was Carolco Pictures' first production, and a young John Candy plays a supporting role.",
+     "text": "It was the first film Carolco Pictures produced, and John Candy turns up in the cast as Simonson.",
      "source": "https://en.wikipedia.org/wiki/The_Silent_Partner_(1978_film)"
     }
    ],
@@ -8547,7 +8481,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Budget estimated at C$2.5M (Canadian dollars), so it's left out of the USD field. It won Canadian Film Awards, including Best Feature Film, which aren't in the major list. Wikipedia gives three wins in one place and six in another.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "25472": {
    "id": "merry-madagascar-2009",
@@ -8575,8 +8510,8 @@
    "connections": [
     {
      "type": "spin_off",
-     "title": "Madagascar",
-     "year": 2005,
+     "title": "Madagascar (film series)",
+     "year": null,
      "source": "https://en.wikipedia.org/wiki/Merry_Madagascar"
     }
    ],
@@ -8588,13 +8523,14 @@
    "awards": [
     {
      "text": "Won an Annie Award for storyboarding in a TV production",
-     "year": 2010,
+     "year": null,
      "source": "https://en.wikipedia.org/wiki/Merry_Madagascar"
     }
    ],
    "confidence": "high",
    "notes": "TV special (NBC), not a theatrical release despite batch metadata. Story falls between the first and second Madagascar films. Annie year assumed as the 2010 ceremony; Wikipedia notes six nominations, one win.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "25842": {
    "id": "a-christmas-carol-1938",
@@ -8635,7 +8571,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "An MGM studio production, filmed October to November 1938. The filming location isn't specified.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "25898": {
    "id": "babes-in-toyland-1934",
@@ -8682,7 +8619,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia says the film was a hit but gives no figures. Toyland was built on Hal Roach soundstages. The Culver City location is general knowledge.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "26319": {
    "id": "the-man-who-came-to-dinner-1941",
@@ -8718,7 +8656,7 @@
     {
      "type": "adapted_as",
      "title": "The Man Who Came to Dinner (TV adaptation with Orson Welles)",
-     "year": 1972,
+     "year": null,
      "source": "https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner_(1942_film)"
     }
    ],
@@ -8727,14 +8665,15 @@
     "why": "The chaos unfolds over the Christmas holidays, which shape several gags."
    },
    "box_office": {
-    "worldwide_usd": null,
+    "worldwide_usd": 2565000,
     "budget_usd": 1100000,
     "source": "https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner_(1942_film)"
    },
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia gives worldwide rentals of about $2.57M (rentals, not gross), so worldwide gross left null. Film released Jan 1942 (AFI dates it 1942). TV adaptation year from general knowledge; page says about 30 years later.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "26386": {
    "id": "ernest-saves-christmas-1988",
@@ -8805,7 +8744,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Domestic gross $28.2M (highest of the Ernest films); no worldwide total given.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "27230": {
    "id": "christmas-evil-1980",
@@ -8874,7 +8814,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Also known as You Better Watch Out and Terror in Toyland. No gross figures found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "27318": {
    "id": "jack-frost-1997",
@@ -8925,7 +8866,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Not the 1998 Michael Keaton family film of the same name. Shot in January 1994 and released in 1997.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "27414": {
    "id": "silent-night-deadly-night-1984",
@@ -8933,7 +8875,7 @@
    "year": 1984,
    "set_in": [
     {
-     "place": "Utah",
+     "place": "Utah (opening nursing-home scenes)",
      "region": "Utah",
      "country": "US",
      "fictional": false,
@@ -9000,7 +8942,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Gross conflicts within Wikipedia: $2.5M (infobox) vs about $3.33M reported later in the article; budget approximate. Two further sequels (4: Initiation, 5: The Toy Maker) not listed. Sequel years not on the page read.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "29244": {
    "id": "3-godfathers-1948",
@@ -9036,7 +8979,7 @@
      "source": "https://en.wikipedia.org/wiki/3_Godfathers"
     },
     {
-     "text": "Ford had already filmed the same story as a silent in 1919, a version now believed lost.",
+     "text": "An earlier silent version of the story, Marked Men (1919), starring Harry Carey Sr., is thought to be lost.",
      "source": "https://en.wikipedia.org/wiki/3_Godfathers"
     }
    ],
@@ -9084,7 +9027,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Earlier versions are other adaptations of the same Kyne story rather than strict remakes. Box office from MGM records cited by Wikipedia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "29617": {
    "id": "remember-the-night-1940",
@@ -9098,7 +9042,7 @@
      "source": "https://en.wikipedia.org/wiki/Remember_the_Night"
     },
     {
-     "place": "rural Indiana",
+     "place": "Indiana",
      "region": "Indiana",
      "country": "US",
      "source": "https://en.wikipedia.org/wiki/Remember_the_Night"
@@ -9137,7 +9081,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia says shooting finished early and $50,000 under budget but gives no totals. The filming location isn't stated.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "29822": {
    "id": "in-bed-with-santa-1999",
@@ -9179,7 +9124,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Swedish title Tomten är far till alla barnen. Made as a Sweden/Norway/Finland co-production. The setting and filming locations aren't stated.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "31388": {
    "id": "santa-with-muscles-1996",
@@ -9216,7 +9162,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Filming locations not found. Box office is the US theatrical total; no budget listed.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "32307": {
    "id": "santa-claus-conquers-the-martians-1964",
@@ -9265,7 +9212,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Famous as a 'worst movie' staple; later riffed on Mystery Science Theater 3000 (1991).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "32612": {
    "id": "the-traveler-2010",
@@ -9299,7 +9247,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "The small town is unnamed, so set_in left empty. Direct-to-video, so no box office.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "32764": {
    "id": "71-fragments-of-a-chronology-of-chance-1995",
@@ -9333,7 +9282,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia dates the premiere to Cannes, May 1994. The batch lists 1995. The article never mentions Christmas.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "34314": {
    "id": "turbulence-1997",
@@ -9382,21 +9332,14 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Only ~$11.5M (domestic) gross given; worldwide unknown. Earned two Razzie nominations (not major awards).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "36865": {
    "id": "the-disappearance-of-haruhi-suzumiya-2010",
    "title": "The Disappearance of Haruhi Suzumiya",
    "year": 2010,
-   "set_in": [
-    {
-     "place": "Nishinomiya",
-     "region": "Hyogo",
-     "country": "JP",
-     "fictional": false,
-     "source": "https://www.fun-japan.jp/en/articles/12507"
-    }
-   ],
+   "set_in": [],
    "filmed_in": [],
    "facts": [
     {
@@ -9412,13 +9355,11 @@
     {
      "type": "based_on",
      "title": "The Disappearance of Haruhi Suzumiya (Nagaru Tanigawa light novel)",
-     "year": 2004,
      "source": "https://en.wikipedia.org/wiki/The_Disappearance_of_Haruhi_Suzumiya"
     },
     {
      "type": "series",
      "title": "The Melancholy of Haruhi Suzumiya (TV anime)",
-     "year": 2006,
      "source": "https://en.wikipedia.org/wiki/The_Disappearance_of_Haruhi_Suzumiya"
     }
    ],
@@ -9430,7 +9371,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Japan gross ¥830M (no USD figure). Nishinomiya is the series' real-world backdrop per Fun Japan, not stated for the film specifically. Novel and TV years from general knowledge. Kyoto Animation production.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "38939": {
    "id": "tales-from-the-crypt-1972",
@@ -9490,7 +9432,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Budget given as £170,000 and US gross as over $3M; no worldwide figure. Christmas content is limited to the 'And All Through the House' segment.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "39507": {
    "id": "the-dead-1987",
@@ -9507,7 +9450,7 @@
    ],
    "filmed_in": [
     {
-     "place": "California Institute of the Arts soundstage, Valencia",
+     "place": "California Institute of the Arts soundstage",
      "region": "California",
      "country": "US",
      "source": "https://en.wikipedia.org/wiki/The_Dead_(1987_film)"
@@ -9525,14 +9468,14 @@
      "source": "https://en.wikipedia.org/wiki/The_Dead_(1987_film)"
     },
     {
-     "text": "Interiors were shot on a California soundstage, while a second unit filmed Dublin street scenes.",
+     "text": "Interiors were shot on a soundstage in California, while a second unit filmed exteriors on location in Dublin.",
      "source": "https://en.wikipedia.org/wiki/The_Dead_(1987_film)"
     }
    ],
    "connections": [
     {
      "type": "based_on",
-     "title": "The Dead (James Joyce short story, Dubliners)",
+     "title": "The Dead (James Joyce short story)",
      "year": 1914,
      "source": "https://en.wikipedia.org/wiki/The_Dead_(1987_film)"
     }
@@ -9560,7 +9503,8 @@
    ],
    "confidence": "high",
    "notes": "Set on 6 January 1904 (Epiphany), the end of the Christmas season. Also won Independent Spirit Awards for director and supporting actress (not in the major list).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "41171": {
    "id": "noel-2004",
@@ -9602,7 +9546,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia lists $2.2M box office without saying whether it is worldwide; left worldwide null. Only partly shot in Montreal per Wikipedia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "48395": {
    "id": "rare-exports-a-christmas-tale-2010",
@@ -9626,11 +9571,11 @@
    ],
    "facts": [
     {
-     "text": "The feature grew out of director Jalmari Helander's 2003 online short film and its 2005 follow-up.",
+     "text": "The feature grew out of a 2003 online short film and its 2005 follow-up, both from the Finnish production company Woodpecker Film.",
      "source": "https://en.wikipedia.org/wiki/Rare_Exports:_A_Christmas_Tale"
     },
     {
-     "text": "Though set in Finnish Lapland, it was shot at a former army camp turned film studio in northern Norway.",
+     "text": "It was shot at FilmCamp in Malselv, northern Norway, a former army base converted into a film production site.",
      "source": "https://www.thebarentsobserver.com/news/success-for-dark-santa-movie/383284"
     }
    ],
@@ -9660,7 +9605,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Budget given in euros (about 1.8M EUR), not converted. Won Sitges and Jussi awards (not in the major list).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "49522": {
    "id": "nativity-2009",
@@ -9685,7 +9631,7 @@
    ],
    "facts": [
     {
-     "text": "Debbie Isitt wrote and directed it, and much of the dialogue was partly improvised by the cast.",
+     "text": "Debbie Isitt wrote and directed it, and parts of the film were improvised.",
      "source": "https://en.wikipedia.org/wiki/Nativity!"
     },
     {
@@ -9727,7 +9673,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Budget and gross reported in GBP only (£1.8M budget, ~£6.4M gross), so USD fields left null. Filming page gives Coventry without specific sites.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "50393": {
    "id": "kung-fu-panda-holiday-2010",
@@ -9755,7 +9702,6 @@
     {
      "type": "spin_off",
      "title": "Kung Fu Panda",
-     "year": 2008,
      "source": "https://en.wikipedia.org/wiki/Kung_Fu_Panda_Holiday"
     }
    ],
@@ -9767,7 +9713,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "TV special. The batch lists the premiere as theaters, but Wikipedia says NBC. The Annie and Emmy history wasn't confirmed on the fetched page.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "50719": {
    "id": "silent-night-deadly-night-part-2-1987",
@@ -9824,7 +9771,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Story setting town not named on Wikipedia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "51052": {
    "id": "arthur-christmas-2011",
@@ -9888,7 +9836,8 @@
    ],
    "confidence": "high",
    "notes": "Animated (Aardman with Sony Pictures Animation), so no filming locations. Award years inferred from cited 2012 sources.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "52744": {
    "id": "falling-in-love-1984",
@@ -9897,13 +9846,6 @@
    "set_in": [
     {
      "place": "New York City",
-     "region": "New York",
-     "country": "US",
-     "fictional": false,
-     "source": "https://en.wikipedia.org/wiki/Falling_in_Love_(1984_film)"
-    },
-    {
-     "place": "Dobbs Ferry",
      "region": "New York",
      "country": "US",
      "fictional": false,
@@ -9953,7 +9895,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Only domestic gross listed ($11.1M).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "52844": {
    "id": "it-happened-on-fifth-avenue-1947",
@@ -10010,13 +9953,13 @@
    "awards": [
     {
      "text": "Nominated for the Oscar for Best Story",
-     "year": 1948,
      "source": "https://en.wikipedia.org/wiki/It_Happened_on_5th_Avenue"
     }
    ],
    "confidence": "high",
    "notes": "Budget was 'more than $1.2M'. Wikipedia estimates the return at $1.8M, but it's unclear if that's gross or rentals, so it's left out. It was Allied Artists' first production. It lost the Best Story Oscar to Miracle on 34th Street.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "55465": {
    "id": "a-very-harold-kumar-christmas-2011",
@@ -10080,7 +10023,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia gross figures ($35.4M vs $36.2M) look North American only. A Detroit paper says Detroit-area shooting stood in for New Jersey suburbs.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "58013": {
    "id": "the-santa-claus-gang-2010",
@@ -10120,7 +10064,7 @@
      "source": "https://www.ilgiornale.it/news/cinema/banda-dei-babbi-natale-natale-secondo-aldo-giovanni-e-2258242.html"
     },
     {
-     "text": "A border-crossing scene was shot at the customs post in Bizzarone, near Como, standing in for the trip to Switzerland.",
+     "text": "Giovanni's repeated trips into Switzerland were filmed at the border crossing in Bizzarone, near Como.",
      "source": "https://italyformovies.com/film-serie-tv-games/detail/6867/la-banda-dei-babbi-natale"
     }
    ],
@@ -10144,7 +10088,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Original title La banda dei Babbi Natale. Its only nominations were three Nastro d'Argento nods, which aren't major awards for this list. The German remake is reported via Coming Soon and calls for low confidence.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "79113": {
    "id": "a-princess-for-christmas-2011",
@@ -10166,13 +10111,13 @@
    ],
    "filmed_in": [
     {
-     "place": "Peleș Castle, Sinaia",
+     "place": "Peleș Castle",
      "region": "Prahova",
      "country": "RO",
      "source": "https://en.wikipedia.org/wiki/A_Princess_for_Christmas"
     },
     {
-     "place": "Bucharest (MediaPro Studios, Bragadiru Palace)",
+     "place": "MediaPro Studios, Bucharest; Bragadiru Palace",
      "region": "Bucharest",
      "country": "RO",
      "source": "https://en.wikipedia.org/wiki/A_Princess_for_Christmas"
@@ -10185,7 +10130,7 @@
    ],
    "facts": [
     {
-     "text": "Writer-director Michael Damian first floated the idea in 2008 under the title Christmas at Castlebury Hall.",
+     "text": "In August 2008, writer-director Michael Damian said he was writing a screenplay called Christmas at Castlebury Hall.",
      "source": "https://en.wikipedia.org/wiki/A_Princess_for_Christmas"
     },
     {
@@ -10202,7 +10147,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Hallmark Channel TV movie (premiered Dec 3, 2011). Also known as A Christmas Princess (UK) and Christmas at Castlebury Hall (Canada). Peleș Castle is in Sinaia; town names for the castles are not on the page.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "79218": {
    "id": "ice-age-a-mammoth-christmas-2011",
@@ -10230,13 +10176,11 @@
     {
      "type": "series",
      "title": "Ice Age: Dawn of the Dinosaurs",
-     "year": 2009,
      "source": "https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas"
     },
     {
      "type": "series",
      "title": "Ice Age: Continental Drift",
-     "year": 2012,
      "source": "https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas"
     }
    ],
@@ -10247,14 +10191,14 @@
    "box_office": null,
    "awards": [
     {
-     "text": "Nominated for the Annie Award for Best Animated Special Production",
-     "year": 2012,
+     "text": "Nominated for the Annie Award for Best Animated Special Production (39th Annie Awards)",
      "source": "https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas"
     }
    ],
    "confidence": "high",
    "notes": "A half-hour TV special that premiered on Fox (Nov 24, 2011), not a theatrical release; no box office.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "81188": {
    "id": "rise-of-the-guardians-2012",
@@ -10267,14 +10211,7 @@
      "source": "https://en.wikipedia.org/wiki/Rise_of_the_Guardians"
     }
    ],
-   "filmed_in": [
-    {
-     "place": "Glendale",
-     "region": "California",
-     "country": "US",
-     "source": "https://en.wikipedia.org/wiki/Rise_of_the_Guardians"
-    }
-   ],
+   "filmed_in": [],
    "facts": [
     {
      "text": "Leonardo DiCaprio was first announced as the voice of Jack Frost in 2009 but later dropped out.",
@@ -10326,21 +10263,14 @@
    ],
    "confidence": "medium",
    "notes": "filmed_in is DreamWorks Animation's home base (an animated film, no location shoot). The kids' hometown is not named on the sources read.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "81393": {
    "id": "12-dates-of-christmas-2011",
    "title": "12 Dates of Christmas",
    "year": 2011,
-   "set_in": [
-    {
-     "place": "Brooklyn",
-     "region": "New York",
-     "country": "US",
-     "fictional": false,
-     "source": "https://en.wikipedia.org/wiki/12_Dates_of_Christmas"
-    }
-   ],
+   "set_in": [],
    "filmed_in": [],
    "facts": [
     {
@@ -10348,7 +10278,7 @@
      "source": "https://scifivision.com/interviews/496-smart-a-gosselaar-on-q12-dates-of-christmasq"
     },
     {
-     "text": "The crew split the story into 12 chunks, one per repeated date, to keep continuity straight.",
+     "text": "The production broke the story into 12 sections, one for each repeated date.",
      "source": "https://scifivision.com/interviews/496-smart-a-gosselaar-on-q12-dates-of-christmasq"
     }
    ],
@@ -10361,7 +10291,8 @@
    "awards": [],
    "confidence": "low",
    "notes": "ABC Family TV movie (Dec 11, 2011). Brooklyn setting is inferred from a Prospect Park reference; filming location not found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "81440": {
    "id": "good-luck-charlie-its-christmas-2011",
@@ -10419,9 +10350,8 @@
    ],
    "connections": [
     {
-     "type": "spin_off",
-     "title": "Good Luck Charlie",
-     "year": 2010,
+     "type": "based_on",
+     "title": "Good Luck Charlie (TV series)",
      "source": "https://en.wikipedia.org/wiki/Good_Luck_Charlie,_It%27s_Christmas!"
     }
    ],
@@ -10433,7 +10363,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "TV movie set between seasons 2 and 3 of the series. In the UK it was titled Good Luck Charlie: The Road Trip Movie. The family's Denver home comes from the series and isn't stated as a story location on the page.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "91417": {
    "id": "dragons-gift-of-the-night-fury-2011",
@@ -10473,7 +10404,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia lists a DVD/Blu-ray debut (Nov 2011, with Book of Dragons), not a theatrical run as the batch metadata says.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "134375": {
    "id": "home-alone-the-holiday-heist-2012",
@@ -10488,14 +10420,7 @@
      "source": "https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
     }
    ],
-   "filmed_in": [
-    {
-     "place": "Winnipeg",
-     "region": "Manitoba",
-     "country": "CA",
-     "source": "https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
-    }
-   ],
+   "filmed_in": [],
    "facts": [
     {
      "text": "Its working title was Home Alone: Alone in the Dark.",
@@ -10528,7 +10453,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Winnipeg filming is based on a cited news headline only.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "139455": {
    "id": "silent-night-2012",
@@ -10539,7 +10465,6 @@
      "place": "Cryer",
      "region": "Wisconsin",
      "country": "US",
-     "fictional": true,
      "source": "https://en.wikipedia.org/wiki/Silent_Night_(2012_film)"
     }
    ],
@@ -10577,7 +10502,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "146304": {
    "id": "the-best-man-holiday-2013",
@@ -10628,7 +10554,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Story centers on Lance's mansion; sources reviewed don't name the city (New York area implied). NAACP Image Award nominations not counted as major.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "154030": {
    "id": "the-tower-2012",
@@ -10656,7 +10583,7 @@
      "source": "https://en.wikipedia.org/wiki/The_Tower_(2012_South_Korean_film)"
     },
     {
-     "text": "The director drew on The Towering Inferno and on his teenage memory of first seeing Seoul's 63 Building.",
+     "text": "The director drew on The Towering Inferno and on first seeing Seoul's 63 Building as a middle-school student.",
      "source": "https://en.wikipedia.org/wiki/The_Tower_(2012_South_Korean_film)"
     }
    ],
@@ -10673,7 +10600,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Tower Sky is a fictional twin-tower complex; Wikipedia gives both 108 and 120 stories. Goyang was used for the flooded 80th-floor water scenes; most else was built on sets. Won a Grand Bell technical (VFX) award in 2013, not on the major-awards list.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "174311": {
    "id": "all-is-bright-2013",
@@ -10700,12 +10628,6 @@
      "place": "Greenpoint, Brooklyn",
      "region": "New York",
      "country": "US",
-     "source": "https://en.wikipedia.org/wiki/All_Is_Bright"
-    },
-    {
-     "place": "Quebec (Autoroute 40)",
-     "region": "Quebec",
-     "country": "CA",
      "source": "https://en.wikipedia.org/wiki/All_Is_Bright"
     },
     {
@@ -10738,7 +10660,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Quebec hometown is unnamed. Quebec filming described by Wikipedia as apparent, not confirmed. Tiny box office reflects a very limited release.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "175555": {
    "id": "a-madea-christmas-2013",
@@ -10780,7 +10703,7 @@
    "connections": [
     {
      "type": "based_on",
-     "title": "A Madea Christmas (Tyler Perry stage play)",
+     "title": "A Madea Christmas (by Tyler Perry)",
      "source": "https://en.wikipedia.org/wiki/A_Madea_Christmas_(film)"
     },
     {
@@ -10801,7 +10724,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Only Razzie recognition (won Worst Actress for Perry), which is outside the major-awards list. Wikipedia says based on Perry's 'A Madea Christmas' without stating it's the stage play.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "244534": {
    "id": "happy-christmas-2014",
@@ -10839,7 +10763,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia doesn't name a filming location. Its only nomination was Sundance's Grand Jury Prize, which isn't a major award for this list.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "250535": {
    "id": "get-santa-2014",
@@ -10897,7 +10822,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Other filming sites listed: Wetherby and Bradford in Yorkshire.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "256835": {
    "id": "toy-story-that-time-forgot-2014",
@@ -10908,10 +10834,6 @@
    "facts": [
     {
      "text": "Began as a planned six-minute short before John Lasseter suggested a full holiday special.",
-     "source": "https://en.wikipedia.org/wiki/Toy_Story_That_Time_Forgot"
-    },
-    {
-     "text": "The Battlesaurs were designed as if they were a real cartoon and toy line.",
      "source": "https://en.wikipedia.org/wiki/Toy_Story_That_Time_Forgot"
     }
    ],
@@ -10931,7 +10853,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Set at a friend's house during a Dec 27 play date; no real place. Aired on ABC Dec 2, 2014.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "258480": {
    "id": "carol-2015",
@@ -11011,7 +10934,8 @@
    ],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "286532": {
    "id": "a-merry-friggin-christmas-2014",
@@ -11045,7 +10969,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Also released as A Merry Christmas Miracle. Box Office Mojo lists no gross figures.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "287903": {
    "id": "krampus-2015",
@@ -11069,14 +10994,7 @@
      "source": "https://en.wikipedia.org/wiki/Krampus_(film)"
     }
    ],
-   "connections": [
-    {
-     "type": "prequel",
-     "title": "Krampus: Shadow of Saint Nicholas (graphic novel)",
-     "year": 2015,
-     "source": "https://en.wikipedia.org/wiki/Krampus_(film)"
-    }
-   ],
+   "connections": [],
    "christmas_level": {
     "value": 4,
     "why": "A Christmas-folklore demon punishes a family who lost the holiday spirit."
@@ -11089,7 +11007,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Story town and state are not named. Stone Street Studios is in Wellington, NZ (city not stated on page read). Saturn/Empire horror nominations only.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "295151": {
    "id": "let-it-snow-2019",
@@ -11143,7 +11062,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Laurel, Illinois treated as a made-up town (not stated outright).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "295884": {
    "id": "saving-christmas-2014",
@@ -11153,7 +11073,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "It swept the 2015 Golden Raspberry Awards, taking Worst Picture and Worst Actor among four wins.",
+     "text": "At the 2015 Golden Raspberry Awards it won four of its six nominations, including Worst Picture and Worst Actor for Kirk Cameron.",
      "source": "https://en.wikipedia.org/wiki/Saving_Christmas"
     },
     {
@@ -11174,7 +11094,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Box office given as $2.8M (infobox) or $2.7M (text). Setting and filming location not stated.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "296100": {
    "id": "the-night-before-2015",
@@ -11219,49 +11140,19 @@
    "awards": [],
    "confidence": "high",
    "notes": "Budget $25M (infobox range $25-33M).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "299584": {
    "id": "christmas-under-wraps-2014",
    "title": "Christmas Under Wraps",
    "year": 2014,
-   "set_in": [
-    {
-     "place": "Garland",
-     "region": "Alaska",
-     "country": "US",
-     "fictional": true,
-     "source": "https://www.ksl.com/article/50528324/10-christmas-movies-that-were-filmed-in-utah"
-    }
-   ],
-   "filmed_in": [
-    {
-     "place": "Heber City",
-     "region": "Utah",
-     "country": "US",
-     "source": "https://www.ksl.com/article/50528324/10-christmas-movies-that-were-filmed-in-utah"
-    },
-    {
-     "place": "Payson",
-     "region": "Utah",
-     "country": "US",
-     "source": "https://www.ksl.com/article/50528324/10-christmas-movies-that-were-filmed-in-utah"
-    },
-    {
-     "place": "Salt Lake City",
-     "region": "Utah",
-     "country": "US",
-     "source": "https://www.ksl.com/article/50528324/10-christmas-movies-that-were-filmed-in-utah"
-    }
-   ],
+   "set_in": [],
+   "filmed_in": [],
    "facts": [
     {
-     "text": "Its November 2014 premiere drew 5.8 million viewers, a Hallmark Channel record at the time.",
+     "text": "Its November 29, 2014 telecast drew 5.8 million viewers, a Hallmark Channel record at the time.",
      "source": "https://www.nexttv.com/news/christmas-under-wraps-sets-hallmark-ratings-mark-385958"
-    },
-    {
-     "text": "Though the story is set in Alaska, the movie was shot in Utah.",
-     "source": "https://www.ksl.com/article/50528324/10-christmas-movies-that-were-filmed-in-utah"
     }
    ],
    "connections": [],
@@ -11273,7 +11164,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Utah filming towns come from a KSL article that cites IMDb.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "308084": {
    "id": "tangerine-2015",
@@ -11324,7 +11216,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia lists $935,984 gross without saying if it is worldwide. Won Independent Spirit and Gotham awards (not in the major list).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "311539": {
    "id": "a-christmas-horror-story-2015",
@@ -11333,11 +11226,6 @@
    "set_in": [
     {
      "place": "Bailey Downs",
-     "fictional": true,
-     "source": "https://en.wikipedia.org/wiki/A_Christmas_Horror_Story"
-    },
-    {
-     "place": "North Pole",
      "fictional": true,
      "source": "https://en.wikipedia.org/wiki/A_Christmas_Horror_Story"
     }
@@ -11369,7 +11257,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia mirror names Bailey Downs but not its region; North Pole segment (Santa vs. zombie elves) is widely known but only lightly sourced here. Bailey Downs is the same fictional suburb as in Ginger Snaps, not confirmed by the page read.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "315623": {
    "id": "doctor-who-the-doctor-the-widow-and-the-wardrobe-2011",
@@ -11377,8 +11266,7 @@
    "year": 2011,
    "set_in": [
     {
-     "place": "Arwell family home, England (1941)",
-     "region": "England",
+     "place": "Arwell family home, Britain (1941)",
      "country": "GB",
      "fictional": true,
      "source": "https://en.wikipedia.org/wiki/The_Doctor,_the_Widow_and_the_Wardrobe"
@@ -11441,7 +11329,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "TV Christmas special (BBC One, 25 Dec 2011). Sources disagree slightly on the year in the summary (batch says 1938; Wikipedia's story runs from 1938 into Christmas 1941).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "317190": {
    "id": "doctor-who-the-next-doctor-2008",
@@ -11496,7 +11385,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Story set at Christmas 1851. Nominated for a Hugo and a VES award (not on the major-awards list).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "323262": {
    "id": "holidays-2016",
@@ -11523,7 +11413,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Anthology of eight holiday segments; settings vary by segment and filming locations were not found. Limited theatrical release alongside VOD; no box office data.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "331482": {
    "id": "little-women-2019",
@@ -11629,21 +11520,14 @@
    ],
    "confidence": "high",
    "notes": "Worldwide gross listed as $218.9M in text and $220.1M in infobox.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "333348": {
    "id": "love-the-coopers-2015",
    "title": "Love the Coopers",
    "year": 2015,
-   "set_in": [
-    {
-     "place": "Pittsburgh",
-     "region": "Pennsylvania",
-     "country": "US",
-     "fictional": false,
-     "source": "https://www.library.cmu.edu/about/news/2023-12/pittsburgh-holiday-movies"
-    }
-   ],
+   "set_in": [],
    "filmed_in": [
     {
      "place": "Pittsburgh",
@@ -11687,7 +11571,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Pittsburgh setting comes from a CMU Libraries roundup describing city landmarks on screen; Wikipedia only states it was filmed there.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "338964": {
    "id": "bad-santa-2-2016",
@@ -11745,7 +11630,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Worldwide gross conflicts on Wikipedia ($24.1M infobox vs $23.2M text).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "340402": {
    "id": "almost-christmas-2016",
@@ -11791,7 +11677,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia lists $42.6M box office without labeling it worldwide.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "355547": {
    "id": "the-star-2017",
@@ -11816,7 +11703,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "The Jim Henson Company first developed the story in the late 1990s, partly inspired by the movie Babe.",
+     "text": "The Jim Henson Company first developed the script in the late 1990s, partly prompted by the success of the 1995 film Babe.",
      "source": "https://en.wikipedia.org/wiki/The_Star_(2017_film)"
     },
     {
@@ -11848,7 +11735,8 @@
    ],
    "confidence": "high",
    "notes": "Animated (Cinesite); no filming location. Award years given as ceremony years (75th Golden Globes, Jan 2018).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "360603": {
    "id": "crown-for-christmas-2015",
@@ -11875,11 +11763,11 @@
    ],
    "facts": [
     {
-     "text": "Co-writer Michael Damian, a 1980s pop singer, also wrote Hallmark's royal holiday films A Princess for Christmas and A Royal Christmas.",
+     "text": "Its story came from former 1980s pop singer Michael Damian, who also wrote the royal holiday movies A Princess for Christmas and A Royal Christmas.",
      "source": "https://en.wikipedia.org/wiki/Crown_for_Christmas"
     },
     {
-     "text": "It was shot in Europe, in Romania and Slovenia, rather than the usual Canadian Hallmark locations.",
+     "text": "It was filmed in Europe, in Romania and Slovenia.",
      "source": "https://en.wikipedia.org/wiki/Crown_for_Christmas"
     }
    ],
@@ -11892,7 +11780,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Winshire is a fictional European kingdom; the heroine starts out in New York per the batch overview (Wikipedia does not confirm). Specific castles not named.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "360920": {
    "id": "the-grinch-2018",
@@ -11934,18 +11823,6 @@
      "title": "How the Grinch Stole Christmas! (Dr. Seuss book)",
      "year": 1957,
      "source": "https://en.wikipedia.org/wiki/The_Grinch_(film)"
-    },
-    {
-     "type": "remake_of",
-     "title": "How the Grinch Stole Christmas! (TV special)",
-     "year": 1966,
-     "source": "https://en.wikipedia.org/wiki/The_Grinch_(film)"
-    },
-    {
-     "type": "remake_of",
-     "title": "How the Grinch Stole Christmas (live-action film)",
-     "year": 2000,
-     "source": "https://en.wikipedia.org/wiki/The_Grinch_(film)"
     }
    ],
    "christmas_level": {
@@ -11971,7 +11848,8 @@
    ],
    "confidence": "high",
    "notes": "Book year 1957 not stated on the page read (well-established). Animated film: filmed_in is the animation studio.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "363483": {
    "id": "12-gifts-of-christmas-2015",
@@ -11992,7 +11870,7 @@
      "source": "https://en.wikipedia.org/wiki/12_Gifts_of_Christmas"
     },
     {
-     "text": "Former General Hospital star Donna Mills plays the mother of Marc, the executive lead.",
+     "text": "Donna Mills plays Joyce Rehnquist, mother of the male lead Marc, played by Aaron O'Connell.",
      "source": "https://en.wikipedia.org/wiki/12_Gifts_of_Christmas"
     }
    ],
@@ -12005,7 +11883,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Hallmark Channel premiere Nov 26, 2015. Setting inferred from Wikipedia calling the lead a New York City personal shopper; not stated outright.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "364067": {
    "id": "a-very-murray-christmas-2015",
@@ -12051,7 +11930,8 @@
    ],
    "confidence": "high",
    "notes": "Filming location not stated in sources read.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "367544": {
    "id": "the-spirit-of-christmas-2015",
@@ -12075,7 +11955,7 @@
    ],
    "facts": [
     {
-     "text": "The ghostly innkeeper can take human form for only twelve days each year leading up to Christmas.",
+     "text": "Each year the ghostly innkeeper Daniel takes human form twelve days before Christmas.",
      "source": "https://mylifetime.com/movies/the-spirit-of-christmas"
     },
     {
@@ -12092,7 +11972,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Lifetime TV movie. The Vermont town isn't named.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "371759": {
    "id": "doctor-who-the-husbands-of-river-song-2015",
@@ -12156,7 +12037,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Won a Saturn Award (not on the major-awards list). TV special, BBC One 25 Dec 2015.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "384682": {
    "id": "office-christmas-party-2016",
@@ -12213,7 +12095,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "396940": {
    "id": "super-dark-times-2017",
@@ -12259,7 +12142,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia does not mention Christmas; inclusion on a Christmas list is questionable. Gross is the reported total (limited release). Saturn and Independent Spirit nominations exist but are outside the major-awards list.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "406994": {
    "id": "better-watch-out-2017",
@@ -12297,7 +12181,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Story is set in an unnamed American suburb.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "410314": {
    "id": "a-wish-for-christmas-2016",
@@ -12324,7 +12209,8 @@
    "awards": [],
    "confidence": "low",
    "notes": "Could not verify setting or filming location (no Wikipedia article; IMDb blocked; search budget used up). Lead's surname conflicts: Shaw on Hallmark page, Thomas on Chabert's Wikipedia page. Network listed as Hallmark Channel on her Wikipedia page; the official page sits on the Hallmark Mystery site.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "413990": {
    "id": "pottersville-2017",
@@ -12334,7 +12220,6 @@
     {
      "place": "Pottersville",
      "country": "US",
-     "fictional": true,
      "source": "https://en.wikipedia.org/wiki/Pottersville_(film)"
     }
    ],
@@ -12371,7 +12256,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia credits Rodney Buyea as director, while the batch lists Seth Henrikson. State of the fictional town is not named. Had a limited theatrical run before streaming.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "419680": {
    "id": "daddys-home-2-2017",
@@ -12412,7 +12298,7 @@
    ],
    "facts": [
     {
-     "text": "The movie the families watch at the theater, Missile Tow, is a fake film featuring Liam Neeson as himself.",
+     "text": "At the theater the families watch Missile Tow, a holiday action comedy starring Liam Neeson.",
      "source": "https://en.wikipedia.org/wiki/Daddy%27s_Home_2"
     },
     {
@@ -12440,7 +12326,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Story location (town/cabin) not named on page read. Mel Gibson won a Razzie - not a major award. Budget $69-70M.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "426543": {
    "id": "the-nutcracker-and-the-four-realms-2018",
@@ -12475,7 +12362,7 @@
    ],
    "facts": [
     {
-     "text": "Joe Johnston shares directing credit because he took over reshoots when Lasse Hallstrom became unavailable.",
+     "text": "Joe Johnston directed reshoots when Lasse Hallstrom was unavailable, and the two agreed to share directing credit.",
      "source": "https://en.wikipedia.org/wiki/The_Nutcracker_and_the_Four_Realms"
     },
     {
@@ -12515,7 +12402,8 @@
    ],
    "confidence": "high",
    "notes": "Budget given as $120-133M range; low end used. Studio loss estimates conflict.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "431530": {
    "id": "a-bad-moms-christmas-2017",
@@ -12567,7 +12455,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Setting from a Chicago review; city vs suburb not specified.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "449755": {
    "id": "christmas-inheritance-2017",
@@ -12612,7 +12501,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia does not name a specific state for Snow Falls, only New England.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "450322": {
    "id": "the-man-who-invented-christmas-2017",
@@ -12643,11 +12533,11 @@
    ],
    "facts": [
     {
-     "text": "Victorian London was recreated in Ireland, on Dublin's Georgian streets and at Ardmore Studios in Wicklow.",
+     "text": "It was filmed in Ireland, at Ardmore Studios in County Wicklow and on location around Dublin, including Henrietta Street.",
      "source": "https://en.wikipedia.org/wiki/The_Man_Who_Invented_Christmas_(film)"
     },
     {
-     "text": "Dan Stevens said he deliberately avoided playing Dickens as the bearded elder statesman of later portraits.",
+     "text": "Dan Stevens said he wanted to avoid portraying Dickens as an old, bearded sage.",
      "source": "https://en.wikipedia.org/wiki/The_Man_Who_Invented_Christmas_(film)"
     }
    ],
@@ -12671,7 +12561,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "$8.6M gross not explicitly labeled worldwide; budget not found. Set in 1843.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "451500": {
    "id": "christmas-co-2017",
@@ -12701,7 +12592,7 @@
    ],
    "facts": [
     {
-     "text": "Alain Chabat's daughter Louise plays every one of Santa's elves.",
+     "text": "Louise Chabat plays all of the female elves, while Bruno Sanches plays Magnus and the other male elves.",
      "source": "https://fr.wikipedia.org/wiki/Santa_et_Cie"
     },
     {
@@ -12722,7 +12613,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "French title Santa & Cie (Noël & Cie in Quebec). Filming began in Paris and finished elsewhere in Île-de-France. French Wikipedia counts about 2.82 million admissions worldwide; English Wikipedia page not found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "454467": {
    "id": "noelle-2019",
@@ -12780,7 +12672,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Disney+ original (Nov 12, 2019). Phoenix shelter exterior was a Vancouver church.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "460793": {
    "id": "olafs-frozen-adventure-2017",
@@ -12796,7 +12689,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "Meant for TV, it went to theaters before Coco; complaints about its length led Mexican cinemas to pull it.",
+     "text": "First announced as a TV special, it was released in theaters instead; Mexican cinemas pulled it after audiences complained about its length.",
      "source": "https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure"
     },
     {
@@ -12832,7 +12725,8 @@
    ],
    "confidence": "high",
    "notes": "Theatrical run was as a short before Coco; no standalone box office.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "461928": {
    "id": "anna-and-the-apocalypse-2018",
@@ -12881,7 +12775,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Infobox box office $673,523 but scope unclear, so left null. BAFTA Scotland nominations not counted as major.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "474764": {
    "id": "the-lodge-2020",
@@ -12922,7 +12817,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia gross conflicts ($2.68M text vs $3.2M infobox); filmed at a golf resort closed for winter outside Montreal.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "483104": {
    "id": "a-christmas-prince-2017",
@@ -12958,7 +12854,7 @@
    ],
    "facts": [
     {
-     "text": "More palace interiors were shot in Bucharest, about two hours away, at sites like Cotroceni and Bragadiru Palace.",
+     "text": "Other scenes were shot in Bucharest, about two hours from Sinaia, at places such as Bragadiru Palace and the Cotroceni National Museum.",
      "source": "https://en.wikipedia.org/wiki/A_Christmas_Prince"
     }
    ],
@@ -12984,7 +12880,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix original.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "485504": {
    "id": "el-camino-christmas-2017",
@@ -13026,7 +12923,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "492452": {
    "id": "ben-is-back-2018",
@@ -13059,7 +12957,7 @@
      "source": "https://en.wikipedia.org/wiki/Ben_Is_Back"
     },
     {
-     "text": "Shooting began in December 2017 around towns in Westchester and Rockland counties, New York.",
+     "text": "Filming began on December 5, 2017, in New York towns including Yonkers, Larchmont, Haverstraw and New City.",
      "source": "https://en.wikipedia.org/wiki/Ben_Is_Back"
     }
    ],
@@ -13076,7 +12974,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Story town not named on Wikipedia, so set_in left empty. Gross ($12.6M) not explicitly labeled worldwide. Only minor critics' awards found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "495151": {
    "id": "doctor-who-twice-upon-a-time-2017",
@@ -13120,7 +13019,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Aired on BBC One on 25 Dec 2017 to 7.92M total viewers. It was a Hugo finalist and a Saturn nominee, which aren't in the major list. The filming location isn't stated.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "505063": {
    "id": "await-further-instructions-2018",
@@ -13158,7 +13058,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Story setting is a family home; no town named. US release via Shudder; tiny theatrical gross (about $3,618).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "507903": {
    "id": "spoiler-alert-2022",
@@ -13183,7 +13084,7 @@
    ],
    "facts": [
     {
-     "text": "Christmas recurs as a milestone marker, with the couple's holidays tracking their relationship over the years.",
+     "text": "Christmas marks key moments: Kit first shows signs of illness around the couple's thirteenth Christmas, and they later share a final Christmas together.",
      "source": "https://en.wikipedia.org/wiki/Spoiler_Alert_(film)"
     },
     {
@@ -13207,7 +13108,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia gives a $1.4M gross without saying whether it is worldwide; left null. Real-life story.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "508965": {
    "id": "klaus-2019",
@@ -13231,7 +13133,7 @@
    ],
    "facts": [
     {
-     "text": "Though it looks partly 3D, it's hand-drawn 2D animation given rich lighting and texture by special in-house tools.",
+     "text": "It's traditionally hand-drawn animation, with volumetric lighting and texture layered on for a distinctive look.",
      "source": "https://en.wikipedia.org/wiki/Klaus_(film)"
     },
     {
@@ -13268,7 +13170,8 @@
    ],
    "confidence": "high",
    "notes": "Mainly a Netflix release with only a limited theatrical run; no gross reported.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "520172": {
    "id": "happiest-season-2020",
@@ -13309,7 +13212,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Released on Hulu instead of theaters. Won a GLAAD Media Award (2021). Setting source names Pittsburgh but not the parents' neighborhood; Duquesne Incline and the Point appear.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "525041": {
    "id": "a-christmas-prince-the-royal-wedding-2018",
@@ -13361,7 +13265,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Aldovia is a made-up European kingdom; no specific castle named on the page read.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "527435": {
    "id": "the-christmas-chronicles-2018",
@@ -13400,7 +13305,7 @@
      "source": "https://en.wikipedia.org/wiki/The_Christmas_Chronicles"
     },
     {
-     "text": "Kurt Russell sings lead in a jailhouse rock number backed by Little Steven and the Disciples of Soul.",
+     "text": "In a jailhouse scene, Kurt Russell sings lead on a cover of Elvis's 'Santa Claus Is Back in Town', backed by Little Steven and the Disciples of Soul.",
      "source": "https://en.wikipedia.org/wiki/The_Christmas_Chronicles"
     }
    ],
@@ -13420,7 +13325,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix release.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "531438": {
    "id": "holiday-in-the-wild-2019",
@@ -13486,28 +13392,15 @@
    "awards": [],
    "confidence": "high",
    "notes": "Region names for Hoedspruit/Drakensberg added from general geography.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "539181": {
    "id": "relic-2020",
    "title": "Relic",
    "year": 2020,
-   "set_in": [
-    {
-     "place": "Rural Victoria",
-     "region": "Victoria",
-     "country": "AU",
-     "source": "https://thecinemaholic.com/relic-filming-locations"
-    }
-   ],
-   "filmed_in": [
-    {
-     "place": "Melbourne",
-     "region": "Victoria",
-     "country": "AU",
-     "source": "https://thecinemaholic.com/relic-filming-locations"
-    }
-   ],
+   "set_in": [],
+   "filmed_in": [],
    "facts": [
     {
      "text": "The film was shot in just 30 days in late 2018.",
@@ -13537,7 +13430,8 @@
    ],
    "confidence": "low",
    "notes": "Wikipedia does not mention Christmas or name a story location; setting and filming city come from a listicle citing IMDb. Six AACTA nominations.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "549053": {
    "id": "last-christmas-2019",
@@ -13595,33 +13489,16 @@
    "awards": [],
    "confidence": "high",
    "notes": "Worldwide gross conflicts ($123.4M infobox vs $121.6M text). Budget $25-30M range.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "550385": {
    "id": "christmas-with-a-view-2018",
    "title": "Christmas with a View",
    "year": 2018,
    "set_in": [],
-   "filmed_in": [
-    {
-     "place": "Barrie",
-     "region": "Ontario",
-     "country": "CA",
-     "source": "https://republicworld.com/entertainment/hollywood/where-is-christmas-with-a-view-filmed-list-of-locations-where-2018-rom-com-was-shot"
-    },
-    {
-     "place": "Horseshoe Resort (near Barrie)",
-     "region": "Ontario",
-     "country": "CA",
-     "source": "https://republicworld.com/entertainment/hollywood/where-is-christmas-with-a-view-filmed-list-of-locations-where-2018-rom-com-was-shot"
-    }
-   ],
-   "facts": [
-    {
-     "text": "Much of it was shot around Barrie, Ontario, including Horseshoe Resort, and the article notes the lead actor grew up there.",
-     "source": "https://republicworld.com/entertainment/hollywood/where-is-christmas-with-a-view-filmed-list-of-locations-where-2018-rom-com-was-shot"
-    }
-   ],
+   "filmed_in": [],
+   "facts": [],
    "connections": [],
    "christmas_level": {
     "value": 4,
@@ -13631,7 +13508,8 @@
    "awards": [],
    "confidence": "low",
    "notes": "Story takes place at a fictional ski resort (Thunder Mountain per TMDB overview); no source names its town, so set_in left empty. Filming info from an Indian entertainment news site.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "551808": {
    "id": "black-christmas-2019",
@@ -13694,7 +13572,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Story setting is a fictional college; no real city or state named.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "555850": {
    "id": "the-holiday-calendar-2018",
@@ -13741,7 +13620,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "The story's small town is not clearly named; Wikipedia ties it to Niagara-on-the-Lake, the main filming town, so set_in left empty.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "556803": {
    "id": "the-princess-switch-2018",
@@ -13770,7 +13650,7 @@
    ],
    "facts": [
     {
-     "text": "The royal palace scenes were shot at Karolyi Castle in the small Romanian town of Carei.",
+     "text": "The palace scenes were filmed at Karolyi Castle in Carei, Romania, where most of the movie was shot.",
      "source": "https://en.wikipedia.org/wiki/The_Princess_Switch"
     },
     {
@@ -13806,7 +13686,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix original (Nov 16, 2018).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "576920": {
    "id": "silver-skates-2020",
@@ -13823,7 +13704,7 @@
    ],
    "filmed_in": [
     {
-     "place": "Saint Petersburg (Peter and Paul Fortress, Yusupov Palace, Moyka River)",
+     "place": "Saint Petersburg (Peter and Paul Fortress, Yusupov Palace)",
      "region": "Saint Petersburg",
      "country": "RU",
      "source": "https://en.wikipedia.org/wiki/The_Silver_Skates_(film)"
@@ -13837,7 +13718,7 @@
    ],
    "facts": [
     {
-     "text": "The young lead, a former hockey player, trained in figure skating for three months and did almost all his own stunts.",
+     "text": "The young lead, who had played ice hockey since age three, spent three months learning figure skating and did almost all of his own stunts.",
      "source": "https://en.wikipedia.org/wiki/The_Silver_Skates_(film)"
     },
     {
@@ -13861,7 +13742,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Budget ₽500M and Russian gross ₽490M; Wikipedia's USD worldwide figures conflict ($7.6M vs $7.7M), so left null. Netflix released it globally after a limited Russian theatrical run. Won Russian awards (Golden Eagle, Nika) not in the major list. Link to Hans Brinker is in name mostly.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "587693": {
    "id": "a-christmas-prince-the-royal-baby-2019",
@@ -13900,13 +13782,13 @@
    ],
    "connections": [
     {
-     "type": "sequel",
+     "type": "prequel",
      "title": "A Christmas Prince",
      "year": 2017,
      "source": "https://en.wikipedia.org/wiki/A_Christmas_Prince:_The_Royal_Baby"
     },
     {
-     "type": "sequel",
+     "type": "prequel",
      "title": "A Christmas Prince: The Royal Wedding",
      "year": 2018,
      "source": "https://en.wikipedia.org/wiki/A_Christmas_Prince:_The_Royal_Baby"
@@ -13920,7 +13802,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Third and final film in the series. Shot in Romania, March to June 2019.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "602211": {
    "id": "fatman-2020",
@@ -13978,7 +13861,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Limited theatrical release, then on-demand within days.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "606117": {
    "id": "a-cinderella-story-christmas-wish-2019",
@@ -14024,7 +13908,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Fifth film in the series; story city is unnamed. Direct-to-video/digital release (Warner Bros.).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "611207": {
    "id": "the-knight-before-christmas-2019",
@@ -14068,11 +13953,11 @@
    ],
    "facts": [
     {
-     "text": "The film's modern 'Bracebridge, Ohio' was actually shot in the real Bracebridge, Ontario.",
+     "text": "Its modern-day 'Bracebridge, Ohio' was filmed in Ontario, in the real town of Bracebridge as well as Orillia.",
      "source": "https://en.wikipedia.org/wiki/The_Knight_Before_Christmas"
     },
     {
-     "text": "An Irish castle, Charleville Castle, played the knight's 14th-century home in Norwich.",
+     "text": "Ireland's Charleville Castle stood in for the castle in the 14th-century Norwich scenes.",
      "source": "https://en.wikipedia.org/wiki/The_Knight_Before_Christmas"
     }
    ],
@@ -14085,7 +13970,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Bracebridge, Ohio is treated as fictional; the real Bracebridge is in Ontario. Medieval scenes set in 1334 Norwich.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "615665": {
    "id": "holidate-2020",
@@ -14126,7 +14012,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix original, no box office.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "615666": {
    "id": "a-boy-called-christmas-2021",
@@ -14190,7 +14077,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Released on Netflix and Sky Cinema with limited theatrical release in some countries ($3.8M gross reported). Also filmed in Slovakia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "622855": {
    "id": "jingle-jangle-a-christmas-journey-2020",
@@ -14198,7 +14086,7 @@
    "year": 2020,
    "set_in": [
     {
-     "place": "Unnamed Victorian-style English town",
+     "place": "Unnamed town in industrial England",
      "region": "England",
      "country": "GB",
      "fictional": true,
@@ -14225,14 +14113,14 @@
      "source": "https://en.wikipedia.org/wiki/Jingle_Jangle:_A_Christmas_Journey"
     },
     {
-     "text": "Its song 'Square Root of Possible' later inspired a picture book by Talbert and his wife.",
+     "text": "Talbert and his wife Lyn Sisson-Talbert wrote a companion picture book, The Square Root of Possible: A Jingle Jangle Story, released in December 2020.",
      "source": "https://en.wikipedia.org/wiki/Jingle_Jangle:_A_Christmas_Journey"
     }
    ],
    "connections": [
     {
      "type": "adapted_as",
-     "title": "The Square Root of Possible (picture book)",
+     "title": "The Square Root of Possible: A Jingle Jangle Story (picture book)",
      "year": 2020,
      "source": "https://en.wikipedia.org/wiki/Jingle_Jangle:_A_Christmas_Journey"
     }
@@ -14245,7 +14133,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix release (batch lists theaters; Wikipedia says Netflix). Won two NAACP Image Awards (Phylicia Rashad, Madalen Mills) - not on the major list. Town name not given on Wikipedia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "632856": {
    "id": "spirited-2022",
@@ -14293,7 +14182,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Setting inferred from Boston standing in for Manhattan. Limited theatrical run, no gross reported; budget figures inconsistent.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "643882": {
    "id": "the-princess-switch-switched-again-2020",
@@ -14346,7 +14236,7 @@
    ],
    "facts": [
     {
-     "text": "Vanessa Hudgens plays three look-alikes this time, adding party-girl cousin Fiona.",
+     "text": "Vanessa Hudgens plays three look-alikes this time, adding Margaret's immature, greedy cousin Lady Fiona.",
      "source": "https://en.wikipedia.org/wiki/The_Princess_Switch:_Switched_Again"
     },
     {
@@ -14356,12 +14246,6 @@
    ],
    "connections": [
     {
-     "type": "prequel",
-     "title": "The Princess Switch",
-     "year": 2018,
-     "source": "https://en.wikipedia.org/wiki/The_Princess_Switch:_Switched_Again"
-    },
-    {
      "type": "sequel",
      "title": "The Princess Switch 3: Romancing the Star",
      "year": 2021,
@@ -14370,7 +14254,6 @@
     {
      "type": "crossover",
      "title": "A Christmas Prince",
-     "year": 2017,
      "source": "https://en.wikipedia.org/wiki/The_Princess_Switch:_Switched_Again"
     }
    ],
@@ -14382,7 +14265,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "645757": {
    "id": "that-christmas-2024",
@@ -14434,7 +14318,8 @@
    ],
    "confidence": "high",
    "notes": "Animated (Locksmith Animation, DNEG); premiered at BFI London Film Festival then Netflix. No theatrical box office figure found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "654028": {
    "id": "the-christmas-chronicles-part-two-2020",
@@ -14487,7 +14372,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Mainly a Netflix release (Nov 25, 2020) with a brief limited theatrical run; no box office figures.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "654974": {
    "id": "home-sweet-home-alone-2021",
@@ -14504,7 +14390,7 @@
    ],
    "facts": [
     {
-     "text": "Devin Ratray returns as Buzz McCallister, the bully big brother from the first two Home Alone films.",
+     "text": "Devin Ratray returns as Buzz McCallister, Kevin's oldest brother from the first two films, now a police officer.",
      "source": "https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
     },
     {
@@ -14527,21 +14413,14 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Story town not named on the page read. Disney+ release; sixth film in the Home Alone franchise.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "656968": {
    "id": "fxs-a-christmas-carol-2019",
    "title": "FX's A Christmas Carol",
    "year": 2019,
-   "set_in": [
-    {
-     "place": "London",
-     "region": "England",
-     "country": "GB",
-     "fictional": false,
-     "source": "https://www.bustle.com/p/where-was-the-2019-adaptation-of-a-christmas-carol-filmed-19420017"
-    }
-   ],
+   "set_in": [],
    "filmed_in": [
     {
      "place": "Rainham Hall, Havering, London",
@@ -14588,20 +14467,14 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Sources describe a Victorian England setting; London is inferred from the Dickens source and a Bishopsgate church sign used in filming. Three-part TV miniseries, so no box office.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "662546": {
    "id": "godmothered-2020",
    "title": "Godmothered",
    "year": 2020,
    "set_in": [
-    {
-     "place": "Boston",
-     "region": "Massachusetts",
-     "country": "US",
-     "fictional": false,
-     "source": "https://en.wikipedia.org/wiki/Godmothered"
-    },
     {
      "place": "The Motherland",
      "fictional": true,
@@ -14630,7 +14503,7 @@
    ],
    "facts": [
     {
-     "text": "When COVID-19 halted filming, the ending was finished as hand-drawn animation made remotely by about 40 animators.",
+     "text": "When the COVID-19 shutdown stopped filming, one sequence was made as animation instead, by 40 Studio AKA animators working remotely.",
      "source": "https://en.wikipedia.org/wiki/Godmothered"
     },
     {
@@ -14647,7 +14520,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "664574": {
    "id": "silent-night-2021",
@@ -14655,8 +14529,7 @@
    "year": 2021,
    "set_in": [
     {
-     "place": "English country estate",
-     "region": "England",
+     "place": "Country estate",
      "country": "GB",
      "fictional": true,
      "source": "https://en.wikipedia.org/wiki/Silent_Night_(2021_film)"
@@ -14682,7 +14555,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Filming location not found in the sources read; Wikipedia doesn't name the estate.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "716612": {
    "id": "spencer-2021",
@@ -14727,7 +14601,7 @@
      "source": "https://en.wikipedia.org/wiki/Spencer_(film)"
     },
     {
-     "text": "It was shot mostly on grainy Super 16mm film, with a few scenes on 35mm.",
+     "text": "Cinematographer Claire Mathon shot it on a mix of Kodak Super 16mm and 35mm film.",
      "source": "https://en.wikipedia.org/wiki/Spencer_(film)"
     }
    ],
@@ -14760,7 +14634,8 @@
    ],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "732670": {
    "id": "lego-star-wars-holiday-special-2020",
@@ -14791,15 +14666,13 @@
    ],
    "connections": [
     {
-     "type": "spin_off",
+     "type": "series",
      "title": "Lego Star Wars: Terrifying Tales",
-     "year": 2021,
      "source": "https://en.wikipedia.org/wiki/The_Lego_Star_Wars_Holiday_Special"
     },
     {
-     "type": "spin_off",
+     "type": "series",
      "title": "Lego Star Wars: Summer Vacation",
-     "year": 2022,
      "source": "https://en.wikipedia.org/wiki/The_Lego_Star_Wars_Holiday_Special"
     }
    ],
@@ -14811,7 +14684,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Animated, so there are no filming locations. Wikipedia lists the Terrifying Tales and Summer Vacation specials as related works. Their years come from general knowledge and aren't stated on the page.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "734265": {
    "id": "love-hard-2021",
@@ -14845,7 +14719,7 @@
      "source": "https://en.wikipedia.org/wiki/Love_Hard"
     },
     {
-     "place": "Boundary Bay Airport, Delta",
+     "place": "Boundary Bay Airport",
      "region": "British Columbia",
      "country": "CA",
      "source": "https://en.wikipedia.org/wiki/Love_Hard"
@@ -14857,7 +14731,7 @@
      "source": "https://en.wikipedia.org/wiki/Love_Hard"
     },
     {
-     "text": "A small airport near Vancouver played the part of the Lake Placid airport.",
+     "text": "British Columbia's Boundary Bay Airport played the part of the Lake Placid airport.",
      "source": "https://en.wikipedia.org/wiki/Love_Hard"
     }
    ],
@@ -14870,7 +14744,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix original.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "736918": {
    "id": "the-noel-diary-2022",
@@ -14914,7 +14789,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Filming locations not found in sources read. Netflix release.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "738646": {
    "id": "operation-christmas-drop-2020",
@@ -14944,7 +14820,7 @@
    ],
    "facts": [
     {
-     "text": "Loosely inspired by the real US Air Force mission that airdrops supplies to remote Pacific islands each Christmas.",
+     "text": "Loosely based on Operation Christmas Drop, a real US Air Force humanitarian mission.",
      "source": "https://en.wikipedia.org/wiki/Operation_Christmas_Drop_(film)"
     },
     {
@@ -14961,7 +14837,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "755339": {
    "id": "just-another-christmas-2020",
@@ -14995,7 +14872,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia gives Rio de Janeiro as the filming location but does not name the story's city, so set_in left empty.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "758879": {
    "id": "a-castle-for-christmas-2021",
@@ -15050,7 +14928,6 @@
     {
      "type": "crossover",
      "title": "The Princess Switch",
-     "year": 2018,
      "source": "https://en.wikipedia.org/wiki/A_Castle_for_Christmas"
     }
    ],
@@ -15062,7 +14939,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Wikipedia calls the village fictional even though a real Dunbar exists in East Lothian; filming of village scenes was in Culross.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "762079": {
    "id": "the-advent-calendar-2021",
@@ -15072,7 +14950,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "The French-Belgian horror film is nearly an even split between the two countries, about 50/50 on co-production.",
+     "text": "The horror film is a co-production between France and Belgium.",
      "source": "https://cineuropa.org/film/413970"
     }
    ],
@@ -15085,7 +14963,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Original title Le Calendrier. The setting and filming locations weren't found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "762469": {
    "id": "father-christmas-is-back-2021",
@@ -15093,7 +14972,7 @@
    "year": 2021,
    "set_in": [
     {
-     "place": "Yorkshire countryside",
+     "place": "Yorkshire mansion",
      "region": "England",
      "country": "GB",
      "source": "https://en.wikipedia.org/wiki/Father_Christmas_Is_Back"
@@ -15113,7 +14992,7 @@
      "source": "https://www.pocklingtonpost.co.uk/heritage-and-retro/heritage/how-father-christmas-is-back-featuring-liz-hurley-john-cleese-and-kelsey-grammer-came-to-be-shot-at-birdsall-house-3202055"
     },
     {
-     "text": "Filming took place in the autumn of 2020, during the pandemic, while the house was closed to visitors.",
+     "text": "Filming took place at Birdsall House in September 2020 and had wrapped by November.",
      "source": "https://en.wikipedia.org/wiki/Father_Christmas_Is_Back"
     }
    ],
@@ -15133,7 +15012,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix release, November 2021. The pandemic timing is inferred from the 2020 shooting dates.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "774752": {
    "id": "the-guardians-of-the-galaxy-holiday-special-2022",
@@ -15220,7 +15100,8 @@
    ],
    "confidence": "high",
    "notes": "Disney+ special; set between Thor: Love and Thunder and Vol. 3 in the MCU.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "785533": {
    "id": "the-princess-switch-3-romancing-the-star-2021",
@@ -15270,21 +15151,8 @@
    ],
    "connections": [
     {
-     "type": "prequel",
-     "title": "The Princess Switch",
-     "year": 2018,
-     "source": "https://en.wikipedia.org/wiki/The_Princess_Switch_3"
-    },
-    {
-     "type": "prequel",
-     "title": "The Princess Switch: Switched Again",
-     "year": 2020,
-     "source": "https://en.wikipedia.org/wiki/The_Princess_Switch_3"
-    },
-    {
      "type": "crossover",
      "title": "A Christmas Prince",
-     "year": 2017,
      "source": "https://en.wikipedia.org/wiki/The_Princess_Switch_3"
     }
    ],
@@ -15296,7 +15164,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix (Nov 18, 2021). Prequel and A Christmas Prince years from general knowledge; the page names them without years.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "798021": {
    "id": "family-switch-2023",
@@ -15344,7 +15213,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix original; no box office.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "801937": {
    "id": "silent-night-deadly-night-2025",
@@ -15361,11 +15231,11 @@
    ],
    "facts": [
     {
-     "text": "It's the second remake of the 1984 slasher, after Silent Night in 2012.",
+     "text": "It's the second remake of the 1984 slasher, following a 2012 reimagining.",
      "source": "https://en.wikipedia.org/wiki/Silent_Night,_Deadly_Night_(2025_film)"
     },
     {
-     "text": "Rohan Campbell took over the role of Billy Chapman from the actor first announced, and filming started in Winnipeg in April 2025.",
+     "text": "Rohan Campbell was cast as Billy Chapman in April 2025, the same month filming began in Winnipeg.",
      "source": "https://en.wikipedia.org/wiki/Silent_Night,_Deadly_Night_(2025_film)"
     }
    ],
@@ -15374,12 +15244,6 @@
      "type": "remake_of",
      "title": "Silent Night, Deadly Night",
      "year": 1984,
-     "source": "https://en.wikipedia.org/wiki/Silent_Night,_Deadly_Night_(2025_film)"
-    },
-    {
-     "type": "remake_of",
-     "title": "Silent Night",
-     "year": 2012,
      "source": "https://en.wikipedia.org/wiki/Silent_Night,_Deadly_Night_(2025_film)"
     }
    ],
@@ -15395,7 +15259,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia was read via its Wikiwand mirror. The story's town isn't confirmed. One listicle claims a Manitoba setting, which wasn't used. Box office per The Numbers may still be rising.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "802217": {
    "id": "8-bit-christmas-2021",
@@ -15410,7 +15275,7 @@
      "source": "https://www.dailyherald.com/?p=23123"
     },
     {
-     "place": "Chicago",
+     "place": "Chicago area",
      "region": "Illinois",
      "country": "US",
      "fictional": false,
@@ -15431,7 +15296,7 @@
      "source": "https://www.dailyherald.com/?p=23123"
     },
     {
-     "text": "A Toronto street was dressed up to pass for 1980s downtown Chicago, since shooting in Canada saved money.",
+     "text": "A major Toronto street was dressed up to pass for 1980s Chicago.",
      "source": "https://en.wikipedia.org/wiki/8-Bit_Christmas"
     }
    ],
@@ -15450,7 +15315,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Streaming release on HBO Max; screenplay was on the 2019 Black List.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "807196": {
    "id": "boiling-point-2021",
@@ -15522,7 +15388,8 @@
    ],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "810873": {
    "id": "single-all-the-way-2021",
@@ -15571,7 +15438,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Won the 2022 GLAAD Media Award for Outstanding TV Movie (not in the major-awards list). No specific New Hampshire town named.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "833097": {
    "id": "falling-for-christmas-2022",
@@ -15601,7 +15469,7 @@
    ],
    "facts": [
     {
-     "text": "It was Lindsay Lohan's first big-production role in more than ten years, and she also got an executive producer credit.",
+     "text": "It was Lindsay Lohan's first role in a major production in more than ten years, and she took on a producing role too.",
      "source": "https://en.wikipedia.org/wiki/Falling_for_Christmas"
     },
     {
@@ -15618,7 +15486,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix original (Nov 10, 2022). Working title was Christmas in Wonderland.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "840430": {
    "id": "the-holdovers-2023",
@@ -15627,7 +15496,7 @@
    "set_in": [
     {
      "place": "Barton Academy (New England prep school)",
-     "region": "Massachusetts",
+     "region": "New England",
      "country": "US",
      "fictional": true,
      "source": "https://en.wikipedia.org/wiki/The_Holdovers"
@@ -15717,7 +15586,8 @@
    ],
    "confidence": "high",
    "notes": "Barton Academy's state isn't named; filmed and implied in Massachusetts (New England).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "845781": {
    "id": "red-one-2024",
@@ -15749,7 +15619,7 @@
      "source": "https://en.wikipedia.org/wiki/Red_One_(film)"
     },
     {
-     "text": "Dwayne Johnson pushed for an IMAX release after watching Oppenheimer in IMAX during production.",
+     "text": "Dwayne Johnson pushed for an IMAX release after watching Oppenheimer in IMAX.",
      "source": "https://en.wikipedia.org/wiki/Red_One_(film)"
     }
    ],
@@ -15766,7 +15636,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Budget reported as $200-250M (range, left null).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "865559": {
    "id": "your-christmas-or-mine-2022",
@@ -15776,13 +15647,6 @@
     {
      "place": "Macclesfield",
      "region": "Cheshire",
-     "country": "GB",
-     "fictional": false,
-     "source": "https://en.wikipedia.org/wiki/Your_Christmas_or_Mine%3F"
-    },
-    {
-     "place": "London",
-     "region": "England",
      "country": "GB",
      "fictional": false,
      "source": "https://en.wikipedia.org/wiki/Your_Christmas_or_Mine%3F"
@@ -15814,7 +15678,7 @@
      "source": "https://en.wikipedia.org/wiki/Your_Christmas_or_Mine%3F"
     },
     {
-     "text": "British singers including Sam Ryder, Maisie Peters and Birdy recorded Christmas covers for the soundtrack.",
+     "text": "The soundtrack features British artists including Sam Ryder, Maisie Peters and Birdy.",
      "source": "https://en.wikipedia.org/wiki/Your_Christmas_or_Mine%3F"
     }
    ],
@@ -15834,7 +15698,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "James's family country house is not tied to a named town on Wikipedia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "890116": {
    "id": "merry-christmas-2024",
@@ -15874,7 +15739,7 @@
      "source": "https://en.wikipedia.org/wiki/Merry_Christmas_(2024_film)"
     },
     {
-     "text": "The story is set in 1980s Bombay, over a single Christmas Eve night.",
+     "text": "The story is set in 1980s Bombay and kicks off on Christmas Eve.",
      "source": "https://en.wikipedia.org/wiki/Merry_Christmas_(2024_film)"
     }
    ],
@@ -15893,7 +15758,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Indian theatrical release; Wikipedia gives budget (about ₹60 crore) and gross (about ₹26 crore) only in rupees, so USD left null. Nominated at Filmfare/IIFA (not on the major-awards list).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "891699": {
    "id": "silent-night-2023",
@@ -15918,7 +15784,7 @@
    ],
    "facts": [
     {
-     "text": "The action film has no spoken dialogue at all; the story is carried by images, music and sound.",
+     "text": "The action film has almost no spoken dialogue; images, music and sound carry the story.",
      "source": "https://en.wikipedia.org/wiki/Silent_Night_(2023_film)"
     },
     {
@@ -15939,7 +15805,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Worldwide gross is approximate (about $11.1M); budget not found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "899112": {
    "id": "violent-night-2022",
@@ -15991,7 +15858,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Sequel release was set for Dec 4, 2026 per Wikipedia (copy retrieved Nov 2026); confirm it actually released.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "916053": {
    "id": "something-from-tiffanys-2022",
@@ -16006,14 +15874,7 @@
      "source": "https://en.wikipedia.org/wiki/Something_from_Tiffany%27s"
     }
    ],
-   "filmed_in": [
-    {
-     "place": "New York City",
-     "region": "New York",
-     "country": "US",
-     "source": "https://en.wikipedia.org/wiki/Something_from_Tiffany%27s"
-    }
-   ],
+   "filmed_in": [],
    "facts": [
     {
      "text": "It was the first feature film from Reese Witherspoon's company Hello Sunshine.",
@@ -16039,7 +15900,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "929340": {
    "id": "a-christmas-story-christmas-2022",
@@ -16081,7 +15943,7 @@
    ],
    "facts": [
     {
-     "text": "The crew built exact replicas of the original film's house and street, with Hungary standing in for Hohman, Indiana.",
+     "text": "The crew had exact replicas of the original film's house made, with Hungary standing in for Hohman, Indiana.",
      "source": "https://en.wikipedia.org/wiki/A_Christmas_Story_Christmas"
     },
     {
@@ -16110,7 +15972,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Continuity sequel to the 1983 film that ignores A Christmas Story 2. Set in 1973; story starts in Chicago, then moves to Hohman. HBO Max release. Toronto also used for added scenes.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "936960": {
    "id": "christmas-with-you-2022",
@@ -16118,7 +15981,7 @@
    "year": 2022,
    "set_in": [
     {
-     "place": "small town in upstate New York",
+     "place": "upstate New York",
      "region": "New York",
      "country": "US",
      "source": "https://en.wikipedia.org/wiki/Christmas_with_You_(film)"
@@ -16148,21 +16011,14 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia names no specific town. The filming location comes from an entertainment listicle (Distractify), so treat it as low confidence. Small-town filming spots weren't found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "942609": {
    "id": "blackadders-christmas-carol-1988",
    "title": "Blackadder's Christmas Carol",
    "year": 1988,
-   "set_in": [
-    {
-     "place": "London",
-     "region": "England",
-     "country": "GB",
-     "fictional": false,
-     "source": "https://en.wikipedia.org/wiki/Blackadder%27s_Christmas_Carol"
-    }
-   ],
+   "set_in": [],
    "filmed_in": [],
    "facts": [
     {
@@ -16202,7 +16058,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "TV special; filming location not stated.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "956920": {
    "id": "theres-something-in-the-barn-2023",
@@ -16258,31 +16115,18 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "987490": {
    "id": "best-christmas-ever-2023",
    "title": "Best. Christmas. Ever!",
    "year": 2023,
-   "set_in": [
-    {
-     "place": "Hadley Falls",
-     "country": "US",
-     "fictional": true,
-     "source": "https://www.atlasofwonders.com/2023/11/where-was-best-christmas-ever-filmed-hadley-falls.html"
-    }
-   ],
-   "filmed_in": [
-    {
-     "place": "Utah",
-     "region": "Utah",
-     "country": "US",
-     "source": "https://www.fancypantshomes.com/?p=33457"
-    }
-   ],
+   "set_in": [],
+   "filmed_in": [],
    "facts": [
     {
-     "text": "It opened at number one on Netflix in the US, logging about 16 million views in its first week.",
+     "text": "It debuted at number one on Netflix, with about 16.3 million views.",
      "source": "https://en.wikipedia.org/wiki/Best._Christmas._Ever!"
     }
    ],
@@ -16295,7 +16139,8 @@
    "awards": [],
    "confidence": "low",
    "notes": "Setting and filming come only from search-result titles (a locations blog and a homes site), not pages read in full; research budget ran out. Treat both as low confidence.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1001865": {
    "id": "scrooge-a-christmas-carol-2022",
@@ -16313,7 +16158,7 @@
    "filmed_in": [],
    "facts": [
     {
-     "text": "It is an animated remake of the 1970 musical Scrooge.",
+     "text": "It is an animated remake of the 1970 film Scrooge.",
      "source": "https://en.wikipedia.org/wiki/Scrooge:_A_Christmas_Carol"
     },
     {
@@ -16343,7 +16188,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Netflix film with a short US limited theatrical run (Nov 18, 2022); no box office reported. Animated (Axis Studios).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1005331": {
    "id": "carry-on-2024",
@@ -16390,7 +16236,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Streaming release (Netflix); budget about $47M. Director said no sequel talks as of Jan 2025.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1019836": {
    "id": "christmas-bloody-christmas-2022",
@@ -16434,7 +16281,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Small-town setting is unnamed in sources. Limited theatrical release alongside a Shudder streaming debut.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1022964": {
    "id": "candy-cane-lane-2023",
@@ -16468,7 +16316,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Wikipedia doesn't name the story's town (widely linked to El Segundo, California's real Candy Cane Lane, but not verified here). Prime Video release, not theatrical.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1034541": {
    "id": "terrifier-3-2024",
@@ -16483,7 +16332,7 @@
    ],
    "filmed_in": [
     {
-     "place": "New York",
+     "place": "New York (additional scenes)",
      "region": "New York",
      "country": "US",
      "source": "https://en.wikipedia.org/wiki/Terrifier_3"
@@ -16530,7 +16379,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Only additional scenes are documented as shot in New York; main filming location not confirmed. Real-world location of fictional Miles County not stated. Terrifier 4 is in development.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1050266": {
    "id": "who-killed-santa-a-murderville-murder-mystery-2022",
@@ -16564,7 +16414,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Holiday special of the Netflix improv series Murderville, with Will Arnett as detective Terry Seattle.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1064137": {
    "id": "a-biltmore-christmas-2023",
@@ -16606,7 +16457,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Time-travel story also takes place at Biltmore in the 1940s (Biltmore says 1947; TMDB overview says 1946).",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1097870": {
    "id": "dear-santa-2024",
@@ -16633,7 +16485,7 @@
      "source": "https://en.wikipedia.org/wiki/Dear_Santa_(2024_film)"
     },
     {
-     "text": "Post Malone plays himself under his real name, and Ben Stiller turns up uncredited as another version of Satan.",
+     "text": "Post Malone plays himself, credited under his real name Austin Post, and Ben Stiller has an uncredited part as Satan, also called Lucifer.",
      "source": "https://en.wikipedia.org/wiki/Dear_Santa_(2024_film)"
     }
    ],
@@ -16646,7 +16498,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Story town isn't named on Wikipedia. Released on Paramount+ (not theatrical). Filming paused by the 2023 actors' strike.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1104171": {
    "id": "meet-me-next-christmas-2024",
@@ -16661,22 +16514,11 @@
      "source": "https://www.netflix.com/tudum/articles/meet-me-next-christmas-release-date-news-photos"
     }
    ],
-   "filmed_in": [
-    {
-     "place": "Toronto",
-     "region": "Ontario",
-     "country": "CA",
-     "source": "https://mamasgeeky.com/2024/11/meet-me-next-christmas-interview.html"
-    }
-   ],
+   "filmed_in": [],
    "facts": [
     {
      "text": "A cappella group Pentatonix play themselves and spent several days on set.",
      "source": "https://www.netflix.com/tudum/articles/meet-me-next-christmas-release-date-news-photos"
-    },
-    {
-     "text": "Toronto doubled for New York; the crew built a street-level subway entrance to sell the illusion.",
-     "source": "https://mamasgeeky.com/2024/11/meet-me-next-christmas-interview.html"
     }
    ],
    "connections": [],
@@ -16688,7 +16530,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1113278": {
    "id": "its-a-wonderful-knife-2023",
@@ -16732,7 +16575,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "Angel Falls is not placed in a state on Wikipedia. Riffs on It's a Wonderful Life (1946) but is not a remake.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1189198": {
    "id": "genie-2023",
@@ -16781,7 +16625,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1192745": {
    "id": "exmas-2023",
@@ -16812,7 +16657,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Source names Minnesota as the family's home state but no specific town. Filming location not found.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1202584": {
    "id": "christmas-as-usual-2023",
@@ -16856,7 +16702,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Filming locations come from an entertainment site, not an official source.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1206617": {
    "id": "the-best-christmas-pageant-ever-2024",
@@ -16877,7 +16724,7 @@
      "source": "https://en.wikipedia.org/wiki/The_Best_Christmas_Pageant_Ever_(film)"
     },
     {
-     "text": "The studio moved the release up a week so it wouldn't open against the action comedy Red One.",
+     "text": "The studio moved the release up a week so it wouldn't open against another Christmas film, Red One.",
      "source": "https://en.wikipedia.org/wiki/The_Best_Christmas_Pageant_Ever_(film)"
     }
    ],
@@ -16901,39 +16748,16 @@
    "awards": [],
    "confidence": "high",
    "notes": "The story's small town isn't named. Wikipedia gives the worldwide gross as $40.2M in the body and $40.3M in the infobox.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1218762": {
    "id": "jingle-bell-heist-2025",
    "title": "Jingle Bell Heist",
    "year": 2025,
-   "set_in": [
-    {
-     "place": "London",
-     "region": "England",
-     "country": "GB",
-     "fictional": false,
-     "source": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Jingle_Bell_Heist"
-    }
-   ],
-   "filmed_in": [
-    {
-     "place": "London",
-     "region": "England",
-     "country": "GB",
-     "source": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Jingle_Bell_Heist"
-    }
-   ],
-   "facts": [
-    {
-     "text": "Abby McDonald's script made the 2022 Black List of top unproduced screenplays.",
-     "source": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Jingle_Bell_Heist"
-    },
-    {
-     "text": "Michael Fimognari both directed the film and served as its cinematographer.",
-     "source": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Jingle_Bell_Heist"
-    }
-   ],
+   "set_in": [],
+   "filmed_in": [],
+   "facts": [],
    "connections": [],
    "christmas_level": {
     "value": 4,
@@ -16943,7 +16767,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Source is an offline mirror of Wikipedia.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1234811": {
    "id": "our-little-secret-2024",
@@ -16972,7 +16797,7 @@
      "source": "https://en.wikipedia.org/wiki/Our_Little_Secret_(film)"
     },
     {
-     "text": "It reunites Lohan and Tim Meadows on screen for the first time since Mean Girls, about 20 years later.",
+     "text": "It puts Lohan and her Mean Girls co-star Tim Meadows on screen together again, 20 years after that film came out.",
      "source": "https://www.netflix.com/tudum/articles/our-little-secret-release-date-photos-news"
     }
    ],
@@ -16985,7 +16810,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Netflix and Wikipedia don't name the story's town; the Atlanta setting comes from a home-feature article and is less certain than the Atlanta filming.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1261825": {
    "id": "oh-what-fun-2025",
@@ -17033,7 +16859,8 @@
    "awards": [],
    "confidence": "high",
    "notes": "No specific Texas town named.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1290287": {
    "id": "hot-frosty-2024",
@@ -17083,7 +16910,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Hope Springs is likely fictional but source doesn't say so.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1290486": {
    "id": "the-merry-gentlemen-2024",
@@ -17104,7 +16932,7 @@
      "source": "https://www.thewrap.com/where-was-the-merry-gentlemen-netflix-filmed-los-angeles"
     },
     {
-     "place": "Elks Lodge, Van Nuys-Reseda, Los Angeles",
+     "place": "Elks Lodge #2790, Van Nuys-Reseda, Los Angeles (likely)",
      "region": "California",
      "country": "US",
      "source": "https://www.thewrap.com/where-was-the-merry-gentlemen-netflix-filmed-los-angeles"
@@ -17125,7 +16953,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "The story's town is never placed in a state; TheWrap says it is unclear. Elks Lodge interior use is TheWrap's inference.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1323475": {
    "id": "champagne-problems-2025",
@@ -17173,7 +17002,7 @@
      "source": "https://www.whats-on-netflix.com/news/champagne-problems-minka-kelly-rom-com-movie-everything-we-know-so-far/"
     },
     {
-     "text": "Mark Steven Johnson, who wrote and directed it, previously made Netflix's Love in the Villa.",
+     "text": "Director Mark Steven Johnson previously directed Netflix's Love in the Villa (2022).",
      "source": "https://www.whats-on-netflix.com/news/champagne-problems-minka-kelly-rom-com-movie-everything-we-know-so-far/"
     }
    ],
@@ -17186,7 +17015,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Paris filming is reported by the source as per other outlets, not confirmed officially. Château Cassell is fictional.",
-   "researched": true
+   "researched": true,
+   "checked": true
   },
   "1441563": {
    "id": "my-secret-santa-2025",
@@ -17217,10 +17047,6 @@
     {
      "text": "To find her Santa voice, Alexandra Breckenridge studied Tim Allen in The Santa Clause movies.",
      "source": "https://www.whats-on-netflix.com/news/my-secret-santa-netflix-christmas-rom-com-everything-we-know/"
-    },
-    {
-     "text": "It was shot in February 2025 around Kamloops, with Sun Peaks Resort standing in for the movie's ski lodge.",
-     "source": "https://www.aol.com/little-secret-features-big-modern-133000410.html"
     }
    ],
    "connections": [],
@@ -17232,7 +17058,8 @@
    "awards": [],
    "confidence": "medium",
    "notes": "Story's resort name and US/Canada placement not confirmed by sources read.",
-   "researched": true
+   "researched": true,
+   "checked": true
   }
  }
 }

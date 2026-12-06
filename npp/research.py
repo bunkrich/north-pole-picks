@@ -176,6 +176,8 @@ def build(movies: list[dict], data: dict | None = None, today: date | None = Non
         w, wd = data["web"].get(k) or {}, data["wikidata"].get(k) or {}
         wdurl = f"https://www.wikidata.org/wiki/{wd['wikidata']}" if wd.get("wikidata") else None
         x: dict = {}
+        if w.get("checked"):    # double-checked against sources: show only what survived, no unchecked fill-ins
+            wd = {"wikidata": wd.get("wikidata")}
         x["set_in"] = w.get("set_in") or wd_places(wd.get("set_in", []), wd.get("wikidata"))[:3]
         x["filmed_in"] = w.get("filmed_in") or wd_places(wd.get("filmed_in", []), wd.get("wikidata"))[:4]
         x["facts"] = w.get("facts") or []
