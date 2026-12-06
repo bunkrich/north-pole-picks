@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import shutil
+import unicodedata
 from datetime import date
 from html import escape
 from pathlib import Path
@@ -168,7 +169,8 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 </div></header>
 {body.replace('<main', '<main id="main"', 1)}
 <footer class="foot"><div class="wrap">
-  <p>North Pole Picks is a free guide to Christmas movies. No cookies, no ads.</p>
+  <p>North Pole Picks is a free guide to Christmas movies. No cookies, no ads.
+  <a href="/movies/">Every movie, A–Z</a> · <a href="/new/">New this year</a> · <a href="/about/">How we score</a></p>
   <p class="credits"><a class="tmdb" href="https://www.themoviedb.org" aria-label="The Movie Database (TMDB)"><img
   src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg"
   width="120" height="16" alt="TMDB" loading="lazy"></a>
@@ -268,7 +270,7 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
 </main>"""
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "North Pole Picks", "url": f"{BASE_URL}/",
                "description": "Every Christmas movie, one score, and where to watch it."}
-    return page("Best Christmas Movies, Ranked + Where to Stream · North Pole Picks",
+    return page("North Pole Picks: Best Christmas Movies + Where to Stream",
                 f"All {len(main)} Christmas movies ranked by one score from audiences and critics, with where to stream "
                 "each in the US: Netflix, Prime Video, Hulu, Disney+ and more.",
                 "/", body, scripts=f'<script src="{asset("app.js")}" defer></script>',
@@ -461,9 +463,22 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
         {"@type": "ListItem", "position": 2, "name": m["title"], "item": f"{BASE_URL}/movie/{m['id']}/"}]}
     # No aggregateRating: the Picks Score isn't ratings collected on this site, and the vote count
     # would have republished IMDb's numbers in structured data.
-    return page(f"{m['title']} ({m['year']}): Rating & Where to Watch · North Pole Picks", desc, f"/movie/{m['id']}/", body, noindex=thin(m, today),
+    return page(movie_title(m), desc, f"/movie/{m['id']}/", body, noindex=thin(m, today),
                 image=f"{IMG}/w780{m['backdrop']}" if m.get("backdrop") else None, og_type="video.movie",
                 jsonld=[{k: v for k, v in ld.items() if v is not None}, crumbs])
+
+
+def movie_title(m: dict) -> str:
+    """'Elf (2003): Where to Watch & Stream · North Pole Picks', shortened so Google shows the start in full:
+    the brand goes first, then '& Stream', so the movie and 'Where to Watch' always survive."""
+    core = f"{m['title']} ({m['year']}): Where to Watch"
+    for t in (f"{core} & Stream · North Pole Picks", f"{core} · North Pole Picks", f"{core} & Stream"):
+        if len(t) <= TITLE_MAX:
+            return t
+    return core
+
+
+TITLE_MAX = 60   # Google cuts search titles at about 60 characters
 
 
 def about_page() -> str:
@@ -594,7 +609,7 @@ def new_page(movies: list[dict], today: date, archive: list[int], moves: list[di
 {soon}{now}{empty}
 {moves_section(moves or [], {m["tmdb_id"]: m for m in movies})}
 </main>"""
-    title = f"New Christmas Movies {season}: Premieres & Where to Watch · North Pole Picks"
+    title = f"New Christmas Movies {season}: Premieres & Where to Watch"
     desc = (f"All {total} new Christmas movies of {season}: premiere dates for what's coming, "
             f"and where to stream the ones already out.")
     return page(title, desc, "/new/", body, jsonld=item_list(upcoming + out, f"New Christmas movies {season}"))
@@ -635,6 +650,7 @@ VIBE_TITLES = {"classic": "Classic Christmas Movies (Before 1975)", "netflix-ori
                "hallmark": "Hallmark Christmas Movies", "lifetime": "Lifetime Christmas Movies",
                "musical": "Christmas Musicals", "drama": "Christmas Drama Movies", "action": "Christmas Action Movies",
                "horror": "Christmas Horror Movies", "magic": "Christmas Fantasy Movies"}
+DECADES = range(1900, 2030, 10)   # /best/1990s/ etc.; a decade with fewer than LIST_MIN movies is skipped
 LIST_MIN = 6     # skip a list page with fewer movies than this
 LIST_MAX = 100   # cards per list page; keeps every page light (the home page browses the rest)
 
@@ -652,6 +668,10 @@ def vibe_path(v: str) -> str:
     return f"/best/{v}/"
 
 
+def decade_path(d: int) -> str:
+    return f"/best/{d}s/"
+
+
 def service_path(k: str) -> str:
     return f"/streaming/{k}/"
 
@@ -662,20 +682,26 @@ def list_targets(movies: list[dict]) -> list[tuple[str, str, list[dict]]]:
     out = [(vibe_path(v), VIBE_TITLES[v], [m for m in main if v in m["vibes"]]) for v in LIST_VIBES]
     out += [(service_path(k), f"Christmas Movies on {label}", [m for m in main if k in services(m)])
             for k, label in SERVICE_LABELS.items()]
+    out += [(decade_path(d), f"{d}s Christmas Movies", [m for m in main if d <= (m.get("year") or 0) < d + 10])
+            for d in DECADES]
     return [t for t in out if len(t[2]) >= LIST_MIN]
 
 
 def browse_links(movies: list[dict]) -> str:
     """Plain links to every list page, so search engines (and people without JS) can reach them."""
     targets = list_targets(movies)
-    vibes = [(p, h) for p, h, _ in targets if p.startswith("/best/")]
+    vibes = [(p, h) for p, h, _ in targets if p.startswith("/best/") and p.split("/")[2] in VIBE_LABELS]
+    decades = [(p, p.split("/")[2]) for p, _, _ in targets if p.startswith("/best/") and p.split("/")[2] not in VIBE_LABELS]
     svcs = [(p, SERVICE_LABELS[p.split("/")[2]]) for p, _, _ in targets if p.startswith("/streaming/")]
     link = lambda p, t: f'<a class="pill" href="{p}">{e(t)}</a>'
     return ('<section class="wrap lists"><h2>Christmas movie lists</h2>'
             f'<p class="muted small">Streaming on</p><nav class="pills wrapline" aria-label="By streaming service">'
             f'{"".join(link(p, t) for p, t in svcs)}</nav>'
             f'<p class="muted small">Best by kind</p><nav class="pills wrapline" aria-label="By kind of movie">'
-            f'{"".join(link(p, VIBE_LABELS[p.split("/")[2]]) for p, _ in vibes)}</nav></section>')
+            f'{"".join(link(p, VIBE_LABELS[p.split("/")[2]]) for p, _ in vibes)}</nav>'
+            f'<p class="muted small">Best by decade</p><nav class="pills wrapline" aria-label="By decade">'
+            f'{"".join(link(p, t) for p, t in decades)}</nav>'
+            '<p class="muted small"><a href="/movies/">Every Christmas movie, A–Z →</a></p></section>')
 
 
 def list_page(path: str, heading: str, ranked: list[dict], updated: str, season: int) -> str:
@@ -693,6 +719,9 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
         plain = " ".join(w if w in ("Christmas", "Hallmark", "Lifetime", "Netflix") else w.lower() for w in heading.split())
         h1, title = f"Best {plain}", f"Best {heading}, Ranked ({season})"
         lede = f"All {len(ranked)} {plain} ranked by Picks Score, with where to stream each one in the US."
+        if heading[:4].isdigit():   # decade lists: "Best 1990s Christmas movies", "All 212 ... from the 1990s"
+            lede = (f"All {len(ranked)} Christmas movies from the {heading[:5]}, ranked by Picks Score, "
+                    "with where to stream each one in the US.")
     top = ", ".join(m["title"] for m in ranked[:3])
     desc = clip(f"{lede.split('.')[0]}. Top picks: {top}.")
     grid = "".join(card(m, "open-list", rank=i) for i, m in enumerate(ranked[:LIST_MAX], 1))
@@ -709,10 +738,99 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": h1, "item": f"{BASE_URL}{path}"}]}
-    return page(f"{title} · North Pole Picks", desc, path, body, jsonld=[item_list(ranked, h1), crumbs])
+    full = f"{title} · North Pole Picks"
+    return page(full if len(full) <= TITLE_MAX else title, desc, path, body, jsonld=[item_list(ranked, h1), crumbs])
 
 
 browse_links_cache = [""]
+
+
+# -- A–Z index: /movies/ and /movies/<letter>/ ---------------------------------------------------
+# The home page renders only the top cards; the rest load with JavaScript. Without these pages,
+# hundreds of movie pages had no plain link anywhere on the site, and Google rarely indexes orphans.
+ARTICLES = ("the ", "a ", "an ")
+
+
+def sort_title(t: str) -> str:
+    t = t.lower().strip()
+    for a in ARTICLES:
+        if t.startswith(a) and len(t) > len(a):
+            return t[len(a):]
+    return t
+
+
+def az_key(t: str) -> str:
+    """'a'..'z' for Latin titles (articles skipped: The Santa Clause is under S), 'other' for the rest."""
+    c = unicodedata.normalize("NFKD", sort_title(t))[:1]
+    return c if "a" <= c <= "z" else "other"
+
+
+CURRENT = ' aria-current="page"'
+AZ_LABEL = lambda k: "#" if k == "other" else k.upper()
+
+
+def az_groups(movies: list[dict], today: date) -> dict[str, list[dict]]:
+    out: dict[str, list[dict]] = {}
+    for m in sorted((m for m in movies if not thin(m, today)), key=lambda m: (sort_title(m["title"]), m.get("year") or 0)):
+        out.setdefault(az_key(m["title"]), []).append(m)
+    return dict(sorted(out.items(), key=lambda kv: (kv[0] == "other", kv[0])))
+
+
+def az_nav(groups: dict[str, list[dict]], here: str = "") -> str:
+    return ('<nav class="pills wrapline az" aria-label="Movies by letter">' + "".join(
+        f'<a class="pill" href="/movies/{k}/"{CURRENT if k == here else ""}>{AZ_LABEL(k)}</a>'
+        for k in groups) + "</nav>")
+
+
+def az_row(m: dict) -> str:
+    s = (m.get("score") or {}).get("picks")
+    extra = " · " + ", ".join(x["name"] for x in streams(m)[:2]) if streams(m) else ""
+    return (f'<li><a href="/movie/{e(m["id"])}/">{e(m["title"])}</a> <span class="muted">({e(m["year"])})'
+            f'{" · " + str(s) if s is not None else ""}{e(extra)}</span></li>')
+
+
+def az_index_page(groups: dict[str, list[dict]]) -> str:
+    total = sum(len(v) for v in groups.values())
+    rows = "".join(f'<li><a href="/movies/{k}/">{AZ_LABEL(k)}</a> <span class="muted">{len(v):,} movies</span></li>'
+                   for k, v in groups.items())
+    body = f"""<main>
+<section class="hero wrap">
+  <h1>Every Christmas movie, A–Z</h1>
+  <p>All {total:,} Christmas movies on North Pole Picks by title, with their Picks Score and where they stream.
+  Titles skip "The" and "A", so The Santa Clause is under S.</p>
+  {az_nav(groups)}
+</section>
+<section class="wrap"><ul class="azlist letters">{rows}</ul></section>
+{browse_links_cache[0]}
+</main>"""
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},
+        {"@type": "ListItem", "position": 2, "name": "Every Christmas movie, A–Z", "item": f"{BASE_URL}/movies/"}]}
+    return page("Every Christmas Movie, A–Z · North Pole Picks",
+                f"All {total:,} Christmas movies from A to Z, each with its Picks Score and where to stream it in the US.",
+                "/movies/", body, jsonld=crumbs)
+
+
+def az_page(k: str, ms: list[dict], groups: dict[str, list[dict]]) -> str:
+    label = AZ_LABEL(k)
+    head = f"Christmas movies starting with {label}" if k != "other" else "Christmas movies starting with a number or symbol"
+    top = ", ".join(m["title"] for m in ms[:3])
+    body = f"""<main>
+<section class="hero wrap">
+  <h1>{e(head)}</h1>
+  <p>{len(ms):,} movies, A–Z, with their Picks Score and where they stream in the US.</p>
+  {az_nav(groups, k)}
+</section>
+<section class="wrap"><ul class="azlist">{"".join(az_row(m) for m in ms)}</ul>
+<p class="muted small"><a href="/movies/">All letters</a> · <a href="/#browse">Search and filter every movie →</a></p></section>
+</main>"""
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},
+        {"@type": "ListItem", "position": 2, "name": "Every Christmas movie, A–Z", "item": f"{BASE_URL}/movies/"},
+        {"@type": "ListItem", "position": 3, "name": label, "item": f"{BASE_URL}/movies/{k}/"}]}
+    title = f"Christmas Movies Starting With {label} · North Pole Picks" if k != "other" else "Christmas Movies, 0–9 & More · North Pole Picks"
+    return page(title, clip(f"{head}: {len(ms):,} movies with Picks Scores and where to stream them, including {top}."),
+                f"/movies/{k}/", body, jsonld=crumbs)
 
 
 def not_found_page() -> str:
@@ -813,6 +931,12 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         d = out / path.strip("/")
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(list_page(path, heading, ranked, updated, season))
+    groups = az_groups(movies, today)
+    (out / "movies").mkdir(exist_ok=True)
+    (out / "movies" / "index.html").write_text(az_index_page(groups))
+    for k, ms in groups.items():
+        (out / "movies" / k).mkdir(exist_ok=True)
+        (out / "movies" / k / "index.html").write_text(az_page(k, ms, groups))
     ranks = movie_ranks(movies, targets)
     for m in movies:
         d = out / "movie" / m["id"]
@@ -821,6 +945,7 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
                                                  moves_by.get(m["tmdb_id"]), ranks.get(m["id"])))
     urls = ([f"{BASE_URL}/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
             + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in targets]
+            + [f"{BASE_URL}/movies/"] + [f"{BASE_URL}/movies/{k}/" for k in groups]
             + [f"{BASE_URL}/movie/{m['id']}/" for m in movies if not thin(m, today)])
     stamp = today.isoformat()   # every page is rebuilt from the daily data refresh
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

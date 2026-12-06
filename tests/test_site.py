@@ -212,6 +212,47 @@ class Unrated(unittest.TestCase):
 
 
 class ListPages(unittest.TestCase):
+    def test_az_index_links_every_indexable_movie(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        other = catalog.build_record(fixture("tmdb_elf.json") | {"id": 2, "title": "The Holiday"})
+        odd = catalog.build_record(fixture("tmdb_elf.json") | {"id": 3, "title": "東京ゴッドファーザーズ"})
+        records = [elf, other, odd]
+        pipeline.finalise(records, {"launch_limit": None})
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "dist"
+            site.build(records, out, updated="Dec 1, 2026")
+            hub = (out / "movies" / "index.html").read_text()
+            self.assertIn('href="/movies/e/"', hub)
+            self.assertIn('href="/movies/h/"', hub)      # "The Holiday" files under H, not T
+            self.assertIn('href="/movies/other/"', hub)
+            self.assertIn("/movie/elf-2003/", (out / "movies" / "e" / "index.html").read_text())
+            sitemap = (out / "sitemap.xml").read_text()
+            self.assertIn("/movies/</loc>", sitemap)
+            self.assertIn("/movies/h/</loc>", sitemap)
+            self.assertIn('href="/movies/"', (out / "about" / "index.html").read_text())   # footer link on every page
+
+    def test_decade_list_and_short_movie_titles(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        records = [elf]
+        pipeline.finalise(records, {"launch_limit": None})
+        self.assertEqual(site.movie_title(elf), "Elf (2003): Where to Watch & Stream · North Pole Picks")
+        long = elf | {"title": "A Very Long Christmas Movie Title That Goes On"}
+        # a title too long to fit keeps the movie name and "Where to Watch" whole and drops the extras
+        self.assertEqual(site.movie_title(long), "A Very Long Christmas Movie Title That Goes On (2003): Where to Watch")
+        old = site.LIST_MIN
+        site.LIST_MIN = 1
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                out = Path(d) / "dist"
+                site.build(records, out, updated="Dec 1, 2026")
+                page = (out / "best" / "2000s" / "index.html").read_text()
+                self.assertIn("Best 2000s Christmas movies", page)
+                self.assertIn("/movie/elf-2003/", page)
+                self.assertIn('href="/best/2000s/"', (out / "index.html").read_text())
+                self.assertIn("2000s Christmas Movies", (out / "movie" / "elf-2003" / "index.html").read_text())
+        finally:
+            site.LIST_MIN = old
+
     def test_clip_cuts_at_a_word(self):
         self.assertEqual(site.clip("short"), "short")
         out = site.clip("word " * 60)

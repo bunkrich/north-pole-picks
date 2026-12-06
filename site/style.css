@@ -205,3 +205,8 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
 .prose details.sources summary{cursor:pointer;font-weight:600}
 .prose details.sources ul{columns:2;column-gap:2rem;padding-left:1.1rem;font-size:.92em}
 @media (max-width:600px){.prose details.sources ul{columns:1}}
+/* A–Z index (/movies/): plain text links so every movie page has a crawlable path */
+.az{margin-top:14px}.az .pill{min-width:44px;justify-content:center}
+.azlist{list-style:none;padding:0;margin:8px 0 0;columns:2 280px;column-gap:32px}
+.azlist li{break-inside:avoid;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.azlist a{font-weight:600}.azlist.letters{columns:4 140px}
