@@ -183,7 +183,7 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     return records, stats
 
 
-FACT_FIELDS = {"year", "release_date", "certification", "premiere", "release"}
+FACT_FIELDS = {"year", "release_date", "certification", "premiere", "release", "title"}
 
 
 def apply_facts(r: dict, fact: dict) -> None:
@@ -199,7 +199,7 @@ def apply_facts(r: dict, fact: dict) -> None:
         raise ValueError(f"curation facts for {r['tmdb_id']}: unknown field(s) {sorted(unknown)}")
     if not fact.get("source"):
         raise ValueError(f"curation facts for {r['tmdb_id']}: every fix needs a source")
-    for key in ("certification", "release_date", "premiere"):
+    for key in ("certification", "release_date", "premiere", "title"):   # "title": the US title; the URL stays
         if key in fact:
             r[key] = fact[key]
     if "year" in fact and fact["year"] != r.get("year"):
@@ -231,6 +231,10 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
     score_all(records, total_lists=len(lists.scoring_lists(listed)))
     mark_featured(records, cur.get("launch_limit"), cur.get("secretly_launch_limit"),
                   require_mention=require, feature=feature)
+    excluded = set(cur.get("exclude", []))
+    for r in records:   # excluded since the last refresh: off the site now, out of the dataset on the next fetch
+        if r["tmdb_id"] in excluded:
+            r["featured"] = False
     return missing
 
 

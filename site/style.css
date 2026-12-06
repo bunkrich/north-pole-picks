@@ -210,6 +210,7 @@ a.pill{display:inline-flex;align-items:center;text-decoration:none}a.pill:hover{
 /* Theaters + streaming changes (/new/ and movie pages) */
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .card .on.th{color:var(--ink)}
+.card .on.buy{color:var(--mut);font-weight:500}
 .howf{border:0;margin:14px 0 0;padding:0}
 .howf input{position:absolute;opacity:0;pointer-events:none}
 .howf label{display:inline-flex;align-items:center}

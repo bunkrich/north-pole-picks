@@ -145,6 +145,12 @@ def service_key(name: str) -> str | None:
     return next((k for k, _, prefixes in SERVICES if n.startswith(prefixes)), None)
 
 
+def rent_or_buy(m: dict) -> bool:
+    """No subscription or free option, but it can be rented or bought: say so instead of a blank slot."""
+    p = m.get("providers") or {}
+    return bool(p.get("rent") or p.get("buy"))
+
+
 def services(m: dict) -> list[str]:
     """The 1-tap service keys a movie streams on, most popular first, plus "free"."""
     p = m.get("providers", {})
@@ -235,7 +241,10 @@ def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: boo
     low-confidence score for a 'New' tag, since three votes say nothing about a movie yet.
     today (release lists): mark movies playing in theaters, and tag the card with how it premiered."""
     sv = [SERVICE_LABELS[k] for k in services(m)]
-    on = f'<span class="on">{e(sv[0])}{" +" + str(len(sv) - 1) if len(sv) > 1 else ""}</span>' if sv else ""
+    # Catalog cards: "Rent or buy" instead of a blank slot. Release lists skip it: their date line already
+    # says where it premiered ("Dec 4 · In theaters"), and a premium rental would read as a contradiction.
+    on = f'<span class="on">{e(sv[0])}{" +" + str(len(sv) - 1) if len(sv) > 1 else ""}</span>' if sv else (
+        '<span class="on buy">Rent or buy</span>' if today is None and rent_or_buy(m) else "")
     how = ""
     if today is not None:
         if seasons.in_theaters(m, today) == "now":
@@ -256,11 +265,18 @@ def release_card(m: dict, today: date, track: str = "open-new") -> str:
 SSR_CARDS = 120
 
 
+STRIP_SOON = 4
+
+
 def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
-    """Home page row: what's premiering next, then the newest arrivals."""
+    """Home page row: the newest arrivals you can watch now, then what's premiering next."""
     season = seasons.current_season(today)
     upcoming, out = seasons.split_season(movies, season, today)
-    picks = (upcoming[:4] + out)[:n] if upcoming else out[:n]
+    # What you can watch now leads (newest first), then up to 4 coming soon (soonest first).
+    # Cards with a real poster go ahead of placeholders, so the row doesn't open on blank art.
+    out = sorted(out, key=lambda m: not m.get("poster"))   # stable: keeps newest-first within each group
+    soon = sorted(upcoming[:STRIP_SOON], key=lambda m: not m.get("poster"))
+    picks = out[:n - len(soon)] + soon
     if not picks:
         return ""
     return (f'<section class="wrap alike newstrip"><h2><a href="/new/">🆕 New for {season}</a></h2>'
@@ -1177,6 +1193,8 @@ def client_json(movies: list[dict], aliases: dict[str, list[str]] | None = None)
         row = {"id": m["id"], "t": m["title"], "y": m["year"], "rt": m["runtime"], "c": m.get("certification"),
                "p": m["poster"], "s": (m.get("score") or {}).get("picks"), "pop": m["popularity"], "v": m["vibes"],
                "w": services(m), "x": bool(m.get("secretly"))}
+        if not row["w"] and rent_or_buy(m):
+            row["b"] = 1   # app.js shows "Rent or buy" instead of a blank slot
         if other:
             row["a"] = " ".join(other)
         rows.append(row)

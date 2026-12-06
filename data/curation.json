@@ -1,5 +1,5 @@
 {
- "_about": "Hand-editable rules for what counts as a Christmas movie. TMDB keywords are matched by name at run time. include/exclude/vibes use TMDB movie ids. secretly_christmas: movies set at Christmas but not about it; they stay in the dataset and get their own list instead of the main ranking (id: title, the title is just for humans). require_christmas_mention: the main list only publishes movies whose title or plot mentions Christmas; feature hand-picks ones that don't (id: title); approved is the launch list Brent reviewed on Dec 1 (frozen ids, so famous non-Christmas movies can't slip in when they become well-known in the dataset). launch_limit null = no cap. vibes fixes categories by TMDB id: \"tag\" adds one the rules miss (Netflix originals that premiered in theaters, musicals TMDB never calls musicals), \"-tag\" removes one the rules get wrong (see npp/tags.py). aliases: extra search titles.",
+ "_about": "Hand-editable rules for what counts as a Christmas movie. TMDB keywords are matched by name at run time. include/exclude/vibes use TMDB movie ids. exclude_why records the reason for each exclusion. secretly_christmas: movies set at Christmas but not about it; they stay in the dataset and get their own list instead of the main ranking (id: title, the title is just for humans). require_christmas_mention: the main list only publishes movies whose title or plot mentions Christmas; feature hand-picks ones that don't (id: title); approved is the launch list Brent reviewed on Dec 1 (frozen ids, so famous non-Christmas movies can't slip in when they become well-known in the dataset). launch_limit null = no cap. vibes fixes categories by TMDB id: \"tag\" adds one the rules miss (Netflix originals that premiered in theaters, musicals TMDB never calls musicals), \"-tag\" removes one the rules get wrong (see npp/tags.py). aliases: extra search titles.",
  "keywords": [
   "christmas",
   "christmas party",
@@ -218,7 +218,23 @@
  "include": [
   162
  ],
- "exclude": [],
+ "exclude": [
+  1859724,
+  9089,
+  2609,
+  539181,
+  396940,
+  11326
+ ],
+ "exclude_why": {
+  "_about": "Why each exclude is there (Dec 6 2026 Gemini audit review, docs/BUILD-NOTE-2026-12-06-gemini-audit.md).",
+  "1859724": "A Hever Castle Christmas: UK ITV Studios one-hour factual special, not a movie, no US release",
+  "9089": "Home for the Holidays (1995): a Thanksgiving movie",
+  "2609": "Planes, Trains and Automobiles: a Thanksgiving movie (Brent's Dec 4 rule: list entries that aren't Christmas movies stay out)",
+  "539181": "Relic (2020): not set at Christmas; one 'christmas tree' TMDB keyword",
+  "396940": "Super Dark Times (2017): not set at Christmas; one 'christmas tree' TMDB keyword",
+  "11326": "Tommy (1975): one Christmas song scene in a rock opera, not set at Christmas"
+ },
  "secretly_christmas": {
   "844": "2046",
   "162": "Edward Scissorhands",
@@ -269,7 +285,9 @@
   "34314": "Turbulence",
   "2064": "While You Were Sleeping",
   "9489": "You've Got Mail",
-  "26319": "The Man Who Came to Dinner (1942)"
+  "26319": "The Man Who Came to Dinner (1942)",
+  "453191": "The Big Bad Fox and Other Tales: only 1 of its 3 stories is about Christmas",
+  "32764": "71 Fragments of a Chronology of Chance: set Oct-Dec 1993, ends Dec 23; Christmas is backdrop"
  },
  "vibes": {
   "508965": [
@@ -982,7 +1000,7 @@
   ]
  },
  "facts": {
-  "_about": "Reviewed corrections for values TMDB has wrong (npp/pipeline.py apply_facts). Each needs a source. Fields: year, release_date, certification, premiere {date, how, where}, release (theatrical/tv/streaming/video). A year change moves the URL: add the old one to site/_redirects.",
+  "_about": "Reviewed corrections for values TMDB has wrong (npp/pipeline.py apply_facts). Each needs a source. Fields: title (US title; the URL stays), year, release_date, certification, premiere {date, how, where}, release (theatrical/tv/streaming/video). A year change moves the URL: add the old one to site/_redirects.",
   "734265": {
    "certification": "TV-MA",
    "source": "https://www.netflix.com/title/81086631",
@@ -1032,6 +1050,49 @@
    },
    "source": "https://en.wikipedia.org/wiki/Frosty_Returns",
    "why": "Frosty Returns: premiered on CBS Dec 1, 1992; TMDB's 1993 date is the VHS release and 1995 a rerun"
+  },
+  "32764": {
+   "year": 1994,
+   "source": "https://en.wikipedia.org/wiki/71_Fragments_of_a_Chronology_of_Chance",
+   "why": "71 Fragments: premiered at Cannes May 18, 1994; TMDB's 1995 is a later release"
+  },
+  "671": {
+   "title": "Harry Potter and the Sorcerer's Stone",
+   "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)",
+   "why": "US release title; the UK title stays searchable"
+  },
+  "23908": {
+   "certification": "R",
+   "source": "https://www.filmratings.com/search-results/?cn=31405",
+   "why": "A Midnight Clear: MPA certificate #31405, rated R"
+  },
+  "1015887": {
+   "premiere": {
+    "date": "2026-12-11",
+    "how": "streaming",
+    "where": "Shudder"
+   },
+   "source": "https://www.americantv.com/how-to-watch-red-snow-on-shudder.php",
+   "why": "Red Snow: Shudder US premiere Dec 11, 2026 (Finnish theatrical Nov 20)"
+  },
+  "1786205": {
+   "premiere": {
+    "date": "2026-12-17",
+    "how": "tv",
+    "where": "UPtv"
+   },
+   "source": "https://www.tvline.com/2285156/2026-up-tv-christmas-movies-schedule-full-cast-list/",
+   "why": "The Christmas Treehouse: UPtv premiere Dec 17, 2026"
+  },
+  "1761233": {
+   "premiere": {
+    "date": "2026-12-05",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "source": "https://www.tvline.com/2287622/2026-lifetime-christmas-movies-schedule-full-cast-photos-list/",
+   "why": "The Toymaker's Christmas Romance: Lifetime premiere Dec 5, 2026; Lifetime's title has no leading 'A'",
+   "title": "The Toymaker's Christmas Romance"
   }
  },
  "aliases": {

@@ -2100,7 +2100,7 @@
   "id": "harry-potter-and-the-philosophers-stone-2001",
   "tmdb_id": 671,
   "imdb_id": "tt0241527",
-  "title": "Harry Potter and the Philosopher's Stone",
+  "title": "Harry Potter and the Sorcerer's Stone",
   "original_title": "Harry Potter and the Philosopher's Stone",
   "lang": "en",
   "year": 2001,
@@ -6392,26 +6392,17 @@
    ]
   },
   "broadcaster": [],
-  "lists": [
-   "readers-digest",
-   "today"
-  ],
   "release": "theatrical",
-  "secretly": true,
+  "secretly": false,
   "score": {
-   "picks": 80,
+   "picks": 77,
    "audience": 74,
    "critics": 84,
    "crowd": 75,
    "confidence": "high",
-   "audience_only": false,
-   "buzz": {
-    "lists": 2,
-    "of": 23,
-    "bonus": 2.9
-   }
+   "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-thin-man-1934",
@@ -10274,7 +10265,7 @@
    "confidence": "high",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "jingle-all-the-way-1996",
@@ -14561,7 +14552,7 @@
    "confidence": "high",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-santa-clause-1994",
@@ -30738,7 +30729,7 @@
    "where": null
   },
   "runtime": 108,
-  "certification": null,
+  "certification": "R",
   "advisories": [],
   "overview": "In 1944 France, an American Intelligence Squad locates a German Platoon wishing to surrender rather than die in Germany's final war offensive. The two groups of men, isolated from the war at present, put aside their differences and spend Christmas together before the surrender plan turns bad and both sides are forced to fight the other.",
   "tagline": "At the frontlines of life, near the end of innocence, came the beginning of manhood.",
@@ -30749,6 +30740,7 @@
   ],
   "vibes": [
    "drama",
+   "grown-ups",
    "history",
    "theatrical"
   ],
@@ -43356,13 +43348,13 @@
   "featured": true
  },
  {
-  "id": "71-fragments-of-a-chronology-of-chance-1995",
+  "id": "71-fragments-of-a-chronology-of-chance-1994",
   "tmdb_id": 32764,
   "imdb_id": "tt0109020",
   "title": "71 Fragments of a Chronology of Chance",
   "original_title": "71 Fragmente einer Chronologie des Zufalls",
   "lang": "de",
-  "year": 1995,
+  "year": 1994,
   "release_date": "1995-03-10",
   "premiere": {
    "date": "1995-10-26",
@@ -43499,7 +43491,7 @@
   },
   "broadcaster": [],
   "release": "theatrical",
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 54,
    "audience": 68,
@@ -149436,7 +149428,7 @@
    "confidence": "high",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "deepsea-under-the-pole-2011",
@@ -165386,7 +165378,7 @@
   },
   "broadcaster": [],
   "release": "theatrical",
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 54,
    "audience": 70,
@@ -186305,7 +186297,7 @@
    "confidence": "high",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-passion-of-scrooge-2018",
@@ -285988,7 +285980,7 @@
   "premiere": {
    "date": "2026-12-11",
    "how": "streaming",
-   "where": null
+   "where": "Shudder"
   },
   "runtime": 92,
   "certification": null,
@@ -367671,7 +367663,7 @@
   "id": "a-toymakers-christmas-romance-2026",
   "tmdb_id": 1761233,
   "imdb_id": "tt39140891",
-  "title": "A Toymaker's Christmas Romance",
+  "title": "The Toymaker's Christmas Romance",
   "original_title": "A Toymaker's Christmas Romance",
   "lang": "en",
   "year": 2026,
@@ -367679,7 +367671,7 @@
   "premiere": {
    "date": "2026-12-05",
    "how": "tv",
-   "where": null
+   "where": "Lifetime"
   },
   "runtime": 90,
   "certification": null,
@@ -367692,6 +367684,7 @@
   ],
   "vibes": [
    "date-night",
+   "lifetime",
    "romance"
   ],
   "keywords": [
@@ -370409,7 +370402,7 @@
   "premiere": {
    "date": "2026-12-17",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": 87,
   "certification": null,
@@ -373124,7 +373117,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "christmas-with-delta-2023",
