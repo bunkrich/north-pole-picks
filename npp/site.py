@@ -192,6 +192,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 </div></footer>
 <script>window.NPP_ANALYTICS={json.dumps(SETTINGS["analytics"])}</script>
 <script src="{asset("track.js")}" defer></script>
+<script src="{asset("scroll.js")}" defer></script>
 {scripts}
 </body>
 </html>
@@ -257,28 +258,28 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
 </section>
 <section id="browse" class="wrap finder">
   <div class="tools">
-    <input id="q" type="search" placeholder="Search {len(movies):,} movies" aria-label="Search movies" autocomplete="off">
+    <input id="q" type="search" placeholder="Search movies" aria-label="Search movies" autocomplete="off">
     <label class="sortby"><span>Sort</span><select id="sort"><option value="picks">Picks Score</option><option value="popular">Most popular</option>
       <option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select></label>
   </div>
   <p class="ask" id="svc-label">Where are you watching? <span class="muted">Pick all you have.</span></p>
   <div class="pills svcs" role="group" aria-labelledby="svc-label">{svc_pills}</div>
+  <div class="pills vibes" role="group" aria-label="Filter by vibe">{pills}</div>
 </section>
 {new_strip(movies, today or seasons.today_us())}
 <section class="wrap results" aria-label="Movies">
-  <div class="pills vibes" role="group" aria-label="Filter by vibe">{pills}</div>
   <div class="countrow"><p class="count" id="count" aria-live="polite">{len(main):,} movies</p>
   {f'<a class="jump" href="#secretly" data-track="jump-secretly">🎁 Secretly Christmas ({len(secret)}) ↓</a>' if secret else ""}
   <button class="btn ghost reset" id="reset" type="button" hidden>Clear filters</button></div>
   <div class="grid" id="grid" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
   {f'<noscript><p class="muted">Showing the top {SSR_CARDS}. Turn on JavaScript to browse all {len(main)}.</p></noscript>' if len(main) > SSR_CARDS else ""}
 </section>
-{browse_links(movies)}
 <section id="secretly" class="wrap secretly">
   <h2>🎁 Secretly Christmas</h2>
   <p class="muted">Great movies that happen at Christmas but aren't really about it. Yes, Die Hard is here. Argue amongst yourselves.</p>
   <div class="grid" id="grid-secretly">{"".join(card(m) for m in secret)}</div>
 </section>
+{browse_links(movies)}
 </main>"""
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "North Pole Picks", "url": f"{BASE_URL}/",
                "description": "Every Christmas movie, one score, and where to watch it."}

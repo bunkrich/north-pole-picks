@@ -76,6 +76,7 @@
   grid.after(more);
   const track = (name, props) => window.nppTrack?.(name, props);
   let searchTimer;
+  let svcTapped = params.has("svc");   // picked a service on this visit (or followed a filtered link)
 
   const ORIGINS = new Set(["hallmark", "lifetime", "netflix-original"]);
   const vibeMatch = (v) => {
@@ -100,9 +101,10 @@
   function render() {
     const active = Boolean(state.q || state.svc.size || state.vibe.size || state.sort !== "picks");
     if (reset) reset.hidden = !active;
-    // The New for 2026 strip sits between the search box and the results, so step aside while filtering
+    // The New for 2026 strip sits between the filters and the results, so it steps aside once someone
+    // filters. A service remembered from a past visit doesn't count, or regulars would never see it.
     const strip = document.querySelector(".newstrip");
-    if (strip) strip.hidden = Boolean(state.q || state.vibe.size);
+    if (strip) strip.hidden = Boolean(state.q || state.vibe.size || state.sort !== "picks" || (svcTapped && state.svc.size));
     pressPills();
     if (!loaded) return; // Keep the server-rendered cards while loading, including after a failure.
     const terms = fold(state.q).split(" ").filter(Boolean);
@@ -164,6 +166,7 @@
     const b = ev.target.closest(".pill");
     if (!b) return;
     toggle(state[key], b.dataset[key]); limit = PAGE;
+    if (key === "svc") svcTapped = true;
     track(event, { [prop]: state[key].size ? [...state[key]].sort().join(",") : (key === "svc" ? "any" : "all") });
     syncUrl(); render();
   });

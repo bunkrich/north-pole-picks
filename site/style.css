@@ -45,7 +45,7 @@ img{display:block;max-width:100%}
 .tools .sortby select{border:0;background:transparent;min-height:42px;padding:0 10px 0 6px;min-width:0;cursor:pointer}
 .tools .sortby select:focus{outline:none}
 .ask{margin:0 0 8px;font-size:15px;font-weight:600}
-.svcs{margin-bottom:14px}
+.svcs{margin-bottom:10px}
 .pills{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
 .pill{flex:none;font:inherit;font-size:14px;font-weight:600;min-height:36px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--mut);cursor:pointer}
 .pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -244,3 +244,23 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
 .azlist{list-style:none;padding:0;margin:8px 0 0;columns:2 280px;column-gap:32px}
 .azlist li{break-inside:avoid;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
 .azlist a{font-weight:600}.azlist.letters{columns:4 140px}
+/* Sideways rows (scroll.js): no grey scroll bar, a fade on the edge that has more, ‹ › on mouse computers */
+.pills,.grid.row{scrollbar-width:none}.pills::-webkit-scrollbar,.grid.row::-webkit-scrollbar{display:none}
+.scroller{position:relative}
+.scroller.can-next>.pills,.scroller.can-next>.grid.row{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent)}
+.scroller.can-prev>.pills,.scroller.can-prev>.grid.row{-webkit-mask-image:linear-gradient(to right,transparent,#000 56px);mask-image:linear-gradient(to right,transparent,#000 56px)}
+.scroller.can-prev.can-next>.pills,.scroller.can-prev.can-next>.grid.row{-webkit-mask-image:linear-gradient(to right,transparent,#000 56px,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,transparent,#000 56px,#000 calc(100% - 56px),transparent)}
+.scroll-btn{display:none}
+@media(hover:hover) and (pointer:fine){
+  .scroll-btn{display:flex;align-items:center;justify-content:center;position:absolute;top:calc(50% - 2px);transform:translateY(-50%);z-index:2;width:36px;height:36px;padding:0 0 3px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 24px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:opacity .15s,transform .15s}
+  .scroll-btn:hover{transform:translateY(-50%) scale(1.08)}
+  .scroll-btn.prev{left:-4px}.scroll-btn.next{right:-4px}
+  .scroller:has(>.grid.row) .scroll-btn{top:38%;width:42px;height:42px}
+  .scroller.can-prev>.prev,.scroller.can-next>.next{opacity:1;pointer-events:auto}
+}
+/* Phones: rows run edge to edge so the fade sits at the screen's edge, not mid-gutter */
+@media(max-width:600px){
+  .scroller{margin-inline:calc(-1 * max(16px,4vw))}
+  .scroller>.pills,.scroller>.grid.row{padding-inline:max(16px,4vw);scroll-padding-inline:max(16px,4vw)}
+  .tag{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;font-size:14px}
+}
