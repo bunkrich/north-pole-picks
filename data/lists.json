@@ -961,7 +961,7 @@
     {"title": "Die Hard", "year": 1988},
     {"title": "Elf", "year": 2003},
     {"title": "Fanny and Alexander", "year": 1982},
-    {"title": "Female Trouble", "year": 1974, "imdb": "tt0072979"},
+    {"title": "Female Trouble", "year": 1974, "imdb": "tt0072979", "tmdb": 14267},
     {"title": "Gasman", "year": 1998, "skip": "short film (under 20 minutes)"},
     {"title": "Gremlins", "year": 1984},
     {"title": "It's a Wonderful Life", "year": 1946},

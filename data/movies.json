@@ -23720,14 +23720,22 @@
   "release": null,
   "secretly": false,
   "score": {
-   "picks": 59,
+   "picks": 61,
    "audience": 68,
    "critics": 90,
    "crowd": 35,
    "confidence": "high",
-   "audience_only": false
+   "audience_only": false,
+   "buzz": {
+    "lists": 1,
+    "of": 23,
+    "bonus": 2.1
+   }
   },
-  "featured": true
+  "featured": true,
+  "lists": [
+   "guardian"
+  ]
  },
  {
   "id": "santa-claus-is-a-stinker-1982",
