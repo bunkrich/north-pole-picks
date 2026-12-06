@@ -246,8 +246,8 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
 <section id="browse" class="wrap finder">
   <div class="tools">
     <input id="q" type="search" placeholder="Search {len(movies):,} movies" aria-label="Search movies" autocomplete="off">
-    <select id="sort" aria-label="Sort"><option value="picks">Picks Score</option><option value="popular">Most popular</option>
-      <option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select>
+    <label class="sortby"><span>Sort</span><select id="sort"><option value="picks">Picks Score</option><option value="popular">Most popular</option>
+      <option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select></label>
   </div>
   <p class="ask" id="svc-label">Where are you watching? <span class="muted">Pick all you have.</span></p>
   <div class="pills svcs" role="group" aria-labelledby="svc-label">{svc_pills}</div>

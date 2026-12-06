@@ -39,6 +39,11 @@ img{display:block;max-width:100%}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .tools input,.tools select{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink)}
 .tools input{flex:1 1 260px}
+/* "Sort" stays visible: a bare dropdown reading "Picks Score" didn't look tappable on phones */
+.sortby{display:flex;align-items:center;flex:none;min-height:44px;padding-left:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--mut);font-size:14px;cursor:pointer}
+.sortby:has(select:focus-visible){outline:2px solid var(--red);outline-offset:2px}
+.tools .sortby select{border:0;background:transparent;min-height:42px;padding:0 10px 0 6px;min-width:0;cursor:pointer}
+.tools .sortby select:focus{outline:none}
 .ask{margin:0 0 8px;font-size:15px;font-weight:600}
 .svcs{margin-bottom:14px}
 .pills{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
@@ -140,7 +145,7 @@ button:disabled,input:disabled,select:disabled{opacity:.65;cursor:not-allowed}
 @media(max-width:600px){
   .hero{padding:16px 0 0}.hero h1{font-size:28px}.hero p{font-size:14.5px;margin-top:6px}
   #browse{padding-top:14px}.finder .tools{margin-bottom:10px}.results{padding-top:14px}.ask{font-size:14px;margin-bottom:6px}.svcs{margin-bottom:10px}
-  .tools{flex-wrap:nowrap}.tools input{flex:1 1 auto;min-width:0}.tools select{flex:none;width:auto;max-width:42%;padding:0 10px}
+  .tools{flex-wrap:nowrap}.tools input{flex:1 1 auto;min-width:0}.tools .sortby{max-width:48%;padding-left:10px}.tools .sortby select{width:100%;padding:0 8px 0 4px}
   .pill{min-height:34px;padding:0 12px}.count{margin:6px 0 10px}
 }
 /* New releases (/new/, home strip, movie-page premiere line) */
