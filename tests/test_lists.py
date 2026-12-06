@@ -143,6 +143,7 @@ class RefreshLookup(unittest.TestCase):
             omdb.return_value.enabled, omdb.return_value.stopped = False, None
             omdb.return_value.http.live_requests = 0
             wiki.return_value.critics.return_value, wiki.return_value.failed = {}, None
+            wiki.return_value.broadcasters.return_value = {}
             catalog.save(pipeline.CATALOG, [])
             main(["fetch"])
             titles = {r["title"] for r in catalog.load(pipeline.CATALOG)}

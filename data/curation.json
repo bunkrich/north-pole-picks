@@ -1,5 +1,5 @@
 {
- "_about": "Hand-editable rules for what counts as a Christmas movie. TMDB keywords are matched by name at run time. include/exclude/vibes use TMDB movie ids. secretly_christmas: movies set at Christmas but not about it; they stay in the dataset and get their own list instead of the main ranking (id: title, the title is just for humans). require_christmas_mention: the main list only publishes movies whose title or plot mentions Christmas; feature hand-picks ones that don't (id: title); approved is the launch list Brent reviewed on Dec 1 (frozen ids, so famous non-Christmas movies can't slip in when they become well-known in the dataset). launch_limit null = no cap. vibes adds tags by TMDB id (e.g. Netflix originals that premiered in theaters first). aliases: extra search titles.",
+ "_about": "Hand-editable rules for what counts as a Christmas movie. TMDB keywords are matched by name at run time. include/exclude/vibes use TMDB movie ids. secretly_christmas: movies set at Christmas but not about it; they stay in the dataset and get their own list instead of the main ranking (id: title, the title is just for humans). require_christmas_mention: the main list only publishes movies whose title or plot mentions Christmas; feature hand-picks ones that don't (id: title); approved is the launch list Brent reviewed on Dec 1 (frozen ids, so famous non-Christmas movies can't slip in when they become well-known in the dataset). launch_limit null = no cap. vibes fixes categories by TMDB id: \"tag\" adds one the rules miss (Netflix originals that premiered in theaters, musicals TMDB never calls musicals), \"-tag\" removes one the rules get wrong (see npp/tags.py). aliases: extra search titles.",
  "keywords": [
   "christmas",
   "christmas party",
@@ -282,6 +282,78 @@
   ],
   "645757": [
    "netflix-original"
+  ],
+  "13382": [
+   "musical"
+  ],
+  "13397": [
+   "musical"
+  ],
+  "13675": [
+   "musical"
+  ],
+  "18846": [
+   "musical"
+  ],
+  "20785": [
+   "musical"
+  ],
+  "917241": [
+   "musical"
+  ],
+  "26537": [
+   "musical"
+  ],
+  "26539": [
+   "musical"
+  ],
+  "33719": [
+   "musical"
+  ],
+  "43575": [
+   "musical"
+  ],
+  "667777": [
+   "musical"
+  ],
+  "667786": [
+   "musical"
+  ],
+  "747349": [
+   "musical"
+  ],
+  "1360779": [
+   "musical"
+  ],
+  "364067": [
+   "musical"
+  ],
+  "411": [
+   "-faith"
+  ],
+  "1399914": [
+   "-faith"
+  ],
+  "1585": [
+   "-kids"
+  ],
+  "374211": [
+   "hallmark"
+  ],
+  "125504": [
+   "-theatrical"
+  ],
+  "51210": [
+   "-theatrical"
+  ],
+  "14813": [
+   "theatrical"
+  ],
+  "27287": [
+   "theatrical"
+  ],
+  "460793": [
+   "theatrical"
   ]
  },
  "aliases": {

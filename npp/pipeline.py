@@ -16,7 +16,7 @@ import os
 import sys
 from pathlib import Path
 
-from . import catalog, lists
+from . import catalog, lists, tags
 from .http import Http
 from .score import score_all
 from .sources import TMDB, OMDb, Wikidata
@@ -147,6 +147,12 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     log(f"Wikidata: {added} critics scores added for {len(extra)} movies"
         + (f" (stopped early: {wiki.failed})" if wiki.failed else ""))
 
+    # Original broadcaster (Wikidata P449): where a TV movie first aired, for the Hallmark/Lifetime/GAF shelves
+    nets = wiki.broadcasters([r["imdb_id"] for r in records]) if not wiki.failed else {}
+    for r in records:
+        r["broadcaster"] = nets.get(r["imdb_id"]) or []
+    log(f"Wikidata: original broadcaster for {sum(bool(r['broadcaster']) for r in records)} movies")
+
     # Fill gaps only after both enrichment services have supplied their current values.
     # A corrected IMDb match must never inherit ratings from the former match.
     prior = {r["tmdb_id"]: r for r in previous}
@@ -155,6 +161,8 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
         old = prior.get(record["tmdb_id"])
         if old is None:
             continue
+        if not record.get("broadcaster") and old.get("broadcaster") and old.get("imdb_id") == record["imdb_id"]:
+            record["broadcaster"] = old["broadcaster"]   # a Wikidata outage shouldn't drop a known network
         for source, rating in old.get("ratings", {}).items():
             if source != "tmdb" and record["imdb_id"] and old.get("imdb_id") != record["imdb_id"]:
                 continue
@@ -182,10 +190,10 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
     missing, on_a_list = lists.apply(records, listed)
     require = cur.get("require_christmas_mention", False)
     for r in records:
-        r["vibes"] = catalog.derived_vibes(r)
-        extra = cur.get("vibes", {}).get(str(r["tmdb_id"]))
-        if extra:
-            r["vibes"] = sorted(set(r["vibes"]) | set(extra))
+        r["vibes"] = tags.derive(r, cur.get("vibes", {}).get(str(r["tmdb_id"])))
+        r["release"] = tags.release_type(r)
+        if r["release"] == "theatrical" and "theatrical" not in r["vibes"]:   # curation took it off
+            r["release"] = None
         r["secretly"] = str(r["tmdb_id"]) in secretly or (
             # Critics and editors call it a Christmas movie but its plot summary never says so
             # (Kiss Kiss Bang Bang, About a Boy): it belongs in Secretly Christmas, not unpublished.

@@ -78,7 +78,7 @@
   let searchTimer;
   let svcTapped = params.has("svc");   // picked a service on this visit (or followed a filtered link)
 
-  const ORIGINS = new Set(["hallmark", "lifetime", "netflix-original"]);
+  const ORIGINS = new Set(["hallmark", "lifetime", "netflix-original", "gaf", "theatrical"]);   // where it premiered: pick several, see any
   const vibeMatch = (v) => {
     if (!state.vibe.size) return true;
     const picked = [...state.vibe], origins = picked.filter((x) => ORIGINS.has(x));

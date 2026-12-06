@@ -13,6 +13,7 @@ No framework and no network. Every page is plain HTML that works without JavaScr
 from __future__ import annotations
 
 import json
+import re
 import shutil
 import unicodedata
 from datetime import date
@@ -21,6 +22,7 @@ from pathlib import Path
 from urllib.parse import quote_plus
 
 from . import changes, lists, seasons
+from . import tags as tags_mod
 from .similar import similar
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,10 +38,25 @@ def asset(name: str) -> str:
     import hashlib
     return f"/{name}?v={hashlib.sha256((SRC / name).read_bytes()).hexdigest()[:10]}"
 
+# Categories (npp/tags.py derives them). Three rows of filters on the home page, in this order; the first row's
+# "All" clears every row. Origins (Hallmark, Lifetime...) are OR-ed in the browser, everything else AND-ed.
+VIBE_ROWS = (
+    ("What kind?", ("comedy", "romance", "animated", "hallmark", "lifetime", "netflix-original", "gaf", "theatrical", "classic",
+                    "musical", "drama", "magic", "action", "horror", "thriller", "mystery", "concert", "documentary")),
+    ("Mood and who's watching", ("cozy", "kids", "family", "date-night", "tearjerker", "spooky", "grown-ups", "short")),
+    ("What happens", ("santa", "carol", "small-town", "royal", "fake-dating", "swap", "time-loop", "snowed-in",
+                      "faith", "lgbtq")),
+)
 VIBE_LABELS = {
-    "classic": "Pre-1975 classics", "comedy": "Comedy", "romance": "Romance", "family": "Family",
-    "animated": "Animated", "hallmark": "Hallmark", "lifetime": "Lifetime", "netflix-original": "Netflix originals",
-    "musical": "Musicals", "concert": "Concerts & specials", "drama": "Drama", "action": "Action", "horror": "Horror", "magic": "Fantasy",
+    "comedy": "Comedy", "romance": "Romance", "animated": "Animated", "hallmark": "Hallmark", "lifetime": "Lifetime",
+    "netflix-original": "Netflix originals", "gaf": "Great American Family", "theatrical": "Theatrical releases", "classic": "Pre-1975 classics",
+    "musical": "Musicals", "drama": "Drama", "magic": "Fantasy", "action": "Action", "horror": "Horror",
+    "thriller": "Thrillers", "mystery": "Mysteries", "concert": "Concerts & specials", "documentary": "Documentaries",
+    "cozy": "Cozy", "kids": "For kids", "family": "Family", "date-night": "Date night", "tearjerker": "Tearjerkers",
+    "spooky": "Spooky", "grown-ups": "Grown-ups only", "short": "Under 40 minutes",
+    "santa": "Santa", "carol": "A Christmas Carol", "small-town": "Small town", "royal": "Royal romance",
+    "fake-dating": "Fake dating", "swap": "Swaps & switches", "time-loop": "Time loops & time travel",
+    "snowed-in": "Snowed in & stranded", "faith": "Faith & Nativity", "lgbtq": "LGBTQ+",
 }
 
 # Streaming services people actually pay for, as 1-tap filters. TMDB lists every channel variant
@@ -102,6 +119,13 @@ def score_badge(s: dict | None, cls: str = "") -> str:
 
 def meta_line(m: dict) -> str:
     return " · ".join(x for x in (str(m["year"] or ""), runtime(m["runtime"]), m.get("certification") or "") if x)
+
+
+def advisory_line(m: dict) -> str:
+    """"Rated PG-13 for language and some violence.", from the US rating's descriptors (TMDB)."""
+    why = [a.lower() for a in m.get("advisories") or []]
+    why = ", ".join(why[:-1]) + " and " + why[-1] if len(why) > 1 else why[0]
+    return f"Rated {m['certification']} for {why}." if m.get("certification") else f"Content: {why}."
 
 
 def streams(m: dict) -> list[dict]:
@@ -243,10 +267,18 @@ def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
 def index_page(movies: list[dict], updated: str, today: date | None = None) -> str:
     main = [m for m in movies if not m.get("secretly")]
     secret = [m for m in movies if m.get("secretly")]
-    vibes = sorted({v for m in movies for v in m["vibes"] if v in VIBE_LABELS}, key=list(VIBE_LABELS).index)
+    present = {v for m in movies for v in m["vibes"]}
     have = {k for m in movies for k in services(m)}
-    pills = '<button class="pill" aria-pressed="true" data-vibe="">All</button>' + "".join(
-        f'<button class="pill" aria-pressed="false" data-vibe="{v}">{VIBE_LABELS[v]}</button>' for v in vibes)
+    rows = []
+    for i, (ask, tags) in enumerate(VIBE_ROWS):
+        btns = "".join(f'<button class="pill" aria-pressed="false" data-vibe="{v}">{e(VIBE_LABELS[v])}</button>'
+                       for v in tags if v in present)
+        if i == 0:
+            btns = '<button class="pill" aria-pressed="true" data-vibe="">All</button>' + btns
+        if btns:
+            rows.append(f'<p class="ask sub" id="vibe-{i}">{e(ask)}</p>'
+                        f'<div class="pills" role="group" aria-labelledby="vibe-{i}">{btns}</div>')
+    pills = "".join(rows)
     svc_pills = '<button class="pill svc" aria-pressed="true" data-svc="">Anywhere</button>' + "".join(
         f'<button class="pill svc" aria-pressed="false" data-svc="{k}">{e(label)}</button>'
         for k, label in SERVICE_LABELS.items() if k in have)
@@ -264,7 +296,7 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
   </div>
   <p class="ask" id="svc-label">Where are you watching? <span class="muted">Pick all you have.</span></p>
   <div class="pills svcs" role="group" aria-labelledby="svc-label">{svc_pills}</div>
-  <div class="pills vibes" role="group" aria-label="Filter by vibe">{pills}</div>
+  <div class="vibes">{pills}</div>
 </section>
 {new_strip(movies, today or seasons.today_us())}
 <section class="wrap results" aria-label="Movies">
@@ -428,7 +460,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
                if m.get("trailer") else "")
     backdrop = f' style="--bd:url({IMG}/w1280{e(m["backdrop"])})"' if m.get("backdrop") else ""
     tags = "".join(f'<a class="tag" href="{vibe_path(v)}">{VIBE_LABELS[v]}</a>' if v in LIST_VIBES else
-                   f'<a class="tag" href="/?vibe={v}#browse">{VIBE_LABELS[v]}</a>' for v in m["vibes"] if v in VIBE_LABELS)
+                   f'<a class="tag" href="/?vibe={v}#browse">{VIBE_LABELS[v]}</a>' for v in VIBE_LABELS if v in m["vibes"])
     if m.get("secretly"):
         tags = '<a class="tag" href="/#secretly">🎁 Secretly Christmas</a>' + tags
     sv = streams(m)
@@ -451,7 +483,8 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
   <div class="mv-body">
     <div class="acts"><a class="btn" href="#watch" data-track="watch-jump" data-movie="{e(m["id"])}">{e(watch_cta(m, today or seasons.today_us()))}</a>{trailer}{'<a class="btn ghost" href="#drinking-game">🍻 Drinking game</a>' if game else ""}</div>
     <p class="overview">{e(m["overview"])}</p>
-    {f'<p class="muted">Directed by {e(m["director"])}</p>' if m.get("director") else ""}
+    {f'<p class="muted">{e(" · ".join(x for x in (("Directed by " + m["director"]) if m.get("director") else "", tags_mod.RELEASE_LABELS.get(m.get("release") or "", "")) if x))}</p>' if m.get("director") or m.get("release") else ""}
+    {f'<p class="muted">{e(advisory_line(m))}</p>' if m.get("advisories") else ""}
     <div class="tags">{tags}</div>
   </div>
 </article>
@@ -662,7 +695,22 @@ VIBE_TITLES = {"classic": "Classic Christmas Movies (Before 1975)", "netflix-ori
                "family": "Family Christmas Movies", "animated": "Animated Christmas Movies",
                "hallmark": "Hallmark Christmas Movies", "lifetime": "Lifetime Christmas Movies",
                "musical": "Christmas Musicals", "drama": "Christmas Drama Movies", "action": "Christmas Action Movies",
-               "horror": "Christmas Horror Movies", "magic": "Christmas Fantasy Movies"}
+               "horror": "Christmas Horror Movies", "magic": "Christmas Fantasy Movies",
+               "thriller": "Christmas Thrillers", "mystery": "Christmas Mystery Movies",
+               "documentary": "Christmas Documentaries", "gaf": "Great American Family Christmas Movies",
+               "theatrical": "Christmas Movies Released in Theaters",
+               "cozy": "Cozy Christmas Movies", "tearjerker": "Sad Christmas Movies That Make You Cry",
+               "spooky": "Spooky Christmas Movies", "kids": "Christmas Movies for Kids",
+               "date-night": "Christmas Movies for Date Night", "grown-ups": "Christmas Movies for Grown-Ups",
+               "short": "Short Christmas Movies and Specials", "santa": "Santa Claus Movies",
+               "carol": "Versions of A Christmas Carol", "small-town": "Small-Town Christmas Movies",
+               "royal": "Royal Christmas Romance Movies", "fake-dating": "Fake-Dating Christmas Romances",
+               "swap": "Christmas Swap and Switch Movies", "time-loop": "Christmas Time-Loop and Time-Travel Movies",
+               "snowed-in": "Snowed-In Christmas Movies", "faith": "Faith-Based Christmas Movies",
+               "lgbtq": "LGBTQ+ Christmas Movies"}
+# Words a list page's "Best ..." heading keeps capitalised (names, not ordinary words)
+KEEP_CASE = ("Great American Family", "A Christmas Carol", "Christmas", "Hallmark", "Lifetime", "Netflix", "Santa", "Claus",
+             "LGBTQ+")
 DECADES = range(1900, 2030, 10)   # /best/1990s/ etc.; a decade with fewer than LIST_MIN movies is skipped
 LIST_MIN = 6     # skip a list page with fewer movies than this
 LIST_MAX = 100   # cards per list page; keeps every page light (the home page browses the rest)
@@ -707,11 +755,16 @@ def browse_links(movies: list[dict]) -> str:
     decades = [(p, p.split("/")[2]) for p, _, _ in targets if p.startswith("/best/") and p.split("/")[2] not in VIBE_LABELS]
     svcs = [(p, SERVICE_LABELS[p.split("/")[2]]) for p, _, _ in targets if p.startswith("/streaming/")]
     link = lambda p, t: f'<a class="pill" href="{p}">{e(t)}</a>'
+    have = {p.split("/")[2] for p, _ in vibes}
+    vibe_navs = "".join(
+        f'<p class="muted small">{cap}</p><nav class="pills wrapline" aria-label="{cap}">'
+        + "".join(link(vibe_path(v), VIBE_LABELS[v]) for v in tags if v in have) + "</nav>"
+        for cap, (_, tags) in zip(("Best by kind", "Best by mood and audience", "Best by story"), VIBE_ROWS)
+        if have & set(tags))
     return ('<section class="wrap lists"><h2>Christmas movie lists</h2>'
             f'<p class="muted small">Streaming on</p><nav class="pills wrapline" aria-label="By streaming service">'
             f'{"".join(link(p, t) for p, t in svcs)}</nav>'
-            f'<p class="muted small">Best by kind</p><nav class="pills wrapline" aria-label="By kind of movie">'
-            f'{"".join(link(p, VIBE_LABELS[p.split("/")[2]]) for p, _ in vibes)}</nav>'
+            f'{vibe_navs}'
             f'<p class="muted small">Best by decade</p><nav class="pills wrapline" aria-label="By decade">'
             f'{"".join(link(p, t) for p, t in decades)}</nav>'
             '<p class="muted small"><a href="/movies/">Every Christmas movie, A–Z →</a></p></section>')
@@ -729,7 +782,9 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
                 if label != "Free" else
                 f"All {len(ranked)} Christmas movies you can stream free (with ads) in the US right now, best first. Checked {e(updated)}.")
     else:
-        plain = " ".join(w if w in ("Christmas", "Hallmark", "Lifetime", "Netflix") else w.lower() for w in heading.split())
+        plain = heading.lower()
+        for name in KEEP_CASE:
+            plain = re.sub(rf"(?<![\w-]){re.escape(name.lower())}(?![\w])", name, plain)
         h1, title = f"Best {plain}", f"Best {heading}, Ranked ({season})"
         lede = f"All {len(ranked)} {plain} ranked by Picks Score, with where to stream each one in the US."
         if heading[:4].isdigit():   # decade lists: "Best 1990s Christmas movies", "All 212 ... from the 1990s"

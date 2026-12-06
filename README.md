@@ -129,7 +129,11 @@ One record per movie in `data/movies.json`:
 | `tmdb_id`, `imdb_id` | `10719`, `tt0319343` | |
 | `title`, `year`, `runtime`, `certification` | `Elf`, `2003`, `97`, `PG` | |
 | `overview`, `tagline`, `director`, `genres` | | |
-| `vibes` | `["comedy","family"]` | browse filters, from genres, studios and keywords |
+| `vibes` | `["comedy","family","kids","santa"]` | categories: kind, origin, mood, audience, story (`npp/tags.py`, hand fixes in `curation.json`) |
+| `advisories` | `["Language","Some Violence"]` | why it got its US rating (TMDB release descriptors); shown on the movie page |
+| `studios` | `["Crown Media Productions"]` | production companies (TMDB); tells a Hallmark Channel original from a Hallmark Entertainment TNT film |
+| `broadcaster` | `["Hallmark Channel"]` | original network (Wikidata P449), for the Hallmark / Lifetime / Great American Family shelves |
+| `release` | `theatrical` | how it first reached US viewers: `theatrical`, `tv`, `streaming` (digital, incl. direct-to-digital), `video` (disc only), or `null` when we can't tell; drives the "Theatrical releases" shelf (`tags.release_type`) |
 | `poster`, `backdrop`, `trailer` | `/abc.jpg`, YouTube key | TMDB image paths |
 | `ratings` | `{"imdb":{"value":7.1,"votes":349805},"rt":{"value":86,"via":"wikidata"}}` | raw, per source; `via` marks a second source |
 | `score` | `{"picks":77,"audience":69,"critics":77,"crowd":85,"confidence":"high","audience_only":false}` | computed |
@@ -155,8 +159,11 @@ with `ItemList` + `BreadcrumbList` structured data. Searches like "christmas mov
 instead of a filtered query string. Movie pages carry `Movie` schema with director, genre, runtime, rating and an
 IMDb `sameAs` link, plus breadcrumbs.
 
-Netflix original / Hallmark / Lifetime tags come from production companies *and* the US premiere network
-(`catalog.derived_vibes`, re-derivable offline with `python -m npp score`). Search also matches original titles
+Categories come from `npp/tags.py`: kind (TMDB genres, so Thriller is no longer Action and TMDB's "Music" is no longer
+"Musical"), origin (the US premiere network and Wikidata's original broadcaster beat the production company), mood,
+audience and story tags from TMDB keywords, rating and plot summary. Re-derive offline with `python -m npp score`;
+fix single movies in `curation.json` under `vibes` ("musical" adds, "-kids" removes). See
+`docs/CATEGORY-AUDIT-2026-12-06.md`. Search also matches original titles
 (東京ゴッドファーザーズ) and the hand-written `aliases` in `curation.json`.
 
 ## Project layout

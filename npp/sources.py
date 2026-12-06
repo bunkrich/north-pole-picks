@@ -94,7 +94,8 @@ class OMDb:
 
 
 class Wikidata:
-    """Rotten Tomatoes Tomatometer + Metascore from Wikidata's review-score statements (P444)."""
+    """Rotten Tomatoes Tomatometer + Metascore from Wikidata's review-score statements (P444), and each movie's
+    original broadcaster (P449), which tells a Hallmark Channel premiere from a TNT one when TMDB doesn't say."""
     ROTTEN_TOMATOES, METACRITIC, TOMATOMETER = "Q105584", "Q150248", "Q108403393"
     BATCH = 100
 
@@ -132,6 +133,39 @@ class Wikidata:
         out: dict[str, dict] = {}
         for (imdb, src), (_, val) in best.items():
             out.setdefault(imdb, {})[src] = val
+        return out
+
+    def broadcaster_query(self, imdb_ids: list[str]) -> str:
+        values = " ".join(f'"{i}"' for i in imdb_ids if re.fullmatch(r"tt\d+", i or ""))
+        return f"""SELECT ?imdb ?label WHERE {{
+  VALUES ?imdb {{ {values} }}
+  ?item wdt:P345 ?imdb ; wdt:P449 ?net .
+  ?net rdfs:label ?label . FILTER(lang(?label) = "en")
+}}"""
+
+    @staticmethod
+    def parse_broadcasters(res: dict) -> dict[str, list[str]]:
+        """SPARQL JSON → {imdb_id: ["Hallmark Channel"]}: Wikidata's original broadcaster (P449)."""
+        out: dict[str, list[str]] = {}
+        for b in res.get("results", {}).get("bindings", []):
+            imdb, label = b["imdb"]["value"], b["label"]["value"].strip()
+            if label and label not in out.setdefault(imdb, []):
+                out[imdb].append(label)
+        return {k: sorted(v) for k, v in out.items()}
+
+    def broadcasters(self, imdb_ids: list[str]) -> dict[str, list[str]]:
+        """Which network first aired each movie. Never raises, like critics()."""
+        ids = sorted({i for i in imdb_ids if i})
+        out: dict[str, list[str]] = {}
+        for n in range(0, len(ids), self.BATCH):
+            try:
+                res = self.http.get_json(WIKIDATA_SPARQL, {"query": self.broadcaster_query(ids[n:n + self.BATCH]),
+                                                           "format": "json"},
+                                         {"Accept": "application/sparql-results+json"})
+            except Exception as e:  # network, HTTP or JSON error: keep what we have
+                self.failed = f"{type(e).__name__}: {str(e)[:120]}"
+                break
+            out.update(self.parse_broadcasters(res))
         return out
 
     def critics(self, imdb_ids: list[str]) -> dict[str, dict]:

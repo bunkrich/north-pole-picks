@@ -1,0 +1,293 @@
+"""Categories ("vibes"): every browse filter, list page and movie-page tag, re-derived from the record.
+
+A movie's categories are worked out from fields already in data/movies.json (TMDB genres, keywords,
+certification, runtime, premiere network, studios, plot summary), so `python -m npp score` can re-tag the
+whole catalog offline and every refresh tags new movies the same way. Hand fixes for the cases rules can't
+judge live in data/curation.json under "vibes" ("tag" adds, "-tag" removes).
+
+Four groups, each a row of filters on the home page:
+
+  kind      what sort of movie it is (comedy, animated, horror...), mostly from TMDB genres
+  origin    where it first aired (Hallmark, Lifetime, Netflix, Great American Family), plus "theatrical"
+            for movies whose first US release was in cinemas (see release_type)
+  mood      cozy, tearjerker, spooky: our own tags from TMDB keywords and the plot summary
+  audience  who it suits (kids, date night, grown-ups only, short)
+  story     what happens (Santa, small town, royal romance, time loop, swap, snowed in...)
+
+Rules on wording are deliberately strict: a tag that's wrong costs more trust than a tag that's missing.
+History: the Dec 6 2026 audit (docs/CATEGORY-AUDIT-2026-12-06.md) found Thriller filed as Action, every
+TMDB "Music" movie filed as a musical, and Hallmark Entertainment's TNT and NBC films filed as Hallmark.
+"""
+from __future__ import annotations
+
+import re
+
+from . import catalog
+
+# -- label tables (the site reads these) -------------------------------------------------------
+KIND = ["classic", "comedy", "romance", "drama", "animated", "musical", "concert", "magic", "action",
+        "thriller", "mystery", "horror", "documentary"]
+ORIGIN = ["hallmark", "lifetime", "netflix-original", "gaf"]
+RELEASE = ["theatrical"]
+MOOD = ["cozy", "tearjerker", "spooky"]
+AUDIENCE = ["kids", "family", "date-night", "grown-ups", "short"]
+STORY = ["santa", "carol", "small-town", "royal", "fake-dating", "swap", "time-loop", "snowed-in", "faith", "lgbtq"]
+ALL = KIND + ORIGIN + RELEASE + MOOD + AUDIENCE + STORY
+
+ORIGIN_SET = set(ORIGIN)
+
+# -- keyword sets (TMDB keyword names, lower case) -------------------------------------------------
+ANIMATION_KW = {"stop motion", "claymation", "3d animation", "cartoon", "anime", "animation", "computer animation",
+                "hand drawn animation", "adult animation", "animated short", "2d animation", "cgi animation"}
+COMEDY_KW = {"romcom", "romantic comedy", "dark comedy", "slapstick comedy", "holiday comedy", "parody", "christmas comedy",
+             "black comedy", "spoof"}
+ROMANCE_KW = {"christmas romance", "holiday romance", "romcom", "romantic comedy", "romance"}
+HORROR_KW = {"christmas horror", "holiday horror", "slasher", "killer santa claus", "horror anthology", "krampus", "gore",
+             "evil santa"}
+MUSICAL_KW = {"musical", "horror musical", "song and dance", "musical comedy", "jukebox musical", "rock musical",
+              "christmas musical"}
+MUSICAL_TEXT = re.compile(r"\b(a|the|this|new|holiday|christmas|animated|live) musical\b|\bmusical (adaptation|version|"
+                          r"comedy|film|retelling|special|take)\b", re.I)
+COZY_KW = {"small town", "cozy", "bakery", "baking", "cooking", "christmas tree farm", "inn", "bed and breakfast",
+           "hometown", "christmas spirit", "christmas tradition", "cheerful", "comforting", "lighthearted", "heartwarming",
+           "feel-good", "wholesome", "whimsical", "festive", "christmas cookies", "gingerbread", "christmas market",
+           "christmas decorations", "christmas lights", "snow", "hopeful", "sweet", "christmas village"}
+COZY_TEXT = re.compile(r"small[- ]town|hometown|bakery|cookie|gingerbread|tree farm|\binn\b|bed and breakfast|"
+                       r"cocoa|candle shop|christmas market|christmas festival", re.I)
+# A widowed lead or a mother who died before the story starts is a romcom set-up, not a tearjerker, so
+# backstory keywords ("widower", "death of mother") don't count; grief, illness and loss on screen do.
+TEAR_KW = {"grief", "terminal illness", "cancer", "loss of loved one", "dying", "death of child", "death of son",
+           "death of daughter", "funeral", "tearjerker", "grieving", "leukemia", "mourning"}
+TEAR_TEXT = re.compile(r"terminal(ly)? ill|\bdying\b|\bcancer\b|\bgriev(ing|es|e)\b|\bgrief\b|\bfuneral\b|"
+                       r"(last|final) christmas (together|with)|months to live|\bmourn", re.I)
+# A friendly ghost (every Christmas Carol) or a witch (Narnia) isn't spooky; horror keywords are.
+SPOOKY_KW = {"krampus", "haunted house", "haunting", "ghost story", "christmas horror", "holiday horror", "zombie",
+             "supernatural horror", "demon", "evil santa", "killer santa claus"}
+KIDS_KW = {"santa claus", "elves", "elf", "reindeer", "north pole", "toys", "toy", "snowman", "talking animal",
+           "anthropomorphism", "kids", "children", "based on children's book", "puppet", "puppetry", "christmas special",
+           "santa's elves", "letter to santa claus", "cartoon", "dog", "animals"}
+GROWNUP_KW = {"gore", "nudity", "sex", "sexual content", "drugs", "erotic", "strip club", "prostitution", "cocaine"}
+SANTA_KW = {"santa claus", "santa", "mall santa", "santa's elves", "letter to santa claus", "north pole", "mrs. claus",
+            "killer santa claus", "evil santa", "secret santa"}
+SANTA_TEXT = re.compile(r"\bsanta\b|\bkris kringle\b|\bst\.? nick\b|\bsaint nicholas\b|\bfather christmas\b|"
+                        r"\bmrs\.? claus\b|north pole", re.I)
+CAROL_KW = {"scrooge", "a christmas carol", "ebenezer scrooge", "charles dickens", "tiny tim"}
+CAROL_TEXT = re.compile(r"\bscrooge\b|christmas carol\b(?!s)|\bebenezer\b|ghosts? of christmas (past|present|future|yet)", re.I)
+SMALLTOWN_KW = {"small town", "hometown", "small town life", "village"}
+SMALLTOWN_TEXT = re.compile(r"small[- ]town|\bhometown\b|sleepy town|quaint town|tiny town", re.I)
+ROYAL_KW = {"royalty", "prince", "princess", "royal family", "crown prince", "king", "queen", "royal wedding"}
+# "King" and "Queen" in a summary are as often a surname or the borough (Queens) as a monarch, so only TMDB keywords
+# count for those; prince, princess, royal, throne and palace count in the summary.
+ROYAL_TEXT = re.compile(r"\bprince(ss)?\b|\broyal(s|ty)?\b|\bthrone\b|\bpalace\b", re.I)
+FAKE_KW = {"pretend relationship", "fake relationship", "fake boyfriend", "fake girlfriend", "fake engagement",
+           "fake dating", "pretend boyfriend", "fake marriage"}
+FAKE_TEXT = re.compile(r"\b(pose|posing|pretend(ing)?|fake|faking|pass(ing)? (himself|herself) off) (as (her|his|a) )?"
+                       r"(boyfriend|girlfriend|fianc[eé]e?|husband|wife|couple|date)|fake (relationship|engagement|romance|dating)|"
+                       r"pretend(ing)? to be (her|his|a) (boyfriend|girlfriend|fianc[eé]e?|husband|wife)|"
+                       r"pretend(ing)? to (date|be (a )?couple|be engaged)", re.I)
+SWAP_KW = {"body swap", "switching places", "swap", "house swap", "identity swap", "look-alike", "doppelganger",
+           "lookalike", "mistaken identity", "trading places", "switch"}
+# A Secret Santa "gift swap" or a "Santa lookalike" (a man in the suit) is not a swap story.
+SWAP_TEXT = re.compile(r"(?<!gift )\bswap(s|ped|ping)?\b|switch(es|ed|ing)? (places|lives|bodies)|trad(e|es|ing) (places|lives|homes)|"
+                       r"(?<!santa )(?<!nick )look-?alike|identical (twin|stranger)|doppelg", re.I)
+# Time loops and time travel only. TMDB's "what if" and "alternative reality" also cover every Christmas Carol
+# and It's a Wonderful Life, which people don't look for under "time loop".
+TIMELOOP_KW = {"time loop", "time travel", "groundhog day", "time warp", "reliving the same day"}
+TIMELOOP_TEXT = re.compile(r"time loop|same day (over|again)|reliv(e|es|ing) (the same|that) day|back in time|"
+                           r"travels? (back )?(in|through) time|time[- ]travel", re.I)
+# Snowed in or stranded by weather or travel. "Stranded" alone also covers Santa's sleigh and lost elves.
+SNOW_KW = {"snowstorm", "blizzard", "snowed in", "snowbound", "winter storm"}
+SNOW_TEXT = re.compile(r"snowed[- ]in|snowstorm|blizzard|snowbound|winter storm|storm (strands|traps|cancels)|"
+                       r"stranded[^.]{0,60}(snow|storm|airport|flight)|(snow|storm|airport|flight)[^.]{0,60}stranded|"
+                       r"trapped (by|in) (the )?snow", re.I)
+FAITH_KW = {"christian film", "christian faith", "christianity", "nativity", "bible", "jesus christ", "bethlehem",
+            "faith-based", "nativity of jesus", "virgin mary", "birth of jesus", "christian", "gospel", "pastor",
+            "christmas pageant", "nativity play"}  # not "church" or "prayer": Die Hard 2 and In Bruges have those
+LGBTQ_KW = {"lgbt", "gay theme", "lesbian", "lesbian relationship", "gay", "queer", "transgender", "gay romance",
+            "lgbt christmas", "gay relationship", "bisexual", "same-sex relationship", "gay couple", "lgbtq+"}
+
+# Origins: where it first aired. TMDB's US release note ("Hallmark Channel"), Wikidata's original broadcaster
+# and the production company all count; a production company only counts when no other network is known.
+NETWORK_ORIGIN = (("hallmark", "hallmark"), ("lifetime", "lifetime"), ("netflix", "netflix-original"),
+                  ("great american", "gaf"), ("gac family", "gaf"), ("gaf", "gaf"))
+# "Hallmark Entertainment" (now RHI) made films for TNT, NBC and theaters that never aired on Hallmark; it
+# doesn't count on its own. Hall of Fame and Crown Media do.
+HALLMARK_STUDIOS = ("hallmark hall of fame", "crown media", "hallmark channel", "hallmark media", "hallmark movies",
+                    "hallmark cards")
+HALL_OF_FAME_NETWORKS = ("cbs", "abc", "nbc")
+STUDIO_ORIGIN = (("lifetime", "lifetime"), ("netflix", "netflix-original"), ("great american media", "gaf"))
+GROWNUP_CERTS = {"R", "NC-17", "TV-MA"}
+KID_UNSAFE_CERTS = {"PG-13", "R", "NC-17", "TV-14", "TV-MA"}
+
+
+def _networks(r: dict) -> str:
+    p = r.get("premiere") or {}
+    parts = [p.get("where") or "" if p.get("how") in ("tv", "streaming") else ""]
+    parts += r.get("broadcaster") or []
+    return " | ".join(x for x in parts if x).lower()
+
+
+def origins(r: dict, old: set[str]) -> set[str]:
+    net, studios = _networks(r), [s.lower() for s in (r.get("studios") or [])]
+    # TMDB files some TV movies' premieres as theatrical; a "TV Movie" never really premiered in theaters
+    how = (r.get("premiere") or {}).get("how") if "TV Movie" not in (r.get("genres") or []) else "tv"
+    found = {tag for key, tag in NETWORK_ORIGIN if re.search(rf"\b{key}\b", net)}
+    if found:
+        return found if len(found) == 1 else {sorted(found, key=ORIGIN.index)[0]}
+    out: set[str] = set()
+    if r.get("studios") is not None:
+        # studios known (fetched since Dec 6 2026): trust them, but a known other network wins
+        if any(h in s for s in studios for h in HALLMARK_STUDIOS) and (not net or any(n in net for n in HALL_OF_FAME_NETWORKS)):
+            out.add("hallmark")
+        if not net:
+            out |= {tag for key, tag in STUDIO_ORIGIN if any(key in s for s in studios)}
+    else:
+        # older records: keep the origin the production company gave them unless a network contradicts it
+        for tag in old & ORIGIN_SET:
+            if tag == "netflix-original" or not net or (tag == "hallmark" and any(n in net for n in HALL_OF_FAME_NETWORKS)):
+                if not (how == "theaters" and tag != "netflix-original"):
+                    out.add(tag)
+    kw = {k.lower() for k in r.get("keywords", [])}
+    if "hallmark" in kw and not net and not kw & {"parody", "spoof"}:   # a Hallmark parody isn't a Hallmark movie
+        out.add("hallmark")
+    if {"hallmark", "lifetime"} <= out:
+        out.discard("lifetime")
+    return out
+
+
+THEATRICAL_MIN_VOTES = 30
+THEATRICAL_NEW_FROM = 2025   # too new to have votes yet; /new/ already treats these as in theaters
+RELEASE_LABELS = {"theatrical": "Released in theaters", "tv": "Made for TV",
+                  "streaming": "Straight to streaming or digital", "video": "Straight to video"}
+
+
+def release_type(r: dict, vibes: set[str] | None = None) -> str | None:
+    """How the movie first reached US viewers: "theatrical", "tv", "streaming", "video", or None (unknown).
+
+    From the earliest dated US release in TMDB's release_dates (catalog._premiere), corrected where TMDB is
+    known to be wrong: a "TV Movie" genre or a Hallmark/Lifetime/GAF origin means it premiered on TV, even if
+    TMDB also lists a theatrical date. "streaming" is TMDB's digital release type, which covers streaming
+    originals and direct-to-digital indies alike. Movies with no US release (many foreign titles) stay None.
+    """
+    vibes = vibes if vibes is not None else set(r.get("vibes") or [])
+    if "TV Movie" in (r.get("genres") or []) or vibes & {"hallmark", "lifetime", "gaf"}:
+        return "tv"
+    if "theatrical" in vibes:   # curation said so
+        return "theatrical"
+    how = (r.get("premiere") or {}).get("how")
+    if how == "theaters":
+        # TMDB's theatrical dates are reliable for real films but noisy for TV specials and small indies: Animal
+        # Planet's Hercules Saves Christmas and CBS's An Elf's Story both carry one. So a theatrical date needs
+        # support before we say "released in theaters": a feature length (theatrical cartoons before 1960 were
+        # shorts), and some audience (30+ TMDB votes) unless it's old or new. Without it, unknown, not a guess.
+        year, mins = r.get("year") or 0, r.get("runtime")
+        votes = ((r.get("ratings") or {}).get("tmdb") or {}).get("votes") or 0
+        if (mins and mins < 40 and year >= 1960) or (votes < THEATRICAL_MIN_VOTES and 1980 <= year < THEATRICAL_NEW_FROM):
+            return None
+        return "theatrical"
+    if how in ("tv", "streaming", "video"):
+        return how
+    return "streaming" if "netflix-original" in vibes else None
+
+
+def derive(r: dict, extra: list[str] | None = None) -> list[str]:
+    """Every category for one movie. `extra` is the curation entry: "tag" adds, "-tag" removes."""
+    old = set(r.get("vibes") or [])
+    G = set(r.get("genres") or [])
+    K = {k.lower() for k in r.get("keywords") or []}
+    text = " ".join(x for x in (r.get("title"), r.get("overview"), r.get("tagline")) if x)
+    cert = r.get("certification")
+    year, mins = r.get("year"), r.get("runtime")
+    v: set[str] = set()
+
+    # kind
+    if "Animation" in G or K & ANIMATION_KW:
+        v.add("animated")
+    if "Comedy" in G or K & COMEDY_KW:
+        v.add("comedy")
+    if "Romance" in G or K & ROMANCE_KW:
+        v.add("romance")
+    if "Drama" in G:
+        v.add("drama")
+    if "Fantasy" in G:
+        v.add("magic")
+    if "Action" in G:
+        v.add("action")
+    kidlike = "Family" in G or "animated" in v
+    if "Horror" in G or (K & HORROR_KW and not kidlike and "Documentary" not in G):
+        v.add("horror")
+    if "Thriller" in G and "horror" not in v:
+        v.add("thriller")
+    if G & {"Mystery", "Crime"} and "horror" not in v:
+        v.add("mystery")
+    if catalog.is_concert(r):
+        v.add("concert")
+    elif (K & MUSICAL_KW or MUSICAL_TEXT.search(text)) and "Documentary" not in G:
+        v.add("musical")  # a making-of about a musical isn't one
+    if "Documentary" in G and "concert" not in v:
+        v.add("documentary")
+    if year and year < 1975:
+        v.add("classic")
+
+    # origin
+    v |= origins(r, old)
+
+    # audience
+    grown = cert in GROWNUP_CERTS or bool(K & GROWNUP_KW)
+    scary = bool(v & {"horror", "thriller"})
+    if "Family" in G and not grown:
+        v.add("family")
+    # kids: made for children, not just clean. A G-rated TV romance is "family", not "kids".
+    if (kidlike and not grown and not scary and cert not in KID_UNSAFE_CERTS
+            and ("animated" in v or "Romance" not in G)
+            and ("animated" in v or G & {"Fantasy", "Adventure"} or K & KIDS_KW or cert == "G")):
+        v.add("kids")
+    if grown:
+        v.add("grown-ups")
+    if "romance" in v and "Family" not in G and "animated" not in v and not scary:
+        v.add("date-night")
+    if mins and mins < 40:
+        v.add("short")
+
+    # mood
+    dark = scary or grown or bool(v & {"action"})
+    if not dark and (v & {"hallmark", "gaf"} or K & COZY_KW or COZY_TEXT.search(text)):
+        v.add("cozy")
+    if (not scary and "action" not in v and ("Comedy" not in G or "Drama" in G)
+            and (K & TEAR_KW or TEAR_TEXT.search(text))):
+        v.add("tearjerker")
+    if "horror" in v or K & SPOOKY_KW:
+        v.add("spooky")
+
+    # story
+    if K & SANTA_KW or SANTA_TEXT.search(text):
+        v.add("santa")
+    if K & CAROL_KW or CAROL_TEXT.search(text):
+        v.add("carol")
+    if K & SMALLTOWN_KW or SMALLTOWN_TEXT.search(text):
+        v.add("small-town")
+    if "romance" in v and (K & ROYAL_KW or ROYAL_TEXT.search(text)):
+        v.add("royal")
+    if K & FAKE_KW or FAKE_TEXT.search(text):
+        v.add("fake-dating")
+    if K & SWAP_KW or SWAP_TEXT.search(text):
+        v.add("swap")
+    if K & TIMELOOP_KW or TIMELOOP_TEXT.search(text):
+        v.add("time-loop")
+    if K & SNOW_KW or SNOW_TEXT.search(text):
+        v.add("snowed-in")
+    if K & FAITH_KW:
+        v.add("faith")
+    if K & LGBTQ_KW:
+        v.add("lgbtq")
+
+    curated = set(extra or [])
+    for tag in curated:
+        if tag.startswith("-"):
+            v.discard(tag[1:])
+        else:
+            v.add(tag)
+    # whether it opened in cinemas: after curation, so a hand-fixed Hallmark origin counts as TV
+    if release_type(r, v) == "theatrical" and "-theatrical" not in curated:
+        v.add("theatrical")
+    return sorted(v)

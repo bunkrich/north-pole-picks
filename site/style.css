@@ -46,6 +46,7 @@ img{display:block;max-width:100%}
 .tools .sortby select:focus{outline:none}
 .ask{margin:0 0 8px;font-size:15px;font-weight:600}
 .svcs{margin-bottom:10px}
+.ask.sub{font-size:13px;color:var(--mut);margin:10px 0 4px}
 .pills{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
 .pill{flex:none;font:inherit;font-size:14px;font-weight:600;min-height:36px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--mut);cursor:pointer}
 .pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}

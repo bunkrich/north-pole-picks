@@ -53,6 +53,19 @@ def _certification(details: dict) -> str | None:
     return None
 
 
+def _advisories(details: dict) -> list[str]:
+    """Why it got its US rating ("Language", "Some Violence"): TMDB's release-date descriptors, in order."""
+    out: list[str] = []
+    for country in details.get("release_dates", {}).get("results", []):
+        if country.get("iso_3166_1") == US:
+            for rel in sorted(country.get("release_dates", []), key=lambda r: r.get("type", 9)):
+                for d in rel.get("descriptors") or []:
+                    d = (d or "").strip()
+                    if d and d not in out:
+                        out.append(d)
+    return out
+
+
 # TMDB release types → how a movie reached US viewers. 1 (festival premiere) and 5 (disc) aren't how
 # people meet a new Christmas movie, so they never count as its premiere.
 RELEASE_HOW = {2: "theaters", 3: "theaters", 4: "streaming", 6: "tv"}
@@ -77,6 +90,11 @@ def _premiere(details: dict) -> dict | None:
             if how and len(day) == 10 and (best is None or day < best["date"]):
                 note = (rel.get("note") or "").strip()
                 best = {"date": day, "how": how, "where": note[:40] if note and how != "theaters" else None}
+    if best is None:   # only a disc release (type 5): straight to video, like Disney's DVD sequels
+        discs = sorted((rel.get("release_date") or "")[:10] for c in details.get("release_dates", {}).get("results", [])
+                       if c.get("iso_3166_1") == US for rel in c.get("release_dates", []) if rel.get("type") == 5)
+        if discs and len(discs[0]) == 10:
+            best = {"date": discs[0], "how": "video", "where": None}
     if best and best["how"] == "theaters" and digital and digital > best["date"]:
         best["digital"] = digital   # when a theatrical movie goes to rent/stream: it has left "in theaters only"
     return best
@@ -186,6 +204,7 @@ def build_record(details: dict, omdb: dict | None = None) -> dict:
         "premiere": _premiere(details),
         "runtime": details.get("runtime") or None,
         "certification": _certification(details),
+        "advisories": _advisories(details),
         "overview": (details.get("overview") or "").strip(),
         "tagline": (details.get("tagline") or "").strip() or None,
         "genres": [g["name"] for g in details.get("genres", [])],
@@ -195,6 +214,7 @@ def build_record(details: dict, omdb: dict | None = None) -> dict:
         "backdrop": details.get("backdrop_path"),
         "trailer": _trailer(details),
         "director": omdb.get("Director") if omdb and omdb.get("Director") != "N/A" else None,
+        "studios": [c["name"] for c in details.get("production_companies", []) if c.get("name")],
         "popularity": round(details.get("popularity") or 0, 2),
         "ratings": ratings,
         "providers": _providers(details),

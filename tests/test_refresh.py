@@ -36,6 +36,7 @@ class RefreshTests(unittest.TestCase):
             omdb.return_value.stopped = None if omdb_response else "quota"
             omdb.return_value.http.live_requests = 0
             wiki.return_value.critics.return_value = wiki_response or {}
+            wiki.return_value.broadcasters.return_value = {}
             wiki.return_value.failed = None
             catalog.save(pipeline.CATALOG, [saved])
             main(["fetch"])
