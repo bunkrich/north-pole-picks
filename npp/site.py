@@ -21,7 +21,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote_plus
 
-from . import changes, lists, seasons
+from . import changes, lists, research, seasons
 from . import tags as tags_mod
 from .similar import similar
 
@@ -417,9 +417,160 @@ def rank_box(m: dict, ranks: list[tuple[str, str, int, int]] | None) -> str:
     return f'<section class="wrap ranks"><h2>Where {e(m["title"])} ranks</h2><ul class="rk">{items}</ul></section>'
 
 
+def _host(url: str) -> str:
+    h = url.split("//", 1)[-1].split("/", 1)[0].removeprefix("www.")
+    return {"en.wikipedia.org": "Wikipedia", "wikidata.org": "Wikidata"}.get(h, h)
+
+
+def _src(url: str | None, srcs: list[str]) -> str:
+    """A small numbered link to the page a fact came from; the full list sits under the section."""
+    if not url:
+        return ""
+    if url not in srcs:
+        srcs.append(url)
+    n = srcs.index(url) + 1
+    return f' <a class="sref" href="{e(url)}" rel="noopener nofollow" title="Source: {e(_host(url))}">[{n}]</a>'
+
+
+def _money(n: int | None) -> str:
+    if not n:
+        return ""
+    return f"${n / 1e9:.2f} billion" if n >= 1e9 else f"${n / 1e6:.0f} million" if n >= 1e7 else f"${n / 1e6:.1f} million"
+
+
+def _clock(t: str | None) -> str:
+    if not t:
+        return ""
+    h, mi = (int(x) for x in t.split(":"))
+    return f"{(h % 12) or 12}{':%02d' % mi if mi else ''} {'AM' if h < 12 else 'PM'} ET"
+
+
+CONN = {"sequel": "Sequel", "prequel": "Prequel", "remake": "Remake", "remake_of": "Remake of", "based_on": "Based on",
+        "adapted_as": "Adapted as", "spinoff": "Spin-off", "same_universe": "Same world as", "shared_cast": "Same stars as",
+        "series": "Same series", "inspired_by": "Inspired by", "followed_by": "Sequel", "follows": "Prequel"}
+
+
+def research_box(m: dict, x: dict | None, places: dict[str, str], tv_checked: str = "") -> str:
+    """'Behind the scenes': where it's set and filmed, Christmas level, fun facts, connections, box office,
+    awards, December TV airings and search interest. Each fact links to where we found it (our own words)."""
+    if not x:
+        return ""
+    srcs: list[str] = []
+    rows = []
+
+    def place_list(items: list[dict], link: bool = True) -> str:
+        out = []
+        for p in items:
+            hub = next((s for s, _ in research.hubs_for(p) if s in places), None) if link else None
+            name = e(research.place_text(p)) + (" <span class=\"muted\">(fictional)</span>" if p.get("fictional") else "")
+            out.append((f'<a href="/set-in/{hub}/">{name}</a>' if hub else name) + _src(p.get("source"), srcs))
+        return "; ".join(out)
+
+    if x.get("set_in"):
+        rows.append(f"<li><span>Set in</span><b>{place_list(x['set_in'])}</b></li>")
+    if x.get("filmed_in"):
+        rows.append(f"<li><span>Filmed in</span><b>{place_list(x['filmed_in'], link=False)}</b></li>")
+    lv = x.get("level") or {}
+    if lv.get("value"):
+        v = int(lv["value"])
+        rows.append(f'<li><span>Christmas level</span><b><span class="lvl" aria-hidden="true">{"🎄" * v}{"<i>🎄</i>" * (5 - v)}</span> '
+                    f'{v}/5 · {research.LEVEL_LABELS.get(v, "")}<small>{e(lv.get("why"))}</small></b></li>')
+    bo = x.get("box_office") or {}
+    money = []
+    if bo.get("worldwide_usd"):
+        money.append(f"{_money(bo['worldwide_usd'])} worldwide")
+    elif bo.get("gross_usd"):
+        money.append(f"{_money(bo['gross_usd'])} at the box office")
+    if bo.get("budget_usd"):
+        money.append(f"with a budget of {_money(bo['budget_usd'])}")
+    if money:
+        rows.append(f"<li><span>Box office</span><b>{e(' '.join(money)).capitalize()}{_src(bo.get('source'), srcs)}</b></li>")
+    it = x.get("interest") or {}
+    if it.get("dec_2025"):
+        rows.append(f'<li><span>Search interest</span><b>{it["dec_2025"]:,} Wikipedia views last December'
+                    + _src(f"https://en.wikipedia.org/wiki/{it['article'].replace(' ', '_')}" if it.get("article") else None, srcs)
+                    + f'<small>#{it["rank"]:,} of {it["of"]:,} Christmas movies we track</small></b></li>')
+    blocks = [f'<ul class="facts-kv">{"".join(rows)}</ul>'] if rows else []
+    if x.get("facts"):
+        blocks.append("<h3>Fun facts</h3><ul class=\"fun\">" + "".join(
+            f"<li>{e(f['text'])}{_src(f.get('source'), srcs)}</li>" for f in x["facts"][:5]) + "</ul>")
+    if x.get("connections"):
+        items = []
+        for c in x["connections"]:
+            t = e(c["title"]) + (f" ({c['year']})" if c.get("year") else "")
+            t = f'<a href="/movie/{e(c["movie"])}/">{t}</a>' if c.get("movie") else t
+            items.append(f"<li><span>{e(CONN.get(c.get('type'), 'Related'))}</span> {t}{_src(c.get('source'), srcs)}</li>")
+        blocks.append(f'<h3>Connected movies</h3><ul class="conn">{"".join(items)}</ul>')
+    if x.get("awards"):
+        blocks.append("<h3>Awards</h3><ul class=\"fun\">" + "".join(
+            f"<li>{e(a['text'])}{' (' + str(a['year']) + ')' if a.get('year') and str(a['year']) not in a['text'] else ''}"
+            f"{_src(a.get('source'), srcs)}</li>" for a in x["awards"][:4]) + "</ul>")
+    if x.get("tv"):
+        items = "".join(
+            f'<li><b>{date.fromisoformat(a["date"]):%a %b} {date.fromisoformat(a["date"]).day}</b> · {e(_clock(a.get("time_et")))} · '
+            f'{e(a["channel"])}{" · <span class=badge>Premiere</span>" if a.get("premiere") else ""}{_src(a.get("source"), srcs)}</li>'
+            for a in x["tv"])
+        when = f" as listed {e(tv_checked)}" if tv_checked else ""
+        blocks.append(f'<h3>On TV this December</h3><ul class="tv">{items}</ul>'
+                      f'<p class="muted small">US cable schedules{when}. Channels shuffle times, so check your guide.</p>')
+    if not blocks:
+        return ""
+    refs = "".join(f'<li><a href="{e(u)}" rel="noopener nofollow">{e(_host(u))}</a></li>' for u in srcs)
+    return (f'<section class="wrap bts" id="behind-the-scenes"><h2>Behind the scenes</h2>{"".join(blocks)}'
+            f'<details class="srcl"><summary>Sources ({len(srcs)})</summary><ol>{refs}</ol>'
+            '<p class="muted small">Facts are written in our own words from the pages listed. Spot something wrong? '
+            '<a href="/about/">Tell us</a>.</p></details></section>')
+
+
+def place_page(slug: str, label: str, ms: list[dict], season: int, others: list[tuple[str, str, int]]) -> str:
+    """'Christmas movies set in Chicago': every movie whose story takes place there, best first."""
+    where = label
+    h1 = f"Christmas movies set in {where}"
+    title = f"Christmas Movies Set in {where} ({season})"
+    lede = (f"{len(ms)} Christmas movies whose story takes place in {e(where)}, ranked by Picks Score, "
+            "with where to stream each one in the US.")
+    top = ", ".join(m["title"] for m in ms[:3])
+    desc = clip(f"{len(ms)} Christmas movies set in {where}, best first. Top picks: {top}.")
+    grid = "".join(card(m, "open-place", rank=i) for i, m in enumerate(ms[:LIST_MAX], 1))
+    more = "".join(f'<a class="pill" href="/set-in/{s}/">{e(lab)} <span class="muted">{n}</span></a>'
+                   for s, lab, n in others if s != slug)
+    body = f"""<main>
+<section class="hero wrap">
+  <h1>{e(h1)}</h1>
+  <p>{lede}</p>
+</section>
+<section class="wrap"><div class="grid">{grid}</div></section>
+<section class="wrap lists"><h2>More places</h2><nav class="pills wrapline" aria-label="Movies by place">{more}</nav>
+<p class="muted small"><a href="/set-in/">Every place →</a></p></section>
+</main>"""
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},
+        {"@type": "ListItem", "position": 2, "name": "Where they're set", "item": f"{BASE_URL}/set-in/"},
+        {"@type": "ListItem", "position": 3, "name": h1, "item": f"{BASE_URL}/set-in/{slug}/"}]}
+    full = f"{title} · North Pole Picks"
+    return page(full if len(full) <= TITLE_MAX else title, desc, f"/set-in/{slug}/", body,
+                jsonld=[item_list(ms, h1), crumbs])
+
+
+def places_index_page(places: list[tuple[str, str, int]]) -> str:
+    items = "".join(f'<li><a href="/set-in/{s}/">{e(lab.removeprefix("the "))}</a> <span class="muted">{n} movies</span></li>'
+                    for s, lab, n in places)
+    body = f"""<main>
+<section class="hero wrap">
+  <h1>Christmas movies by where they're set</h1>
+  <p>Find Christmas movies that take place in your city, state or country. Places with at least {research.PLACE_MIN} movies get a page.</p>
+</section>
+<section class="wrap"><ul class="azlist">{items}</ul></section>
+</main>"""
+    return page("Christmas Movies by Where They're Set · North Pole Picks",
+                clip(f"Christmas movies set in {', '.join(lab for _, lab, _ in places[:5])} and more, ranked."),
+                "/set-in/", body)
+
+
 def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None,
                today: date | None = None, moves: list[dict] | None = None,
-               ranks: list[tuple[str, str, int, int]] | None = None) -> str:
+               ranks: list[tuple[str, str, int, int]] | None = None, extra: dict | None = None,
+               places: dict[str, str] | None = None, tv_checked: str = "") -> str:
     s, r, p = m.get("score") or {}, m.get("ratings", {}), m.get("providers", {})
     # Only TMDB's rating is shown as a raw number: its API terms cover display with attribution.
     # IMDb, Rotten Tomatoes and Metacritic feed the Picks Score but are never republished as-is
@@ -492,6 +643,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
   <div id="watch"><h2>Where to watch {e(m["title"])}</h2>{watch}</div>
   <div><h2>Ratings</h2><ul class="srcs">{srcs}</ul>{note}</div>
 </section>
+{research_box(m, extra, places or {}, tv_checked)}
 {rank_box(m, ranks)}
 {game_box(m, game)}
 {similar_box(alike or [])}
@@ -1006,14 +1158,27 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         (out / "movies" / k).mkdir(exist_ok=True)
         (out / "movies" / k / "index.html").write_text(az_page(k, ms, groups))
     ranks = movie_ranks(movies, targets)
+    extras = research.build(movies, today=today)
+    hubs = research.place_pages(movies, extras)
+    places = {s: lab for s, lab, _ in hubs}
+    summary = [(s, lab, len(ms)) for s, lab, ms in hubs]
+    if hubs:
+        (out / "set-in").mkdir(exist_ok=True)
+        (out / "set-in" / "index.html").write_text(places_index_page(summary))
+        for s, lab, ms in hubs:
+            (out / "set-in" / s).mkdir(exist_ok=True)
+            (out / "set-in" / s / "index.html").write_text(place_page(s, lab, ms, season, summary))
+    tv_checked = research.checked_label()
     for m in movies:
         d = out / "movie" / m["id"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today,
-                                                 moves_by.get(m["tmdb_id"]), ranks.get(m["id"])))
+                                                 moves_by.get(m["tmdb_id"]), ranks.get(m["id"]), extras.get(m["id"]),
+                                                 places, tv_checked))
     urls = ([f"{BASE_URL}/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
             + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in targets]
             + [f"{BASE_URL}/movies/"] + [f"{BASE_URL}/movies/{k}/" for k in groups]
+            + ([f"{BASE_URL}/set-in/"] + [f"{BASE_URL}/set-in/{s}/" for s, _, _ in summary] if summary else [])
             + [f"{BASE_URL}/movie/{m['id']}/" for m in movies if not thin(m, today)])
     stamp = today.isoformat()   # every page is rebuilt from the daily data refresh
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

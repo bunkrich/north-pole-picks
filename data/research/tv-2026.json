@@ -1,0 +1,6317 @@
+{
+ "checked_at": "2026-12-06",
+ "sources": [
+  {
+   "channel": "Hallmark Channel",
+   "url": "https://www.hallmarkchannel.com/schedule",
+   "covers": "Official daily schedule; day=N is relative to the day it is read (read Dec 6, 2026, so day=0 = Dec 6). Live pages used for Dec 6, 7, 8, 11, 15, 16, 18, 19, 20, 23, 24, 25, 26, 27, 28, 30, 31 (day=0,1,2,5,9,10,12,13,14,17,18,19,20,21,22,24,25); each row cites its own day=N URL. Re-reading these URLs on a later day shows different dates."
+  },
+  {
+   "channel": "Hallmark Channel / Hallmark Mystery / Great American Family / UPtv / NBC / CBS",
+   "url": "https://www.geekyhobbies.com/?p=53155",
+   "covers": "Geeky Hobbies 2026 Christmas TV schedule: day-by-day listings Dec 3-15 (Hallmark Channel, Hallmark Mystery; Great American Family Dec 3-10) plus a December premiere list. Used for Hallmark Channel Dec 9, 10, 12, 13, 14; Hallmark Mystery Dec 6-15; GAF Dec 6-10 and GAF premieres Dec 12, 13, 19; UPtv, NBC and CBS specials. Times read as ET (first figure of ET/CT pair)."
+  },
+  {
+   "channel": "Hallmark Channel",
+   "url": "https://tvline.com/2326872/hallmark-december-2026-movie-tv-schedule",
+   "covers": "December 2026 premieres (Dec 4-20, 8 p.m.); used to confirm premiere dates"
+  },
+  {
+   "channel": "Hallmark Channel",
+   "url": "https://entertainmentnow.com/hallmark/hallmark-channels-december-lineup-features-9-christmas-movie-premieres-3-new-shows/",
+   "covers": "December 2026 premieres Dec 4-20 at 8 p.m. ET; confirms premiere dates"
+  },
+  {
+   "channel": "Freeform",
+   "url": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "covers": "Official 25 Days of Christmas schedule Dec 1-25, 2026 (used Dec 6-25; midnight/12:30 a.m. slots listed at the end of a day are dated to the following calendar day)"
+  },
+  {
+   "channel": "Lifetime",
+   "url": "https://www.tvline.com/2287622/2026-lifetime-christmas-movies-schedule-full-cast-photos-list/",
+   "covers": "It's a Wonderful Lifetime premieres; December entries Dec 6-20"
+  },
+  {
+   "channel": "Lifetime",
+   "url": "https://entertainmentnow.com/lifetime-channel-movies/december-2026-christmas-holiday-monthly-schedule/",
+   "covers": "Lifetime December 2026 premieres Dec 5-20"
+  },
+  {
+   "channel": "Lifetime",
+   "url": "https://www.tvguide.com/news/lifetime-christmas-movie-calendar-2026-the-full-schedule/",
+   "covers": "Lifetime 2026 Christmas premiere calendar; December entries Dec 6-20"
+  }
+ ],
+ "gaps": [
+  "Hallmark Channel: no current listing read for Dec 17, 21, 22 and 29 (the official schedule returned stale cached copies for those days and the fetch budget ran out). Only premieres are firm; Save the Date for Christmas is dated Dec 20 by TVLine, Entertainment Now, TV Guide and the official schedule, while Geeky Hobbies' premiere list says Dec 17 (Dec 20 used).",
+  "Hallmark Channel premieres before Dec 6 (The Snowflake Effect Dec 4, A Grand Biltmore Christmas Dec 5) are outside the range. TV Guide's calendar prints wrong weekdays (Sat Dec 6 / Sun Dec 7); TVLine, TV Insider, Entertainment Now and the official schedule all put An Angel in My Stocking on Sun Dec 6.",
+  "Hallmark Mystery: listings only for Dec 6-15; no Dec 16-31 schedule read. Mystery series episodes (Mistletoe Murders) were left out as not movies.",
+  "Hallmark Family: no schedule found.",
+  "Great American Family: full-day listings only Dec 6-10, premieres Dec 12, 13 and 19; nothing else for Dec 11-31.",
+  "Lifetime: only original premieres (Dec 6-20) found; no full daily schedule including encores, and nothing after Dec 20. Title conflicts: Dec 12 10 p.m. is 'A Very Merry Detour' per TVLine and Entertainment Now but 'An Inseparable Christmas' (working title) per TV Guide and Geeky Hobbies; Dec 13 8 p.m. is 'A Second Chance Christmas Letter' per Entertainment Now, TV Guide and Geeky Hobbies but 'Letters From Christmas Past' per TVLine.",
+  "Freeform: official schedule ends Dec 25; nothing found for Dec 26-31.",
+  "AMC (Best Christmas Ever), ABC, CBS (other than the Dec 13 Price Is Right holiday special), NBC (other than Christmas in Rockefeller Center Dec 7 and Christmas Eve at St. Peter's Basilica Dec 24; no Rudolph/Frosty/It's a Wonderful Life dates), TCM, Paramount Network, TBS/TNT (A Christmas Story marathon), USA and Ion: no schedules read. The search and fetch budgets for this session ran out before these channels were reached.",
+  "Years are left null except where the source printed one (some Freeform titles)."
+ ],
+ "airings": [
+  {
+   "title": "The Price Is Right at Night: Live Holiday Special",
+   "year": null,
+   "channel": "CBS",
+   "date": "2026-12-13",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Cricket on the Hearth",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 49743
+  },
+  {
+   "title": "Santa Buddies: The Legend of Santa Paws",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "The Search for Santa Paws",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 48844
+  },
+  {
+   "title": "Santa Paws 2: The Santa Pups",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 142308
+  },
+  {
+   "title": "Arthur Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 51052
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "16:05",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13400
+  },
+  {
+   "title": "Frosty the Snowman",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "17:10",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13675
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "17:45",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13382
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "18:50",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-06",
+   "time_et": "21:20",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Home Alone 3",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9714
+  },
+  {
+   "title": "Santa Buddies: The Legend of Santa Paws",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "11:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "13:55",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "The Santa Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "16:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 11395
+  },
+  {
+   "title": "The Santa Clause 2",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "18:35",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9021
+  },
+  {
+   "title": "A Very Jonas Christmas Movie",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-07",
+   "time_et": "21:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 1425122
+  },
+  {
+   "title": "Ice Age: Continental Drift",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "The Search for Santa Paws",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 48844
+  },
+  {
+   "title": "The Legend of Frosty the Snowman",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "10:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "Mickey's Once Upon a Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 15400
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "13:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 59191
+  },
+  {
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "15:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9479
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "17:10",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13400
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "18:15",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13767
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-08",
+   "time_et": "20:20",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Ice Age: Collision Course",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "Santa Paws 2: The Santa Pups",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 142308
+  },
+  {
+   "title": "Kung Fu Panda Holiday",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "10:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 50393
+  },
+  {
+   "title": "Cricket on the Hearth",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "11:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 49743
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13400
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "13:05",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "15:45",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "18:15",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-09",
+   "time_et": "20:55",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 17979
+  },
+  {
+   "title": "Home Alone 3",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9714
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 59191
+  },
+  {
+   "title": "The Little Drummer Boy",
+   "year": 1968,
+   "channel": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "10:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 18846
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "11:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "13:25",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 17979
+  },
+  {
+   "title": "Frozen",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "Frozen II",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "20:25",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "Olaf's Frozen Adventure",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-10",
+   "time_et": "22:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 460793
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "year": 1998,
+   "channel": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 52508
+  },
+  {
+   "title": "The Santa Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 11395
+  },
+  {
+   "title": "The Santa Clause 2",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "09:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9021
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "11:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13767
+  },
+  {
+   "title": "The Santa Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "13:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 11395
+  },
+  {
+   "title": "The Santa Clause 2",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "15:05",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9021
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "17:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13767
+  },
+  {
+   "title": "The Santa Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "19:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 11395
+  },
+  {
+   "title": "The Santa Clause 2",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-11",
+   "time_et": "21:35",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9021
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13767
+  },
+  {
+   "title": "Ice Age",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "Ice Age: The Meltdown",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "08:55",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "Ice Age: Dawn of the Dinosaurs",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "11:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "Ice Age: A Mammoth Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "13:05",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 79218
+  },
+  {
+   "title": "Noelle",
+   "year": 2019,
+   "channel": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "13:35",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 454467
+  },
+  {
+   "title": "Miracle on 34th Street",
+   "year": 1994,
+   "channel": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "15:40",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 10510
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "18:15",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "20:45",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-12",
+   "time_et": "23:25",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Merry Madagascar",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 25472
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "07:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "The Santa Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "12:35",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 11395
+  },
+  {
+   "title": "The Santa Clause 2",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "14:40",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9021
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "17:10",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13767
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "19:15",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-13",
+   "time_et": "21:55",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 17979
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 59191
+  },
+  {
+   "title": "Snow",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 50332
+  },
+  {
+   "title": "Home Alone 3",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "10:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9714
+  },
+  {
+   "title": "Cricket on the Hearth",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "12:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 49743
+  },
+  {
+   "title": "Toy Story That Time Forgot",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "13:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 256835
+  },
+  {
+   "title": "Miracle on 34th Street",
+   "year": 1994,
+   "channel": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 10510
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "16:35",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 17979
+  },
+  {
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "18:40",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9479
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-14",
+   "time_et": "20:20",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "The Santa Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 11395
+  },
+  {
+   "title": "Snow 2: Brain Freeze",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 51836
+  },
+  {
+   "title": "Toy Story That Time Forgot",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "10:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 256835
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "year": 1998,
+   "channel": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "11:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 52508
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "13:05",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "15:45",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "18:15",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Noelle",
+   "year": 2019,
+   "channel": "Freeform",
+   "date": "2026-12-15",
+   "time_et": "20:55",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 454467
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13767
+  },
+  {
+   "title": "Prep & Landing",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 26809
+  },
+  {
+   "title": "Mickey's Twice Upon a Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "08:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13378
+  },
+  {
+   "title": "Santa Buddies: The Legend of Santa Paws",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "The Search for Santa Paws",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "12:05",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 48844
+  },
+  {
+   "title": "Santa Paws 2: The Santa Pups",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "14:10",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 142308
+  },
+  {
+   "title": "A Very Jonas Christmas Movie",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "16:10",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 1425122
+  },
+  {
+   "title": "The Santa Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "18:10",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 11395
+  },
+  {
+   "title": "The Santa Clause 2",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "20:20",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9021
+  },
+  {
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-16",
+   "time_et": "22:50",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9479
+  },
+  {
+   "title": "The Legend of Frosty the Snowman",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "00:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "The Legend of Frosty the Snowman",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "Mariah Carey's All I Want for Christmas Is You",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "08:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 474498
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "10:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 59191
+  },
+  {
+   "title": "Miracle on 34th Street",
+   "year": 1994,
+   "channel": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "12:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 10510
+  },
+  {
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "15:05",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9479
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "16:45",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "19:20",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 17979
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "21:25",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13767
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-17",
+   "time_et": "23:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Home Alone 3",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9714
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "09:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "11:25",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "16:25",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "19:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-18",
+   "time_et": "21:25",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Home Alone 3",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9714
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 59191
+  },
+  {
+   "title": "Arthur Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "09:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 51052
+  },
+  {
+   "title": "Mickey's Once Upon a Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "11:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 15400
+  },
+  {
+   "title": "Mickey's Twice Upon a Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "12:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13378
+  },
+  {
+   "title": "Mickey's Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 1715686
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "14:35",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 17979
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "16:40",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "The Santa Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "19:20",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 11395
+  },
+  {
+   "title": "The Santa Clause 2",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-19",
+   "time_et": "21:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9021
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13767
+  },
+  {
+   "title": "Arthur Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 51052
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "year": 1998,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "09:05",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 52508
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "11:05",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "13:45",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "16:15",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "18:55",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9479
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "20:35",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13382
+  },
+  {
+   "title": "Frosty the Snowman",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "21:40",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13675
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "22:15",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13400
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-20",
+   "time_et": "23:20",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 59191
+  },
+  {
+   "title": "Ice Age: A Mammoth Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "10:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 79218
+  },
+  {
+   "title": "Mickey's Twice Upon a Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "11:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13378
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "12:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "15:10",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13400
+  },
+  {
+   "title": "Frosty the Snowman",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "16:15",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13675
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "16:50",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13382
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "17:55",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-21",
+   "time_et": "20:25",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 17979
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "year": 1998,
+   "channel": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 52508
+  },
+  {
+   "title": "Olaf's Frozen Adventure",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "11:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 460793
+  },
+  {
+   "title": "Miracle on 34th Street",
+   "year": 1994,
+   "channel": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 10510
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "14:35",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 17979
+  },
+  {
+   "title": "The Santa Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "16:40",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 11395
+  },
+  {
+   "title": "The Santa Clause 2",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "18:50",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9021
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "21:20",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13382
+  },
+  {
+   "title": "Frosty the Snowman",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-22",
+   "time_et": "22:25",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13675
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13767
+  },
+  {
+   "title": "Richie Rich's Christmas Wish",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 73961
+  },
+  {
+   "title": "Merry Madagascar",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "10:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 25472
+  },
+  {
+   "title": "Toy Story That Time Forgot",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "11:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 256835
+  },
+  {
+   "title": "Mickey's Once Upon a Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "11:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 15400
+  },
+  {
+   "title": "Mickey's Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "13:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 1715686
+  },
+  {
+   "title": "Frosty the Snowman",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "13:35",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13675
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "14:10",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13382
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "15:15",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "17:45",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-23",
+   "time_et": "20:20",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Eloise at Christmastime",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 59191
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 17979
+  },
+  {
+   "title": "Toy Story That Time Forgot",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "10:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 256835
+  },
+  {
+   "title": "The Santa Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "11:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 11395
+  },
+  {
+   "title": "The Santa Clause 2",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "13:05",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 9021
+  },
+  {
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "15:35",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13767
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "channel": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "17:40",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 8871
+  },
+  {
+   "title": "Frosty the Snowman",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "20:15",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13675
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "20:50",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13382
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-24",
+   "time_et": "21:55",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13400
+  },
+  {
+   "title": "Arthur Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 51052
+  },
+  {
+   "title": "Arthur Christmas",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "07:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 51052
+  },
+  {
+   "title": "The Little Drummer Boy",
+   "year": 1968,
+   "channel": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "10:30",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 18846
+  },
+  {
+   "title": "Santa Claus Is Comin' to Town",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "11:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13400
+  },
+  {
+   "title": "Disney Parks Magical Christmas Day Parade",
+   "year": 2026,
+   "channel": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024"
+  },
+  {
+   "title": "Disney's A Christmas Carol",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 17979
+  },
+  {
+   "title": "Frosty the Snowman",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "16:10",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13675
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "16:45",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 13382
+  },
+  {
+   "title": "Home Alone",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "17:50",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 771
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "year": null,
+   "channel": "Freeform",
+   "date": "2026-12-25",
+   "time_et": "20:20",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 772
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "year": 1998,
+   "channel": "Freeform",
+   "date": "2026-12-26",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.freeform.com/news/8e058db0-9e60-46e1-9488-0c26687d29a7/category/3444024",
+   "tmdb_id": 52508
+  },
+  {
+   "title": "A Second Chance Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1652348
+  },
+  {
+   "title": "Coupled Up for Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1175674
+  },
+  {
+   "title": "Christmas of Giving",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1535421
+  },
+  {
+   "title": "A Royal Date for Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1142780
+  },
+  {
+   "title": "My Christmas Hero",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1114975
+  },
+  {
+   "title": "Peppermint and Postcards",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1134582
+  },
+  {
+   "title": "Another Sweet Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1477541
+  },
+  {
+   "title": "Three Generations, One Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Have We Met This Christmas?",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "The Christmas Ornament Library",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas by the Spoonful",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Very Arctic Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-06",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Letters This Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Cinderella Christmas Ball",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1087092
+  },
+  {
+   "title": "Christmas Wreaths and Ribbons",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Christmas Prayer Tradition",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "B&B Merry",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1029578
+  },
+  {
+   "title": "A Kindhearted Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 878424
+  },
+  {
+   "title": "Twas the Text Before Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1100642
+  },
+  {
+   "title": "Last Vermont Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 555183
+  },
+  {
+   "title": "Christmas at Moose Lake",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas by the Spoonful",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas on Windmill Way",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1150521
+  },
+  {
+   "title": "Let It Snow",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-07",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Rescue Dog for Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Destined at Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1010711
+  },
+  {
+   "title": "Timeless Tidings of Joy",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Lot Like Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 877819
+  },
+  {
+   "title": "A Sweet Christmas Anniversary",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Hot Cocoa Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "My Christmas Hero",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1114975
+  },
+  {
+   "title": "The Greatest Christmas Gift",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Brush with Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1032591
+  },
+  {
+   "title": "A Little Women's Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1340828
+  },
+  {
+   "title": "The Christmas Ornament Library",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas at the Drive-In",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-08",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1026941
+  },
+  {
+   "title": "A Christmas Less Traveled",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1310634
+  },
+  {
+   "title": "The Christmas Yes List",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Tails of Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Rescue Dog for Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Vintage Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Very Arctic Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Cinderella Christmas Ball",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1087092
+  },
+  {
+   "title": "A Second Chance Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1652348
+  },
+  {
+   "title": "A Dash of Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1142771
+  },
+  {
+   "title": "A Christmas...Present",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1024038
+  },
+  {
+   "title": "Christmas by the Spoonful",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Chasing Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-09",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 16412
+  },
+  {
+   "title": "Christmas at the Inn",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Angel Falls Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 878401
+  },
+  {
+   "title": "Peppermint and Postcards",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1134582
+  },
+  {
+   "title": "Karen Kingsbury's The Christmas Ring",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1518521
+  },
+  {
+   "title": "The Greatest Christmas Gift",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Catering Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 961769
+  },
+  {
+   "title": "Christmas Under the Northern Lights",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas Keepsake",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180383
+  },
+  {
+   "title": "Three Generations, One Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Christmas Prayer Tradition",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Royal Date for Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1142780
+  },
+  {
+   "title": "The Christmas Ornament Library",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-10",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Making Christmas Bright",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-12",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Very Evergreen Christmas",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-13",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas Wrapped in Love",
+   "year": null,
+   "channel": "Great American Family",
+   "date": "2026-12-19",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Melt My Heart This Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "01:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1547917
+  },
+  {
+   "title": "Cross Country Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "03:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "The Hallmark Christmas Experience: A Hometown Holiday",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "05:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Christmas Melody",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 366018
+  },
+  {
+   "title": "Holiday Unplugged",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773357
+  },
+  {
+   "title": "A Godwink Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 549313
+  },
+  {
+   "title": "Five Star Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 746060
+  },
+  {
+   "title": "Return to Santa",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773042
+  },
+  {
+   "title": "Holiday Ever After: A Disney World Wish Come True",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1594516
+  },
+  {
+   "title": "A Grand Biltmore Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "An Angel in My Stocking",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "The Most Wonderful Time of the Year",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-06",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 35830
+  },
+  {
+   "title": "Round and Round",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Everything Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1180842
+  },
+  {
+   "title": "The Christmas Train",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 474982
+  },
+  {
+   "title": "A Dream of Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 421761
+  },
+  {
+   "title": "Following Yonder Star",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "The Perfect Christmas Present",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 480638
+  },
+  {
+   "title": "Christmas on Duty",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Checkin' It Twice",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Merry Scottish Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1145635
+  },
+  {
+   "title": "An Angel in My Stocking",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Forgotten Holiday",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773382
+  },
+  {
+   "title": "Christmas With Holly",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-07",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 149786
+  },
+  {
+   "title": "My Christmas Cowboy",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773350
+  },
+  {
+   "title": "The Nine Kittens of Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 876119
+  },
+  {
+   "title": "Love, Lights, Hanukkah!",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Christmas On My Mind",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 630922
+  },
+  {
+   "title": "Tidings for the Season",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Lights, Camera, Christmas!",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1027439
+  },
+  {
+   "title": "A December Bride",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 427045
+  },
+  {
+   "title": "A Maple Valley Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1027442
+  },
+  {
+   "title": "Santa Tell Me",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1325888
+  },
+  {
+   "title": "Christmas Above the Clouds",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1537081
+  },
+  {
+   "title": "Christmas Delivered",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773322
+  },
+  {
+   "title": "The Most Wonderful Secret",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-08",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773316
+  },
+  {
+   "title": "Adopting St. Nick",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1773374
+  },
+  {
+   "title": "A Christmas Love Story",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 626313
+  },
+  {
+   "title": "Hanukkah on Rye",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas in Notting Hill",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1142710
+  },
+  {
+   "title": "Pride, Prejudice, and Mistletoe",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 535810
+  },
+  {
+   "title": "A Royal Montana Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1535223
+  },
+  {
+   "title": "A Blue Ridge Mountain Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 630898
+  },
+  {
+   "title": "Holiday Touchdown: A Bears Love Story",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1729134
+  },
+  {
+   "title": "Eight Nights for Love",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "The Christmas Eve Feast",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1773318
+  },
+  {
+   "title": "Return to Santa",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1773042
+  },
+  {
+   "title": "'Twas the Date Before Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-09",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1359717
+  },
+  {
+   "title": "The Santa Class",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Holiday Hotline",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180811
+  },
+  {
+   "title": "Christmas with a Kiss",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180746
+  },
+  {
+   "title": "A Danish Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1773368
+  },
+  {
+   "title": "To All a Good Night",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180744
+  },
+  {
+   "title": "Hope at Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 550073
+  },
+  {
+   "title": "Mr. & Mrs. Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas in Evergreen",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 474977
+  },
+  {
+   "title": "Three Wiser Men and a Boy",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1293279
+  },
+  {
+   "title": "The Nights Before Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1773345
+  },
+  {
+   "title": "Crown for Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "21:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 360603
+  },
+  {
+   "title": "Snow Bride",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-10",
+   "time_et": "23:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 235662
+  },
+  {
+   "title": "Leah's Perfect Gift",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "01:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Haul Out the Holly: Lit Up",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "03:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1154268
+  },
+  {
+   "title": "Northern Lights of Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 550079
+  },
+  {
+   "title": "Holiday Crashers",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1358987
+  },
+  {
+   "title": "Merry Christmas, Ted Cooper!",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1547882
+  },
+  {
+   "title": "Holiday Touchdown: A Chiefs Love Story",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1319443
+  },
+  {
+   "title": "The More the Merrier",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1546001
+  },
+  {
+   "title": "Believe in Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1361215
+  },
+  {
+   "title": "Miles to Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773293
+  },
+  {
+   "title": "Christmas in Canterbury",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Grand Biltmore Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-11",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Sense, Sensibility & Snowmen",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 627491
+  },
+  {
+   "title": "Hanukkah on the Rocks",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "12 Gifts of Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 363483
+  },
+  {
+   "title": "On the 12th Date of Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 737778
+  },
+  {
+   "title": "An Unexpected Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874124
+  },
+  {
+   "title": "The Nine Lives of Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 299576
+  },
+  {
+   "title": "Who's Coming for Christmas?",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1773378
+  },
+  {
+   "title": "Christmas by Starlight",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "An Angel in My Stocking",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas in Canterbury",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Snow Globe Town",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Holiday Ever After: A Disney World Wish Come True",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-12",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1594516
+  },
+  {
+   "title": "Our Holiday Story",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas at the Catnip Cafe",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1545999
+  },
+  {
+   "title": "One Starry Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 299574
+  },
+  {
+   "title": "Catch Me If You Claus",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180796
+  },
+  {
+   "title": "Never Kiss a Man in a Christmas Sweater",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 746034
+  },
+  {
+   "title": "Christmas in Blue Dog Valley",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1773330
+  },
+  {
+   "title": "A Not So Royal Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180747
+  },
+  {
+   "title": "The Snowflake Effect",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "You, Me & The Christmas Trees",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 877692
+  },
+  {
+   "title": "Snow Globe Town",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Noelle Nomads",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Very Merry Mix-Up",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-13",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 238749
+  },
+  {
+   "title": "Christmas Under Wraps",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 299584
+  },
+  {
+   "title": "Jingle Bell Run",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Holiday Touchdown: A Bills Love Story",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1485002
+  },
+  {
+   "title": "Holiday Mismatch",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "The Secret Gift of Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180686
+  },
+  {
+   "title": "A Suite Holiday Romance",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Wish for Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 410314
+  },
+  {
+   "title": "Small Town Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 555277
+  },
+  {
+   "title": "Snowbound for the Holidays",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1570217
+  },
+  {
+   "title": "Noelle Nomads",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Single on the 25th",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "The Sweetest Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-14",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 474972
+  },
+  {
+   "title": "Haul Out the Holly",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1028556
+  },
+  {
+   "title": "Sugarplummed",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1359060
+  },
+  {
+   "title": "Time for Her to Come Home for Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1142775
+  },
+  {
+   "title": "Scouting For Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1359800
+  },
+  {
+   "title": "The Most Colorful Time of the Year",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1028561
+  },
+  {
+   "title": "Five Star Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 746060
+  },
+  {
+   "title": "A Season of Promises",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Royal Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 299582
+  },
+  {
+   "title": "We Met in December",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Veteran's Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 551863
+  },
+  {
+   "title": "A Grand Biltmore Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Christmas Carousel",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-15",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 746061
+  },
+  {
+   "title": "Christmas Getaway",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 480623
+  },
+  {
+   "title": "A Make or Break Holiday",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1547927
+  },
+  {
+   "title": "Family For Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Love You Like Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 421624
+  },
+  {
+   "title": "A Cozy Christmas Inn",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1012072
+  },
+  {
+   "title": "My Grown-Up Christmas List",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 983232
+  },
+  {
+   "title": "Christmas Wishes & Mistletoe Kisses",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 604553
+  },
+  {
+   "title": "Christmas Delivered",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773322
+  },
+  {
+   "title": "A Royal Queens Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 888498
+  },
+  {
+   "title": "The Most Wonderful Time of the Year",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 35830
+  },
+  {
+   "title": "The Snowflake Effect",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Godwink Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-16",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 549313
+  },
+  {
+   "title": "Once Upon a Christmas Miracle",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 552004
+  },
+  {
+   "title": "Holiday Hearts",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 638806
+  },
+  {
+   "title": "The Snow Must Go On",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1547920
+  },
+  {
+   "title": "Jolly Good Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 974213
+  },
+  {
+   "title": "Christmas Made to Order",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Christmas Next Door",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 490146
+  },
+  {
+   "title": "Tidings for the Season",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Glenbrooke Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 746056
+  },
+  {
+   "title": "One Royal Holiday",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 737762
+  },
+  {
+   "title": "An Angel in My Stocking",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Hearts All Aglow",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Snow Globe Town",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-18",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Rocky Mountain Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Merry & Bright",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 626307
+  },
+  {
+   "title": "Picture a Perfect Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 626323
+  },
+  {
+   "title": "A Keller Christmas Vacation",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1547913
+  },
+  {
+   "title": "A Christmas Cookie Catastrophe",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1028552
+  },
+  {
+   "title": "A Little Christmas Charm",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 746463
+  },
+  {
+   "title": "Christmas Above the Clouds",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1537081
+  },
+  {
+   "title": "Christmas With Holly",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 149786
+  },
+  {
+   "title": "'Tis the Season for Setups",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1772765
+  },
+  {
+   "title": "Hearts All Aglow",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Barking All the Way",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Noelle Nomads",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-19",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Miracle in Bethlehem, PA",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1180739
+  },
+  {
+   "title": "Christmas at Castle Hart",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 874166
+  },
+  {
+   "title": "Christmas Waltz",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 733032
+  },
+  {
+   "title": "Double Booked for the Holidays",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773329
+  },
+  {
+   "title": "The Christmas Note",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 369055
+  },
+  {
+   "title": "Holiday Ever After: A Disney World Wish Come True",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1594516
+  },
+  {
+   "title": "A Maple Valley Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1027442
+  },
+  {
+   "title": "Christmas in Canterbury",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "The More the Merrier",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1546001
+  },
+  {
+   "title": "Barking All the Way",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Save the Date for Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "The Nights Before Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-20",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773345
+  },
+  {
+   "title": "An Unexpected Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 874124
+  },
+  {
+   "title": "Time for Him to Come Home for Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1028551
+  },
+  {
+   "title": "Flipping for Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Christmas Love Story",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 626313
+  },
+  {
+   "title": "In Merry Measure",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1028180
+  },
+  {
+   "title": "A December Bride",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 427045
+  },
+  {
+   "title": "Our Holiday Story",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Royal Montana Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1535223
+  },
+  {
+   "title": "Five More Minutes",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 874157
+  },
+  {
+   "title": "Noelle Nomads",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Barking All the Way",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Save the Date for Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-23",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Merry Scottish Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1145635
+  },
+  {
+   "title": "Merry Christmas, Ted Cooper!",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1547882
+  },
+  {
+   "title": "Catch Me If You Claus",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1180796
+  },
+  {
+   "title": "The Christmas Eve Feast",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773318
+  },
+  {
+   "title": "A Very Merry Mix-Up",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 238749
+  },
+  {
+   "title": "It's Christmas, Eve",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 535807
+  },
+  {
+   "title": "One Christmas Eve",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 300187
+  },
+  {
+   "title": "You, Me & The Christmas Trees",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 877692
+  },
+  {
+   "title": "The Most Wonderful Time of the Year",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 35830
+  },
+  {
+   "title": "Single on the 25th",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "The Nights Before Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773345
+  },
+  {
+   "title": "Adopting St. Nick",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-24",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773374
+  },
+  {
+   "title": "Miles to Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773293
+  },
+  {
+   "title": "The Snowflake Effect",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Winter Wonderlanes",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Who's Coming for Christmas?",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773378
+  },
+  {
+   "title": "Mr. & Mrs. Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Holiday Touchdown: A Bears Love Story",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1729134
+  },
+  {
+   "title": "Holiday Ever After: A Disney World Wish Come True",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1594516
+  },
+  {
+   "title": "Christmas in Blue Dog Valley",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773330
+  },
+  {
+   "title": "Return to Santa",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773042
+  },
+  {
+   "title": "Christmas Delivered",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773322
+  },
+  {
+   "title": "Forgotten Holiday",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773382
+  },
+  {
+   "title": "A Season of Promises",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-25",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Double Booked for the Holidays",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773329
+  },
+  {
+   "title": "What If Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773380
+  },
+  {
+   "title": "Our Holiday Playbook",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773334
+  },
+  {
+   "title": "Merry Memories",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773363
+  },
+  {
+   "title": "A Danish Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773368
+  },
+  {
+   "title": "Hearts All Aglow",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "My Christmas Cowboy",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773350
+  },
+  {
+   "title": "Mistletoe and Mimosas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "The Most Wonderful Secret",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773316
+  },
+  {
+   "title": "A Grand Biltmore Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "'Tis the Season for Setups",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1772765
+  },
+  {
+   "title": "Christmas in Canterbury",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-26",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Noelle Nomads",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Holiday Unplugged",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773357
+  },
+  {
+   "title": "The Christmas Eve Feast",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773318
+  },
+  {
+   "title": "Eight Nights for Love",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Save the Date for Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "An Angel in My Stocking",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Hearts All Aglow",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Barking All the Way",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Veteran's Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 551863
+  },
+  {
+   "title": "The Christmas Secret",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Christmas by Starlight",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "We Met in December",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-27",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Christmas Under the Lights",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Take Me Back for Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1135453
+  },
+  {
+   "title": "Holiday Ever After: A Disney World Wish Come True",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1594516
+  },
+  {
+   "title": "My Grown-Up Christmas List",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 983232
+  },
+  {
+   "title": "Christmas Town",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 626318
+  },
+  {
+   "title": "A Dream of Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 421761
+  },
+  {
+   "title": "A Cozy Christmas Inn",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1012072
+  },
+  {
+   "title": "A Christmas Cookie Catastrophe",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1028552
+  },
+  {
+   "title": "Melt My Heart This Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1547917
+  },
+  {
+   "title": "Christmas Wishes & Mistletoe Kisses",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 604553
+  },
+  {
+   "title": "A Godwink Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 549313
+  },
+  {
+   "title": "A Royal Queens Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-28",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 888498
+  },
+  {
+   "title": "The Christmas Train",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 474982
+  },
+  {
+   "title": "Christmas Under Construction",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "A Maple Valley Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1027442
+  },
+  {
+   "title": "Holiday Ever After: A Disney World Wish Come True",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1594516
+  },
+  {
+   "title": "A Glenbrooke Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 746056
+  },
+  {
+   "title": "Christmas On My Mind",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 630922
+  },
+  {
+   "title": "The Nine Kittens of Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 876119
+  },
+  {
+   "title": "Holiday Touchdown: A Chiefs Love Story",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1319443
+  },
+  {
+   "title": "If I Only Had Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 737766
+  },
+  {
+   "title": "Snowbound for the Holidays",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1570217
+  },
+  {
+   "title": "Christmas at the Catnip Café",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1545999
+  },
+  {
+   "title": "Crown for Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-30",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 360603
+  },
+  {
+   "title": "Christmas at the Plaza",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 630916
+  },
+  {
+   "title": "A Newport Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1537560
+  },
+  {
+   "title": "A Grand Ole Opry Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule"
+  },
+  {
+   "title": "Holiday Crashers",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1358987
+  },
+  {
+   "title": "On the 12th Date of Christmas",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 737778
+  },
+  {
+   "title": "Christmas Getaway",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 480623
+  },
+  {
+   "title": "The Christmas Note",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 369055
+  },
+  {
+   "title": "You, Me & The Christmas Trees",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 877692
+  },
+  {
+   "title": "Snow Bride",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 235662
+  },
+  {
+   "title": "The Most Wonderful Time of the Year",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 35830
+  },
+  {
+   "title": "A Very Merry Mix-Up",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 238749
+  },
+  {
+   "title": "Never Kiss a Man in a Christmas Sweater",
+   "year": null,
+   "channel": "Hallmark Channel",
+   "date": "2026-12-31",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 746034
+  },
+  {
+   "title": "Where Are You, Christmas?",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1132390
+  },
+  {
+   "title": "Welcome to Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 550075
+  },
+  {
+   "title": "Christmas in Toyland",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874237
+  },
+  {
+   "title": "Two Turtle Doves",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 626310
+  },
+  {
+   "title": "Return to Christmas Creek",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 554279
+  },
+  {
+   "title": "The Christmas House",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 746042
+  },
+  {
+   "title": "Christmas with the Singhs",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas in Evergreen: Letters to Santa",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 550025
+  },
+  {
+   "title": "A Christmas Tree Grows in Colorado",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 737764
+  },
+  {
+   "title": "Christmas at Castle Hart",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874166
+  },
+  {
+   "title": "Christmas Under Wraps",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 299584
+  },
+  {
+   "title": "Every Christmas Has a Story",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-06",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 415959
+  },
+  {
+   "title": "Crashing Through the Snow",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 840372
+  },
+  {
+   "title": "Jingle Bell Bride",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 737763
+  },
+  {
+   "title": "Debbie Macomber's Mr. Miracle",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Operation Nutcracker",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1298476
+  },
+  {
+   "title": "Making Spirits Bright",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874140
+  },
+  {
+   "title": "Private Princess Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Our Christmas Mural",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180767
+  },
+  {
+   "title": "Our Christmas Love Song",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 631403
+  },
+  {
+   "title": "Romance at Reindeer Lodge",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 490147
+  },
+  {
+   "title": "A Godwink Christmas: Second Chance, First Love",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 746051
+  },
+  {
+   "title": "A Timeless Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 746039
+  },
+  {
+   "title": "Check Inn to Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-07",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 630915
+  },
+  {
+   "title": "Christmas Class Reunion",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1028537
+  },
+  {
+   "title": "Marry Me at Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 474987
+  },
+  {
+   "title": "Swept Up By Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 746478
+  },
+  {
+   "title": "Happy Holidays from Cherry Lane",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Magical Christmas Village",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1026605
+  },
+  {
+   "title": "Christmas in Love",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 550020
+  },
+  {
+   "title": "A Joyous Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 483551
+  },
+  {
+   "title": "A Shoe Addict's Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 535809
+  },
+  {
+   "title": "Road to Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Nashville Christmas Carol",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Very Vermont Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Angel Falls: A Novel Holiday",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-08",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 630920
+  },
+  {
+   "title": "Charming Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 363476
+  },
+  {
+   "title": "A Rose for Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 421628
+  },
+  {
+   "title": "The Santa Suit",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 83137
+  },
+  {
+   "title": "Eight Gifts of Hanukkah",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Miss Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 474974
+  },
+  {
+   "title": "Northpole",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 299579
+  },
+  {
+   "title": "Cherished Memories: A Gift to Remember 2",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 631428
+  },
+  {
+   "title": "Murder, She Baked: A Plum Pudding Mystery",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 361751
+  },
+  {
+   "title": "What If Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1773380
+  },
+  {
+   "title": "Chateau Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 737779
+  },
+  {
+   "title": "The Christmas Club",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 628332
+  },
+  {
+   "title": "Naughty or Nice",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-09",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 145711
+  },
+  {
+   "title": "Christmas in Evergreen: Tidings of Joy",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 630921
+  },
+  {
+   "title": "Holiday for Heroes",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 626327
+  },
+  {
+   "title": "The Santa Stakeout",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874238
+  },
+  {
+   "title": "A Tale of Two Christmases",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1028546
+  },
+  {
+   "title": "A Big Fat Family Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1028559
+  },
+  {
+   "title": "The Angel Tree",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Operation Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 421631
+  },
+  {
+   "title": "A Grand Ole Opry Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "The Royal Nanny",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1028182
+  },
+  {
+   "title": "A Godwink Christmas: Meant for Love",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 630900
+  },
+  {
+   "title": "A Season for Miracles",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 146405
+  },
+  {
+   "title": "Gingerbread Miracle",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-10",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874244
+  },
+  {
+   "title": "Christmas Bells Are Ringing",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 555281
+  },
+  {
+   "title": "Just in Time for Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 363486
+  },
+  {
+   "title": "Lucky Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 81421
+  },
+  {
+   "title": "A Christmas Angel Match",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1538155
+  },
+  {
+   "title": "Best Christmas Party Ever",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 299590
+  },
+  {
+   "title": "If I Only Had Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 737766
+  },
+  {
+   "title": "O Little Christmas Market",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1592343
+  },
+  {
+   "title": "My Christmas Guide",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180661
+  },
+  {
+   "title": "Magic Stocking",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 369056
+  },
+  {
+   "title": "This Time Each Year",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "My Christmas Family Tree",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874194
+  },
+  {
+   "title": "A Season for Family",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-11",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "One December Night",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "A Reason for the Season",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Reunited at Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 550084
+  },
+  {
+   "title": "Journey Back to Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 421758
+  },
+  {
+   "title": "I'll Be Home for Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas Festival of Ice",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 474990
+  },
+  {
+   "title": "Christmas at Pemberley Manor",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 549301
+  },
+  {
+   "title": "A Bride for Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 147132
+  },
+  {
+   "title": "Five More Minutes",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874157
+  },
+  {
+   "title": "A Bramble House Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 479606
+  },
+  {
+   "title": "A Very Merry Bridesmaid",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-12",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 876104
+  },
+  {
+   "title": "The Christmas Quest",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Window Wonderland",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 239180
+  },
+  {
+   "title": "Mingle All the Way",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 550022
+  },
+  {
+   "title": "The Christmas Promise",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Good Morning Christmas!",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 746043
+  },
+  {
+   "title": "My Norwegian Holiday",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180750
+  },
+  {
+   "title": "My Sweet Austrian Holiday",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas in Rome",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 626315
+  },
+  {
+   "title": "Rocky Mountain Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "My Christmas Dream",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 415962
+  },
+  {
+   "title": "Christmas Next Door",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 490146
+  },
+  {
+   "title": "Debbie Macomber's Dashing Through the Snow",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-13",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 369052
+  },
+  {
+   "title": "Switched for Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 475830
+  },
+  {
+   "title": "Gingerbread Miracle",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874244
+  },
+  {
+   "title": "Fallen Angel",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Sleigh Bells Ring",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 421626
+  },
+  {
+   "title": "The Christmas Ring",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 746035
+  },
+  {
+   "title": "Christmas with Tucker",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 239899
+  },
+  {
+   "title": "Five More Minutes: Moments Like These",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1028538
+  },
+  {
+   "title": "Crashing Through the Snow",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 840372
+  },
+  {
+   "title": "Every Christmas Has a Story",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 415959
+  },
+  {
+   "title": "Debbie Macomber's Trading Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas She Wrote",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 746048
+  },
+  {
+   "title": "Every Time a Bell Rings",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-14",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874239
+  },
+  {
+   "title": "Northpole: Open for Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "00:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 339543
+  },
+  {
+   "title": "The Gift of Peace",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "02:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1028549
+  },
+  {
+   "title": "Christmas in the Air",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "04:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 474981
+  },
+  {
+   "title": "Magical Christmas Ornaments",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "06:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 483554
+  },
+  {
+   "title": "Under the Christmas Sky",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "08:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180651
+  },
+  {
+   "title": "The Christmas Charade",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "10:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1359867
+  },
+  {
+   "title": "The Christmas Club",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "12:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 628332
+  },
+  {
+   "title": "Nostalgic Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "14:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "My Christmas Family Tree",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "16:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 874194
+  },
+  {
+   "title": "A Bride for Christmas",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "18:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 147132
+  },
+  {
+   "title": "It's Christmas, Eve",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "20:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 535807
+  },
+  {
+   "title": "Ms. Christmas Comes to Town",
+   "year": null,
+   "channel": "Hallmark Mystery",
+   "date": "2026-12-15",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1180652
+  },
+  {
+   "title": "Mending Hearts for Christmas",
+   "year": null,
+   "channel": "Lifetime",
+   "date": "2026-12-06",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.tvline.com/2287622/2026-lifetime-christmas-movies-schedule-full-cast-photos-list/"
+  },
+  {
+   "title": "Mistletoe in Mexico",
+   "year": null,
+   "channel": "Lifetime",
+   "date": "2026-12-12",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.tvline.com/2287622/2026-lifetime-christmas-movies-schedule-full-cast-photos-list/"
+  },
+  {
+   "title": "A Very Merry Detour",
+   "year": null,
+   "channel": "Lifetime",
+   "date": "2026-12-12",
+   "time_et": "22:00",
+   "premiere": true,
+   "source": "https://www.tvline.com/2287622/2026-lifetime-christmas-movies-schedule-full-cast-photos-list/"
+  },
+  {
+   "title": "A Second Chance Christmas Letter",
+   "year": null,
+   "channel": "Lifetime",
+   "date": "2026-12-13",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://entertainmentnow.com/lifetime-channel-movies/december-2026-christmas-holiday-monthly-schedule/"
+  },
+  {
+   "title": "Love on the Christmas List",
+   "year": null,
+   "channel": "Lifetime",
+   "date": "2026-12-19",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.tvline.com/2287622/2026-lifetime-christmas-movies-schedule-full-cast-photos-list/",
+   "tmdb_id": 1770388
+  },
+  {
+   "title": "Christmas at Mistletoe Hall",
+   "year": null,
+   "channel": "Lifetime",
+   "date": "2026-12-20",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.tvline.com/2287622/2026-lifetime-christmas-movies-schedule-full-cast-photos-list/"
+  },
+  {
+   "title": "Christmas in Rockefeller Center",
+   "year": null,
+   "channel": "NBC",
+   "date": "2026-12-07",
+   "time_et": "22:00",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "Christmas Eve at St. Peter's Basilica",
+   "year": null,
+   "channel": "NBC",
+   "date": "2026-12-24",
+   "time_et": "23:30",
+   "premiere": false,
+   "source": "https://www.geekyhobbies.com/?p=53155"
+  },
+  {
+   "title": "The Christmas Treehouse",
+   "year": null,
+   "channel": "UPtv",
+   "date": "2026-12-17",
+   "time_et": "20:00",
+   "premiere": true,
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1786205
+  }
+ ]
+}

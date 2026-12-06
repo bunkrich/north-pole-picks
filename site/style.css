@@ -265,3 +265,17 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
   .scroller>.pills,.scroller>.grid.row{padding-inline:max(16px,4vw);scroll-padding-inline:max(16px,4vw)}
   .tag{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;font-size:14px}
 }
+/* behind the scenes: researched facts, each linked to its source */
+.bts{margin-top:40px}.bts h2{font-size:20px;margin:0 0 12px;letter-spacing:-.01em}
+.bts h3{font-size:16px;margin:22px 0 8px}
+.facts-kv{list-style:none;padding:0;margin:0;max-width:72ch}
+.facts-kv li{display:grid;grid-template-columns:140px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.facts-kv li>span{color:var(--mut);font-size:14px}.facts-kv b{font-weight:600}
+.facts-kv small{display:block;font-weight:400;color:var(--mut);font-size:13.5px;margin-top:2px}
+.lvl{letter-spacing:1px}.lvl i{font-style:normal;opacity:.22;filter:grayscale(1)}
+.fun,.conn,.tv{margin:0;padding-left:20px;max-width:72ch}.fun li,.conn li,.tv li{padding:4px 0}
+.conn{list-style:none;padding:0}.conn li>span{color:var(--mut);font-size:14px;margin-right:4px}
+.sref{font-size:12px;color:var(--mut);text-decoration:none;vertical-align:super;line-height:0}
+.srcl{margin-top:18px;font-size:14px}.srcl summary{cursor:pointer;color:var(--mut);min-height:44px;display:flex;align-items:center}
+.srcl ol{margin:4px 0 8px;padding-left:22px;columns:2 260px}.srcl li{padding:2px 0;break-inside:avoid}
+@media(max-width:600px){.facts-kv li{grid-template-columns:1fr;gap:2px}.bts{margin-top:32px}}
