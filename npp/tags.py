@@ -25,13 +25,16 @@ import re
 from . import catalog
 
 # -- label tables (the site reads these) -------------------------------------------------------
-KIND = ["classic", "comedy", "romance", "drama", "animated", "musical", "concert", "magic", "action",
-        "thriller", "mystery", "horror", "documentary"]
+KIND = ["classic", "comedy", "romance", "drama", "animated", "stop-motion", "musical", "concert", "magic", "adventure",
+        "action", "scifi", "thriller", "mystery", "crime", "horror", "history", "western", "documentary", "international"]
 ORIGIN = ["hallmark", "lifetime", "netflix-original", "gaf"]
 RELEASE = ["theatrical"]
 MOOD = ["cozy", "tearjerker", "spooky"]
 AUDIENCE = ["kids", "family", "date-night", "grown-ups", "short"]
-STORY = ["santa", "carol", "small-town", "royal", "fake-dating", "swap", "time-loop", "snowed-in", "faith", "lgbtq"]
+STORY = ["santa", "carol", "small-town", "royal", "fake-dating", "swap", "time-loop", "snowed-in", "wedding", "dogs",
+         "true-story", "sequel", "faith", "hanukkah", "lgbtq", "black-leads", "latino-leads"]
+# Hand-picked only: no rule can tell who leads a movie, so these come from data/curation.json "vibes" alone.
+CURATED_ONLY = {"black-leads", "latino-leads"}
 ALL = KIND + ORIGIN + RELEASE + MOOD + AUDIENCE + STORY
 
 ORIGIN_SET = set(ORIGIN)
@@ -103,6 +106,28 @@ SNOW_TEXT = re.compile(r"snowed[- ]in|snowstorm|blizzard|snowbound|winter storm|
 FAITH_KW = {"christian film", "christian faith", "christianity", "nativity", "bible", "jesus christ", "bethlehem",
             "faith-based", "nativity of jesus", "virgin mary", "birth of jesus", "christian", "gospel", "pastor",
             "christmas pageant", "nativity play"}  # not "church" or "prayer": Die Hard 2 and In Bruges have those
+STOPMOTION_KW = {"stop motion", "claymation", "rankin bass", "stop-motion animation", "puppet animation"}
+SCIFI_KW = {"alien", "robot", "android", "outer space", "space travel", "martian", "extraterrestrial", "cyborg",
+            "artificial intelligence (a.i.)", "dystopia"}
+CRIME_KW = {"heist", "robbery", "bank robbery", "con artist", "burglar", "burglary", "thief", "gangster", "mafia",
+            "organized crime", "detective", "police detective", "hitman", "kidnapping"}
+MYSTERY_KW = {"whodunit", "murder mystery", "amateur sleuth", "cozy mystery", "detective"}
+WESTERN_KW = {"ranch", "cowboy", "rodeo", "western", "horse ranch", "cattle ranch", "frontier", "old west", "wild west"}
+WESTERN_TEXT = re.compile(r"\branch(er|ers|es)?\b|\bcowboys?\b|\bcowgirls?\b|\brodeo\b", re.I)
+# The dog has to be part of the story: TMDB keywords, or a dog or puppy named in the plot summary. "Hot dog" and
+# "underdog" don't count.
+DOG_KW = {"dog", "puppy", "talking dog", "dogs", "dog adoption", "pet", "pets", "golden retriever", "dog shelter",
+          "animal shelter", "cat", "kitten", "talking cat"}
+DOG_TEXT = re.compile(r"(?<!hot )(?<!under)\b(dog|dogs|puppy|puppies|pup|kitten|kittens)\b", re.I)
+WEDDING_KW = {"wedding", "christmas wedding", "wedding planner", "bride", "groom", "wedding ceremony", "engagement party",
+              "destination wedding", "maid of honor", "best man", "bridesmaid"}
+WEDDING_TEXT = re.compile(r"\bwedding\b|\bbrides?\b|\bbridesmaids?\b|maid of honou?r", re.I)
+TRUE_KW = {"based on true story", "true story", "biography", "based on a true story", "historical event",
+           "based on real person", "biopic"}
+SEQUEL_KW = {"sequel", "second part", "third part", "part two"}
+SEQUEL_TITLE = re.compile(r"(?<!\bto )\b(2|3|4|5|ii|iii|iv|part (two|three|2|3))\s*($|:)", re.I)   # not "Christmas 9 to 5"
+HANUKKAH_KW = {"hanukkah", "chanukah", "jewish", "judaism", "interfaith", "menorah", "jewish family", "jewish holiday"}
+HANUKKAH_TEXT = re.compile(r"hanukk?ah|chanukk?ah|\bmenorah\b|\bjewish\b|interfaith", re.I)
 LGBTQ_KW = {"lgbt", "gay theme", "lesbian", "lesbian relationship", "gay", "queer", "transgender", "gay romance",
             "lgbt christmas", "gay relationship", "bisexual", "same-sex relationship", "gay couple", "lgbtq+"}
 
@@ -211,15 +236,29 @@ def derive(r: dict, extra: list[str] | None = None) -> list[str]:
         v.add("drama")
     if "Fantasy" in G:
         v.add("magic")
+    if "Adventure" in G:
+        v.add("adventure")
     if "Action" in G:
         v.add("action")
+    if "Science Fiction" in G or K & SCIFI_KW:
+        v.add("scifi")
+    if K & STOPMOTION_KW:
+        v.add("stop-motion")
+    if G & {"War", "History"}:
+        v.add("history")
+    if "Western" in G or K & WESTERN_KW or WESTERN_TEXT.search(text):
+        v.add("western")
+    if r.get("lang") and r["lang"] != "en":
+        v.add("international")
     kidlike = "Family" in G or "animated" in v
     if "Horror" in G or (K & HORROR_KW and not kidlike and "Documentary" not in G):
         v.add("horror")
     if "Thriller" in G and "horror" not in v:
         v.add("thriller")
-    if G & {"Mystery", "Crime"} and "horror" not in v:
+    if ("Mystery" in G or K & MYSTERY_KW) and "horror" not in v:
         v.add("mystery")
+    if ("Crime" in G or K & CRIME_KW) and "horror" not in v and "Documentary" not in G:
+        v.add("crime")
     if catalog.is_concert(r):
         v.add("concert")
     elif (K & MUSICAL_KW or MUSICAL_TEXT.search(text)) and "Documentary" not in G:
@@ -280,6 +319,16 @@ def derive(r: dict, extra: list[str] | None = None) -> list[str]:
         v.add("faith")
     if K & LGBTQ_KW:
         v.add("lgbtq")
+    if K & WEDDING_KW or WEDDING_TEXT.search(text):
+        v.add("wedding")
+    if K & DOG_KW or DOG_TEXT.search(text):
+        v.add("dogs")
+    if K & TRUE_KW:
+        v.add("true-story")
+    if K & SEQUEL_KW or SEQUEL_TITLE.search(r.get("title") or ""):
+        v.add("sequel")
+    if K & HANUKKAH_KW or HANUKKAH_TEXT.search(text):
+        v.add("hanukkah")
 
     curated = set(extra or [])
     for tag in curated:

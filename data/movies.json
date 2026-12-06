@@ -24,6 +24,7 @@
   "vibes": [
    "comedy",
    "grown-ups",
+   "scifi",
    "theatrical"
   ],
   "keywords": [
@@ -1117,6 +1118,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "family",
    "kids",
    "magic",
@@ -1287,7 +1289,8 @@
    "drama",
    "grown-ups",
    "romance",
-   "theatrical"
+   "theatrical",
+   "wedding"
   ],
   "keywords": [
    "bars and restaurants",
@@ -1480,6 +1483,7 @@
   ],
   "vibes": [
    "action",
+   "crime",
    "grown-ups",
    "theatrical",
    "thriller"
@@ -2056,6 +2060,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "cozy",
    "magic",
    "theatrical"
@@ -2234,7 +2239,9 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "family",
+   "kids",
    "theatrical"
   ],
   "keywords": [
@@ -2428,9 +2435,12 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "comedy",
+   "crime",
    "family",
    "kids",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -2603,7 +2613,9 @@
   "vibes": [
    "date-night",
    "drama",
+   "international",
    "romance",
+   "scifi",
    "theatrical"
   ],
   "keywords": [
@@ -3548,8 +3560,8 @@
   ],
   "vibes": [
    "action",
+   "crime",
    "grown-ups",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -3715,6 +3727,7 @@
   "vibes": [
    "action",
    "grown-ups",
+   "sequel",
    "theatrical",
    "thriller"
   ],
@@ -4613,7 +4626,8 @@
   ],
   "vibes": [
    "action",
-   "santa",
+   "adventure",
+   "scifi",
    "theatrical"
   ],
   "keywords": [
@@ -4784,6 +4798,7 @@
   "vibes": [
    "comedy",
    "grown-ups",
+   "international",
    "musical",
    "mystery",
    "snowed-in",
@@ -4881,6 +4896,7 @@
    "classic",
    "comedy",
    "date-night",
+   "dogs",
    "magic",
    "romance",
    "theatrical"
@@ -5444,8 +5460,8 @@
   ],
   "vibes": [
    "action",
+   "crime",
    "grown-ups",
-   "mystery",
    "small-town",
    "theatrical",
    "thriller"
@@ -5618,6 +5634,7 @@
    "Mystery"
   ],
   "vibes": [
+   "crime",
    "grown-ups",
    "mystery",
    "theatrical",
@@ -5775,8 +5792,10 @@
   "vibes": [
    "action",
    "comedy",
-   "mystery",
+   "crime",
+   "international",
    "santa",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -6207,6 +6226,8 @@
   "vibes": [
    "classic",
    "comedy",
+   "crime",
+   "dogs",
    "mystery",
    "theatrical"
   ],
@@ -6352,6 +6373,7 @@
    "classic",
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -6486,7 +6508,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "breakup",
@@ -6549,6 +6572,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -6623,6 +6647,7 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "grown-ups",
    "mystery",
    "theatrical",
@@ -6786,6 +6811,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "cozy",
    "family",
@@ -6991,9 +7017,9 @@
    "Drama"
   ],
   "vibes": [
-   "action",
    "comedy",
    "drama",
+   "family",
    "santa",
    "theatrical"
   ],
@@ -7155,8 +7181,7 @@
   ],
   "vibes": [
    "action",
-   "mystery",
-   "santa",
+   "scifi",
    "spooky",
    "theatrical",
    "time-loop"
@@ -7315,6 +7340,7 @@
   ],
   "vibes": [
    "comedy",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -7501,7 +7527,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -7559,7 +7586,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas party"
@@ -7625,8 +7653,8 @@
   "vibes": [
    "drama",
    "grown-ups",
+   "international",
    "magic",
-   "mystery",
    "tearjerker",
    "theatrical"
   ],
@@ -7965,7 +7993,7 @@
   "vibes": [
    "classic",
    "comedy",
-   "mystery",
+   "crime",
    "theatrical"
   ],
   "keywords": [
@@ -8099,6 +8127,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "snowed-in"
   ],
   "keywords": [
@@ -8160,6 +8189,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "international",
    "lgbtq",
    "short",
    "spooky"
@@ -8233,6 +8263,8 @@
   ],
   "vibes": [
    "classic",
+   "crime",
+   "international",
    "mystery",
    "santa",
    "theatrical"
@@ -8298,7 +8330,9 @@
    "Drama"
   ],
   "vibes": [
+   "crime",
    "drama",
+   "international",
    "lgbtq"
   ],
   "keywords": [
@@ -8550,6 +8584,7 @@
   ],
   "vibes": [
    "animated",
+   "international",
    "kids",
    "magic"
   ],
@@ -8651,9 +8686,9 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "drama",
    "grown-ups",
-   "mystery",
    "theatrical"
   ],
   "keywords": [
@@ -8808,6 +8843,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "kids",
    "magic",
@@ -8991,6 +9027,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -9153,8 +9190,8 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "grown-ups",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -9306,6 +9343,7 @@
    "kids",
    "magic",
    "santa",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -9472,6 +9510,7 @@
    "cozy",
    "date-night",
    "drama",
+   "lgbtq",
    "romance",
    "theatrical"
   ],
@@ -9855,6 +9894,7 @@
    "Comedy"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "cozy",
    "family",
@@ -10045,8 +10085,10 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance",
-   "theatrical"
+   "theatrical",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -10134,9 +10176,9 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "grown-ups",
    "lgbtq",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -10309,6 +10351,7 @@
    "musical",
    "santa",
    "spooky",
+   "stop-motion",
    "theatrical"
   ],
   "keywords": [
@@ -11272,7 +11315,9 @@
   "vibes": [
    "comedy",
    "cozy",
+   "crime",
    "family",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -12127,9 +12172,9 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "drama",
    "grown-ups",
-   "mystery",
    "santa",
    "theatrical"
   ],
@@ -12355,9 +12400,12 @@
    "Drama"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
+   "crime",
    "drama",
    "grown-ups",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -13092,6 +13140,7 @@
    "comedy",
    "grown-ups",
    "horror",
+   "international",
    "spooky",
    "theatrical"
   ],
@@ -13347,7 +13396,7 @@
    "classic",
    "drama",
    "horror",
-   "santa",
+   "scifi",
    "spooky",
    "theatrical"
   ],
@@ -13503,9 +13552,9 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "drama",
    "grown-ups",
-   "mystery",
    "santa",
    "theatrical"
   ],
@@ -13673,7 +13722,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -14154,8 +14204,8 @@
   "vibes": [
    "action",
    "comedy",
+   "crime",
    "grown-ups",
-   "mystery",
    "small-town",
    "theatrical",
    "thriller"
@@ -14332,6 +14382,7 @@
    "comedy",
    "cozy",
    "drama",
+   "international",
    "lgbtq",
    "theatrical"
   ],
@@ -14842,8 +14893,11 @@
   "vibes": [
    "date-night",
    "drama",
+   "history",
+   "international",
    "romance",
-   "theatrical"
+   "theatrical",
+   "true-story"
   ],
   "keywords": [
    "1910s",
@@ -15316,8 +15370,10 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "romance",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -15643,6 +15699,7 @@
   ],
   "vibes": [
    "horror",
+   "international",
    "spooky",
    "theatrical"
   ],
@@ -15833,7 +15890,9 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "crime",
+   "family",
+   "sequel"
   ],
   "keywords": [
    "alone",
@@ -16838,7 +16897,8 @@
    "family",
    "kids",
    "magic",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "cartoon",
@@ -17364,6 +17424,7 @@
   "vibes": [
    "classic",
    "comedy",
+   "cozy",
    "date-night",
    "musical",
    "romance",
@@ -17604,9 +17665,9 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "drama",
    "family",
-   "mystery",
    "tearjerker",
    "theatrical"
   ],
@@ -17720,6 +17781,7 @@
    "animated",
    "comedy",
    "grown-ups",
+   "hanukkah",
    "musical",
    "theatrical"
   ],
@@ -17900,6 +17962,7 @@
    "classic",
    "comedy",
    "cozy",
+   "dogs",
    "family",
    "kids",
    "santa",
@@ -18077,6 +18140,7 @@
    "kids",
    "magic",
    "santa",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -18218,6 +18282,7 @@
   "vibes": [
    "animated",
    "comedy",
+   "dogs",
    "family",
    "kids",
    "santa"
@@ -18437,13 +18502,15 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "classic",
    "family",
    "kids",
    "magic",
    "musical",
-   "santa"
+   "santa",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -18567,6 +18634,7 @@
    "classic",
    "comedy",
    "family",
+   "international",
    "kids",
    "magic",
    "santa",
@@ -18789,6 +18857,7 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -18879,6 +18948,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
    "kids",
@@ -18988,7 +19058,8 @@
    "kids",
    "magic",
    "musical",
-   "santa"
+   "santa",
+   "stop-motion"
   ],
   "keywords": [
    "based on novel or book",
@@ -19140,6 +19211,7 @@
    "animated",
    "comedy",
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -19286,7 +19358,8 @@
    "family",
    "kids",
    "santa",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "animals",
@@ -19360,7 +19433,9 @@
    "kids",
    "magic",
    "musical",
-   "santa"
+   "santa",
+   "stop-motion",
+   "wedding"
   ],
   "keywords": [
    "banned",
@@ -20368,6 +20443,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "cozy",
    "family",
@@ -21339,6 +21415,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "international",
    "spooky"
   ],
   "keywords": [
@@ -21656,6 +21733,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "family",
    "kids",
    "magic",
@@ -22064,10 +22142,12 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
    "kids",
    "santa",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -22229,9 +22309,12 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "cozy",
+   "dogs",
    "family",
    "kids",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -22361,7 +22444,9 @@
   ],
   "vibes": [
    "action",
-   "drama"
+   "adventure",
+   "drama",
+   "international"
   ],
   "keywords": [
    "hunt",
@@ -22432,7 +22517,8 @@
    "Science Fiction"
   ],
   "vibes": [
-   "musical"
+   "musical",
+   "scifi"
   ],
   "keywords": [
    "christmas",
@@ -22608,6 +22694,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa",
    "theatrical"
   ],
@@ -23130,6 +23217,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "drama",
@@ -23312,6 +23400,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -24049,6 +24138,7 @@
    "Romance"
   ],
   "vibes": [
+   "adventure",
    "classic",
    "comedy",
    "date-night",
@@ -25766,7 +25856,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -25831,6 +25922,7 @@
    "Drama"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "cozy",
    "drama",
@@ -26069,7 +26161,9 @@
   "vibes": [
    "cozy",
    "drama",
-   "hallmark"
+   "hallmark",
+   "history",
+   "true-story"
   ],
   "keywords": [
    "based on true story",
@@ -26188,8 +26282,8 @@
   "vibes": [
    "classic",
    "comedy",
+   "crime",
    "musical",
-   "mystery",
    "theatrical"
   ],
   "keywords": [
@@ -26530,7 +26624,8 @@
    "comedy",
    "family",
    "snowed-in",
-   "theatrical"
+   "theatrical",
+   "true-story"
   ],
   "keywords": [
    "christmas",
@@ -26653,7 +26748,9 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "comedy",
+   "international",
    "magic"
   ],
   "keywords": [
@@ -26849,7 +26946,8 @@
    "family",
    "kids",
    "musical",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "based on song, poem or rhyme",
@@ -27082,6 +27180,7 @@
   "vibes": [
    "classic",
    "drama",
+   "history",
    "lgbtq",
    "theatrical"
   ],
@@ -27235,6 +27334,7 @@
    "action",
    "comedy",
    "grown-ups",
+   "hanukkah",
    "santa",
    "theatrical"
   ],
@@ -28055,6 +28155,7 @@
   "vibes": [
    "cozy",
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -28163,6 +28264,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "drama",
    "faith",
@@ -28508,7 +28610,8 @@
   ],
   "vibes": [
    "drama",
-   "theatrical"
+   "theatrical",
+   "true-story"
   ],
   "keywords": [
    "based on true story",
@@ -29120,9 +29223,8 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
+   "crime",
    "date-night",
-   "mystery",
    "romance",
    "small-town",
    "theatrical"
@@ -29267,6 +29369,7 @@
   ],
   "vibes": [
    "drama",
+   "history",
    "theatrical"
   ],
   "keywords": [
@@ -29422,6 +29525,7 @@
    "comedy",
    "family",
    "kids",
+   "sequel",
    "short"
   ],
   "keywords": [
@@ -29594,8 +29698,8 @@
    "Crime"
   ],
   "vibes": [
+   "crime",
    "drama",
-   "mystery",
    "theatrical"
   ],
   "keywords": [
@@ -29922,7 +30026,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "capodanno",
@@ -29994,6 +30099,7 @@
   ],
   "vibes": [
    "comedy",
+   "fake-dating",
    "family",
    "romance"
   ],
@@ -30146,7 +30252,7 @@
   "vibes": [
    "classic",
    "comedy",
-   "mystery",
+   "crime",
    "santa",
    "theatrical"
   ],
@@ -30350,10 +30456,13 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
+   "dogs",
    "family",
    "kids",
    "magic",
    "santa",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -30880,6 +30989,7 @@
   ],
   "vibes": [
    "horror",
+   "scifi",
    "spooky"
   ],
   "keywords": [
@@ -30946,6 +31056,7 @@
    "Thriller"
   ],
   "vibes": [
+   "crime",
    "drama",
    "grown-ups",
    "theatrical",
@@ -31279,12 +31390,13 @@
   "vibes": [
    "action",
    "classic",
+   "crime",
    "drama",
    "grown-ups",
-   "mystery",
    "small-town",
    "theatrical",
-   "thriller"
+   "thriller",
+   "true-story"
   ],
   "keywords": [
    "based on true story",
@@ -31434,9 +31546,11 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "drama",
    "family",
+   "international",
    "kids",
    "magic",
    "santa",
@@ -31934,6 +32048,7 @@
    "comedy",
    "date-night",
    "drama",
+   "latino-leads",
    "romance",
    "theatrical"
   ],
@@ -32298,6 +32413,7 @@
   ],
   "vibes": [
    "classic",
+   "scifi",
    "theatrical"
   ],
   "keywords": [
@@ -32558,7 +32674,9 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "family",
+   "international",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -33064,8 +33182,8 @@
   ],
   "vibes": [
    "classic",
+   "crime",
    "drama",
-   "mystery",
    "theatrical"
   ],
   "keywords": [
@@ -33145,7 +33263,9 @@
    "animated",
    "family",
    "kids",
-   "short"
+   "sequel",
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -33254,7 +33374,8 @@
    "family",
    "kids",
    "musical",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -33385,7 +33506,8 @@
    "animated",
    "family",
    "kids",
-   "magic"
+   "magic",
+   "stop-motion"
   ],
   "keywords": [
    "based on myths, legends or folklore",
@@ -33571,6 +33693,7 @@
    "kids",
    "musical",
    "santa",
+   "sequel",
    "short"
   ],
   "keywords": [
@@ -34301,6 +34424,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "sequel",
    "spooky"
   ],
   "keywords": [
@@ -34419,6 +34543,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "family",
    "kids",
    "magic",
@@ -34542,6 +34667,7 @@
   ],
   "vibes": [
    "cozy",
+   "dogs",
    "drama",
    "family",
    "kids",
@@ -34906,6 +35032,7 @@
    "Family"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "cozy",
    "family",
@@ -35166,6 +35293,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
    "kids",
@@ -35968,6 +36096,7 @@
    "grown-ups",
    "horror",
    "magic",
+   "sequel",
    "spooky"
   ],
   "keywords": [
@@ -36486,7 +36615,8 @@
    "animated",
    "comedy",
    "family",
-   "kids"
+   "kids",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -36619,6 +36749,7 @@
    "family",
    "kids",
    "musical",
+   "sequel",
    "short"
   ],
   "keywords": [
@@ -37573,7 +37704,8 @@
    "animated",
    "family",
    "kids",
-   "santa"
+   "santa",
+   "stop-motion"
   ],
   "keywords": [
    "builder",
@@ -37870,6 +38002,7 @@
    "drama",
    "grown-ups",
    "horror",
+   "scifi",
    "spooky",
    "theatrical"
   ],
@@ -38178,6 +38311,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "kids"
   ],
@@ -38328,9 +38462,11 @@
   ],
   "vibes": [
    "classic",
+   "crime",
    "faith",
    "tearjerker",
-   "theatrical"
+   "theatrical",
+   "western"
   ],
   "keywords": [
    "adoption",
@@ -38781,6 +38917,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -39051,7 +39188,8 @@
    "family",
    "kids",
    "magic",
-   "musical"
+   "musical",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -39907,6 +40045,7 @@
   ],
   "vibes": [
    "cozy",
+   "dogs",
    "drama",
    "family",
    "hallmark",
@@ -40377,12 +40516,11 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "classic",
-   "date-night",
    "drama",
    "faith",
    "romance",
-   "royal",
    "theatrical"
   ],
   "keywords": [
@@ -40532,8 +40670,8 @@
   ],
   "vibes": [
    "classic",
+   "crime",
    "drama",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -40666,6 +40804,7 @@
    "comedy",
    "magic",
    "santa",
+   "scifi",
    "theatrical"
   ],
   "keywords": [
@@ -40967,7 +41106,8 @@
    "kids",
    "magic",
    "musical",
-   "theatrical"
+   "theatrical",
+   "wedding"
   ],
   "keywords": [
    "based on play or musical",
@@ -41276,7 +41416,9 @@
   ],
   "vibes": [
    "drama",
-   "theatrical"
+   "international",
+   "theatrical",
+   "true-story"
   ],
   "keywords": [
    "adoption",
@@ -41791,8 +41933,8 @@
   ],
   "vibes": [
    "action",
+   "crime",
    "grown-ups",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -42168,7 +42310,8 @@
   "vibes": [
    "carol",
    "drama",
-   "magic"
+   "magic",
+   "western"
   ],
   "keywords": [
    "christmas"
@@ -43060,7 +43203,10 @@
   "vibes": [
    "animated",
    "drama",
+   "international",
    "mystery",
+   "scifi",
+   "sequel",
    "theatrical",
    "time-loop"
   ],
@@ -43154,6 +43300,7 @@
   "vibes": [
    "animated",
    "comedy",
+   "international",
    "kids",
    "romance"
   ],
@@ -43223,8 +43370,8 @@
   ],
   "vibes": [
    "classic",
+   "crime",
    "drama",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -43333,6 +43480,7 @@
   "vibes": [
    "classic",
    "santa",
+   "scifi",
    "theatrical",
    "thriller"
   ],
@@ -43844,6 +43992,7 @@
    "classic",
    "drama",
    "horror",
+   "scifi",
    "spooky",
    "theatrical"
   ],
@@ -44408,6 +44557,7 @@
   "vibes": [
    "grown-ups",
    "horror",
+   "scifi",
    "spooky",
    "theatrical"
   ],
@@ -44620,7 +44770,9 @@
    "kids",
    "magic",
    "musical",
-   "santa"
+   "santa",
+   "sequel",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -44900,8 +45052,8 @@
   ],
   "vibes": [
    "classic",
+   "crime",
    "drama",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -45862,7 +46014,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -45928,6 +46081,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance",
    "theatrical"
   ],
@@ -46000,7 +46154,8 @@
    "comedy",
    "family",
    "lifetime",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -46214,7 +46369,8 @@
   "vibes": [
    "comedy",
    "magic",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -46303,6 +46459,7 @@
    "grown-ups",
    "horror",
    "santa",
+   "sequel",
    "spooky"
   ],
   "keywords": [
@@ -46766,7 +46923,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -47321,6 +47479,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -47685,7 +47844,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "true-story"
   ],
   "keywords": [
    "based on true story",
@@ -48887,7 +49047,9 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "horror",
+   "international",
    "santa",
    "spooky",
    "theatrical"
@@ -48977,7 +49139,8 @@
    "Music"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -49118,9 +49281,11 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "drama",
    "family",
-   "kids"
+   "kids",
+   "western"
   ],
   "keywords": [
    "19th century",
@@ -49390,7 +49555,9 @@
    "Adventure"
   ],
   "vibes": [
-   "drama"
+   "adventure",
+   "drama",
+   "international"
   ],
   "keywords": [
    "reindeer",
@@ -49510,6 +49677,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -49590,6 +49758,7 @@
   "vibes": [
    "grown-ups",
    "horror",
+   "international",
    "magic",
    "santa",
    "spooky",
@@ -50023,7 +50192,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -50191,6 +50361,8 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
+   "dogs",
    "family",
    "kids",
    "magic",
@@ -50519,7 +50691,8 @@
    "animated",
    "family",
    "kids",
-   "santa"
+   "santa",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -50851,9 +51024,9 @@
    "Thriller"
   ],
   "vibes": [
+   "crime",
    "drama",
    "grown-ups",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -51034,6 +51207,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "kids",
@@ -51599,6 +51773,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -51665,6 +51840,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "cozy",
    "family",
@@ -51951,6 +52127,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
    "kids"
@@ -52555,6 +52732,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "dogs",
    "drama",
    "romance",
    "santa"
@@ -52912,7 +53090,8 @@
    "drama",
    "hallmark",
    "romance",
-   "small-town"
+   "small-town",
+   "western"
   ],
   "keywords": [
    "beautiful landscapes",
@@ -53403,6 +53582,7 @@
    "grown-ups",
    "horror",
    "santa",
+   "sequel",
    "spooky",
    "theatrical"
   ],
@@ -53665,6 +53845,7 @@
   "vibes": [
    "drama",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -53803,7 +53984,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -54163,7 +54345,8 @@
    "animated",
    "family",
    "kids",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "animation",
@@ -54273,7 +54456,8 @@
    "animated",
    "family",
    "kids",
-   "magic"
+   "magic",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -54470,7 +54654,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "finland",
@@ -55114,6 +55299,7 @@
    "classic",
    "comedy",
    "cozy",
+   "international",
    "small-town"
   ],
   "keywords": [
@@ -55420,9 +55606,11 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "cozy",
    "family",
+   "international",
    "kids",
    "magic",
    "santa",
@@ -56268,7 +56456,8 @@
   ],
   "vibes": [
    "drama",
-   "lifetime"
+   "lifetime",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -56347,7 +56536,8 @@
    "comedy",
    "family",
    "kids",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "amnesia",
@@ -56447,6 +56637,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "romance"
   ],
@@ -56566,9 +56757,11 @@
    "carol",
    "comedy",
    "cozy",
+   "dogs",
    "family",
    "kids",
-   "musical"
+   "musical",
+   "sequel"
   ],
   "keywords": [
    "a christmas carol",
@@ -57025,6 +57218,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family"
   ],
   "keywords": [
@@ -57157,6 +57351,7 @@
    "comedy",
    "cozy",
    "drama",
+   "international",
    "small-town"
   ],
   "keywords": [
@@ -57225,6 +57420,8 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
+   "international",
    "mystery"
   ],
   "keywords": [
@@ -58039,6 +58236,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -58237,6 +58435,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -58320,6 +58519,7 @@
    "comedy",
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -58378,7 +58578,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -58439,7 +58640,8 @@
   ],
   "vibes": [
    "comedy",
-   "cozy"
+   "cozy",
+   "international"
   ],
   "keywords": [
    "christmas spirit",
@@ -58504,9 +58706,10 @@
    "Crime"
   ],
   "vibes": [
+   "adventure",
    "classic",
+   "crime",
    "date-night",
-   "mystery",
    "romance",
    "theatrical"
   ],
@@ -58580,7 +58783,8 @@
    "family",
    "kids",
    "santa",
-   "short"
+   "short",
+   "true-story"
   ],
   "keywords": [
    "1890s",
@@ -58673,6 +58877,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "international",
    "romance",
    "theatrical"
   ],
@@ -58868,6 +59073,7 @@
   "vibes": [
    "classic",
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -58936,6 +59142,7 @@
   "vibes": [
    "comedy",
    "grown-ups",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -59099,6 +59306,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids",
    "santa"
@@ -59814,7 +60022,9 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international",
+   "wedding"
   ],
   "keywords": [
    "chef",
@@ -60156,6 +60366,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -60296,6 +60507,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -60562,7 +60774,9 @@
    "comedy",
    "drama",
    "family",
-   "kids"
+   "kids",
+   "sequel",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -61032,6 +61246,7 @@
   "vibes": [
    "grown-ups",
    "horror",
+   "sequel",
    "spooky"
   ],
   "keywords": [
@@ -61436,7 +61651,9 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "family",
+   "international",
    "kids",
    "magic"
   ],
@@ -61818,8 +62035,10 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -61965,6 +62184,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -62427,6 +62647,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "short"
   ],
@@ -62495,7 +62716,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -62558,6 +62780,8 @@
    "date-night",
    "drama",
    "faith",
+   "history",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -62623,6 +62847,7 @@
   "vibes": [
    "drama",
    "grown-ups",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -62732,6 +62957,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
    "kids",
@@ -63392,7 +63618,7 @@
   "vibes": [
    "classic",
    "comedy",
-   "mystery",
+   "crime",
    "santa",
    "theatrical"
   ],
@@ -63897,6 +64123,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -63960,6 +64187,8 @@
    "grown-ups",
    "horror",
    "santa",
+   "scifi",
+   "sequel",
    "spooky"
   ],
   "keywords": [
@@ -64288,6 +64517,7 @@
    "comedy",
    "date-night",
    "drama",
+   "international",
    "romance",
    "santa"
   ],
@@ -64350,6 +64580,8 @@
   ],
   "vibes": [
    "classic",
+   "crime",
+   "international",
    "mystery"
   ],
   "keywords": [
@@ -64613,6 +64845,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids",
    "santa"
@@ -64678,8 +64911,10 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "classic",
+   "international",
    "kids",
    "magic"
   ],
@@ -64812,8 +65047,11 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "drama",
-   "santa"
+   "international",
+   "santa",
+   "true-story"
   ],
   "keywords": [
    "19th century",
@@ -65115,6 +65353,7 @@
   ],
   "vibes": [
    "comedy",
+   "hanukkah",
    "lifetime"
   ],
   "keywords": [
@@ -65455,6 +65694,7 @@
   "vibes": [
    "classic",
    "drama",
+   "international",
    "tearjerker",
    "theatrical"
   ],
@@ -65771,6 +66011,7 @@
   "vibes": [
    "classic",
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -65866,7 +66107,8 @@
    "comedy",
    "date-night",
    "drama",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -65996,6 +66238,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "santa",
    "spooky",
    "thriller"
@@ -66778,7 +67021,8 @@
    "comedy",
    "cozy",
    "family",
-   "kids"
+   "kids",
+   "sequel"
   ],
   "keywords": [
    "christmas special",
@@ -67304,6 +67548,7 @@
    "kids",
    "magic",
    "santa",
+   "sequel",
    "small-town",
    "theatrical"
   ],
@@ -67424,6 +67669,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "kids",
    "magic"
@@ -67798,6 +68044,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance",
    "santa"
   ],
@@ -67865,6 +68112,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -67934,7 +68182,8 @@
    "comedy",
    "family",
    "kids",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "3d animation",
@@ -69436,6 +69685,7 @@
   "vibes": [
    "animated",
    "cozy",
+   "dogs",
    "family",
    "kids",
    "short"
@@ -69772,6 +70022,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
    "kids",
@@ -69841,6 +70092,7 @@
   "vibes": [
    "drama",
    "grown-ups",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -70002,7 +70254,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "1980s",
@@ -70327,6 +70580,7 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "animated",
    "family",
    "kids",
@@ -73441,6 +73695,8 @@
   ],
   "vibes": [
    "drama",
+   "history",
+   "international",
    "thriller"
   ],
   "keywords": [
@@ -73781,9 +74037,12 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
+   "international",
    "kids",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "cat",
@@ -73842,6 +74101,7 @@
   "vibes": [
    "classic",
    "horror",
+   "international",
    "magic",
    "spooky"
   ],
@@ -74258,6 +74518,8 @@
    "comedy",
    "cozy",
    "family",
+   "international",
+   "scifi",
    "small-town"
   ],
   "keywords": [
@@ -74477,7 +74739,9 @@
   "vibes": [
    "action",
    "comedy",
+   "crime",
    "grown-ups",
+   "international",
    "mystery",
    "theatrical"
   ],
@@ -74668,7 +74932,8 @@
    "family",
    "hallmark",
    "romance",
-   "tearjerker"
+   "tearjerker",
+   "western"
   ],
   "keywords": [
    "19th century",
@@ -74746,6 +75011,7 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -74856,6 +75122,7 @@
    "family",
    "kids",
    "santa",
+   "sequel",
    "short"
   ],
   "keywords": [
@@ -75019,6 +75286,7 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "classic",
    "comedy",
    "family",
@@ -75090,6 +75358,7 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -75164,7 +75433,9 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "crime",
+   "drama",
+   "international"
   ],
   "keywords": [
    "bank robber",
@@ -75227,7 +75498,8 @@
   ],
   "vibes": [
    "classic",
-   "mystery",
+   "crime",
+   "international",
    "thriller"
   ],
   "keywords": [
@@ -75363,6 +75635,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -75438,7 +75711,6 @@
   ],
   "vibes": [
    "drama",
-   "mystery",
    "theatrical"
   ],
   "keywords": [
@@ -75721,7 +75993,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -76149,7 +76422,8 @@
    "animated",
    "drama",
    "grown-ups",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "3d animation",
@@ -76215,6 +76489,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "family",
    "kids",
    "magic",
@@ -77268,7 +77543,8 @@
   ],
   "vibes": [
    "classic",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "bullfighting",
@@ -77507,6 +77783,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "cozy",
    "family",
@@ -78026,7 +78303,8 @@
   "vibes": [
    "cozy",
    "drama",
-   "hallmark"
+   "hallmark",
+   "sequel"
   ],
   "keywords": [
    "author",
@@ -78305,7 +78583,8 @@
    "cozy",
    "drama",
    "family",
-   "hallmark"
+   "hallmark",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -78366,6 +78645,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids",
    "santa",
@@ -78510,6 +78790,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "santa",
    "short"
@@ -78698,6 +78979,7 @@
   ],
   "vibes": [
    "classic",
+   "scifi",
    "theatrical"
   ],
   "keywords": [
@@ -79490,6 +79772,7 @@
    "animated",
    "family",
    "kids",
+   "scifi",
    "short"
   ],
   "keywords": [
@@ -79565,7 +79848,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -79800,7 +80084,9 @@
    "Music",
    "TV Movie"
   ],
-  "vibes": [],
+  "vibes": [
+   "international"
+  ],
   "keywords": [
    "christmas"
   ],
@@ -80281,7 +80567,9 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "crime",
+   "family",
+   "sequel"
   ],
   "keywords": [
    "booby trap",
@@ -80418,6 +80706,7 @@
    "Comedy"
   ],
   "vibes": [
+   "black-leads",
    "comedy"
   ],
   "keywords": [
@@ -80540,6 +80829,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "musical"
   ],
@@ -80940,8 +81230,10 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -81076,9 +81368,11 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "cozy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -81235,7 +81529,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "alcoholic",
@@ -81295,6 +81590,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -81356,7 +81652,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -82082,7 +82379,8 @@
    "family",
    "kids",
    "magic",
-   "musical"
+   "musical",
+   "sequel"
   ],
   "keywords": [
    "3d animation",
@@ -82208,6 +82506,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -82275,11 +82574,14 @@
    "Comedy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
+   "international",
    "kids",
    "santa",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -82718,7 +83020,9 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
+   "international",
    "kids",
    "short"
   ],
@@ -82954,7 +83258,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "hanukkah"
   ],
   "keywords": [
    "christmas",
@@ -83089,10 +83394,13 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
+   "dogs",
    "family",
    "kids",
    "magic",
    "santa",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -83892,6 +84200,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "kids"
   ],
@@ -86054,7 +86363,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "international"
+  ],
   "keywords": [
    "christmas music"
   ],
@@ -86478,6 +86789,8 @@
    "grown-ups",
    "horror",
    "santa",
+   "scifi",
+   "sequel",
    "spooky"
   ],
   "keywords": [
@@ -86594,6 +86907,7 @@
    "Comedy"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "grown-ups",
    "theatrical"
@@ -87034,7 +87348,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -87245,7 +87560,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "bet",
@@ -87372,6 +87688,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -87698,6 +88015,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family"
   ],
   "keywords": [
@@ -88670,7 +88988,9 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "family",
+   "international",
    "kids",
    "magic",
    "tearjerker"
@@ -88953,7 +89273,8 @@
   ],
   "vibes": [
    "action",
-   "grown-ups"
+   "grown-ups",
+   "scifi"
   ],
   "keywords": [
    "christmas",
@@ -89155,7 +89476,8 @@
    "drama",
    "family",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -89532,7 +89854,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -89901,7 +90224,8 @@
    "faith",
    "family",
    "short",
-   "theatrical"
+   "theatrical",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -90479,7 +90803,8 @@
    "comedy",
    "date-night",
    "romance",
-   "time-loop"
+   "time-loop",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -90639,6 +90964,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "cozy",
@@ -91121,7 +91447,8 @@
    "animated",
    "kids",
    "musical",
-   "santa"
+   "santa",
+   "stop-motion"
   ],
   "keywords": [
    "3d animation",
@@ -91545,7 +91872,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -91917,6 +92245,7 @@
   "vibes": [
    "action",
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -92078,6 +92407,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -92140,6 +92470,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "international",
    "romance",
    "tearjerker"
   ],
@@ -92217,6 +92548,7 @@
    "Drama"
   ],
   "vibes": [
+   "crime",
    "drama",
    "mystery"
   ],
@@ -92387,6 +92719,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "santa",
    "short"
   ],
@@ -92657,7 +92990,8 @@
    "classic",
    "comedy",
    "drama",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "black and white",
@@ -92723,7 +93057,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -92788,7 +93123,9 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -92847,7 +93184,9 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -93013,6 +93352,7 @@
    "action",
    "animated",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -93225,7 +93565,8 @@
   ],
   "vibes": [
    "classic",
-   "theatrical"
+   "theatrical",
+   "western"
   ],
   "keywords": [
    "christmas tree"
@@ -93558,8 +93899,8 @@
   ],
   "vibes": [
    "classic",
+   "crime",
    "drama",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -93802,6 +94143,7 @@
    "Drama"
   ],
   "vibes": [
+   "black-leads",
    "drama",
    "faith",
    "musical",
@@ -93978,8 +94320,10 @@
    "Drama"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "drama",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -94282,6 +94626,7 @@
    "date-night",
    "drama",
    "grown-ups",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -94532,6 +94877,7 @@
    "comedy",
    "cozy",
    "faith",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -94620,10 +94966,12 @@
   "vibes": [
    "animated",
    "cozy",
+   "dogs",
    "family",
    "kids",
    "magic",
    "santa",
+   "sequel",
    "short"
   ],
   "keywords": [
@@ -94717,6 +95065,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -94777,6 +95126,7 @@
   ],
   "vibes": [
    "concert",
+   "international",
    "short"
   ],
   "keywords": [
@@ -94990,7 +95340,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "holiday comedy",
@@ -95164,6 +95515,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -95417,7 +95769,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "apartment building",
@@ -95482,7 +95835,8 @@
   "vibes": [
    "classic",
    "documentary",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "reindeer"
@@ -95820,7 +96174,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -96010,6 +96365,7 @@
   ],
   "vibes": [
    "documentary",
+   "history",
    "santa"
   ],
   "keywords": [
@@ -96169,6 +96525,7 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "drama",
    "thriller"
   ],
@@ -96564,6 +96921,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "adventure",
    "classic",
    "comedy",
    "family",
@@ -96768,6 +97126,7 @@
   ],
   "vibes": [
    "cozy",
+   "crime",
    "drama",
    "family",
    "kids",
@@ -96930,6 +97289,7 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -97663,6 +98023,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -97915,8 +98276,8 @@
   ],
   "vibes": [
    "action",
+   "crime",
    "grown-ups",
-   "mystery",
    "thriller"
   ],
   "keywords": [
@@ -98138,7 +98499,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -98917,7 +99279,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "brotherhood",
@@ -98992,6 +99355,7 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "family",
    "kids"
   ],
@@ -99256,7 +99620,8 @@
   "vibes": [
    "action",
    "comedy",
-   "mystery"
+   "crime",
+   "international"
   ],
   "keywords": [
    "alcoholic",
@@ -99334,6 +99699,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids",
    "santa",
@@ -99568,7 +99934,8 @@
    "fake-dating",
    "family",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -99830,7 +100197,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -99896,8 +100264,10 @@
   "vibes": [
    "carol",
    "comedy",
+   "dogs",
    "family",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -100880,7 +101250,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -101782,6 +102153,7 @@
   ],
   "vibes": [
    "cozy",
+   "dogs",
    "drama",
    "hallmark",
    "tearjerker"
@@ -102327,7 +102699,8 @@
    "drama",
    "hallmark",
    "romance",
-   "tearjerker"
+   "tearjerker",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -103433,6 +103806,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "kids",
    "theatrical"
@@ -103835,8 +104209,8 @@
    "Drama"
   ],
   "vibes": [
+   "crime",
    "drama",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -104104,6 +104478,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -104229,6 +104604,7 @@
    "classic",
    "comedy",
    "family",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -104293,7 +104669,8 @@
   ],
   "vibes": [
    "comedy",
-   "lgbtq"
+   "lgbtq",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -104419,7 +104796,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -104480,6 +104858,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "international",
    "santa",
    "spooky"
   ],
@@ -104851,6 +105230,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "thriller"
   ],
   "keywords": [
@@ -105531,6 +105911,7 @@
    "comedy",
    "drama",
    "family",
+   "international",
    "kids",
    "magic",
    "short"
@@ -105599,6 +105980,7 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "cozy",
@@ -105770,6 +106152,7 @@
   "vibes": [
    "drama",
    "horror",
+   "international",
    "magic",
    "santa",
    "spooky"
@@ -105834,6 +106217,7 @@
    "animated",
    "cozy",
    "family",
+   "international",
    "kids",
    "short"
   ],
@@ -107820,6 +108204,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids",
    "magic"
@@ -108045,6 +108430,7 @@
    "Comedy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -108137,6 +108523,7 @@
   ],
   "vibes": [
    "family",
+   "hanukkah",
    "santa"
   ],
   "keywords": [
@@ -108484,6 +108871,7 @@
    "Drama"
   ],
   "vibes": [
+   "adventure",
    "drama",
    "family",
    "kids"
@@ -108605,7 +108993,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -108942,6 +109331,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -109000,6 +109390,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "international",
    "magic",
    "santa",
    "short",
@@ -109177,6 +109568,7 @@
    "classic",
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -109372,6 +109764,8 @@
   ],
   "vibes": [
    "drama",
+   "international",
+   "scifi",
    "thriller"
   ],
   "keywords": [
@@ -109431,6 +109825,7 @@
   ],
   "vibes": [
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -109700,7 +110095,8 @@
   "vibes": [
    "classic",
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -109760,7 +110156,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "childhood",
@@ -109824,6 +110221,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "international",
    "romance",
    "small-town"
   ],
@@ -109884,6 +110282,7 @@
   ],
   "vibes": [
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -110804,6 +111203,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -111027,6 +111427,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
    "kids",
@@ -111263,7 +111664,9 @@
   "vibes": [
    "classic",
    "cozy",
-   "drama"
+   "drama",
+   "history",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -111329,7 +111732,9 @@
    "TV Movie",
    "Western"
   ],
-  "vibes": [],
+  "vibes": [
+   "western"
+  ],
   "keywords": [
    "christmas",
    "native american"
@@ -111495,7 +111900,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "scifi"
   ],
   "keywords": [
    "alien",
@@ -111628,7 +112034,8 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -111897,7 +112304,8 @@
   ],
   "vibes": [
    "classic",
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -111956,6 +112364,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -112225,6 +112634,7 @@
    "animated",
    "comedy",
    "family",
+   "international",
    "kids",
    "short"
   ],
@@ -112487,7 +112897,8 @@
    "comedy",
    "family",
    "kids",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -112617,8 +113028,9 @@
    "Romance"
   ],
   "vibes": [
-   "cozy",
+   "adventure",
    "date-night",
+   "dogs",
    "drama",
    "romance",
    "theatrical"
@@ -112780,6 +113192,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -112842,6 +113255,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -113156,7 +113570,9 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "sequel",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -113516,6 +113932,7 @@
   "vibes": [
    "comedy",
    "grown-ups",
+   "hanukkah",
    "magic",
    "theatrical"
   ],
@@ -113698,9 +114115,11 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "magic",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -113771,7 +114190,8 @@
    "family",
    "kids",
    "santa",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -113995,6 +114415,7 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "family",
    "kids"
   ],
@@ -114141,6 +114562,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "dogs",
    "family",
    "kids",
    "magic",
@@ -114311,7 +114733,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "christmas"
@@ -114405,6 +114828,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "dogs",
    "drama",
    "hallmark",
    "romance"
@@ -115138,6 +115562,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "dogs",
    "drama",
    "hallmark",
    "romance"
@@ -115951,7 +116376,9 @@
    "Comedy"
   ],
   "vibes": [
+   "adventure",
    "comedy",
+   "dogs",
    "family",
    "kids"
   ],
@@ -116276,6 +116703,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "kids",
    "lifetime"
@@ -116397,6 +116825,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "dogs",
    "family",
    "kids",
    "magic"
@@ -116521,7 +116950,8 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -117165,7 +117595,8 @@
    "animated",
    "family",
    "kids",
-   "santa"
+   "santa",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -117242,6 +117673,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -117382,6 +117814,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa",
    "theatrical"
   ],
@@ -117493,7 +117926,8 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "1930s",
@@ -117627,6 +118061,7 @@
   "vibes": [
    "comedy",
    "grown-ups",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -118045,6 +118480,7 @@
    "Music"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "kids",
@@ -118443,6 +118879,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "santa",
    "short"
@@ -118573,8 +119010,9 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "date-night",
-   "mystery",
+   "international",
    "romance",
    "small-town"
   ],
@@ -118770,6 +119208,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "dogs",
    "family"
   ],
   "keywords": [
@@ -120204,8 +120643,10 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -120597,7 +121038,9 @@
    "comedy",
    "date-night",
    "drama",
-   "romance"
+   "international",
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -120814,6 +121257,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "family",
    "kids",
    "magic",
@@ -121224,7 +121668,8 @@
   ],
   "vibes": [
    "cozy",
-   "drama"
+   "drama",
+   "western"
   ],
   "keywords": [
    "based on novel or book",
@@ -121698,7 +122143,8 @@
   ],
   "vibes": [
    "date-night",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -121933,6 +122379,7 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "family",
    "kids"
   ],
@@ -122366,7 +122813,8 @@
    "kids",
    "magic",
    "musical",
-   "santa"
+   "santa",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -122772,8 +123220,10 @@
    "animated",
    "comedy",
    "family",
+   "international",
    "kids",
    "santa",
+   "sequel",
    "short"
   ],
   "keywords": [
@@ -122965,6 +123415,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "crime",
    "mystery"
   ],
   "keywords": [
@@ -123360,7 +123811,8 @@
    "drama",
    "magic",
    "small-town",
-   "time-loop"
+   "time-loop",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -123514,6 +123966,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "short"
   ],
@@ -124201,6 +124654,7 @@
    "Drama"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "drama",
    "kids",
@@ -124329,7 +124783,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "adventure",
    "drama",
+   "history",
    "santa"
   ],
   "keywords": [
@@ -124419,6 +124875,7 @@
   ],
   "vibes": [
    "drama",
+   "scifi",
    "time-loop"
   ],
   "keywords": [
@@ -124819,7 +125276,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -124883,8 +125341,10 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "magic",
    "mystery",
+   "scifi",
    "time-loop"
   ],
   "keywords": [
@@ -124955,6 +125415,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "drama",
    "santa"
   ],
@@ -125091,6 +125552,7 @@
   ],
   "vibes": [
    "animated",
+   "international",
    "kids",
    "magic",
    "santa",
@@ -125156,7 +125618,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -125340,7 +125803,8 @@
    "Music"
   ],
   "vibes": [
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "based on short story",
@@ -125402,11 +125866,9 @@
    "Romance"
   ],
   "vibes": [
-   "cozy",
    "date-night",
    "drama",
    "romance",
-   "santa",
    "small-town"
   ],
   "keywords": [
@@ -125657,7 +126119,8 @@
   "vibes": [
    "animated",
    "kids",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "3d animation",
@@ -126331,7 +126794,9 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "family",
+   "international",
    "kids",
    "magic"
   ],
@@ -126410,6 +126875,7 @@
   "vibes": [
    "drama",
    "grown-ups",
+   "international",
    "theatrical",
    "thriller"
   ],
@@ -126558,6 +127024,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family"
   ],
   "keywords": [
@@ -126752,6 +127219,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "horror",
    "santa",
    "spooky"
@@ -126987,9 +127455,10 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "grown-ups",
-   "mystery",
    "santa",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -127189,6 +127658,7 @@
    "comedy",
    "grown-ups",
    "horror",
+   "sequel",
    "spooky",
    "theatrical"
   ],
@@ -127553,7 +128023,8 @@
   ],
   "vibes": [
    "family",
-   "kids"
+   "kids",
+   "scifi"
   ],
   "keywords": [
    "alien",
@@ -127630,6 +128101,7 @@
    "Drama"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "drama",
    "theatrical"
@@ -127954,6 +128426,7 @@
    "classic",
    "cozy",
    "drama",
+   "international",
    "small-town"
   ],
   "keywords": [
@@ -128027,8 +128500,10 @@
    "comedy",
    "date-night",
    "drama",
+   "international",
    "lgbtq",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "baby",
@@ -128286,6 +128761,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "sequel",
    "spooky"
   ],
   "keywords": [
@@ -128435,7 +128911,7 @@
    "TV Movie"
   ],
   "vibes": [
-   "mystery",
+   "crime",
    "thriller"
   ],
   "keywords": [
@@ -128504,7 +128980,8 @@
   "vibes": [
    "comedy",
    "date-night",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "bride-to-be",
@@ -129080,9 +129557,11 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "cozy",
    "family",
+   "international",
    "kids",
    "magic",
    "santa",
@@ -129187,6 +129666,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -129345,6 +129825,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "magic"
   ],
   "keywords": [
@@ -130311,6 +130792,7 @@
    "animated",
    "comedy",
    "cozy",
+   "dogs",
    "family",
    "kids",
    "magic",
@@ -130488,7 +130970,8 @@
    "cozy",
    "drama",
    "hallmark",
-   "mystery"
+   "mystery",
+   "sequel"
   ],
   "keywords": [
    "bakery",
@@ -131018,6 +131501,7 @@
   "vibes": [
    "comedy",
    "cozy",
+   "international",
    "magic"
   ],
   "keywords": [
@@ -131349,7 +131833,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "advertising executive",
@@ -132322,7 +132807,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -132594,6 +133080,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "dogs",
    "romance"
   ],
   "keywords": [
@@ -132933,6 +133420,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "lgbtq"
   ],
   "keywords": [
@@ -133798,7 +134286,8 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "concert",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -134876,6 +135365,8 @@
    "Drama"
   ],
   "vibes": [
+   "adventure",
+   "dogs",
    "drama",
    "family",
    "kids"
@@ -135140,7 +135631,6 @@
    "cozy",
    "family",
    "hallmark",
-   "mystery",
    "romance",
    "snowed-in"
   ],
@@ -136262,7 +136752,9 @@
   "vibes": [
    "date-night",
    "drama",
-   "romance"
+   "history",
+   "romance",
+   "true-story"
   ],
   "keywords": [
    "battle of the bulge",
@@ -137298,6 +137790,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -137361,8 +137854,10 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -137486,6 +137981,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "santa"
   ],
@@ -137589,6 +138085,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "scifi",
    "time-loop"
   ],
   "keywords": [
@@ -137975,7 +138472,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -138675,6 +139173,7 @@
    "animated",
    "family",
    "kids",
+   "scifi",
    "short"
   ],
   "keywords": [
@@ -139301,6 +139800,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids",
    "santa",
@@ -139575,6 +140075,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -139634,7 +140135,9 @@
   ],
   "vibes": [
    "documentary",
-   "short"
+   "international",
+   "short",
+   "true-story"
   ],
   "keywords": [
    "bullfighting",
@@ -139692,7 +140195,8 @@
   ],
   "vibes": [
    "cozy",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "cartoon elephant",
@@ -139754,7 +140258,8 @@
    "War"
   ],
   "vibes": [
-   "documentary"
+   "documentary",
+   "history"
   ],
   "keywords": [
    "canadian army",
@@ -139817,6 +140322,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "magic"
   ],
@@ -139961,6 +140467,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -140135,6 +140642,7 @@
   ],
   "vibes": [
    "animated",
+   "international",
    "kids",
    "short"
   ],
@@ -140416,6 +140924,7 @@
    "animated",
    "faith",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -140501,7 +141010,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -140564,6 +141074,7 @@
    "cozy",
    "drama",
    "family",
+   "international",
    "romance",
    "santa"
   ],
@@ -140632,7 +141143,8 @@
   "vibes": [
    "cozy",
    "drama",
-   "hallmark"
+   "hallmark",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -141020,6 +141532,7 @@
   ],
   "vibes": [
    "documentary",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -141083,7 +141596,8 @@
    "Science Fiction"
   ],
   "vibes": [
-   "mystery"
+   "mystery",
+   "scifi"
   ],
   "keywords": [
    "christmas",
@@ -141220,7 +141734,8 @@
    "hallmark",
    "kids",
    "magic",
-   "santa"
+   "santa",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -141470,6 +141985,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "documentary",
    "santa"
   ],
@@ -141834,9 +142350,11 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "drama",
    "family",
-   "kids"
+   "kids",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -142122,7 +142640,8 @@
   "vibes": [
    "comedy",
    "date-night",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -143442,7 +143961,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "allergies",
@@ -144047,6 +144567,7 @@
   ],
   "vibes": [
    "classic",
+   "dogs",
    "drama",
    "family"
   ],
@@ -144263,6 +144784,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -144430,7 +144952,9 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "international",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -144494,6 +145018,7 @@
   "vibes": [
    "comedy",
    "cozy",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -147178,6 +147703,7 @@
    "comedy",
    "cozy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -147324,6 +147850,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "santa",
    "swap"
@@ -147664,7 +148191,9 @@
   "vibes": [
    "animated",
    "comedy",
+   "dogs",
    "family",
+   "international",
    "kids",
    "snowed-in"
   ],
@@ -148242,6 +148771,7 @@
    "animated",
    "family",
    "kids",
+   "sequel",
    "snowed-in"
   ],
   "keywords": [
@@ -148386,6 +148916,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "magic"
   ],
   "keywords": [
@@ -148526,6 +149057,7 @@
   ],
   "vibes": [
    "classic",
+   "crime",
    "date-night",
    "drama",
    "romance",
@@ -148661,7 +149193,8 @@
   ],
   "vibes": [
    "drama",
-   "family"
+   "family",
+   "western"
   ],
   "keywords": [
    "christmas"
@@ -149287,6 +149820,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "family",
    "kids",
    "magic",
@@ -149671,7 +150205,8 @@
   "vibes": [
    "drama",
    "family",
-   "snowed-in"
+   "snowed-in",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -149796,6 +150331,7 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "family",
    "kids"
   ],
@@ -150202,7 +150738,8 @@
    "date-night",
    "fake-dating",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -150516,8 +151053,7 @@
    "Mystery"
   ],
   "vibes": [
-   "family",
-   "mystery"
+   "family"
   ],
   "keywords": [
    "christmas"
@@ -150897,7 +151433,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -151112,6 +151649,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "dogs",
    "family"
   ],
   "keywords": [
@@ -151758,7 +152296,8 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "based on short story",
@@ -152243,6 +152782,7 @@
    "Comedy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "kids",
@@ -153065,7 +153605,9 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -153193,6 +153735,7 @@
   "vibes": [
    "documentary",
    "faith",
+   "history",
    "santa"
   ],
   "keywords": [
@@ -153475,6 +154018,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "kids",
    "santa"
   ],
@@ -153540,7 +154084,9 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "black-leads",
+   "comedy",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -153832,7 +154378,9 @@
    "Animation"
   ],
   "vibes": [
+   "adventure",
    "animated",
+   "international",
    "kids",
    "santa"
   ],
@@ -154863,6 +155411,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "short"
   ],
   "keywords": [
@@ -155155,6 +155704,7 @@
    "classic",
    "drama",
    "horror",
+   "international",
    "spooky"
   ],
   "keywords": [
@@ -155222,7 +155772,8 @@
   "vibes": [
    "classic",
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "architect",
@@ -155289,6 +155840,7 @@
    "cozy",
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -155666,7 +156218,9 @@
    "comedy",
    "drama",
    "family",
-   "theatrical"
+   "history",
+   "theatrical",
+   "true-story"
   ],
   "keywords": [
    "19th century",
@@ -156043,6 +156597,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -156470,6 +157025,7 @@
    "animated",
    "comedy",
    "family",
+   "international",
    "kids",
    "santa",
    "theatrical"
@@ -156757,6 +157313,7 @@
    "animated",
    "kids",
    "santa",
+   "scifi",
    "short"
   ],
   "keywords": [
@@ -156939,6 +157496,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
    "kids",
@@ -157170,6 +157728,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -157500,6 +158059,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -157808,6 +158368,7 @@
   "vibes": [
    "documentary",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -158025,6 +158586,7 @@
   "vibes": [
    "animated",
    "comedy",
+   "international",
    "kids",
    "short"
   ],
@@ -158154,6 +158716,8 @@
   ],
   "vibes": [
    "documentary",
+   "history",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -158218,7 +158782,8 @@
    "Documentary"
   ],
   "vibes": [
-   "documentary"
+   "documentary",
+   "international"
   ],
   "keywords": [
    "arctic polar circle region",
@@ -158361,7 +158926,8 @@
   ],
   "vibes": [
    "comedy",
-   "fake-dating"
+   "fake-dating",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -158464,6 +159030,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids"
   ],
@@ -160233,7 +160800,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -160468,7 +161036,6 @@
    "date-night",
    "drama",
    "hallmark",
-   "mystery",
    "romance"
   ],
   "keywords": [
@@ -160624,6 +161191,7 @@
   "vibes": [
    "grown-ups",
    "horror",
+   "international",
    "santa",
    "spooky"
   ],
@@ -161529,9 +162097,11 @@
    "Drama"
   ],
   "vibes": [
+   "crime",
    "drama",
-   "mystery",
-   "theatrical"
+   "international",
+   "theatrical",
+   "true-story"
   ],
   "keywords": [
    "1980s",
@@ -161678,7 +162248,8 @@
   ],
   "vibes": [
    "classic",
-   "documentary"
+   "documentary",
+   "international"
   ],
   "keywords": [
    "culture",
@@ -161731,7 +162302,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -161798,7 +162370,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -161873,8 +162446,10 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "documentary",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -162376,7 +162951,8 @@
    "drama",
    "hallmark",
    "romance",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -163190,7 +163766,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -163634,8 +164211,10 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -164315,7 +164894,9 @@
    "Comedy"
   ],
   "vibes": [
+   "adventure",
    "comedy",
+   "dogs",
    "family",
    "kids",
    "santa"
@@ -164453,6 +165034,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -164524,6 +165106,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
    "kids",
@@ -164783,7 +165366,8 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "concert",
+   "hanukkah"
   ],
   "keywords": [
    "assimilation",
@@ -164923,8 +165507,8 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "drama",
-   "mystery",
    "netflix-original"
   ],
   "keywords": [
@@ -165521,7 +166105,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -165775,7 +166360,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -167550,6 +168136,7 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "family",
    "kids",
    "santa"
@@ -168017,7 +168604,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -168090,7 +168678,8 @@
    "date-night",
    "lifetime",
    "romance",
-   "santa"
+   "santa",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -168724,7 +169313,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -168875,6 +169465,7 @@
   "vibes": [
    "action",
    "animated",
+   "international",
    "kids",
    "magic"
   ],
@@ -168949,6 +169540,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "magic",
    "santa",
@@ -169124,7 +169716,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -169188,7 +169781,8 @@
   ],
   "vibes": [
    "date-night",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -169317,7 +169911,8 @@
    "animated",
    "family",
    "kids",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -169677,6 +170272,8 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
+   "dogs",
    "family"
   ],
   "keywords": [
@@ -169945,7 +170542,8 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "celebrity",
@@ -171049,7 +171647,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -171172,6 +171771,7 @@
    "Thriller"
   ],
   "vibes": [
+   "international",
    "thriller"
   ],
   "keywords": [
@@ -171234,6 +171834,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -171441,6 +172042,8 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
+   "scifi",
    "time-loop"
   ],
   "keywords": [
@@ -172398,7 +173001,8 @@
   "vibes": [
    "classic",
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -172461,6 +173065,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -172534,7 +173139,8 @@
    "lgbtq",
    "romance",
    "tearjerker",
-   "theatrical"
+   "theatrical",
+   "true-story"
   ],
   "keywords": [
    "based on true story",
@@ -172809,6 +173415,8 @@
   "vibes": [
    "date-night",
    "drama",
+   "history",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -173023,6 +173631,7 @@
   ],
   "vibes": [
    "classic",
+   "international",
    "magic",
    "mystery"
   ],
@@ -173166,6 +173775,7 @@
   ],
   "vibes": [
    "horror",
+   "scifi",
    "spooky"
   ],
   "keywords": [
@@ -174037,7 +174647,9 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -174447,7 +175059,9 @@
    "date-night",
    "netflix-original",
    "romance",
-   "royal"
+   "royal",
+   "sequel",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -174525,6 +175139,7 @@
   "vibes": [
    "animated",
    "carol",
+   "dogs",
    "kids",
    "short"
   ],
@@ -174582,6 +175197,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "cozy",
    "family",
@@ -174787,6 +175403,7 @@
   ],
   "vibes": [
    "horror",
+   "sequel",
    "small-town",
    "spooky"
   ],
@@ -175818,6 +176435,7 @@
    "comedy",
    "cozy",
    "kids",
+   "scifi",
    "short"
   ],
   "keywords": [
@@ -177169,6 +177787,7 @@
    "comedy",
    "date-night",
    "drama",
+   "lgbtq",
    "romance",
    "santa",
    "theatrical"
@@ -177483,7 +178102,8 @@
    "drama",
    "hallmark",
    "romance",
-   "santa"
+   "santa",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -177770,6 +178390,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "black-leads",
    "cozy",
    "date-night",
    "drama",
@@ -180051,7 +180672,8 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -180739,6 +181361,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -183093,6 +183716,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "musical"
   ],
   "keywords": [
@@ -184122,7 +184746,8 @@
    "cozy",
    "family",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -184250,7 +184875,9 @@
   "genres": [
    "TV Movie"
   ],
-  "vibes": [],
+  "vibes": [
+   "mystery"
+  ],
   "keywords": [
    "1900s",
    "christmas",
@@ -184325,6 +184952,7 @@
    "Family"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "family",
    "netflix-original",
@@ -185598,7 +186226,8 @@
    "cozy",
    "drama",
    "family",
-   "hallmark"
+   "hallmark",
+   "western"
   ],
   "keywords": [
    "abusive husband",
@@ -185739,8 +186368,10 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance",
-   "santa"
+   "santa",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -185810,7 +186441,8 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -186133,7 +186765,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -187578,8 +188211,8 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "date-night",
-   "mystery",
    "romance"
   ],
   "keywords": [
@@ -187725,7 +188358,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -187802,7 +188436,8 @@
    "cozy",
    "date-night",
    "romance",
-   "small-town"
+   "small-town",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -188041,6 +188676,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "magic"
   ],
@@ -189217,6 +189853,7 @@
   ],
   "vibes": [
    "documentary",
+   "international",
    "santa",
    "short"
   ],
@@ -190071,6 +190708,7 @@
    "comedy",
    "drama",
    "family",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -190253,6 +190891,7 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "comedy",
    "theatrical"
   ],
@@ -191370,6 +192009,7 @@
   "vibes": [
    "comedy",
    "concert",
+   "scifi",
    "short",
    "time-loop"
   ],
@@ -191444,6 +192084,7 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -191773,7 +192414,8 @@
   ],
   "vibes": [
    "carol",
-   "documentary"
+   "documentary",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -192171,6 +192813,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -192499,7 +193142,8 @@
   ],
   "vibes": [
    "classic",
-   "documentary"
+   "documentary",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -192809,7 +193453,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "alcohol",
@@ -193045,7 +193690,10 @@
    "animated",
    "comedy",
    "family",
-   "kids"
+   "international",
+   "kids",
+   "scifi",
+   "stop-motion"
   ],
   "keywords": [
    "brother sister relationship",
@@ -193109,7 +193757,8 @@
    "Documentary"
   ],
   "vibes": [
-   "documentary"
+   "documentary",
+   "international"
   ],
   "keywords": [
    "arctic",
@@ -193167,6 +193816,7 @@
   "vibes": [
    "animated",
    "drama",
+   "international",
    "kids",
    "romance"
   ],
@@ -193231,7 +193881,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -193290,9 +193941,12 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
+   "crime",
    "drama",
    "family",
-   "mystery",
+   "history",
+   "international",
    "netflix-original",
    "romance"
   ],
@@ -193359,6 +194013,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -193476,7 +194131,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -193709,6 +194365,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -194157,7 +194814,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "beach",
@@ -194369,6 +195027,7 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "family",
    "kids"
   ],
@@ -194853,6 +195512,7 @@
   "vibes": [
    "action",
    "comedy",
+   "crime",
    "grown-ups",
    "magic",
    "santa",
@@ -195590,7 +196250,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "bullying",
@@ -195749,7 +196410,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -195812,6 +196474,7 @@
   "vibes": [
    "comedy",
    "faith",
+   "international",
    "magic"
   ],
   "keywords": [
@@ -195874,7 +196537,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -195985,7 +196649,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas eve",
@@ -196047,8 +196712,10 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -196358,6 +197025,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "cozy",
    "family",
    "kids",
@@ -196762,6 +197430,7 @@
    "Music"
   ],
   "vibes": [
+   "black-leads",
    "family",
    "kids",
    "magic",
@@ -196865,6 +197534,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance",
    "santa"
   ],
@@ -200087,7 +200757,8 @@
    "family",
    "lgbtq",
    "lifetime",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -200396,6 +201067,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "black-leads",
    "cozy",
    "date-night",
    "lifetime",
@@ -200530,6 +201202,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "dogs",
    "lifetime",
    "romance",
    "small-town"
@@ -202087,7 +202760,8 @@
   ],
   "vibes": [
    "comedy",
-   "mystery",
+   "crime",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -202202,7 +202876,8 @@
    "cozy",
    "date-night",
    "romance",
-   "small-town"
+   "small-town",
+   "wedding"
   ],
   "keywords": [
    "2019 luca",
@@ -202558,6 +203233,7 @@
   ],
   "vibes": [
    "date-night",
+   "hanukkah",
    "romance"
   ],
   "keywords": [
@@ -203393,7 +204069,8 @@
   ],
   "vibes": [
    "date-night",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -204201,7 +204878,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "christmas"
@@ -204643,7 +205321,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -204816,7 +205495,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -205563,7 +206243,8 @@
    "Music"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -205829,6 +206510,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "dogs",
    "romance"
   ],
   "keywords": [
@@ -206504,6 +207186,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "drama",
@@ -206830,7 +207513,8 @@
   "vibes": [
    "date-night",
    "romance",
-   "royal"
+   "royal",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -206984,6 +207668,7 @@
   "vibes": [
    "animated",
    "comedy",
+   "international",
    "kids",
    "romance",
    "short"
@@ -208131,6 +208816,7 @@
    "netflix-original",
    "romance",
    "royal",
+   "sequel",
    "swap"
   ],
   "keywords": [
@@ -208226,6 +208912,7 @@
    "comedy",
    "date-night",
    "drama",
+   "hanukkah",
    "lifetime",
    "romance"
   ],
@@ -208359,6 +209046,7 @@
    "comedy",
    "grown-ups",
    "horror",
+   "international",
    "santa",
    "short",
    "spooky"
@@ -208572,6 +209260,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -209144,6 +209833,7 @@
    "Music"
   ],
   "vibes": [
+   "dogs",
    "short"
   ],
   "keywords": [
@@ -209789,6 +210479,7 @@
   ],
   "vibes": [
    "animated",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -210698,9 +211389,12 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
+   "dogs",
    "family",
    "kids",
+   "sequel",
    "snowed-in"
   ],
   "keywords": [
@@ -210859,6 +211553,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
    "kids",
@@ -210942,12 +211637,14 @@
    "Comedy"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
    "kids",
    "magic",
    "netflix-original",
    "santa",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -211531,7 +212228,8 @@
    "History"
   ],
   "vibes": [
-   "documentary"
+   "documentary",
+   "history"
   ],
   "keywords": [
    "british history",
@@ -211767,7 +212465,8 @@
   "vibes": [
    "comedy",
    "cozy",
-   "family"
+   "family",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -211855,7 +212554,8 @@
   ],
   "vibes": [
    "carol",
-   "documentary"
+   "documentary",
+   "history"
   ],
   "keywords": [
    "carol",
@@ -212490,7 +213190,9 @@
    "family",
    "kids",
    "magic",
-   "netflix-original"
+   "netflix-original",
+   "scifi",
+   "stop-motion"
   ],
   "keywords": [
    "alien",
@@ -212581,7 +213283,6 @@
   "vibes": [
    "date-night",
    "magic",
-   "mystery",
    "romance",
    "royal"
   ],
@@ -212914,6 +213615,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "family",
    "kids",
    "magic",
@@ -213058,6 +213760,7 @@
   ],
   "vibes": [
    "date-night",
+   "dogs",
    "romance"
   ],
   "keywords": [
@@ -213725,6 +214428,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "kids",
    "santa"
@@ -213994,6 +214698,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -214058,6 +214763,7 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "faith",
    "family"
   ],
@@ -214144,7 +214850,8 @@
   ],
   "vibes": [
    "documentary",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "docudrama",
@@ -214210,6 +214917,7 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -214456,6 +215164,7 @@
    "comedy",
    "grown-ups",
    "horror",
+   "scifi",
    "spooky",
    "theatrical"
   ],
@@ -215081,7 +215790,9 @@
    "Drama"
   ],
   "vibes": [
+   "dogs",
    "drama",
+   "international",
    "short"
   ],
   "keywords": [
@@ -215139,8 +215850,10 @@
    "Drama"
   ],
   "vibes": [
+   "dogs",
    "drama",
    "family",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -215601,8 +216314,12 @@
    "History"
   ],
   "vibes": [
+   "adventure",
    "animated",
+   "dogs",
    "family",
+   "history",
+   "international",
    "kids",
    "santa"
   ],
@@ -215673,6 +216390,7 @@
   ],
   "vibes": [
    "animated",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -216176,6 +216894,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -216236,9 +216955,11 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "magic",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -216784,7 +217505,9 @@
    "Adventure"
   ],
   "vibes": [
-   "santa"
+   "adventure",
+   "santa",
+   "true-story"
   ],
   "keywords": [
    "1920s",
@@ -216839,7 +217562,9 @@
   ],
   "vibes": [
    "animated",
-   "kids"
+   "international",
+   "kids",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -216897,7 +217622,9 @@
   "vibes": [
    "drama",
    "grown-ups",
-   "theatrical"
+   "history",
+   "theatrical",
+   "true-story"
   ],
   "keywords": [
    "1990s",
@@ -217025,9 +217752,11 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "magic",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "reindeer",
@@ -217562,6 +218291,7 @@
   ],
   "vibes": [
    "horror",
+   "international",
    "spooky"
   ],
   "keywords": [
@@ -217627,6 +218357,8 @@
   ],
   "vibes": [
    "comedy",
+   "international",
+   "scifi",
    "time-loop"
   ],
   "keywords": [
@@ -217762,6 +218494,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "short"
   ],
   "keywords": [
@@ -217822,10 +218555,12 @@
    "Comedy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
    "kids",
+   "scifi",
    "time-loop"
   ],
   "keywords": [
@@ -217972,7 +218707,8 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "canceled wedding",
@@ -218110,6 +218846,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "fake-dating",
    "netflix-original",
    "romance"
   ],
@@ -218863,8 +219600,10 @@
    "cozy",
    "date-night",
    "hallmark",
+   "latino-leads",
    "romance",
-   "small-town"
+   "small-town",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -219758,6 +220497,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "cozy",
    "date-night",
@@ -220326,7 +221066,8 @@
    "lgbtq",
    "magic",
    "netflix-original",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -220474,7 +221215,7 @@
   ],
   "vibes": [
    "comedy",
-   "mystery"
+   "crime"
   ],
   "keywords": [
    "christmas",
@@ -220699,6 +221440,7 @@
   "vibes": [
    "classic",
    "drama",
+   "international",
    "short"
   ],
   "keywords": [
@@ -221786,6 +222528,7 @@
   ],
   "vibes": [
    "date-night",
+   "latino-leads",
    "lifetime",
    "romance"
   ],
@@ -222506,7 +223249,8 @@
   "vibes": [
    "date-night",
    "lifetime",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -224295,7 +225039,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -225265,7 +226010,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -225685,8 +226431,7 @@
   ],
   "vibes": [
    "cozy",
-   "hallmark",
-   "mystery"
+   "hallmark"
   ],
   "keywords": [
    "aircraft carrier",
@@ -226938,6 +227683,7 @@
   ],
   "vibes": [
    "date-night",
+   "dogs",
    "romance"
   ],
   "keywords": [
@@ -227161,6 +227907,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "dogs",
    "romance"
   ],
   "keywords": [
@@ -227467,6 +228214,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "international",
    "romance",
    "short"
   ],
@@ -227863,6 +228611,7 @@
    "comedy",
    "drama",
    "family",
+   "international",
    "kids",
    "magic"
   ],
@@ -228038,7 +228787,6 @@
    "Mystery"
   ],
   "vibes": [
-   "mystery",
    "short"
   ],
   "keywords": [
@@ -228736,7 +229484,10 @@
   ],
   "vibes": [
    "comedy",
-   "netflix-original"
+   "cozy",
+   "date-night",
+   "netflix-original",
+   "romance"
   ],
   "keywords": [
    "castle",
@@ -229198,6 +229949,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "magic"
   ],
@@ -229459,6 +230211,7 @@
   "vibes": [
    "drama",
    "horror",
+   "international",
    "spooky"
   ],
   "keywords": [
@@ -229932,6 +230685,7 @@
    "Family"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "drama",
    "family",
@@ -230214,6 +230968,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "short"
   ],
@@ -230513,7 +231268,8 @@
   ],
   "vibes": [
    "drama",
-   "lgbtq"
+   "lgbtq",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -230594,7 +231350,8 @@
   ],
   "vibes": [
    "comedy",
-   "mystery",
+   "crime",
+   "international",
    "netflix-original",
    "small-town",
    "thriller"
@@ -230832,6 +231589,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "scifi",
    "spooky",
    "theatrical"
   ],
@@ -230980,6 +231738,7 @@
   ],
   "vibes": [
    "horror",
+   "scifi",
    "short",
    "spooky"
   ],
@@ -231501,6 +232260,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "magic",
    "netflix-original"
@@ -231958,8 +232718,8 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "family",
-   "mystery",
    "santa"
   ],
   "keywords": [
@@ -232278,7 +233038,8 @@
    "Documentary"
   ],
   "vibes": [
-   "documentary"
+   "documentary",
+   "international"
   ],
   "keywords": [
    "arctic wildlife",
@@ -232857,6 +233618,7 @@
    "Drama"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "drama",
    "lgbtq"
@@ -233696,7 +234458,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -233947,6 +234710,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "magic"
   ],
   "keywords": [
@@ -234072,7 +234836,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -234240,6 +235005,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "black-leads",
    "comedy"
   ],
   "keywords": [
@@ -234542,7 +235308,9 @@
    "Adventure"
   ],
   "vibes": [
-   "comedy"
+   "adventure",
+   "comedy",
+   "scifi"
   ],
   "keywords": [
    "aftercreditsstinger",
@@ -234640,6 +235408,7 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
    "kids",
@@ -234719,6 +235488,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "short"
   ],
   "keywords": [
@@ -235142,6 +235912,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "international",
    "spooky"
   ],
   "keywords": [
@@ -235333,6 +236104,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "short"
   ],
   "keywords": [
@@ -235403,6 +236175,7 @@
    "cozy",
    "drama",
    "family",
+   "hanukkah",
    "kids",
    "small-town"
   ],
@@ -235595,9 +236368,11 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "horror",
    "magic",
+   "scifi",
    "spooky",
    "time-loop"
   ],
@@ -235666,7 +236441,9 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "date-night",
+   "international",
    "magic",
    "romance"
   ],
@@ -236008,6 +236785,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
    "kids",
@@ -236089,7 +236867,8 @@
   "vibes": [
    "comedy",
    "drama",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -236207,7 +236986,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -236343,6 +237123,7 @@
    "netflix-original",
    "romance",
    "royal",
+   "sequel",
    "swap"
   ],
   "keywords": [
@@ -236431,7 +237212,8 @@
    "family",
    "kids",
    "netflix-original",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "3d animation",
@@ -236554,6 +237336,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "dogs",
    "lifetime",
    "romance"
   ],
@@ -236802,7 +237585,8 @@
   ],
   "vibes": [
    "comedy",
-   "cozy"
+   "cozy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -236989,8 +237773,10 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
+   "international",
    "kids",
    "short"
   ],
@@ -237054,10 +237840,10 @@
    "Mystery"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
    "kids",
-   "mystery",
    "santa"
   ],
   "keywords": [
@@ -237986,7 +238772,8 @@
    "date-night",
    "drama",
    "lgbtq",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -238317,6 +239104,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "fake-dating",
    "lgbtq",
    "netflix-original",
    "romance"
@@ -238534,7 +239322,8 @@
    "Music"
   ],
   "vibes": [
-   "classic"
+   "classic",
+   "international"
   ],
   "keywords": [
    "ballet",
@@ -238945,6 +239734,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -240251,7 +241041,8 @@
    "Documentary"
   ],
   "vibes": [
-   "documentary"
+   "documentary",
+   "international"
   ],
   "keywords": [
    "iceland",
@@ -240887,7 +241678,9 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "comedy",
+   "crime",
    "magic",
    "santa",
    "theatrical"
@@ -241057,6 +241850,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "short"
   ],
@@ -241325,6 +242119,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "short"
   ],
@@ -241551,6 +242346,7 @@
    "comedy",
    "cozy",
    "family",
+   "international",
    "netflix-original",
    "romance",
    "small-town"
@@ -241623,7 +242419,9 @@
    "History"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "history",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -242203,6 +243001,7 @@
    "Drama"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "drama",
    "santa"
@@ -242277,7 +243076,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -242333,6 +243133,7 @@
   ],
   "vibes": [
    "documentary",
+   "international",
    "lgbtq",
    "short"
   ],
@@ -242389,6 +243190,7 @@
   ],
   "vibes": [
    "family",
+   "lgbtq",
    "santa"
   ],
   "keywords": [
@@ -242630,6 +243432,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "santa",
    "short"
   ],
@@ -245199,6 +246002,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "dogs",
    "drama",
    "hallmark",
    "romance"
@@ -245355,7 +246159,8 @@
    "drama",
    "hallmark",
    "lgbtq",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -246900,9 +247705,9 @@
   "vibes": [
    "comedy",
    "cozy",
+   "crime",
    "date-night",
    "hallmark",
-   "mystery",
    "romance",
    "santa"
   ],
@@ -248144,7 +248949,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "birthday",
@@ -248306,6 +249112,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "dogs",
    "drama",
    "hallmark",
    "magic",
@@ -249776,7 +250583,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas special"
@@ -251408,6 +252216,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "black-leads",
    "date-night",
    "drama",
    "lifetime",
@@ -252210,9 +253019,11 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "magic",
-   "netflix-original"
+   "netflix-original",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -252290,7 +253101,8 @@
    "comedy",
    "date-night",
    "lifetime",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -252408,6 +253220,7 @@
    "comedy",
    "drama",
    "family",
+   "latino-leads",
    "lifetime",
    "santa"
   ],
@@ -252926,7 +253739,8 @@
    "comedy",
    "date-night",
    "lifetime",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -253048,6 +253862,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "magic",
    "netflix-original",
@@ -253205,6 +254020,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "netflix-original"
   ],
   "keywords": [
@@ -254180,6 +254996,7 @@
   ],
   "vibes": [
    "documentary",
+   "international",
    "short"
   ],
   "keywords": [
@@ -254475,6 +255292,7 @@
   ],
   "vibes": [
    "date-night",
+   "lgbtq",
    "lifetime",
    "romance"
   ],
@@ -255320,7 +256138,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "international"
+  ],
   "keywords": [
    "christmas music",
    "violinist"
@@ -255918,6 +256738,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "international",
    "romance",
    "short"
   ],
@@ -255983,6 +256804,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "mystery",
    "thriller"
   ],
@@ -256571,7 +257393,9 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "grown-ups",
+   "international",
    "mystery",
    "netflix-original"
   ],
@@ -256908,9 +257732,9 @@
   ],
   "vibes": [
    "action",
+   "crime",
    "drama",
    "grown-ups",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -257638,7 +258462,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -258134,6 +258959,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -258259,6 +259085,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -259077,6 +259904,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "netflix-original"
   ],
   "keywords": [
@@ -259148,6 +259976,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "kids",
    "santa"
@@ -259296,7 +260125,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -259974,6 +260804,7 @@
   ],
   "vibes": [
    "animated",
+   "international",
    "kids",
    "short"
   ],
@@ -260606,7 +261437,8 @@
   ],
   "vibes": [
    "comedy",
-   "santa"
+   "santa",
+   "scifi"
   ],
   "keywords": [
    "christmas",
@@ -261002,6 +261834,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -261178,7 +262011,8 @@
   ],
   "vibes": [
    "comedy",
-   "cozy"
+   "cozy",
+   "international"
   ],
   "keywords": [
    "christmas spirit"
@@ -261724,6 +262558,8 @@
   ],
   "vibes": [
    "documentary",
+   "history",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -261909,7 +262745,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -261960,7 +262797,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -262018,8 +262856,8 @@
   ],
   "vibes": [
    "action",
+   "crime",
    "grown-ups",
-   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -262174,6 +263012,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "tearjerker"
   ],
   "keywords": [
@@ -262252,6 +263091,7 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -262462,7 +263302,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "sequel"
   ],
   "keywords": [
    "based on novel or book",
@@ -262631,8 +263472,10 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
+   "international",
    "kids",
    "santa",
    "short"
@@ -262702,6 +263545,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "dogs",
    "romance",
    "theatrical"
   ],
@@ -262865,10 +263709,11 @@
    "Crime"
   ],
   "vibes": [
+   "adventure",
    "comedy",
+   "crime",
    "family",
    "kids",
-   "mystery",
    "santa"
   ],
   "keywords": [
@@ -263090,6 +263935,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "latino-leads",
    "netflix-original",
    "romance",
    "small-town"
@@ -263167,8 +264013,10 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -263351,6 +264199,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -263480,6 +264329,7 @@
    "comedy",
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -263740,7 +264590,8 @@
   ],
   "vibes": [
    "cozy",
-   "documentary"
+   "documentary",
+   "international"
   ],
   "keywords": [
    "christmas lights"
@@ -263790,6 +264641,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "lgbtq",
    "santa"
   ],
@@ -263968,8 +264820,10 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
-   "magic"
+   "magic",
+   "stop-motion"
   ],
   "keywords": [
    "3d animation",
@@ -264118,6 +264972,8 @@
   "vibes": [
    "classic",
    "comedy",
+   "crime",
+   "international",
    "santa",
    "short"
   ],
@@ -264181,6 +265037,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "magic"
   ],
@@ -264604,7 +265461,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -265872,6 +266730,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "short"
   ],
   "keywords": [
@@ -265955,7 +266814,9 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "international",
+   "sequel"
   ],
   "keywords": [
    "big family",
@@ -266131,6 +266992,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "magic"
   ],
@@ -266969,6 +267831,7 @@
   "vibes": [
    "comedy",
    "cozy",
+   "international",
    "small-town"
   ],
   "keywords": [
@@ -267172,7 +268035,7 @@
   "vibes": [
    "action",
    "comedy",
-   "mystery",
+   "crime",
    "thriller",
    "time-loop"
   ],
@@ -267332,7 +268195,8 @@
   ],
   "vibes": [
    "classic",
-   "documentary"
+   "documentary",
+   "international"
   ],
   "keywords": [
    "reindeer",
@@ -267393,7 +268257,8 @@
   "vibes": [
    "comedy",
    "family",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -267513,6 +268378,7 @@
   ],
   "vibes": [
    "animated",
+   "international",
    "kids",
    "santa",
    "short"
@@ -267751,7 +268617,8 @@
    "date-night",
    "hallmark",
    "magic",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "blunt",
@@ -268211,8 +269078,9 @@
   "vibes": [
    "animated",
    "comedy",
-   "kids",
+   "international",
    "romance",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -268510,6 +269378,7 @@
    "Comedy"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "cozy",
    "family",
@@ -269467,7 +270336,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -270874,6 +271744,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "international",
    "santa",
    "spooky"
   ],
@@ -271326,6 +272197,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -271450,8 +272322,9 @@
    "Thriller"
   ],
   "vibes": [
+   "crime",
    "drama",
-   "mystery",
+   "international",
    "thriller"
   ],
   "keywords": [
@@ -271545,8 +272418,10 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -271610,6 +272485,7 @@
   "vibes": [
    "horror",
    "santa",
+   "scifi",
    "small-town",
    "spooky",
    "theatrical"
@@ -272055,8 +272931,10 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "cozy",
    "family",
+   "international",
    "kids",
    "magic",
    "theatrical"
@@ -272327,6 +273205,7 @@
    "Family"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "family",
    "kids",
@@ -274843,7 +275722,8 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "based on novel or book",
@@ -278249,6 +279129,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "dogs",
    "hallmark",
    "romance",
    "royal"
@@ -279178,6 +280059,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "latino-leads",
    "romance",
    "small-town"
   ],
@@ -280523,6 +281405,7 @@
    "cozy",
    "date-night",
    "drama",
+   "latino-leads",
    "lifetime",
    "romance"
   ],
@@ -281147,8 +282030,8 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "date-night",
-   "mystery",
    "romance",
    "royal",
    "swap"
@@ -281289,6 +282172,7 @@
    "comedy",
    "concert",
    "family",
+   "international",
    "kids",
    "magic"
   ],
@@ -283562,6 +284446,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "dogs",
    "romance"
   ],
   "keywords": [
@@ -284454,6 +285339,7 @@
    "grown-ups",
    "horror",
    "santa",
+   "sequel",
    "spooky",
    "theatrical"
   ],
@@ -285851,6 +286737,7 @@
    "cozy",
    "date-night",
    "drama",
+   "hanukkah",
    "magic",
    "romance",
    "small-town"
@@ -286054,7 +286941,8 @@
   "vibes": [
    "comedy",
    "date-night",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "bridesmaid",
@@ -286547,11 +287435,12 @@
    "Drama"
   ],
   "vibes": [
-   "carol",
    "drama",
+   "history",
    "magic",
    "tearjerker",
-   "theatrical"
+   "theatrical",
+   "true-story"
   ],
   "keywords": [
    "christmas",
@@ -286708,6 +287597,7 @@
    "comedy",
    "date-night",
    "grown-ups",
+   "international",
    "netflix-original",
    "romance"
   ],
@@ -286784,6 +287674,7 @@
   ],
   "vibes": [
    "documentary",
+   "lgbtq",
    "santa"
   ],
   "keywords": [
@@ -287227,6 +288118,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
    "kids",
@@ -287300,7 +288192,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "concert"
+   "concert",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -287364,6 +288257,7 @@
    "action",
    "animated",
    "comedy",
+   "crime",
    "family",
    "kids",
    "netflix-original",
@@ -287445,6 +288339,7 @@
   ],
   "vibes": [
    "action",
+   "adventure",
    "comedy",
    "family",
    "kids"
@@ -287865,6 +288760,7 @@
   "vibes": [
    "cozy",
    "family",
+   "international",
    "santa",
    "time-loop"
   ],
@@ -287927,7 +288823,8 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "concert",
+   "international"
   ],
   "keywords": [
    "arctic",
@@ -288068,6 +288965,7 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "grown-ups",
    "mystery",
    "netflix-original",
@@ -288145,6 +289043,7 @@
   ],
   "vibes": [
    "horror",
+   "international",
    "lgbtq",
    "spooky"
   ],
@@ -288205,8 +289104,8 @@
   ],
   "vibes": [
    "comedy",
-   "magic",
-   "mystery"
+   "crime",
+   "magic"
   ],
   "keywords": [
    "christmas",
@@ -288326,10 +289225,12 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "magic",
    "netflix-original",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -288469,6 +289370,7 @@
    "comedy",
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -288556,6 +289458,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "netflix-original",
    "romance"
   ],
@@ -288712,6 +289615,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "netflix-original"
   ],
   "keywords": [
@@ -289127,6 +290031,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -289216,7 +290121,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -289617,6 +290523,7 @@
    "comedy",
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -289871,7 +290778,9 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international",
+   "wedding"
   ],
   "keywords": [
    "belarus",
@@ -290011,7 +290920,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -290206,7 +291116,9 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -290453,7 +291365,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "dogs"
   ],
   "keywords": [
    "amateur footage",
@@ -290612,6 +291525,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "short"
   ],
   "keywords": [
@@ -290944,7 +291858,8 @@
   ],
   "vibes": [
    "drama",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -291000,7 +291915,7 @@
   ],
   "vibes": [
    "comedy",
-   "mystery"
+   "crime"
   ],
   "keywords": [
    "christmas",
@@ -291339,8 +292254,7 @@
    "Drama"
   ],
   "vibes": [
-   "drama",
-   "mystery"
+   "drama"
   ],
   "keywords": [
    "christmas"
@@ -291390,7 +292304,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -291697,6 +292612,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "short"
   ],
   "keywords": [
@@ -291755,6 +292671,8 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
+   "dogs",
    "drama",
    "family",
    "kids",
@@ -291918,6 +292836,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "international",
    "spooky"
   ],
   "keywords": [
@@ -291975,6 +292894,7 @@
   "vibes": [
    "comedy",
    "horror",
+   "international",
    "magic",
    "santa",
    "spooky"
@@ -292029,6 +292949,7 @@
   ],
   "vibes": [
    "cozy",
+   "international",
    "musical",
    "short"
   ],
@@ -292583,6 +293504,7 @@
   "vibes": [
    "documentary",
    "drama",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -292806,7 +293728,9 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "documentary",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -292863,7 +293787,9 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "documentary",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -292923,8 +293849,10 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "family",
-   "kids"
+   "kids",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -293054,6 +293982,7 @@
    "comedy",
    "grown-ups",
    "santa",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -293218,6 +294147,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -293339,6 +294269,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -293394,6 +294325,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -293581,6 +294513,7 @@
    "comedy",
    "drama",
    "grown-ups",
+   "international",
    "lgbtq",
    "tearjerker",
    "theatrical"
@@ -293819,7 +294752,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -293944,7 +294878,8 @@
   "vibes": [
    "date-night",
    "drama",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "christmas romance",
@@ -294123,7 +295058,9 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -294647,6 +295584,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "comedy",
    "family",
@@ -294858,6 +295796,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "romance"
@@ -294915,7 +295854,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -295237,6 +296177,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -295739,6 +296680,7 @@
   ],
   "vibes": [
    "horror",
+   "international",
    "spooky"
   ],
   "keywords": [
@@ -295802,7 +296744,8 @@
    "comedy",
    "date-night",
    "drama",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -295889,6 +296832,7 @@
    "family",
    "kids",
    "santa",
+   "sequel",
    "snowed-in"
   ],
   "keywords": [
@@ -296050,7 +296994,8 @@
    "cozy",
    "date-night",
    "gaf",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -296523,7 +297468,9 @@
    "cozy",
    "date-night",
    "gaf",
-   "romance"
+   "romance",
+   "sequel",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -296975,6 +297922,7 @@
   "vibes": [
    "animated",
    "comedy",
+   "dogs",
    "family",
    "kids",
    "short"
@@ -297326,7 +298274,8 @@
   "vibes": [
    "comedy",
    "date-night",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -297446,6 +298395,7 @@
   "vibes": [
    "concert",
    "family",
+   "international",
    "kids",
    "magic",
    "short"
@@ -298077,7 +299027,8 @@
    "date-night",
    "hallmark",
    "romance",
-   "royal"
+   "royal",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -299227,7 +300178,8 @@
    "cozy",
    "date-night",
    "gaf",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -299311,6 +300263,7 @@
   "vibes": [
    "action",
    "comedy",
+   "crime",
    "family",
    "kids",
    "magic",
@@ -299392,7 +300345,8 @@
   "vibes": [
    "comedy",
    "date-night",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -301861,7 +302815,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "scifi"
   ],
   "keywords": [
    "alien robot",
@@ -302103,6 +303058,7 @@
   ],
   "vibes": [
    "documentary",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -302165,7 +303121,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -302484,7 +303441,8 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -303113,7 +304071,8 @@
    "comedy",
    "cozy",
    "date-night",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -303725,8 +304684,11 @@
    "Drama"
   ],
   "vibes": [
+   "adventure",
    "comedy",
-   "drama"
+   "drama",
+   "scifi",
+   "sequel"
   ],
   "keywords": [
    "box boy",
@@ -303780,7 +304742,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -303890,7 +304853,8 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "based on novel or book",
@@ -304158,6 +305122,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa",
    "snowed-in"
   ],
@@ -304488,7 +305453,8 @@
    "cozy",
    "date-night",
    "romance",
-   "small-town"
+   "small-town",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -304793,6 +305759,7 @@
    "comedy",
    "date-night",
    "romance",
+   "sequel",
    "swap"
   ],
   "keywords": [
@@ -306115,7 +307082,8 @@
    "comedy",
    "cozy",
    "family",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -307034,6 +308002,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "dogs",
    "drama",
    "hallmark",
    "romance"
@@ -310584,6 +311553,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "short"
   ],
   "keywords": [
@@ -311465,6 +312435,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
    "kids",
@@ -312365,6 +313336,7 @@
    "comedy",
    "cozy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -312824,7 +313796,8 @@
    "drama",
    "lgbtq",
    "romance",
-   "small-town"
+   "small-town",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -313101,6 +314074,7 @@
    "comedy",
    "date-night",
    "drama",
+   "international",
    "romance",
    "santa"
   ],
@@ -313621,6 +314595,7 @@
   "vibes": [
    "classic",
    "documentary",
+   "international",
    "short"
   ],
   "keywords": [
@@ -314066,8 +315041,10 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "netflix-original",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -314138,6 +315115,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "kids",
    "magic",
@@ -314334,6 +315312,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "dogs",
    "romance"
   ],
   "keywords": [
@@ -315142,7 +316121,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "latino-leads"
   ],
   "keywords": [
    "christmas",
@@ -315388,8 +316368,10 @@
    "comedy",
    "date-night",
    "drama",
+   "international",
    "netflix-original",
-   "romance"
+   "romance",
+   "true-story"
   ],
   "keywords": [
    "based on true story",
@@ -315605,6 +316587,7 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "family",
    "kids"
   ],
@@ -316356,7 +317339,8 @@
   ],
   "vibes": [
    "comedy",
-   "mystery",
+   "crime",
+   "international",
    "thriller"
   ],
   "keywords": [
@@ -316428,7 +317412,8 @@
    "comedy",
    "cozy",
    "drama",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -316554,6 +317539,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -316676,7 +317662,8 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "concert",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -316735,10 +317722,12 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "kids",
    "magic",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -316857,6 +317846,7 @@
   "vibes": [
    "animated",
    "comedy",
+   "international",
    "kids",
    "santa"
   ],
@@ -316998,7 +317988,8 @@
    "Music"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -317064,7 +318055,8 @@
    "cozy",
    "date-night",
    "romance",
-   "small-town"
+   "small-town",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -317623,8 +318615,8 @@
   ],
   "vibes": [
    "comedy",
+   "crime",
    "date-night",
-   "mystery",
    "netflix-original",
    "romance"
   ],
@@ -318862,7 +319854,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -319449,7 +320442,8 @@
    "History"
   ],
   "vibes": [
-   "documentary"
+   "documentary",
+   "history"
   ],
   "keywords": [
    "christmas",
@@ -319520,8 +320514,10 @@
    "Music"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -319602,6 +320598,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -319742,6 +320739,7 @@
   "vibes": [
    "classic",
    "documentary",
+   "international",
    "short"
   ],
   "keywords": [
@@ -319795,7 +320793,9 @@
   ],
   "vibes": [
    "date-night",
+   "dogs",
    "drama",
+   "international",
    "romance",
    "short"
   ],
@@ -320083,6 +321083,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance",
    "santa"
   ],
@@ -320152,6 +321153,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "dogs",
    "romance"
   ],
   "keywords": [
@@ -320242,7 +321244,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "hanukkah"
   ],
   "keywords": [
    "antisemitism",
@@ -320319,8 +321322,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama",
-   "mystery"
+   "crime",
+   "drama"
   ],
   "keywords": [
    "based on tv series",
@@ -320577,6 +321580,8 @@
   "vibes": [
    "action",
    "comedy",
+   "crime",
+   "international",
    "santa",
    "short"
   ],
@@ -320748,7 +321753,8 @@
   ],
   "vibes": [
    "comedy",
-   "cozy"
+   "cozy",
+   "crime"
   ],
   "keywords": [
    "blindness",
@@ -320825,7 +321831,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -321338,6 +322345,7 @@
    "drama",
    "grown-ups",
    "horror",
+   "international",
    "small-town",
    "spooky"
   ],
@@ -321405,7 +322413,8 @@
    "cozy",
    "drama",
    "hallmark",
-   "musical"
+   "musical",
+   "sequel"
   ],
   "keywords": [
    "brother brother relationship",
@@ -321699,6 +322708,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -321879,8 +322889,8 @@
   "vibes": [
    "comedy",
    "cozy",
+   "crime",
    "family",
-   "mystery",
    "small-town"
   ],
   "keywords": [
@@ -322048,6 +323058,7 @@
    "animated",
    "cozy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -322465,7 +323476,8 @@
    "comedy",
    "date-night",
    "romance",
-   "royal"
+   "royal",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -322819,6 +323831,7 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "carol",
    "family",
@@ -323469,8 +324482,10 @@
    "Adventure"
   ],
   "vibes": [
+   "adventure",
    "cozy",
    "date-night",
+   "dogs",
    "hallmark",
    "romance"
   ],
@@ -323605,6 +324620,7 @@
    "Thriller"
   ],
   "vibes": [
+   "crime",
    "magic",
    "mystery",
    "thriller"
@@ -323722,6 +324738,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "magic",
    "santa"
   ],
@@ -323884,7 +324901,8 @@
   ],
   "vibes": [
    "comedy",
-   "cozy"
+   "cozy",
+   "international"
   ],
   "keywords": [
    "christmas spirit",
@@ -323944,7 +324962,8 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "concert",
+   "international"
   ],
   "keywords": [
    "andre rieu",
@@ -324012,6 +325031,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "short"
   ],
   "keywords": [
@@ -324344,7 +325364,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "based on novel or book",
@@ -324532,6 +325553,7 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "animated",
    "family",
    "kids",
@@ -324618,6 +325640,7 @@
    "cozy",
    "documentary",
    "family",
+   "history",
    "kids"
   ],
   "keywords": [
@@ -324690,7 +325713,10 @@
    "TV Movie",
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "history",
+   "international"
+  ],
   "keywords": [
    "christmas",
    "johann sebastian bach"
@@ -324898,6 +325924,7 @@
    "cozy",
    "date-night",
    "hallmark",
+   "hanukkah",
    "romance"
   ],
   "keywords": [
@@ -327170,6 +328197,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "dogs",
    "hallmark",
    "romance"
   ],
@@ -327924,8 +328952,10 @@
    "Drama"
   ],
   "vibes": [
+   "adventure",
    "drama",
    "family",
+   "international",
    "kids",
    "magic",
    "netflix-original",
@@ -328581,7 +329611,8 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "family",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -328850,7 +329881,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "dogs"
   ],
   "keywords": [
    "christmas"
@@ -329129,6 +330161,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "short"
   ],
   "keywords": [
@@ -329335,7 +330368,8 @@
   "vibes": [
    "comedy",
    "date-night",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "christmas romance",
@@ -329502,7 +330536,8 @@
   ],
   "vibes": [
    "action",
-   "comedy"
+   "comedy",
+   "crime"
   ],
   "keywords": [
    "armed intruders",
@@ -330052,6 +331087,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa",
    "short"
   ],
@@ -330159,7 +331195,8 @@
    "Documentary"
   ],
   "vibes": [
-   "concert"
+   "concert",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -330421,7 +331458,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -330501,7 +331539,8 @@
    "animated",
    "comedy",
    "family",
-   "kids"
+   "kids",
+   "sequel"
   ],
   "keywords": [
    "3d animation",
@@ -330618,7 +331657,9 @@
   "overview": "The new Christmas show of Samson & Marie promises an unforgettable spectacle where young and old will not be bored for a moment. Together with their loyal friends, Samson & Marie go on an adventure in the circus. Of course, Mr. Mayor, Fireman Bill and Baker Florentine from the Ketnet program Ice Cream Time are also there. But that's not all! On stage there is also a whole children's choir and ballet ready to shine. Now is the time to sing and dance along to the greatest hits with the whole family! Gather all your friends and family and have an unforgettable time in the circus.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "international"
+  ],
   "keywords": [
    "christmas"
   ],
@@ -330675,6 +331716,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -331825,7 +332867,8 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "concert",
+   "international"
   ],
   "keywords": [
    "christmas"
@@ -331877,6 +332920,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "santa",
    "short"
@@ -332162,6 +333206,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "international",
    "magic"
   ],
   "keywords": [
@@ -332514,7 +333559,9 @@
   "vibes": [
    "animated",
    "comedy",
-   "kids"
+   "international",
+   "kids",
+   "scifi"
   ],
   "keywords": [
    "christmas"
@@ -332844,7 +333891,8 @@
   "vibes": [
    "date-night",
    "drama",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -333213,7 +334261,8 @@
    "action",
    "comedy",
    "musical",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -333771,6 +334820,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids",
    "short"
@@ -333975,7 +335025,9 @@
    "Adventure"
   ],
   "vibes": [
-   "comedy"
+   "adventure",
+   "comedy",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -334246,6 +335298,7 @@
    "animated",
    "comedy",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -334624,7 +335677,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "reindeer"
@@ -334740,6 +335794,7 @@
    "comedy",
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -335083,6 +336138,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "adventure",
    "drama",
    "magic",
    "musical"
@@ -335365,8 +336421,10 @@
    "Comedy"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "family",
+   "international",
    "kids",
    "magic",
    "santa"
@@ -335432,6 +336490,7 @@
   "vibes": [
    "animated",
    "family",
+   "international",
    "kids",
    "santa",
    "short"
@@ -335539,7 +336598,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "international"
+  ],
   "keywords": [
    "christmas",
    "jpop",
@@ -335841,6 +336902,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "drama",
@@ -335966,6 +337028,7 @@
   ],
   "vibes": [
    "family",
+   "international",
    "musical"
   ],
   "keywords": [
@@ -336023,7 +337086,8 @@
   ],
   "vibes": [
    "concert",
-   "cozy"
+   "cozy",
+   "international"
   ],
   "keywords": [
    "christmas spirit"
@@ -336075,6 +337139,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance",
    "short"
   ],
@@ -336132,6 +337197,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "theatrical"
   ],
   "keywords": [
@@ -336279,7 +337345,9 @@
    "cozy",
    "date-night",
    "romance",
-   "small-town"
+   "sequel",
+   "small-town",
+   "wedding"
   ],
   "keywords": [
    "christmas",
@@ -336408,6 +337476,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -336755,6 +337824,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "santa",
    "short"
   ],
@@ -336814,6 +337884,7 @@
   ],
   "vibes": [
    "drama",
+   "international",
    "short"
   ],
   "keywords": [
@@ -336998,7 +338069,8 @@
    "date-night",
    "drama",
    "lifetime",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "bridezilla",
@@ -337363,7 +338435,8 @@
    "animated",
    "comedy",
    "family",
-   "kids"
+   "kids",
+   "sequel"
   ],
   "keywords": [
    "based on children's book",
@@ -337586,7 +338659,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "reindeer",
@@ -337649,7 +338723,8 @@
    "drama",
    "hallmark",
    "romance",
-   "royal"
+   "royal",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -338691,6 +339766,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "international",
    "short"
   ],
   "keywords": [
@@ -338934,8 +340010,10 @@
    "comedy",
    "cozy",
    "date-night",
+   "international",
    "romance",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -340606,6 +341684,7 @@
    "kids",
    "magic",
    "santa",
+   "sequel",
    "short"
   ],
   "keywords": [
@@ -340689,7 +341768,8 @@
    "comedy",
    "date-night",
    "netflix-original",
-   "romance"
+   "romance",
+   "western"
   ],
   "keywords": [
    "admiring",
@@ -340770,6 +341850,7 @@
   "vibes": [
    "animated",
    "carol",
+   "international",
    "kids",
    "magic",
    "short"
@@ -340974,6 +342055,7 @@
   "vibes": [
    "drama",
    "family",
+   "international",
    "netflix-original"
   ],
   "keywords": [
@@ -341040,8 +342122,10 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "documentary",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -341454,6 +342538,7 @@
   "vibes": [
    "carol",
    "family",
+   "international",
    "kids",
    "magic"
   ],
@@ -341710,6 +342795,7 @@
   "vibes": [
    "comedy",
    "cozy",
+   "dogs",
    "drama",
    "netflix-original"
   ],
@@ -342026,6 +343112,7 @@
    "comedy",
    "cozy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -342465,7 +343552,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -342824,6 +343912,7 @@
   ],
   "vibes": [
    "animated",
+   "international",
    "kids",
    "short"
   ],
@@ -342882,7 +343971,8 @@
   ],
   "vibes": [
    "comedy",
-   "cozy"
+   "cozy",
+   "international"
   ],
   "keywords": [
    "based on novel or book",
@@ -343693,6 +344783,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "magic",
    "short"
   ],
@@ -344075,7 +345166,9 @@
    "TV Movie",
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "international"
+  ],
   "keywords": [
    "christmas"
   ],
@@ -344125,6 +345218,7 @@
   ],
   "vibes": [
    "comedy",
+   "international",
    "santa",
    "short"
   ],
@@ -344191,7 +345285,6 @@
    "animated",
    "comedy",
    "magic",
-   "mystery",
    "short",
    "thriller"
   ],
@@ -344424,6 +345517,8 @@
   "vibes": [
    "action",
    "comedy",
+   "crime",
+   "sequel",
    "short"
   ],
   "keywords": [
@@ -345167,6 +346262,7 @@
   ],
   "vibes": [
    "documentary",
+   "international",
    "santa"
   ],
   "keywords": [
@@ -345537,6 +346633,7 @@
    "drama",
    "faith",
    "family",
+   "international",
    "kids",
    "magic",
    "musical"
@@ -345601,6 +346698,7 @@
    "Comedy"
   ],
   "vibes": [
+   "adventure",
    "comedy",
    "cozy",
    "family",
@@ -345917,7 +347015,8 @@
    "Documentary"
   ],
   "vibes": [
-   "documentary"
+   "documentary",
+   "international"
   ],
   "keywords": [
    "activism",
@@ -345998,6 +347097,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "international",
    "lgbtq",
    "romance"
   ],
@@ -346087,6 +347187,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -346284,7 +347385,9 @@
    "Family"
   ],
   "vibes": [
+   "adventure",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -346521,6 +347624,7 @@
   ],
   "vibes": [
    "date-night",
+   "history",
    "musical",
    "romance",
    "theatrical"
@@ -347134,6 +348238,7 @@
   ],
   "vibes": [
    "comedy",
+   "dogs",
    "family",
    "kids"
   ],
@@ -347401,6 +348506,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "international",
    "netflix-original",
    "romance",
    "swap"
@@ -347593,6 +348699,7 @@
   "vibes": [
    "comedy",
    "family",
+   "international",
    "kids",
    "santa"
   ],
@@ -348711,6 +349818,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "dogs",
    "romance"
   ],
   "keywords": [
@@ -348989,7 +350097,8 @@
    "date-night",
    "hallmark",
    "romance",
-   "small-town"
+   "small-town",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -349719,7 +350828,8 @@
   "vibes": [
    "comedy",
    "family",
-   "romance"
+   "romance",
+   "wedding"
   ],
   "keywords": [
    "british",
@@ -349845,6 +350955,7 @@
   ],
   "vibes": [
    "date-night",
+   "international",
    "romance",
    "snowed-in"
   ],
@@ -349923,6 +351034,7 @@
   "vibes": [
    "animated",
    "cozy",
+   "dogs",
    "family",
    "kids",
    "santa",
@@ -350237,6 +351349,7 @@
    "animated",
    "drama",
    "family",
+   "international",
    "kids"
   ],
   "keywords": [
@@ -350739,6 +351852,7 @@
   ],
   "vibes": [
    "documentary",
+   "international",
    "short"
   ],
   "keywords": [
@@ -350935,7 +352049,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "international"
   ],
   "keywords": [
    "advent calendar",
@@ -351435,6 +352550,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "international",
    "romance"
   ],
   "keywords": [
@@ -351746,7 +352862,10 @@
   "vibes": [
    "comedy",
    "family",
-   "romance"
+   "international",
+   "romance",
+   "sequel",
+   "wedding"
   ],
   "keywords": [
    "armenia",

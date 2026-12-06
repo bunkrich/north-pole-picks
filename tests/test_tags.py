@@ -198,6 +198,17 @@ class InData(unittest.TestCase):
         self.check(16716, "hallmark", False)        # A Christmas Carol (1999), TNT
         self.check(13382, "musical")                # Rudolph (1964), via curation
         self.check(9479, "horror", False)           # The Nightmare Before Christmas
+        self.check(9479, "stop-motion")             # The Nightmare Before Christmas
+        self.check(11661, "history")                # Joyeux Noel
+        self.check(562, "crime")                    # Die Hard
+        self.check(627471, "sequel", False)         # Christmas 9 to 5 (not a part 5)
+        self.check(772, "sequel")                   # Home Alone 2
+        self.check(13376, "hanukkah")               # Eight Crazy Nights
+        self.check(28904, "dogs")                   # The Dog Who Saved Christmas
+        self.check(927, "dogs", False)              # Gremlins (a mogwai isn't a pet dog)
+        self.check(883936, "lgbtq")                 # Under the Christmas Tree (TMDB has no LGBT keyword)
+        self.check(15250, "black-leads")            # This Christmas (hand-picked)
+        self.check(744939, "latino-leads")          # Feliz NaviDAD (hand-picked)
         self.check(1581, "swap")                    # The Holiday
         self.check(1588626, "time-loop")            # In a Holidaze
         self.check(1585, "time-loop", False)        # It's a Wonderful Life

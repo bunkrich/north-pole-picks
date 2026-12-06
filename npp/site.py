@@ -42,10 +42,11 @@ def asset(name: str) -> str:
 # "All" clears every row. Origins (Hallmark, Lifetime...) are OR-ed in the browser, everything else AND-ed.
 VIBE_ROWS = (
     ("What kind?", ("comedy", "romance", "animated", "hallmark", "lifetime", "netflix-original", "gaf", "theatrical", "classic",
-                    "musical", "drama", "magic", "action", "horror", "thriller", "mystery", "concert", "documentary")),
+                    "musical", "drama", "magic", "adventure", "action", "scifi", "horror", "thriller", "mystery", "crime",
+                    "history", "western", "stop-motion", "concert", "documentary", "international")),
     ("Mood and who's watching", ("cozy", "kids", "family", "date-night", "tearjerker", "spooky", "grown-ups", "short")),
     ("What happens", ("santa", "carol", "small-town", "royal", "fake-dating", "swap", "time-loop", "snowed-in",
-                      "faith", "lgbtq")),
+                      "wedding", "dogs", "true-story", "sequel", "faith", "hanukkah", "lgbtq", "black-leads", "latino-leads")),
 )
 VIBE_LABELS = {
     "comedy": "Comedy", "romance": "Romance", "animated": "Animated", "hallmark": "Hallmark", "lifetime": "Lifetime",
@@ -57,6 +58,10 @@ VIBE_LABELS = {
     "santa": "Santa", "carol": "A Christmas Carol", "small-town": "Small town", "royal": "Royal romance",
     "fake-dating": "Fake dating", "swap": "Swaps & switches", "time-loop": "Time loops & time travel",
     "snowed-in": "Snowed in & stranded", "faith": "Faith & Nativity", "lgbtq": "LGBTQ+",
+    "adventure": "Adventure", "scifi": "Sci-fi", "crime": "Crime & heists", "history": "War & history",
+    "western": "Westerns & ranches", "stop-motion": "Stop-motion", "international": "International",
+    "wedding": "Weddings", "dogs": "Dogs & pets", "true-story": "True stories", "sequel": "Sequels",
+    "hanukkah": "Hanukkah & interfaith", "black-leads": "Black leads", "latino-leads": "Latino leads",
 }
 
 # Streaming services people actually pay for, as 1-tap filters. TMDB lists every channel variant
@@ -859,9 +864,16 @@ VIBE_TITLES = {"classic": "Classic Christmas Movies (Before 1975)", "netflix-ori
                "royal": "Royal Christmas Romance Movies", "fake-dating": "Fake-Dating Christmas Romances",
                "swap": "Christmas Swap and Switch Movies", "time-loop": "Christmas Time-Loop and Time-Travel Movies",
                "snowed-in": "Snowed-In Christmas Movies", "faith": "Faith-Based Christmas Movies",
-               "lgbtq": "LGBTQ+ Christmas Movies"}
+               "lgbtq": "LGBTQ+ Christmas Movies",
+               "adventure": "Christmas Adventure Movies", "scifi": "Sci-Fi Christmas Movies",
+               "crime": "Christmas Crime and Heist Movies", "history": "Christmas War and History Movies",
+               "western": "Christmas Westerns and Ranch Movies", "stop-motion": "Stop-Motion Christmas Movies and Specials",
+               "international": "International Christmas Movies", "wedding": "Christmas Wedding Movies",
+               "dogs": "Christmas Movies with Dogs and Pets", "true-story": "Christmas Movies Based on True Stories",
+               "sequel": "Christmas Movie Sequels", "hanukkah": "Hanukkah and Interfaith Holiday Movies",
+               "black-leads": "Christmas Movies with Black Leads", "latino-leads": "Christmas Movies with Latino Leads"}
 # Words a list page's "Best ..." heading keeps capitalised (names, not ordinary words)
-KEEP_CASE = ("Great American Family", "A Christmas Carol", "Christmas", "Hallmark", "Lifetime", "Netflix", "Santa", "Claus",
+KEEP_CASE = ("Great American Family", "Black", "Latino", "Hanukkah", "Sci-Fi", "A Christmas Carol", "Christmas", "Hallmark", "Lifetime", "Netflix", "Santa", "Claus",
              "LGBTQ+")
 DECADES = range(1900, 2030, 10)   # /best/1990s/ etc.; a decade with fewer than LIST_MIN movies is skipped
 LIST_MIN = 6     # skip a list page with fewer movies than this
