@@ -4,7 +4,10 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import airings, catalog, changes, pipeline, seasons, site
+import os
+
+from . import airings, catalog, changes, leaving, pipeline, seasons, site
+from .http import Http
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -28,6 +31,10 @@ def main(argv: list[str] | None = None) -> int:
         stats["streaming_changes"] = len(events)
         if dropped:
             stats["streaming_changes_dropped"] = dropped
+        # advance "leaving Netflix Dec 31" dates (Streaming Availability API, free plan: 1,000 requests a month)
+        sa = Http(pipeline.CACHE / "leaving", ttl_seconds=20 * 3600, min_interval=0.5)
+        stats |= leaving.run(sa, os.environ.get("SA_RAPIDAPI_KEY", "").strip(), records, pipeline.LEAVING,
+                             seasons.today_us())
         entry = pipeline.run_entry(old, records, stats)
         pipeline.append_run(entry)
         catalog.save(pipeline.CATALOG, records)

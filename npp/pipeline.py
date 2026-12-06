@@ -28,6 +28,7 @@ CURATION = DATA / "curation.json"
 CACHE = ROOT / ".cache"
 RUNLOG = DATA / "runs.jsonl"
 CHANGES = DATA / "changes.json"   # streaming arrivals/departures we observed (npp/changes.py)
+LEAVING = DATA / "leaving.json"   # advance "leaving Netflix Dec 31" dates (npp/leaving.py)
 
 
 def log(msg: str) -> None:

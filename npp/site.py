@@ -21,7 +21,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote_plus
 
-from . import changes, lists, research, seasons
+from . import changes, leaving, lists, research, seasons
 from . import tags as tags_mod
 from .similar import similar
 
@@ -432,11 +432,14 @@ def change_notes(events: list[dict]) -> str:
     """'Arrived on Hulu Dec 2' / 'Left Netflix Dec 3': streaming changes we saw in our own daily data."""
     if not events:
         return ""
-    items = "".join(
-        f'<li class="{e(x["change"])}">{"🆕 Arrived on" if x["change"] == "added" else "👋 Left"} '
-        f'{e(SERVICE_LABELS.get(x["service"], x["service"]))} <span class="muted">{short_date(x["date"])}</span></li>'
-        for x in events)
-    return f'<ul class="moves">{items}</ul>'
+    def item(x: dict) -> str:
+        svc = e(SERVICE_LABELS.get(x["service"], x["service"]))
+        if x["change"] == "leaving":   # advance date from the Streaming Availability API (npp/leaving.py)
+            checked = f' <span class="muted">· checked {short_date(x["checked"])}</span>' if x.get("checked") else ""
+            return f'<li class="leaving">⏳ Scheduled to leave {svc} {short_date(x["date"])}{checked}</li>'
+        return (f'<li class="{e(x["change"])}">{"🆕 Arrived on" if x["change"] == "added" else "👋 Left"} '
+                f'{svc} <span class="muted">{short_date(x["date"])}</span></li>')
+    return f'<ul class="moves">{"".join(item(x) for x in events)}</ul>'
 
 
 def short_date(iso: str) -> str:
@@ -663,6 +666,8 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     if updated:
         watch += (f'<p class="muted small">US streaming availability as of {e(updated)}. Catalogs change often in December, '
                   'so check the service before you settle in.</p>')
+    if any(x["change"] == "leaving" for x in moves or []):
+        watch += f'<p class="muted small">{LEAVING_CREDIT}</p>'
     if p.get("link"):
         watch += (f'<p class="muted"><a href="{e(p["link"])}" rel="noopener" data-track="where-to-watch" '
                   f'data-movie="{e(m["id"])}">Check watch options via TMDB / JustWatch</a></p>')
@@ -775,13 +780,19 @@ earned. We record only which movies each list names, never the lists' order or w
 <em>The Muppet Christmas Carol</em> should rank near the top, classics like <em>It's a Wonderful Life</em> and
 <em>A Charlie Brown Christmas</em> should stay there, and duds like <em>Home Alone 4</em> should sink. That benchmark runs
 as a test every time the data refreshes, so the ranking can't quietly drift.</p>
+<h2>Where to watch</h2>
+<p>Where each movie streams, rents and sells in the US comes from <a href="https://www.justwatch.com">JustWatch</a>, via
+TMDB, and we check it every day in December. "Just added" and "just left" notes are changes we saw in our own daily check.
+"Scheduled to leave" dates come from the <a href="{leaving_url}" rel="noopener">{leaving_name}</a>, and we only show one
+while our own data still lists the movie on that service.</p>
 <h2>Confidence</h2>
 <p><b>High</b> means three or more rating sources and 5,000+ votes. <b>Medium</b> means two sources and 300+ votes.
 Everything else is <b>low</b>, so treat it as a rough guide.</p>
 <p class="muted">Built by Brent Unkrich. Movie data and ratings are refreshed regularly throughout December.</p>
 </main>"""
     body = (body.replace("{nlists}", str(len(scoring))).replace("{sources}", sources)
-            .replace("{checked}", e(listed.get("checked", ""))))
+            .replace("{checked}", e(listed.get("checked", "")))
+            .replace("{leaving_url}", leaving.CREDIT_URL).replace("{leaving_name}", leaving.CREDIT_NAME))
     return page("How the Picks Score Works · North Pole Picks",
                 "How North Pole Picks combines audience ratings, critics, rating popularity and best-of lists into one score.",
                 "/about/", body)
@@ -845,7 +856,28 @@ def moves_section(events: list[dict], by_tmdb: dict[int, dict], n: int = 30) -> 
             f'so this isn\'t a "leaving soon" list.</p><ul class="moves list">{items}</ul></section>')
 
 
-def new_page(movies: list[dict], today: date, archive: list[int], moves: list[dict] | None = None) -> str:
+LEAVING_CREDIT = (f'Leaving dates from the <a href="{leaving.CREDIT_URL}" rel="noopener">{leaving.CREDIT_NAME}</a>.')
+
+
+def leaving_section(items: list[dict], by_tmdb: dict[int, dict], n: int = 40) -> str:
+    """/new/: movies scheduled to leave a big streaming service soon, soonest first."""
+    rows = [(x, by_tmdb[x["tmdb_id"]]) for x in items if x["tmdb_id"] in by_tmdb][:n]
+    if not rows:
+        return ""
+    items_html = "".join(
+        f'<li class="leaving"><span class="muted">{short_date(x["date"])}</span> '
+        f'<a href="/movie/{e(m["id"])}/" data-track="open-leaving">{e(m["title"])}</a> '
+        f'leaves {e(SERVICE_LABELS.get(x["service"], x["service"]))}</li>'
+        for x, m in rows)
+    checked = f' Checked {short_date(rows[0][0]["checked"])}.' if rows[0][0].get("checked") else ""
+    return (f'<section class="wrap" id="leaving"><h2>⏳ Leaving streaming soon</h2><p class="muted small">Christmas movies '
+            f'scheduled to leave a major US streaming service in the next few weeks, soonest first. Services sometimes '
+            f'change plans, so check before you count on it.{checked} {LEAVING_CREDIT}</p>'
+            f'<ul class="moves list">{items_html}</ul></section>')
+
+
+def new_page(movies: list[dict], today: date, archive: list[int], moves: list[dict] | None = None,
+             gone: list[dict] | None = None) -> str:
     """/new/: this season. Upcoming (soonest first) on top, then everything out so far (newest first)."""
     season = seasons.current_season(today)
     upcoming, out = seasons.split_season(movies, season, today)
@@ -865,6 +897,7 @@ def new_page(movies: list[dict], today: date, archive: list[int], moves: list[di
   {how_filter(upcoming + out)}
 </section>
 {soon}{now}{empty}
+{leaving_section(gone or [], {m["tmdb_id"]: m for m in movies})}
 {moves_section(moves or [], {m["tmdb_id"]: m for m in movies})}
 </main>"""
     title = f"New Christmas Movies {season}: Premieres & Where to Watch"
@@ -1199,10 +1232,11 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     (out / "index.html").write_text(index_page(movies, updated, today))
     (out / "new").mkdir(exist_ok=True)
     moves = changes.recent(changes.load(ROOT / "data" / "changes.json"), today)
+    gone = [x | {"change": "leaving"} for x in leaving.upcoming(leaving.load(ROOT / "data" / "leaving.json"), today)]
     moves_by: dict[int, list[dict]] = {}
-    for x in moves:
+    for x in gone + moves:
         moves_by.setdefault(x["tmdb_id"], []).append(x)
-    (out / "new" / "index.html").write_text(new_page(movies, today, archive, moves))
+    (out / "new" / "index.html").write_text(new_page(movies, today, archive, moves, gone))
     for y in archive:
         (out / "new" / str(y)).mkdir(parents=True, exist_ok=True)
         (out / "new" / str(y) / "index.html").write_text(season_page(movies, y, season, archive))
