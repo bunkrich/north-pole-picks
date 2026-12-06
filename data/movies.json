@@ -18636,6 +18636,7 @@
    "family",
    "international",
    "kids",
+   "latino-leads",
    "magic",
    "santa",
    "theatrical"
@@ -75435,7 +75436,8 @@
    "comedy",
    "crime",
    "drama",
-   "international"
+   "international",
+   "latino-leads"
   ],
   "keywords": [
    "bank robber",
@@ -80085,7 +80087,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "international"
+   "international",
+   "latino-leads"
   ],
   "keywords": [
    "christmas"
@@ -105231,6 +105234,7 @@
   "vibes": [
    "drama",
    "international",
+   "latino-leads",
    "thriller"
   ],
   "keywords": [
@@ -128427,6 +128431,7 @@
    "cozy",
    "drama",
    "international",
+   "latino-leads",
    "small-town"
   ],
   "keywords": [
@@ -155412,6 +155417,7 @@
   "vibes": [
    "comedy",
    "international",
+   "latino-leads",
    "short"
   ],
   "keywords": [
@@ -162100,6 +162106,7 @@
    "crime",
    "drama",
    "international",
+   "latino-leads",
    "theatrical",
    "true-story"
   ],
@@ -169717,7 +169724,8 @@
   "vibes": [
    "comedy",
    "family",
-   "international"
+   "international",
+   "latino-leads"
   ],
   "keywords": [
    "christmas"
@@ -183717,6 +183725,7 @@
    "comedy",
    "drama",
    "international",
+   "latino-leads",
    "musical"
   ],
   "keywords": [
@@ -194815,7 +194824,8 @@
   "vibes": [
    "comedy",
    "drama",
-   "international"
+   "international",
+   "latino-leads"
   ],
   "keywords": [
    "beach",
@@ -202762,6 +202772,7 @@
    "comedy",
    "crime",
    "international",
+   "latino-leads",
    "santa"
   ],
   "keywords": [
@@ -217564,6 +217575,7 @@
    "animated",
    "international",
    "kids",
+   "latino-leads",
    "stop-motion"
   ],
   "keywords": [
@@ -228613,6 +228625,7 @@
    "family",
    "international",
    "kids",
+   "latino-leads",
    "magic"
   ],
   "keywords": [
@@ -234837,7 +234850,8 @@
   ],
   "vibes": [
    "comedy",
-   "international"
+   "international",
+   "latino-leads"
   ],
   "keywords": [
    "christmas",
@@ -254021,6 +254035,7 @@
   "vibes": [
    "comedy",
    "international",
+   "latino-leads",
    "netflix-original"
   ],
   "keywords": [
@@ -260806,6 +260821,7 @@
    "animated",
    "international",
    "kids",
+   "latino-leads",
    "short"
   ],
   "keywords": [
@@ -282174,6 +282190,7 @@
    "family",
    "international",
    "kids",
+   "latino-leads",
    "magic"
   ],
   "keywords": [
@@ -287598,6 +287615,7 @@
    "date-night",
    "grown-ups",
    "international",
+   "latino-leads",
    "netflix-original",
    "romance"
   ],
@@ -289616,6 +289634,7 @@
    "comedy",
    "family",
    "international",
+   "latino-leads",
    "netflix-original"
   ],
   "keywords": [
@@ -290032,6 +290051,7 @@
    "comedy",
    "family",
    "international",
+   "latino-leads",
    "santa"
   ],
   "keywords": [
@@ -290122,7 +290142,8 @@
   ],
   "vibes": [
    "comedy",
-   "international"
+   "international",
+   "latino-leads"
   ],
   "keywords": [
    "christmas"
@@ -291119,7 +291140,8 @@
    "adventure",
    "family",
    "international",
-   "kids"
+   "kids",
+   "latino-leads"
   ],
   "keywords": [
    "adventure",
@@ -292895,6 +292917,7 @@
    "comedy",
    "horror",
    "international",
+   "latino-leads",
    "magic",
    "santa",
    "spooky"
@@ -295855,7 +295878,8 @@
   "vibes": [
    "comedy",
    "drama",
-   "international"
+   "international",
+   "latino-leads"
   ],
   "keywords": [
    "christmas",
@@ -320519,6 +320543,7 @@
    "family",
    "international",
    "kids",
+   "latino-leads",
    "santa"
   ],
   "keywords": [
@@ -322346,6 +322371,7 @@
    "grown-ups",
    "horror",
    "international",
+   "latino-leads",
    "small-town",
    "spooky"
   ],
@@ -331459,7 +331485,8 @@
   ],
   "vibes": [
    "comedy",
-   "international"
+   "international",
+   "latino-leads"
   ],
   "keywords": [
    "christmas",
@@ -343972,7 +343999,8 @@
   "vibes": [
    "comedy",
    "cozy",
-   "international"
+   "international",
+   "latino-leads"
   ],
   "keywords": [
    "based on novel or book",
@@ -346635,6 +346663,7 @@
    "family",
    "international",
    "kids",
+   "latino-leads",
    "magic",
    "musical"
   ],
@@ -347098,6 +347127,7 @@
    "date-night",
    "drama",
    "international",
+   "latino-leads",
    "lgbtq",
    "romance"
   ],
