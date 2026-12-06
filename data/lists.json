@@ -1,5 +1,5 @@
 {
- "_about": "Best-of lists used for the Buzz bonus and the catalog coverage check. Only titles and years are stored (facts about which movies each list names), never the lists' text or rankings; the site shows a count and links to the sources. tmdb pins a title whose list name differs from TMDB's. skip = on the list but out of scope, with why. coverage_only lists are checked for missing movies but don't count toward Buzz.",
+ "_about": "Best-of lists used for the Buzz bonus and the catalog coverage check. Only titles and years are stored (facts about which movies each list names), never the lists' text or rankings; the site shows a count and links to the sources. tmdb pins a title whose list name differs from TMDB's; imdb pins one TMDB search hides. skip = on the list but out of scope, with why. coverage_only lists are checked for missing movies but don't count toward Buzz.",
  "checked": "2026-12-04",
  "lists": [
   {
@@ -961,7 +961,7 @@
     {"title": "Die Hard", "year": 1988},
     {"title": "Elf", "year": 2003},
     {"title": "Fanny and Alexander", "year": 1982},
-    {"title": "Female Trouble", "year": 1974},
+    {"title": "Female Trouble", "year": 1974, "imdb": "tt0071508"},
     {"title": "Gasman", "year": 1998, "skip": "short film (under 20 minutes)"},
     {"title": "Gremlins", "year": 1984},
     {"title": "It's a Wonderful Life", "year": 1946},

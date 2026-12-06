@@ -58,6 +58,10 @@ class TMDB:
                    and abs(int(m["release_date"][:4]) - year) <= 1]
         return res
 
+    def find_imdb(self, imdb_id: str) -> list[dict]:
+        """TMDB movies for an IMDb id (for list titles TMDB search hides, e.g. adult-flagged cult films)."""
+        return self.get(f"/find/{imdb_id}", external_source="imdb_id").get("movie_results", [])
+
     def details(self, tmdb_id: int) -> dict:
         return self.get(f"/movie/{tmdb_id}", language="en-US",
                         append_to_response="external_ids,keywords,release_dates,watch/providers,videos")

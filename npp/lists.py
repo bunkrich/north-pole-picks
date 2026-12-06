@@ -55,7 +55,7 @@ def wanted(data: dict) -> list[dict]:
             if item.get("skip"):
                 continue
             key = (item["tmdb"],) if item.get("tmdb") else (norm(item["title"]), item.get("year"))
-            entry = out.setdefault(key, {k: v for k, v in item.items() if k in ("title", "year", "tmdb")} | {"lists": []})
+            entry = out.setdefault(key, {k: v for k, v in item.items() if k in ("title", "year", "tmdb", "imdb")} | {"lists": []})
             if L["id"] not in entry["lists"]:
                 entry["lists"].append(L["id"])
     return list(out.values())

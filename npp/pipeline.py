@@ -118,7 +118,8 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     missing, _ = lists.apply([catalog.build_record(d) for d in details], listed)
     from_lists, have = [], {d.get("id") for d in details}
     for item in missing:
-        tid = item.get("tmdb") or lists.pick(tmdb.search(item["title"], item.get("year")), item["title"])
+        found = tmdb.find_imdb(item["imdb"]) if item.get("imdb") else tmdb.search(item["title"], item.get("year"))
+        tid = item.get("tmdb") or lists.pick(found, item["title"])
         if not tid or tid in exclude or tid in candidates:
             continue
         candidates[tid] = {"id": tid}
