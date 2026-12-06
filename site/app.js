@@ -15,13 +15,15 @@
   const IMG = "https://image.tmdb.org/t/p";
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
   const runtime = (m) => !m ? "" : `${Math.floor(m / 60) ? Math.floor(m / 60) + "h" : ""}${m % 60 ? (m >= 60 ? " " : "") + (m % 60) + "m" : ""}`;
+  // Same rule as npp/site.py placeholder(): sum of the id's code points picks one of six designs
+  const placeholder = (r) => `<div class="poster ph ph-${[...String(r.id)].reduce((n, c) => n + c.codePointAt(0), 0) % 6}" role="img" aria-label="${esc(r.y ? `${r.t} (${r.y})` : r.t)}"><span class="ph-t">${esc(r.t)}</span>${r.y ? `<span class="ph-y">${esc(r.y)}</span>` : ""}<span class="ph-b">North Pole Picks</span></div>`;
   function makeCard(r) {
     const a = document.createElement("a");
     a.className = "card"; a.href = `/movie/${r.id}/`;
     a.dataset.id = r.id; a.dataset.track = "open-movie"; a.dataset.movie = r.id;
     const art = r.p
       ? `<img class="poster" src="${IMG}/w342${esc(r.p)}" srcset="${IMG}/w185${esc(r.p)} 185w, ${IMG}/w342${esc(r.p)} 342w, ${IMG}/w500${esc(r.p)} 500w" sizes="(max-width:600px) 45vw, 200px" width="342" height="513" alt="${esc(r.t)} poster" loading="lazy" decoding="async">`
-      : `<div class="poster ph" role="img" aria-label="${esc(r.t)}"><span>${esc(r.t)}</span></div>`;
+      : placeholder(r);
     const tier = r.s >= 75 ? "hi" : r.s >= 60 ? "mid" : "lo";
     const badge = r.s == null ? "" : `<span class="score ${tier}" title="Picks Score">${r.s}</span>`;
     const meta = [r.y, runtime(r.rt), r.c].filter(Boolean).join(" · ");

@@ -72,9 +72,21 @@ def runtime(mins: int | None) -> str:
     return f"{h}h {m}m" if h and m else f"{h}h" if h else f"{m}m"
 
 
-def poster(path: str | None, title: str, size: str = "card") -> str:
+PLACEHOLDER_STYLES = 6  # ph-0 … ph-5 in style.css; app.js picks with the same sum-of-code-points rule
+
+
+def placeholder(title: str, year: int | str | None = None, key: str | None = None) -> str:
+    """Stand-in art for a movie without a poster: one of six holiday designs, fixed per movie."""
+    n = sum(map(ord, str(key or title))) % PLACEHOLDER_STYLES
+    label = f"{title} ({year})" if year else title
+    yr = f'<span class="ph-y">{e(year)}</span>' if year else ""
+    return (f'<div class="poster ph ph-{n}" role="img" aria-label="{e(label)}">'
+            f'<span class="ph-t">{e(title)}</span>{yr}<span class="ph-b">North Pole Picks</span></div>')
+
+
+def poster(path: str | None, title: str, size: str = "card", year: int | str | None = None, key: str | None = None) -> str:
     if not path:
-        return f'<div class="poster ph" role="img" aria-label="{e(title)}"><span>{e(title)}</span></div>'
+        return placeholder(title, year, key)
     sizes = "(max-width:600px) 45vw, 200px" if size == "card" else "(max-width:600px) 40vw, 300px"
     loading = 'loading="lazy" decoding="async"' if size == "card" else 'fetchpriority="high"'
     return (f'<img class="poster" src="{IMG}/w342{e(path)}" srcset="{IMG}/w185{e(path)} 185w, {IMG}/w342{e(path)} 342w, '
@@ -201,7 +213,7 @@ def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: boo
         how = f' data-how="{e((m.get("premiere") or {}).get("how") or "other")}"'
     badge = '<span class="score new" title="Too new to score">New</span>' if fresh else score_badge(m.get("score"))
     return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="{e(track)}" data-movie="{e(m["id"])}"{how}>'
-            f'<div class="art">{poster(m["poster"], m["title"])}{badge}</div>'
+            f'<div class="art">{poster(m["poster"], m["title"], year=m.get("year"), key=m["id"])}{badge}</div>'
             f'<h3>{f"<span class=rank>{rank}.</span> " if rank else ""}{e(m["title"])}</h3><p class="meta">{e(meta_line(m) if meta is None else meta)}</p>{on}</a>')
 
 
@@ -427,7 +439,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     body = f"""<main class="movie">
 <div class="backdrop"{backdrop}></div>
 <article class="wrap mv">
-  <div class="mv-art">{poster(m["poster"], m["title"], "hero")}</div>
+  <div class="mv-art">{poster(m["poster"], m["title"], "hero", m.get("year"), m["id"])}</div>
   <div class="mv-head">
     <h1>{e(m["title"])}</h1>
     <p class="meta">{e(meta_line(m))}{" · " + e(", ".join(m["genres"][:3])) if m["genres"] else ""}</p>

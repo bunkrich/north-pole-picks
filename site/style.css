@@ -56,7 +56,36 @@ img{display:block;max-width:100%}
 .art{position:relative}
 .poster{width:100%;aspect-ratio:2/3;height:auto;object-fit:cover;border-radius:var(--r);background:var(--bg2);box-shadow:0 1px 2px rgba(0,0,0,.12),0 6px 18px rgba(0,0,0,.10);transition:transform .2s}
 .card:hover .poster{transform:translateY(-3px)}
-.poster.ph{display:grid;place-items:center;padding:12px;text-align:center;color:var(--mut);font-weight:600;font-size:14px}
+/* no-poster art: six holiday designs, pure CSS (no downloads), chosen per movie so a row never repeats one look */
+.poster.ph{position:relative;overflow:hidden;isolation:isolate;container-type:inline-size;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12% 10%;text-align:center;color:#fff8ec}
+.ph-t{font:700 clamp(14px,10.5cqi,34px)/1.12 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;letter-spacing:-.01em;text-wrap:balance;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden;text-shadow:0 1px 10px rgba(0,0,0,.25)}
+.ph-y{font:600 clamp(11px,6.5cqi,18px)/1 var(--font);letter-spacing:.14em;opacity:.85}
+.ph-b{position:absolute;bottom:6%;left:0;right:0;font:700 clamp(8px,4.2cqi,12px)/1 var(--font);letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+.ph::before,.ph::after{content:"";position:absolute;z-index:-1;pointer-events:none}
+/* labeled designs: title sits on a cream card */
+.ph-0 .ph-t,.ph-2 .ph-t,.ph-4 .ph-t{background:#fff8ec;color:#7d1020;padding:.45em .6em;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.25);text-shadow:none}
+/* 0 · tartan */
+.ph-0{background:repeating-linear-gradient(90deg,transparent 0 22%,rgba(10,60,35,.55) 22% 34%,transparent 34% 40%,rgba(255,255,255,.18) 40% 42%,transparent 42% 50%),repeating-linear-gradient(0deg,transparent 0 22%,rgba(10,60,35,.55) 22% 34%,transparent 34% 40%,rgba(255,255,255,.18) 40% 42%,transparent 42% 50%),#b3192f;background-size:46% 31%}
+/* 1 · snowy night */
+.ph-1{background:radial-gradient(circle,#fff 0 1.2px,transparent 1.8px) 3px 5px/23px 29px,radial-gradient(circle,rgba(255,255,255,.7) 0 .9px,transparent 1.4px) 13px 2px/17px 13px,radial-gradient(circle,rgba(255,255,255,.5) 0 .7px,transparent 1.2px) 7px 11px/31px 19px,linear-gradient(#0b1a3a,#23407a 75%,#3a5a9a)}
+.ph-1::before,.ph-5::after{left:50%;top:44%;width:120%;height:45%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(8,16,40,.75),transparent)}
+.ph-5::after{background:radial-gradient(closest-side,rgba(40,5,15,.7),transparent)}
+.ph-1::after{left:-20%;right:-20%;bottom:-18%;height:34%;border-radius:50%;background:#f3f6fb;box-shadow:0 -6px 24px rgba(255,255,255,.35)}
+.ph-1 .ph-b{color:#23407a;opacity:.8}
+/* 2 · candy cane */
+.ph-2{background:repeating-linear-gradient(135deg,#d6283f 0 14px,#fff6f0 14px 28px)}
+.ph-2 .ph-y,.ph-2 .ph-b{background:#d6283f;padding:3px 8px;border-radius:99px;opacity:1}
+.ph-2 .ph-b{left:50%;right:auto;transform:translateX(-50%);white-space:nowrap}
+/* 3 · evergreen + gold */
+.ph-3{background:radial-gradient(120% 80% at 50% 0,#1f6b46,#0c3524 70%);color:#f3d27a}
+.ph-3::before{left:50%;top:6%;width:62%;aspect-ratio:3/4;transform:translateX(-50%);background:rgba(255,255,255,.07);clip-path:polygon(50% 0,72% 30%,62% 30%,84% 60%,70% 60%,96% 92%,4% 92%,30% 60%,16% 60%,38% 30%,28% 30%)}
+.ph-3::after{left:50%;top:3%;width:10%;aspect-ratio:1;transform:translateX(-50%);background:#f3d27a;opacity:.7;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+/* 4 · gift wrap */
+.ph-4{background:linear-gradient(90deg,transparent 44%,#e8b94a 44% 56%,transparent 56%),linear-gradient(0deg,transparent 58%,#e8b94a 58% 66%,transparent 66%),radial-gradient(circle,rgba(255,255,255,.12) 0 2px,transparent 2.5px) 0 0/16px 16px,#9e1428}
+.ph-4 .ph-y{color:#fff3c4}
+/* 5 · starry burgundy */
+.ph-5{background:radial-gradient(circle,#f3d27a 0 1px,transparent 1.6px) 0 0/18px 18px,radial-gradient(circle,rgba(243,210,122,.5) 0 .8px,transparent 1.3px) 9px 9px/18px 18px,linear-gradient(160deg,#5c0f22,#2a0712);color:#ffe9b0}
+.ph-5::before{left:50%;top:50%;width:85%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(243,210,122,.28),transparent 65%)}
 .card h3{margin:10px 0 0;font-size:15px;line-height:1.3;font-weight:650}
 .card .meta{margin:2px 0 0;color:var(--mut);font-size:13px}
 .card .on{margin-top:4px;font-size:12.5px;font-weight:600;color:var(--hi)}
