@@ -8623,7 +8623,7 @@
   "secretly": false,
   "score": {
    "picks": 31,
-   "audience": 62,
+   "audience": 63,
    "critics": null,
    "crowd": 0,
    "confidence": "medium",
@@ -21008,7 +21008,7 @@
   "secretly": false,
   "score": {
    "picks": 38,
-   "audience": 61,
+   "audience": 62,
    "critics": null,
    "crowd": 15,
    "confidence": "medium",
@@ -23624,6 +23624,107 @@
    "critics": 0,
    "crowd": 13,
    "confidence": "medium",
+   "audience_only": false
+  },
+  "featured": true
+ },
+ {
+  "id": "female-trouble-1976",
+  "tmdb_id": 14267,
+  "imdb_id": "tt0072979",
+  "title": "Female Trouble",
+  "original_title": "Female Trouble",
+  "lang": "en",
+  "year": 1976,
+  "release_date": "1976-02-15",
+  "premiere": null,
+  "runtime": 98,
+  "certification": null,
+  "advisories": [],
+  "overview": "Teenage delinquent Dawn Davenport, incensed after her parents do not give her the cha-cha heels she wanted for Christmas, runs away from home. After an illegitimate child and hairstylist husband bring her more misery, she's enticed into a life of crime when the owners of her husband's salon promise her fame and fortune.",
+  "tagline": "Nice girls don't wear cha-cha heels.",
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "vibes": [
+   "comedy",
+   "crime",
+   "lgbtq"
+  ],
+  "keywords": [
+   "acid",
+   "black humor",
+   "campy",
+   "delinquent",
+   "drag",
+   "gay theme",
+   "hitchhiking",
+   "juvenile delinquent",
+   "parent child relationship",
+   "rape",
+   "run away"
+  ],
+  "poster": "/cqhIufhoORDMuFKEinV1IIYUBxD.jpg",
+  "backdrop": "/utsFSjBd6Ai56BwFB8s80S1a9bC.jpg",
+  "trailer": "jlNnzoOiFq8",
+  "director": "John Waters",
+  "studios": [
+   "Dreamland"
+  ],
+  "popularity": 2.05,
+  "ratings": {
+   "tmdb": {
+    "value": 6.918,
+    "votes": 243
+   },
+   "imdb": {
+    "value": 7.1,
+    "votes": 10935
+   },
+   "rt": {
+    "value": 90
+   }
+  },
+  "providers": {
+   "link": "https://www.themoviedb.org/movie/14267-female-trouble/watch?locale=US",
+   "flatrate": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    {
+     "id": 7,
+     "name": "Fandango At Home",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ],
+   "buy": [
+    {
+     "id": 3,
+     "name": "Google Play Movies",
+     "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+    },
+    {
+     "id": 192,
+     "name": "YouTube",
+     "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+    },
+    {
+     "id": 7,
+     "name": "Fandango At Home",
+     "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+    }
+   ]
+  },
+  "broadcaster": [],
+  "release": null,
+  "secretly": false,
+  "score": {
+   "picks": 59,
+   "audience": 68,
+   "critics": 90,
+   "crowd": 35,
+   "confidence": "high",
    "audience_only": false
   },
   "featured": true
@@ -43464,7 +43565,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 60,
+   "audience": 61,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -145846,7 +145947,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 60,
+   "audience": 61,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -204529,7 +204630,7 @@
   "release": null,
   "secretly": false,
   "score": {
-   "picks": 30,
+   "picks": 31,
    "audience": 61,
    "critics": null,
    "crowd": 0,
@@ -262489,7 +262590,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 60,
+   "audience": 61,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -300418,7 +300519,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 60,
+   "audience": 61,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -317690,7 +317791,7 @@
   "secretly": false,
   "score": {
    "picks": 31,
-   "audience": 61,
+   "audience": 62,
    "critics": null,
    "crowd": 0,
    "confidence": "medium",
