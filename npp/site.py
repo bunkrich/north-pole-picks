@@ -172,7 +172,7 @@ def ld_json(data: dict) -> str:
 
 
 def page(title: str, desc: str, path: str, body: str, *, image: str | None = None, jsonld: dict | list | None = None,
-         scripts: str = "", noindex: bool = False, og_type: str = "website") -> str:
+         scripts: str = "", noindex: bool = False, og_type: str = "website", head: str = "") -> str:
     # Pages without their own image (home, about, 404) use the site card from tools/share_image.py.
     if image:
         og = f'<meta property="og:image" content="{e(image)}">'
@@ -199,7 +199,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://image.tmdb.org">
-<link rel="stylesheet" href="{asset("style.css")}">
+<link rel="stylesheet" href="{asset("style.css")}">{head}
 {ld}
 </head>
 <body>
@@ -292,6 +292,7 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
   <h1>Every Christmas movie, ranked.</h1>
   <p>One score from audience ratings, critics, rating popularity and best-of lists, plus where to stream it in the US.
   {len(main):,} movies, updated {e(updated)}.</p>
+  <a class="cta" href="/match/" data-track="match-cta">Not sure what to watch? <b>Take the Matchmaker quiz</b> ›</a>
 </section>
 <section id="browse" class="wrap finder">
   <div class="tools">
@@ -1226,6 +1227,11 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     from . import airings, ontv   # the "on TV right now" page (data/airings.json, refreshed twice a day)
     (out / "on-tv").mkdir(exist_ok=True)
     (out / "on-tv" / "index.html").write_text(ontv.ontv_page(movies, airings.load(), today))
+    from . import quiz   # the Matchmaker quiz: dist/quiz.json + /match/ (site/match.js runs it)
+    qdata = quiz.quiz_json(movies)
+    (out / "quiz.json").write_text(qdata)
+    (out / "match").mkdir(exist_ok=True)
+    (out / "match" / "index.html").write_text(quiz.match_page(qdata, targets))
     ranks = movie_ranks(movies, targets)
     extras = research.build(movies, today=today)
     hubs = research.place_pages(movies, extras)
@@ -1244,7 +1250,7 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today,
                                                  moves_by.get(m["tmdb_id"]), ranks.get(m["id"]), extras.get(m["id"]),
                                                  places, tv_checked))
-    urls = ([f"{BASE_URL}/", f"{BASE_URL}/on-tv/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
+    urls = ([f"{BASE_URL}/", f"{BASE_URL}/match/", f"{BASE_URL}/on-tv/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
             + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in targets]
             + [f"{BASE_URL}/movies/"] + [f"{BASE_URL}/movies/{k}/" for k in groups]
             + ([f"{BASE_URL}/set-in/"] + [f"{BASE_URL}/set-in/{s}/" for s, _, _ in summary] if summary else [])
