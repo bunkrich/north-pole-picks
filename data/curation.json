@@ -212,7 +212,8 @@
   "956920": "There's Something in the Barn",
   "169644": "Stalled",
   "495151": "Doctor Who: Twice Upon a Time",
-  "91417": "Dragons: Gift of the Night Fury"
+  "91417": "Dragons: Gift of the Night Fury",
+  "1537084": "Three Wisest Men (2025): Hallmark Christmas original, plot summary never says Christmas"
  },
  "include": [
   162
@@ -327,7 +328,8 @@
    "musical"
   ],
   "364067": [
-   "musical"
+   "musical",
+   "netflix-original"
   ],
   "411": [
    "-faith"
@@ -447,7 +449,8 @@
   ],
   "146304": [
    "black-leads",
-   "-wedding"
+   "-wedding",
+   "sequel"
   ],
   "1466266": [
    "black-leads"
@@ -459,7 +462,8 @@
    "black-leads"
   ],
   "1537084": [
-   "-wedding"
+   "-wedding",
+   "sequel"
   ],
   "1547913": [
    "-adventure"
@@ -918,7 +922,117 @@
   ],
   "1638148": [
    "latino-leads"
+  ],
+  "1537081": [
+   "carol"
+  ],
+  "1290287": [
+   "magic"
+  ],
+  "9647": [
+   "carol"
+  ],
+  "364": [
+   "sequel"
+  ],
+  "2064": [
+   "fake-dating"
+  ],
+  "5255": [
+   "musical"
+  ],
+  "13187": [
+   "faith"
+  ],
+  "79113": [
+   "hallmark"
+  ],
+  "431530": [
+   "sequel"
+  ],
+  "57854": [
+   "sequel"
+  ],
+  "51505": [
+   "sequel"
+  ],
+  "96114": [
+   "sequel"
+  ],
+  "25758": [
+   "musical"
+  ],
+  "240906": [
+   "hallmark"
+  ],
+  "348634": [
+   "hallmark"
+  ],
+  "874166": [
+   "hallmark"
+  ],
+  "299579": [
+   "hallmark"
+  ],
+  "339543": [
+   "hallmark"
+  ],
+  "483548": [
+   "hallmark"
   ]
+ },
+ "facts": {
+  "_about": "Reviewed corrections for values TMDB has wrong (npp/pipeline.py apply_facts). Each needs a source. Fields: year, release_date, certification, premiere {date, how, where}, release (theatrical/tv/streaming/video). A year change moves the URL: add the old one to site/_redirects.",
+  "734265": {
+   "certification": "TV-MA",
+   "source": "https://www.netflix.com/title/81086631",
+   "why": "Love Hard: Netflix US rates it TV-MA; TMDB has no US rating"
+  },
+  "615665": {
+   "certification": "TV-MA",
+   "source": "https://www.netflix.com/title/81034553",
+   "why": "Holidate: Netflix US rates it TV-MA; TMDB has no US rating"
+  },
+  "364067": {
+   "premiere": {
+    "date": "2015-12-04",
+    "how": "streaming",
+    "where": "Netflix"
+   },
+   "release": "streaming",
+   "source": "https://media.netflix.com/en/only-on-netflix/80042368",
+   "why": "A Very Murray Christmas: Netflix original special, TMDB files it as a TV Movie"
+  },
+  "15167": {
+   "premiere": {
+    "date": "2001-10-02",
+    "how": "video",
+    "where": null
+   },
+   "source": "https://en.wikipedia.org/wiki/Barbie_in_the_Nutcracker",
+   "why": "Barbie in the Nutcracker: direct-to-video (VHS/DVD Oct 2, 2001), never in theaters"
+  },
+  "13378": {
+   "premiere": {
+    "date": "2004-11-09",
+    "how": "video",
+    "where": null,
+    "digital": "2021-11-16"
+   },
+   "source": "https://en.wikipedia.org/wiki/Mickey%27s_Twice_Upon_a_Christmas",
+   "why": "Mickey's Twice Upon a Christmas: direct-to-video (Walt Disney Home Entertainment, Nov 9, 2004)"
+  },
+  "28042": {
+   "year": 1992,
+   "release_date": "1992-12-01",
+   "premiere": {
+    "date": "1992-12-01",
+    "how": "tv",
+    "where": "CBS"
+   },
+   "source": "https://en.wikipedia.org/wiki/Frosty_Returns",
+   "why": "Frosty Returns: premiered on CBS Dec 1, 1992; TMDB's 1993 date is the VHS release and 1995 a rerun"
+  }
  },
  "aliases": {
   "_about": "Other titles people search for (tmdb id: [titles]). Indexed by site search, never displayed.",

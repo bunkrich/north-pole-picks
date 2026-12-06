@@ -183,6 +183,30 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     return records, stats
 
 
+FACT_FIELDS = {"year", "release_date", "certification", "premiere", "release"}
+
+
+def apply_facts(r: dict, fact: dict) -> None:
+    """Reviewed corrections from data/curation.json "facts", for values TMDB has wrong.
+
+    Each entry names its source, so a fix can be re-checked later. "premiere" replaces TMDB's first US
+    release (date, how, where); "release" wins over the derived release type (a Netflix special that TMDB
+    files as a TV Movie); "year" also moves the movie's URL (the old one is kept as a redirect, see
+    site/_redirects). Applied on every refresh and offline re-score, so a fix can't be lost to new data.
+    """
+    unknown = set(fact) - FACT_FIELDS - {"source", "why"}
+    if unknown:
+        raise ValueError(f"curation facts for {r['tmdb_id']}: unknown field(s) {sorted(unknown)}")
+    if not fact.get("source"):
+        raise ValueError(f"curation facts for {r['tmdb_id']}: every fix needs a source")
+    for key in ("certification", "release_date", "premiere"):
+        if key in fact:
+            r[key] = fact[key]
+    if "year" in fact and fact["year"] != r.get("year"):
+        r["year"] = fact["year"]
+        r["id"] = catalog.slugify(r["title"], r["year"])
+
+
 def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list[dict]:
     """Steps that need no network: curation overrides, best-of lists, scores, and the launch set.
     Returns the best-of list titles still missing from the catalog (for the run log)."""
@@ -191,9 +215,13 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
     feature = {int(i) for i in (*cur.get("feature", {}), *cur.get("approved", {}))}
     missing, on_a_list = lists.apply(records, listed)
     require = cur.get("require_christmas_mention", False)
+    facts = {k: v for k, v in cur.get("facts", {}).items() if not k.startswith("_")}
     for r in records:
+        fact = facts.get(str(r["tmdb_id"]))
+        if fact:
+            apply_facts(r, fact)
         r["vibes"] = tags.derive(r, cur.get("vibes", {}).get(str(r["tmdb_id"])))
-        r["release"] = tags.release_type(r)
+        r["release"] = (fact or {}).get("release") or tags.release_type(r)
         if r["release"] == "theatrical" and "theatrical" not in r["vibes"]:   # curation took it off
             r["release"] = None
         r["secretly"] = str(r["tmdb_id"]) in secretly or (

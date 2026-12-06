@@ -959,6 +959,7 @@
   "vibes": [
    "action",
    "magic",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -5459,6 +5460,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "fake-dating",
    "romance",
    "theatrical"
   ],
@@ -7063,6 +7065,7 @@
    "family",
    "kids",
    "magic",
+   "musical",
    "santa",
    "theatrical"
   ],
@@ -11341,6 +11344,7 @@
    "Drama"
   ],
   "vibes": [
+   "carol",
    "comedy",
    "drama",
    "magic",
@@ -16787,6 +16791,7 @@
    "animated",
    "classic",
    "comedy",
+   "faith",
    "family",
    "kids",
    "short"
@@ -18854,7 +18859,7 @@
   "release_date": "2004-11-09",
   "premiere": {
    "date": "2004-11-09",
-   "how": "theaters",
+   "how": "video",
    "where": null,
    "digital": "2021-11-16"
   },
@@ -18876,8 +18881,7 @@
    "kids",
    "magic",
    "santa",
-   "sequel",
-   "theatrical"
+   "sequel"
   ],
   "keywords": [
    "3d animation",
@@ -18984,7 +18988,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 43,
@@ -23986,8 +23990,8 @@
   "year": 2001,
   "release_date": "2001-09-30",
   "premiere": {
-   "date": "2001-10-01",
-   "how": "theaters",
+   "date": "2001-10-02",
+   "how": "video",
    "where": null
   },
   "runtime": 77,
@@ -24003,8 +24007,7 @@
    "animated",
    "family",
    "kids",
-   "musical",
-   "theatrical"
+   "musical"
   ],
   "keywords": [
    "3d animation",
@@ -24125,7 +24128,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 48,
@@ -33241,6 +33244,7 @@
    "cozy",
    "family",
    "kids",
+   "musical",
    "santa"
   ],
   "keywords": [
@@ -38456,16 +38460,16 @@
   "featured": false
  },
  {
-  "id": "frosty-returns-1993",
+  "id": "frosty-returns-1992",
   "tmdb_id": 28042,
   "imdb_id": "tt0106973",
   "title": "Frosty Returns",
   "original_title": "Frosty Returns",
   "lang": "en",
-  "year": 1993,
-  "release_date": "1993-09-15",
+  "year": 1992,
+  "release_date": "1992-12-01",
   "premiere": {
-   "date": "1995-12-01",
+   "date": "1992-12-01",
    "how": "tv",
    "where": "CBS"
   },
@@ -58512,7 +58516,8 @@
   "vibes": [
    "drama",
    "family",
-   "lifetime"
+   "lifetime",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -63154,6 +63159,7 @@
    "drama",
    "family",
    "romance",
+   "sequel",
    "small-town"
   ],
   "keywords": [
@@ -71218,6 +71224,7 @@
    "comedy",
    "drama",
    "family",
+   "hallmark",
    "romance",
    "royal"
   ],
@@ -79442,7 +79449,8 @@
    "family",
    "magic",
    "romance",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -91367,6 +91375,7 @@
    "black-leads",
    "comedy",
    "grown-ups",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -108260,6 +108269,7 @@
   "vibes": [
    "drama",
    "family",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -121104,6 +121114,7 @@
   "vibes": [
    "cozy",
    "family",
+   "hallmark",
    "kids",
    "magic",
    "santa"
@@ -134480,6 +134491,7 @@
   "vibes": [
    "cozy",
    "family",
+   "hallmark",
    "kids",
    "magic",
    "santa"
@@ -135718,6 +135730,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "hallmark",
    "romance",
    "wedding"
   ],
@@ -139569,7 +139582,7 @@
   "premiere": {
    "date": "2015-12-04",
    "how": "streaming",
-   "where": null
+   "where": "Netflix"
   },
   "runtime": 56,
   "certification": null,
@@ -139584,6 +139597,7 @@
   "vibes": [
    "comedy",
    "musical",
+   "netflix-original",
    "snowed-in"
   ],
   "keywords": [
@@ -139642,7 +139656,7 @@
   "lists": [
    "esquire"
   ],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 54,
@@ -162633,6 +162647,7 @@
   "vibes": [
    "comedy",
    "grown-ups",
+   "sequel",
    "theatrical"
   ],
   "keywords": [
@@ -172979,7 +172994,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "hallmark"
   ],
   "keywords": [
    "christmas",
@@ -207219,7 +207235,7 @@
    "where": "Netflix"
   },
   "runtime": 104,
-  "certification": null,
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "Fed up with being single on holidays, two strangers agree to be each other's platonic plus-ones all year long, only to catch real feelings along the way.",
   "tagline": "Who's your perfect plus-one?",
@@ -207230,6 +207246,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "grown-ups",
    "netflix-original",
    "romance"
   ],
@@ -230244,7 +230261,7 @@
    "where": "Netflix"
   },
   "runtime": 105,
-  "certification": null,
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "An LA girl, unlucky in love, falls for an East Coast guy on a dating app and decides to surprise him for Christmas, only to discover that she's been catfished. But the object of her affection actually lives in the same town, and the guy who duped her offers to set them up if she pretends to be his own girlfriend for the holidays.",
   "tagline": "A romantic comedy about the lies we tell for love.",
@@ -230256,6 +230273,7 @@
    "comedy",
    "date-night",
    "fake-dating",
+   "grown-ups",
    "netflix-original",
    "romance"
   ],
@@ -258311,6 +258329,7 @@
    "comedy",
    "date-night",
    "drama",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -339187,6 +339206,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "magic",
    "netflix-original",
    "romance"
   ],
@@ -357593,6 +357613,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "carol",
    "comedy",
    "cozy",
    "date-night",
@@ -357742,7 +357763,8 @@
    "cozy",
    "family",
    "hallmark",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -357866,7 +357888,7 @@
    "confidence": "medium",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "a-newport-christmas-2025",

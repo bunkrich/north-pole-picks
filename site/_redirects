@@ -1,0 +1,3 @@
+# Old URLs kept working after a reviewed year fix (data/curation.json "facts")
+/movie/frosty-returns-1993/  /movie/frosty-returns-1992/  301
+/movie/frosty-returns-1993   /movie/frosty-returns-1992/  301
