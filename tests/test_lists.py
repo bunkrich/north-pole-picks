@@ -120,11 +120,11 @@ class RefreshLookup(unittest.TestCase):
                   "runtime": 132, "external_ids": {"imdb_id": "tt0088846"}}
         short = {**elf, "id": 70, "title": "Gasman", "original_title": "Gasman", "release_date": "1998-01-01", "runtime": 15}
         hidden = {**elf, "id": 71, "title": "Female Trouble", "original_title": "Female Trouble",
-                  "release_date": "1974-10-04", "runtime": 89, "external_ids": {"imdb_id": "tt0071508"}}
+                  "release_date": "1974-10-04", "runtime": 89, "external_ids": {"imdb_id": "tt0072979"}}
         details = {elf["id"]: elf, 68: brazil, 70: short, 71: hidden}
         data = lists_of(([{"title": "Elf", "year": 2003}, {"title": "Brazil", "year": 1985},
                           {"title": "Gasman", "year": 1998},
-                          {"title": "Female Trouble", "year": 1974, "imdb": "tt0071508"}], {}))
+                          {"title": "Female Trouble", "year": 1974, "imdb": "tt0072979"}], {}))
         curation = {"keywords": [], "include": [elf["id"]], "exclude": [], "min_runtime": 20}
         searches = {"Brazil": [{"id": 68, "title": "Brazil", "release_date": "1985-02-20", "vote_count": 2000}],
                     "Gasman": [{"id": 70, "title": "Gasman", "release_date": "1998-01-01", "vote_count": 10}]}
@@ -141,7 +141,7 @@ class RefreshLookup(unittest.TestCase):
             tmdb.return_value.discover.return_value = []
             tmdb.return_value.details.side_effect = lambda tid: details[tid]
             tmdb.return_value.search.side_effect = lambda title, year=None: searches.get(title, [])
-            tmdb.return_value.find_imdb.side_effect = lambda imdb: [{"id": 71, "title": "Female Trouble"}] if imdb == "tt0071508" else []
+            tmdb.return_value.find_imdb.side_effect = lambda imdb: [{"id": 71, "title": "Female Trouble"}] if imdb == "tt0072979" else []
             tmdb.return_value.http.live_requests = 0
             omdb.return_value.by_imdb_id.return_value = None
             omdb.return_value.enabled, omdb.return_value.stopped = False, None
