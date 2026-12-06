@@ -128,6 +128,20 @@ class MoviePage(unittest.TestCase):
         self.assertIn("A &amp; B", html)
         self.assertNotIn("<img", html)
 
+    def test_plan_variants_share_one_button(self):
+        names = ["Netflix", "Netflix Standard with Ads", "Netflix Kids", "Peacock Premium", "Peacock Premium Plus",
+                 "Paramount Plus Essential", "Paramount+ Amazon Channel", "Hallmark+ Amazon Channel ",
+                 "Hallmark+ Apple TV channel", "HBO Max Amazon Channel"]
+        got = [(g["name"], g["note"]) for g in site.group_plans([{"name": n, "logo": None} for n in names])]
+        self.assertEqual(got, [("Netflix", "also Standard with Ads"), ("Peacock", "Premium · Premium Plus"),
+                               ("Paramount+", "Essential · via Amazon"), ("Hallmark+", "via Amazon, Apple TV"),
+                               ("HBO Max", "via Amazon")])
+
+    def test_different_services_stay_separate(self):
+        names = ["AMC", "AMC+", "Hallmark TV Amazon Channel", "Hallmark+ Amazon Channel", "Amazon Prime Video"]
+        got = [g["name"] for g in site.group_plans([{"name": n, "logo": None} for n in names])]
+        self.assertEqual(got, ["AMC", "AMC+", "Hallmark TV", "Hallmark+", "Amazon Prime Video"])
+
     def test_missing_watch_data_does_not_claim_unavailability(self):
         movie = catalog.build_record(fixture("tmdb_elf.json"))
         movie["providers"] = {}

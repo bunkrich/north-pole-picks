@@ -263,6 +263,7 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
 @media(max-width:600px){
   .scroller{margin-inline:calc(-1 * max(16px,4vw))}
   .scroller>.pills,.scroller>.grid.row{padding-inline:max(16px,4vw);scroll-padding-inline:max(16px,4vw)}
+  .scroll-btn.prev{left:4px}.scroll-btn.next{right:4px}   /* rows are edge to edge here: keep arrows on screen */
   .tag{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;font-size:14px}
 }
 
@@ -311,3 +312,6 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
 .srcl{margin-top:18px;font-size:14px}.srcl summary{cursor:pointer;color:var(--mut);min-height:44px;display:flex;align-items:center}
 .srcl ol{margin:4px 0 8px;padding-left:22px;columns:2 260px}.srcl li{padding:2px 0;break-inside:avoid}
 @media(max-width:600px){.facts-kv li{grid-template-columns:1fr;gap:2px}.bts{margin-top:32px}}
+/* One button per service; its plans and Amazon/Apple TV/Roku channels in small print */
+.prow li>span,.prow li a>span{display:flex;flex-direction:column;line-height:1.25}
+.prow small{font-size:12.5px;font-weight:500;color:var(--mut)}

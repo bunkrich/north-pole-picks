@@ -327,16 +327,70 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
                 jsonld=[site_ld, item_list(main, "Best Christmas movies")])
 
 
+# TMDB lists each plan and each way to pay as its own provider: "Netflix" and "Netflix Standard with Ads",
+# "Peacock Premium" and "Peacock Premium Plus", "Hallmark+ Amazon Channel" and "Hallmark+ Apple TV channel".
+# On a movie page that reads like a wall of duplicates, so each service gets one button and its plans and
+# channels go in small print underneath. Different services stay separate even when sold through Amazon.
+CHANNELS = (("amazon channel", "Amazon"), ("apple tv channel", "Apple TV"), ("roku premium channel", "Roku"))
+PLANS = ("standard with ads", "free with ads", "with ads", "premium plus", "premium", "essential", "kids")
+
+
+def plan_parts(name: str) -> tuple[str, str, str | None, str | None]:
+    """'Paramount+ Roku Premium Channel' -> (key 'paramount plus', label 'Paramount+', plan None, via 'Roku')."""
+    label = " ".join(name.split())
+    low = label.lower()
+    via = plan = None
+    for suffix, who in CHANNELS:
+        if low.endswith(" " + suffix):
+            label, low, via = label[: -len(suffix) - 1], low[: -len(suffix) - 1], who
+            break
+    for suffix in PLANS:
+        if low.endswith(" " + suffix):
+            label, low, plan = label[: -len(suffix) - 1], low[: -len(suffix) - 1], suffix.title().replace("With", "with")
+            break
+    key = " ".join(low.replace("+", " plus").split())
+    return key, label, plan, via
+
+
+def group_plans(items: list[dict]) -> list[dict]:
+    """One entry per service, in TMDB's order, with 'note' listing its other plans and channels."""
+    groups: dict[str, dict] = {}
+    for p in items:
+        key, label, plan, via = plan_parts(p["name"])
+        g = groups.setdefault(key, {"name": label, "logo": None, "base": False, "extra": []})
+        if "+" in label and "+" not in g["name"]:   # "Paramount Plus" and "Paramount+" are one service: show "+"
+            g["name"] = label
+        if not plan and not via:          # the service's own plain listing names the button
+            g["name"] = label if "+" in label or "+" not in g["name"] else g["name"]
+            g["base"] = True
+            g["logo"] = p.get("logo") or g["logo"]
+        else:
+            g["logo"] = g["logo"] or p.get("logo")
+            if plan != "Kids":            # a kids profile, not something you pay for
+                g["extra"].append(plan or f"via {via}")
+    out = []
+    for g in groups.values():
+        extra = list(dict.fromkeys(g["extra"]))
+        vias = [x[4:] for x in extra if x.startswith("via ")]
+        plans = [x for x in extra if not x.startswith("via ")]
+        bits = plans + ([f"via {', '.join(vias)}"] if vias else [])
+        note = (("also " if g["base"] else "") + " · ".join(bits)) if bits else ""
+        out.append({"name": g["name"], "logo": g["logo"], "note": note})
+    return out
+
+
 def provider_row(label: str, items: list[dict], link: str | None = None, movie: str = "") -> str:
     if not items:
         return ""
     def chip(p: dict) -> str:
-        inner = (f'<img src="{IMG}/w92{e(p["logo"])}" width="36" height="36" alt="" loading="lazy">' if p.get("logo") else '') + e(p["name"])
+        note = f'<small>{e(p["note"])}</small>' if p.get("note") else ""
+        inner = ((f'<img src="{IMG}/w92{e(p["logo"])}" width="36" height="36" alt="" loading="lazy">' if p.get("logo") else '')
+                 + f'<span>{e(p["name"])}{note}</span>')
         if link:   # TMDB's watch page holds JustWatch's deep links into each service
             inner = (f'<a href="{e(link)}" rel="noopener" data-track="where-to-watch" data-movie="{e(movie)}" '
                      f'data-provider="{e(p["name"])}">{inner}</a>')
         return f'<li>{inner}</li>'
-    chips = "".join(chip(p) for p in items)
+    chips = "".join(chip(p) for p in group_plans(items))
     return f'<div class="prow"><h3>{label}</h3><ul>{chips}</ul></div>'
 
 
