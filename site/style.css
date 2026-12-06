@@ -319,3 +319,76 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
 /* One button per service; its plans and Amazon/Apple TV/Roku channels in small print */
 .prow li>span,.prow li a>span{display:flex;flex-direction:column;line-height:1.25}
 .prow small{font-size:12.5px;font-weight:500;color:var(--mut)}
+
+/* Filters, Dec 6 redesign: one bar with dropdowns on iPad and up; a Filters button + bottom sheet on phones.
+   Dropdowns are <details>, so they open without JavaScript too (NOSCRIPT_CSS in npp/site.py covers phones). */
+.finder .fbar{display:flex;align-items:center;gap:8px;padding:8px;border:1px solid var(--line);border-radius:16px;background:var(--bg2)}
+.fbar input{flex:1 1 220px;font:inherit;font-size:16px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.fbar .sortby{background:none;border:0;padding-left:8px}
+.fbar .sortby select{font:inherit;font-size:15px;font-weight:600;border:0;background:transparent;color:var(--ink);min-height:44px;padding:0 6px;cursor:pointer}
+.fbar .sortby select:focus{outline:none}
+.fpanel,.fbody{display:contents}
+.fhead,.ffoot,.ftoggle{display:none}
+.dd{position:relative}
+.dd>summary{list-style:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px 0 16px;border-radius:99px;border:1px solid var(--line);background:var(--bg);font-size:15px;font-weight:600;white-space:nowrap;cursor:pointer;user-select:none}
+.dd>summary::-webkit-details-marker{display:none}
+.dd>summary::after{content:"";width:7px;height:7px;margin:-3px 0 0 2px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);opacity:.6;transition:transform .15s}
+.dd[open]>summary::after{transform:rotate(225deg);margin-top:3px}
+.dd>summary:hover,.dd[open]>summary{border-color:var(--mut)}
+.dd.on>summary{border-color:var(--red)}
+.dd-long{display:none}
+.n{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:#d6283f;color:#fff;font-size:12px;font-weight:700}
+.n:empty{display:none}
+.dd-body{position:absolute;z-index:8;top:calc(100% + 8px);left:0;width:min(460px,calc(100vw - 32px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--bg);box-shadow:0 18px 48px rgba(0,0,0,.22)}
+.dd[data-dd=story] .dd-body{left:auto;right:0}
+.dd-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.dd-h~.dd-h{margin-top:14px}
+.dd-body .pills{gap:8px;padding:0}
+.dd-body .pill{min-height:40px}
+.quick{display:flex;align-items:center;gap:12px;margin-top:12px}
+.qlabel{flex:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.quick>.scroller,.quick>.pills{flex:1 1 auto;min-width:0}
+.quick .pill{min-height:38px}
+.active{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.chipx{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 10px 0 14px;border-radius:99px;border:1px solid var(--red);background:color-mix(in srgb,var(--red) 12%,transparent);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.chipx span{font-size:18px;line-height:1;opacity:.75}
+.linkbtn{background:none;border:0;padding:0 4px;min-height:36px;color:var(--mut);font:inherit;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.linkbtn:hover{color:var(--ink)}
+.fscrim{display:none}
+@media(min-width:701px){.hero p{max-width:none}}
+
+/* Phones: search on top, then [Filters] [Sort]; every filter lives in a bottom sheet */
+@media(max-width:700px){
+  .hero .cta-q{display:none}
+  .finder .fbar{flex-wrap:wrap;padding:0;border:0;background:none}
+  .fbar input{flex:1 1 100%;background:var(--bg2)}
+  .fbtn{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit;font-size:15px;font-weight:650;cursor:pointer}
+  .fbtn[aria-expanded=true],.fbtn:has(.n:not([hidden])){border-color:var(--red)}
+  .fbar .sortby{flex:1 1 0;justify-content:center;border:1px solid var(--line);border-radius:10px;background:var(--bg2);padding-left:12px}
+  .fbar .sortby select{min-width:0;max-width:100%}
+  .quick{display:none}
+  .fpanel{display:flex;flex-direction:column;position:fixed;z-index:40;left:0;right:0;bottom:0;max-height:88vh;max-height:88dvh;
+    background:var(--bg);border:1px solid var(--line);border-bottom:0;border-radius:22px 22px 0 0;box-shadow:0 -16px 48px rgba(0,0,0,.35);
+    transform:translateY(105%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
+  html.sheet-open .fpanel{transform:none;visibility:visible;transition:transform .25s ease}
+  .fhead{display:flex;align-items:center;gap:8px;padding:12px 12px 4px 20px}
+  .fhead::before{content:"";position:absolute;top:8px;left:calc(50% - 20px);width:40px;height:5px;border-radius:3px;background:var(--line)}
+  .fhead h2{margin:0 auto 0 0;font-size:22px;letter-spacing:-.02em}
+  .fclose{width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--ink);font-size:28px;line-height:1;cursor:pointer}
+  .fbody{display:block;flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;padding:0 20px}
+  .ffoot{display:block;padding:12px 20px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+  .fshow{width:100%;justify-content:center;min-height:52px;border-radius:14px;background:#d6283f;color:#fff;font-size:17px}
+  .dd{border-bottom:1px solid var(--line)}
+  .dd>summary{min-height:56px;padding:0;border:0;border-radius:0;background:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+  .dd>summary .dd-l{margin-right:auto;order:-1}
+  .dd.on>summary{color:var(--ink)}
+  .dd-long{display:inline}
+  .dd-body{position:static;width:auto;padding:0 0 18px;border:0;border-radius:0;background:none;box-shadow:none}
+  .fscrim{display:block;position:fixed;inset:0;z-index:39;background:rgba(5,7,12,.6)}
+  html.sheet-open{overflow:hidden}
+}
+@media(prefers-reduced-motion:reduce){.fpanel,html.sheet-open .fpanel{transition:none}}
+.dd-note{margin:0 0 10px;font-size:14px;color:var(--mut)}
+.hero+section.finder{margin-top:8px}
+.dd-body{max-height:min(70vh,560px);overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:700px){.dd-body{max-height:none;overflow:visible}.hero+section.finder{margin-top:0}}

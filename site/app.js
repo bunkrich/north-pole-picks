@@ -5,7 +5,8 @@
   const $ = (s) => document.querySelector(s);
   const grid = $("#grid"), secretGrid = $("#grid-secretly"), count = $("#count");
   const q = $("#q"), sort = $("#sort");
-  const reset = $("#reset");
+  const finder = $("#browse"), active = $("#active");
+  const ftoggle = $("#ftoggle"), fpanel = $("#fpanel"), fscrim = $("#fscrim"), fshow = $("#fshow"), fcount = $("#fcount");
   if (!grid) return;
 
   // "Secretly Christmas" movies (set at Christmas, not about it) live in their own grid below the main ranking
@@ -100,13 +101,12 @@
   pressPills();   // show restored / linked picks right away, before movies.json arrives
 
   function render() {
-    const active = Boolean(state.q || state.svc.size || state.vibe.size || state.sort !== "picks");
-    if (reset) reset.hidden = !active;
     // The New for 2026 strip sits between the filters and the results, so it steps aside once someone
     // filters. A service remembered from a past visit doesn't count, or regulars would never see it.
     const strip = document.querySelector(".newstrip");
     if (strip) strip.hidden = Boolean(state.q || state.vibe.size || state.sort !== "picks" || (svcTapped && state.svc.size));
     pressPills();
+    drawActive();
     if (!loaded) return; // Keep the server-rendered cards while loading, including after a failure.
     const terms = fold(state.q).split(" ").filter(Boolean);
     const blank = state.q.trim() && !terms.length;   // only punctuation typed: match nothing, not everything
@@ -124,6 +124,35 @@
     }
     count.textContent = main.length ? `${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}`
       : secret.length ? "Only in Secretly Christmas below." : "No movies match. Try another filter.";
+    if (fshow) fshow.textContent = main.length ? `Show ${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}` : "No matches yet";
+  }
+
+  // Chips for every filter in use (tap × to drop one), plus a count on each dropdown and on the phone's Filters button
+  const labelOf = (attr, v) => document.querySelector(`.pill[data-${attr}="${CSS.escape(v)}"]`)?.textContent ?? v;
+  function drawActive() {
+    const picks = [...[...state.svc].map((v) => ["svc", v]), ...[...state.vibe].map((v) => ["vibe", v])];
+    if (active) {
+      active.replaceChildren();
+      for (const [attr, v] of picks) {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "chipx"; b.dataset.drop = `${attr}:${v}`;
+        b.setAttribute("aria-label", `Remove ${labelOf(attr, v)}`);
+        b.innerHTML = `${esc(labelOf(attr, v))}<span aria-hidden="true">×</span>`;
+        active.append(b);
+      }
+      if (picks.length || state.q || state.sort !== "picks") {
+        const clear = document.createElement("button");
+        clear.type = "button"; clear.className = "linkbtn"; clear.dataset.clear = ""; clear.textContent = "Clear all";
+        active.append(clear);
+      }
+      active.hidden = !active.children.length;
+    }
+    document.querySelectorAll(".dd").forEach((dd) => {
+      const n = new Set([...dd.querySelectorAll('.pill[aria-pressed="true"]')].map((p) => p.dataset.svc || p.dataset.vibe).filter(Boolean)).size;
+      dd.classList.toggle("on", n > 0);
+      dd.querySelector("summary .n").textContent = n || "";
+    });
+    if (fcount) { fcount.textContent = picks.length; fcount.hidden = !picks.length; }
   }
 
   fetch("/movies.json").then((r) => {
@@ -140,7 +169,6 @@
     q.disabled = true;
     sort.disabled = true;
     document.querySelectorAll(".svcs .pill, .vibes .pill").forEach((pill) => { pill.disabled = true; });
-    if (reset) reset.hidden = true;
   });
   more.addEventListener("click", () => {
     const previousCount = grid.children.length;
@@ -148,12 +176,12 @@
     render();
     grid.children[previousCount]?.focus();
   });
-  reset?.addEventListener("click", () => {
+  const clearAll = () => {
     state.q = ""; state.sort = "picks";
     state.svc.clear(); state.vibe.clear();
     q.value = ""; sort.value = "picks"; limit = PAGE;
-    syncUrl(); render(); q.focus();
-  });
+    syncUrl(); render();
+  };
 
   q.addEventListener("input", () => {
     state.q = q.value; limit = PAGE; syncUrl(); render();
@@ -161,16 +189,67 @@
     searchTimer = setTimeout(() => state.q.trim() && track("search", { q: state.q.trim().toLowerCase().slice(0, 40) }), 1200);
   });
   sort.addEventListener("change", () => { state.sort = sort.value; limit = PAGE; syncUrl(); render(); track("sort", { by: sort.value }); });
-  // Tap a pill to toggle it; the first pill in each row ("All" / "Anywhere", empty value) clears the row
+  // Tap a pill to toggle it ("Anywhere", with an empty value, clears services). The same filter can show
+  // twice (a quick pick and inside a dropdown); both copies stay in step through pressPills().
   const toggle = (set, v) => { if (!v) set.clear(); else if (!set.delete(v)) set.add(v); };
-  const onPills = (row, key, event, prop) => document.querySelector(row).addEventListener("click", (ev) => {
-    const b = ev.target.closest(".pill");
-    if (!b) return;
-    toggle(state[key], b.dataset[key]); limit = PAGE;
+  finder.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".pill, [data-clear], .chipx");
+    if (!b || !finder.contains(b)) return;
+    if (b.matches("[data-clear]")) { clearAll(); track("filter-clear", {}); return; }
+    let key, v;
+    if (b.matches(".chipx")) [key, v] = b.dataset.drop.split(/:(.*)/s);
+    else { key = "svc" in b.dataset ? "svc" : "vibe"; v = b.dataset[key]; }
+    if (b.matches(".chipx")) state[key].delete(v); else toggle(state[key], v);
+    limit = PAGE;
     if (key === "svc") svcTapped = true;
-    track(event, { [prop]: state[key].size ? [...state[key]].sort().join(",") : (key === "svc" ? "any" : "all") });
+    const prop = key === "svc" ? "service" : "vibe";
+    track(key === "svc" ? "filter-service" : "filter-vibe", { [prop]: state[key].size ? [...state[key]].sort().join(",") : (key === "svc" ? "any" : "all") });
     syncUrl(); render();
+    if (b.matches(".chipx")) (active.querySelector(".chipx, .linkbtn") ?? q).focus();
   });
-  onPills(".vibes", "vibe", "filter-vibe", "vibe");
-  onPills(".svcs", "svc", "filter-service", "service");
+
+  // iPad and up: Streaming / Type / Mood / Story are dropdowns; one open at a time, closed by Esc or a tap outside.
+  // Phones: the Filters button opens them all as a bottom sheet.
+  const phone = matchMedia("(max-width: 700px)");
+  const dds = [...document.querySelectorAll(".dd")];
+  dds.forEach((dd) => dd.addEventListener("toggle", () => {
+    if (dd.open && !phone.matches) dds.forEach((o) => { if (o !== dd) o.open = false; });
+  }));
+  document.addEventListener("click", (ev) => {
+    if (phone.matches || ev.target.closest(".dd")) return;
+    dds.forEach((dd) => { dd.open = false; });
+  });
+  let lastFocus = null;
+  const setSheet = (open) => {
+    document.documentElement.classList.toggle("sheet-open", open);
+    ftoggle?.setAttribute("aria-expanded", String(open));
+    if (fscrim) fscrim.hidden = !open;
+    if (fpanel) {
+      if (open) { fpanel.setAttribute("role", "dialog"); fpanel.setAttribute("aria-modal", "true"); }
+      else { fpanel.removeAttribute("role"); fpanel.removeAttribute("aria-modal"); }
+    }
+    if (open) {
+      lastFocus = document.activeElement;
+      if (!dds.some((dd) => dd.open)) { const first = dds.find((dd) => dd.classList.contains("on")) ?? dds[0]; if (first) first.open = true; }
+      $("#fclose")?.focus();
+      track("filters-open", {});
+    } else if (lastFocus) { lastFocus.focus(); lastFocus = null; }
+  };
+  ftoggle?.addEventListener("click", () => setSheet(true));
+  [$("#fclose"), fscrim, fshow].forEach((el) => el?.addEventListener("click", () => setSheet(false)));
+  phone.addEventListener("change", () => { setSheet(false); dds.forEach((dd) => { dd.open = false; }); });
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key !== "Escape") return;
+    if (document.documentElement.classList.contains("sheet-open")) { setSheet(false); return; }
+    const open = dds.find((dd) => dd.open);
+    if (open) { open.open = false; open.querySelector("summary").focus(); }
+  });
+  // Keep Tab inside the sheet while it's open
+  fpanel?.addEventListener("keydown", (ev) => {
+    if (ev.key !== "Tab" || !document.documentElement.classList.contains("sheet-open")) return;
+    const f = [...fpanel.querySelectorAll("button, summary, [href]")].filter((el) => el.offsetParent !== null);
+    if (!f.length) return;
+    if (ev.shiftKey && document.activeElement === f[0]) { ev.preventDefault(); f.at(-1).focus(); }
+    else if (!ev.shiftKey && document.activeElement === f.at(-1)) { ev.preventDefault(); f[0].focus(); }
+  });
 })();

@@ -48,6 +48,17 @@ VIBE_ROWS = (
     ("What happens", ("santa", "carol", "small-town", "royal", "fake-dating", "swap", "time-loop", "snowed-in",
                       "wedding", "dogs", "true-story", "sequel", "faith", "hanukkah", "lgbtq", "black-leads", "latino-leads")),
 )
+# Where a movie premiered: the Type dropdown lists these first. app.js ORs them (no movie is both Hallmark and Lifetime).
+ORIGIN_TAGS = ("hallmark", "lifetime", "netflix-original", "gaf", "theatrical")
+# The most-used filters, one tap away under the filter bar on iPad and up (phones get the Filters sheet instead).
+QUICK_PICKS = ("cozy", "hallmark", "kids", "date-night", "classic", "tearjerker", "family", "short")
+SLIDERS_ICON = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+                'stroke-linecap="round" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/>'
+                '<circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>')
+# Without JavaScript the Filters button can't open the phone sheet, so the dropdowns show as an open list instead.
+NOSCRIPT_CSS = ("<noscript><style>.ftoggle,.fhead,.ffoot,.quick{display:none!important}"
+                "@media(max-width:700px){.fpanel{position:static!important;transform:none!important;visibility:visible!important;"
+                "max-height:none!important;box-shadow:none!important;border:0!important;background:none!important}}</style></noscript>")
 VIBE_LABELS = {
     "comedy": "Comedy", "romance": "Romance", "animated": "Animated", "hallmark": "Hallmark", "lifetime": "Lifetime",
     "netflix-original": "Netflix originals", "gaf": "Great American Family", "theatrical": "Theatrical releases", "classic": "Pre-1975 classics",
@@ -290,41 +301,60 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
     secret = [m for m in movies if m.get("secretly")]
     present = {v for m in movies for v in m["vibes"]}
     have = {k for m in movies for k in services(m)}
-    rows = []
-    for i, (ask, tags) in enumerate(VIBE_ROWS):
-        btns = "".join(f'<button class="pill" aria-pressed="false" data-vibe="{v}">{e(VIBE_LABELS[v])}</button>'
+    def vibe_pills(tags) -> str:
+        return "".join(f'<button class="pill" type="button" aria-pressed="false" data-vibe="{v}">{e(VIBE_LABELS[v])}</button>'
                        for v in tags if v in present)
-        if i == 0:
-            btns = '<button class="pill" aria-pressed="true" data-vibe="">All</button>' + btns
-        if btns:
-            rows.append(f'<p class="ask sub" id="vibe-{i}">{e(ask)}</p>'
-                        f'<div class="pills" role="group" aria-labelledby="vibe-{i}">{btns}</div>')
-    pills = "".join(rows)
-    svc_pills = '<button class="pill svc" aria-pressed="true" data-svc="">Anywhere</button>' + "".join(
-        f'<button class="pill svc" aria-pressed="false" data-svc="{k}">{e(label)}</button>'
+    origins = [v for v in VIBE_ROWS[0][1] if v in ORIGIN_TAGS]
+    styles = [v for v in VIBE_ROWS[0][1] if v not in ORIGIN_TAGS]
+    svc_pills = '<button class="pill svc" type="button" aria-pressed="true" data-svc="">Anywhere</button>' + "".join(
+        f'<button class="pill svc" type="button" aria-pressed="false" data-svc="{k}">{e(label)}</button>'
         for k, label in SERVICE_LABELS.items() if k in have)
+
+    def dropdown(key: str, label: str, inner: str, long: str = "") -> str:
+        more = f'<span class="dd-long">{e(long)}</span>' if long else ""
+        return (f'<details class="dd" data-dd="{key}"><summary><span class="dd-l">{e(label)}{more}</span>'
+                f'<span class="n" aria-hidden="true"></span></summary><div class="dd-body">{inner}</div></details>')
+    panel = "".join([
+        dropdown("svc", "Streaming", '<p class="dd-note">Pick all you have. We remember them on this device.</p>'
+                 f'<div class="pills wrapline svcs" role="group" aria-label="Streaming services">{svc_pills}</div>'),
+        dropdown("type", "Type", f'<p class="dd-h">Where it premiered</p><div class="pills wrapline vibes" role="group" '
+                 f'aria-label="Where it premiered">{vibe_pills(origins)}</div><p class="dd-h">Genre and style</p>'
+                 f'<div class="pills wrapline vibes" role="group" aria-label="Genre and style">{vibe_pills(styles)}</div>'),
+        dropdown("mood", "Mood", f'<div class="pills wrapline vibes" role="group" aria-label="Mood and who is watching">'
+                 f'{vibe_pills(VIBE_ROWS[1][1])}</div>', " & who's watching"),
+        dropdown("story", "Story", f'<div class="pills wrapline vibes" role="group" aria-label="What happens">'
+                 f'{vibe_pills(VIBE_ROWS[2][1])}</div>'),
+    ])
+    quick = vibe_pills(QUICK_PICKS)
     body = f"""<main>
 <section class="hero wrap">
   <h1>Every Christmas movie, ranked.</h1>
-  <p>One score from audience ratings, critics, rating popularity and best-of lists, plus where to stream it in the US.
-  {len(main):,} movies, updated {e(updated)}.</p>
-  <a class="cta" href="/match/" data-track="match-cta">Not sure what to watch? <b>Take the Matchmaker quiz</b> ›</a>
+  <p>{len(main):,} movies, one Picks Score, and where to stream each one in the US. Updated {e(updated)}.</p>
+  <a class="cta" href="/match/" data-track="match-cta"><span class="cta-q">Not sure what to watch? </span><b>Take the Matchmaker quiz</b> ›</a>
 </section>
 <section id="browse" class="wrap finder">
-  <div class="tools">
-    <input id="q" type="search" placeholder="Search movies" aria-label="Search movies" autocomplete="off">
+  <div class="fbar">
+    <input id="q" type="search" placeholder="Search {len(main):,} movies" aria-label="Search movies" autocomplete="off">
+    <button class="fbtn ftoggle" id="ftoggle" type="button" aria-expanded="false" aria-controls="fpanel">{SLIDERS_ICON}Filters<span class="n" id="fcount" hidden></span></button>
+    <div class="fpanel" id="fpanel" aria-label="Filters">
+      <div class="fhead"><h2>Filters</h2><button class="linkbtn" type="button" data-clear>Clear all</button>
+        <button class="fclose" id="fclose" type="button" aria-label="Close filters">×</button></div>
+      <div class="fbody">{panel}</div>
+      <div class="ffoot"><button class="btn fshow" id="fshow" type="button">Show movies</button></div>
+    </div>
     <label class="sortby"><span>Sort</span><select id="sort"><option value="picks">Picks Score</option><option value="popular">Most popular</option>
       <option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select></label>
   </div>
-  <p class="ask" id="svc-label">Where are you watching? <span class="muted">Pick all you have.</span></p>
-  <div class="pills svcs" role="group" aria-labelledby="svc-label">{svc_pills}</div>
-  <div class="vibes">{pills}</div>
+  <div class="fscrim" id="fscrim" hidden></div>
+  <div class="quick"><span class="qlabel" id="quick-label">Quick picks</span>
+    <div class="pills vibes" role="group" aria-labelledby="quick-label">{quick}</div></div>
+  <div class="active" id="active" aria-label="Filters in use" hidden></div>
 </section>
 {new_strip(movies, today or seasons.today_us())}
 <section class="wrap results" aria-label="Movies">
   <div class="countrow"><p class="count" id="count" aria-live="polite">{len(main):,} movies</p>
   {f'<a class="jump" href="#secretly" data-track="jump-secretly">🎁 Secretly Christmas ({len(secret)}) ↓</a>' if secret else ""}
-  <button class="btn ghost reset" id="reset" type="button" hidden>Clear filters</button></div>
+</div>
   <div class="grid" id="grid" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
   {f'<noscript><p class="muted">Showing the top {SSR_CARDS}. Turn on JavaScript to browse all {len(main)}.</p></noscript>' if len(main) > SSR_CARDS else ""}
 </section>
@@ -340,7 +370,7 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
     return page("North Pole Picks: Best Christmas Movies + Where to Stream",
                 f"All {len(main)} Christmas movies ranked by one score from audiences and critics, with where to stream "
                 "each in the US: Netflix, Prime Video, Hulu, Disney+ and more.",
-                "/", body, scripts=f'<script src="{asset("app.js")}" defer></script>',
+                "/", body, scripts=f'<script src="{asset("app.js")}" defer></script>', head=NOSCRIPT_CSS,
                 jsonld=[site_ld, item_list(main, "Best Christmas movies")])
 
 
