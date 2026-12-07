@@ -132,5 +132,19 @@ class Facts(unittest.TestCase):
             pipeline.apply_facts(dict(r), {"rating": "R", "source": "x"})
 
 
+
+
+class NetworkResearchBatch1(unittest.TestCase):
+    """Dec 7 2026: original networks for TV romances that had none, from published premiere schedules."""
+
+    def test_networks_reach_the_shelves(self):
+        for tid in (551701, 554282, 555183, 626310, 630913, 630922, 630898, 631417, 1383642, 1383656):
+            self.assertIn("hallmark", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        for tid in (554294, 627468, 627469, 627485):
+            self.assertIn("lifetime", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        self.assertEqual(MOVIES[890757]["premiere"]["where"], "CBS")   # A Christmas Proposal: not a Hallmark movie
+        self.assertNotIn("hallmark", MOVIES[890757]["vibes"])
+
+
 if __name__ == "__main__":
     unittest.main()

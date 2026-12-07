@@ -185906,8 +185906,8 @@
   "release_date": "2018-12-22",
   "premiere": {
    "date": "2018-12-22",
-   "how": "streaming",
-   "where": null
+   "how": "tv",
+   "where": "Hallmark Channel"
   },
   "runtime": 90,
   "certification": "G",
@@ -185921,7 +185921,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -187469,7 +187471,11 @@
   "lang": "en",
   "year": 2018,
   "release_date": "2018-12-15",
-  "premiere": null,
+  "premiere": {
+   "date": "2018-12-09",
+   "how": "tv",
+   "where": "Hallmark Movies & Mysteries"
+  },
   "runtime": 90,
   "certification": null,
   "advisories": [],
@@ -187484,6 +187490,7 @@
    "cozy",
    "date-night",
    "drama",
+   "hallmark",
    "romance",
    "small-town",
    "snowed-in"
@@ -187753,7 +187760,7 @@
   "premiere": {
    "date": "2018-12-16",
    "how": "tv",
-   "where": null
+   "where": "Lifetime"
   },
   "runtime": 90,
   "certification": null,
@@ -187767,6 +187774,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "lifetime",
    "romance",
    "small-town"
   ],
@@ -187852,8 +187860,8 @@
   "release_date": "2018-11-19",
   "premiere": {
    "date": "2018-11-19",
-   "how": "streaming",
-   "where": null
+   "how": "tv",
+   "where": "Hallmark Movies & Mysteries"
   },
   "runtime": 90,
   "certification": "G",
@@ -187866,8 +187874,10 @@
    "Romance"
   ],
   "vibes": [
+   "cozy",
    "date-night",
    "drama",
+   "hallmark",
    "romance",
    "tearjerker"
   ],
@@ -202713,7 +202723,11 @@
   "lang": "en",
   "year": 2019,
   "release_date": "2019-11-01",
-  "premiere": null,
+  "premiere": {
+   "date": "2019-11-01",
+   "how": "tv",
+   "where": "Hallmark Movies & Mysteries"
+  },
   "runtime": 90,
   "certification": "G",
   "advisories": [],
@@ -202726,8 +202740,10 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "drama",
    "family",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -204316,7 +204332,11 @@
   "lang": "en",
   "year": 2019,
   "release_date": "2019-11-16",
-  "premiere": null,
+  "premiere": {
+   "date": "2019-11-16",
+   "how": "tv",
+   "where": "Lifetime"
+  },
   "runtime": 90,
   "certification": null,
   "advisories": [],
@@ -204329,6 +204349,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "lifetime",
    "romance",
    "royal"
   ],
@@ -204403,7 +204424,11 @@
   "lang": "en",
   "year": 2019,
   "release_date": "2019-11-22",
-  "premiere": null,
+  "premiere": {
+   "date": "2019-11-22",
+   "how": "tv",
+   "where": "Lifetime"
+  },
   "runtime": 90,
   "certification": null,
   "advisories": [],
@@ -204417,6 +204442,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "lifetime",
    "romance"
   ],
   "keywords": [
@@ -205419,7 +205445,11 @@
   "lang": "en",
   "year": 2019,
   "release_date": "2019-12-20",
-  "premiere": null,
+  "premiere": {
+   "date": "2019-12-20",
+   "how": "tv",
+   "where": "Lifetime"
+  },
   "runtime": 85,
   "certification": null,
   "advisories": [],
@@ -205431,6 +205461,7 @@
   ],
   "vibes": [
    "date-night",
+   "lifetime",
    "romance"
   ],
   "keywords": [
@@ -206624,7 +206655,11 @@
   "lang": "en",
   "year": 2019,
   "release_date": "2019-12-30",
-  "premiere": null,
+  "premiere": {
+   "date": "2019-11-07",
+   "how": "tv",
+   "where": "Hallmark Movies & Mysteries"
+  },
   "runtime": 90,
   "certification": null,
   "advisories": [],
@@ -206637,6 +206672,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "hallmark",
    "romance",
    "small-town",
    "wedding"
@@ -206987,7 +207023,11 @@
   "lang": "en",
   "year": 2019,
   "release_date": "2019-12-21",
-  "premiere": null,
+  "premiere": {
+   "date": "2019-12-22",
+   "how": "tv",
+   "where": "Hallmark Channel"
+  },
   "runtime": 90,
   "certification": null,
   "advisories": [],
@@ -206998,7 +207038,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "hanukkah",
    "romance"
   ],
@@ -207836,7 +207878,11 @@
   "lang": "en",
   "year": 2019,
   "release_date": "2019-12-21",
-  "premiere": null,
+  "premiere": {
+   "date": "2019-12-21",
+   "how": "tv",
+   "where": "Hallmark Movies & Mysteries"
+  },
   "runtime": 90,
   "certification": null,
   "advisories": [],
@@ -207847,7 +207893,9 @@
    "Romance"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance",
    "wedding"
   ],
@@ -208794,7 +208842,11 @@
   "lang": "en",
   "year": 2019,
   "release_date": "2019-11-25",
-  "premiere": null,
+  "premiere": {
+   "date": "2019-11-25",
+   "how": "tv",
+   "where": "Hallmark Channel"
+  },
   "runtime": 80,
   "certification": null,
   "advisories": [],
@@ -208807,6 +208859,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -262413,7 +262466,7 @@
   "premiere": {
    "date": "2021-12-12",
    "how": "tv",
-   "where": null
+   "where": "CBS"
   },
   "runtime": 85,
   "certification": "NR",
@@ -338298,7 +338351,7 @@
   "premiere": {
    "date": "2016-12-25",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 86,
   "certification": "G",
@@ -338367,7 +338420,7 @@
   "premiere": {
    "date": "2017-12-25",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 120,
   "certification": "G",
