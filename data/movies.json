@@ -21583,6 +21583,8 @@
    "Fantasy"
   ],
   "vibes": [
+   "concert",
+   "family",
    "magic"
   ],
   "keywords": [
@@ -25573,6 +25575,7 @@
    "Family"
   ],
   "vibes": [
+   "comedy",
    "family",
    "kids",
    "santa"
@@ -52999,7 +53002,9 @@
   "vibes": [
    "classic",
    "comedy",
+   "date-night",
    "drama",
+   "romance",
    "theatrical"
   ],
   "keywords": [
@@ -73581,9 +73586,7 @@
    "cozy",
    "drama",
    "family",
-   "kids",
-   "magic",
-   "swap"
+   "magic"
   ],
   "keywords": [
    "christmas",
@@ -80410,8 +80413,10 @@
   ],
   "vibes": [
    "cozy",
+   "date-night",
    "family",
    "hallmark",
+   "romance",
    "swap"
   ],
   "keywords": [
@@ -99603,6 +99608,7 @@
   ],
   "vibes": [
    "comedy",
+   "grown-ups",
    "santa"
   ],
   "keywords": [
@@ -123248,7 +123254,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "grown-ups"
   ],
   "keywords": [
    "christmas"
@@ -153939,7 +153946,8 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "family",
+   "kids"
   ],
   "keywords": [
    "1950s",
@@ -235417,8 +235425,10 @@
    "TV Movie"
   ],
   "vibes": [
+   "date-night",
    "drama",
    "lgbtq",
+   "romance",
    "western"
   ],
   "keywords": [
