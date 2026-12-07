@@ -17,6 +17,7 @@ import math
 from collections import Counter
 
 from . import site
+from .tags import GROWNUP_CERTS, KID_UNSAFE_CERTS
 from .similar import franchise
 
 MAX_Q, TARGET, MIN_GAIN, OPT_CAP, FEW, CLOSE_MIN = 10, 5, 0.05, 10, 15, 65
@@ -94,9 +95,10 @@ def tokens(m: dict) -> list[str]:
         if rt < 90:
             out.add("u90")
     # Kid-safe only on evidence: a kids or family tag, nothing scary or adult, no PG-13 or stronger rating.
-    if v & {"kids", "family"} and not v & KID_BLOCK and cert not in ("PG-13", "R", "NC-17"):
+    # same certificate lists as npp/tags.py, TV ratings included (TV-14 isn't for little kids, TV-MA isn't for teens)
+    if v & {"kids", "family"} and not v & KID_BLOCK and cert not in KID_UNSAFE_CERTS:
         out.add("kid")
-    if cert not in ("R", "NC-17") and "grown-ups" not in v:
+    if cert not in GROWNUP_CERTS and "grown-ups" not in v:
         out.add("teen")
     return sorted(out)
 
@@ -105,10 +107,10 @@ def rows(movies: list[dict]) -> list[dict]:
     out = []
     for m in movies:
         p = m.get("providers") or {}
-        out.append({"id": m["id"], "t": m["title"], "y": m["year"] or 0, "rt": m.get("runtime") or 0, "p": m.get("poster"),
+        out.append({"id": m["id"], "t": m["title"], "y": m["year"] or None, "rt": m.get("runtime") or 0, "p": m.get("poster"),
                     "s": (m.get("score") or {}).get("picks"), "pop": round(m.get("popularity") or 0, 2),
                     "w": site.services(m), "r": 1 if (p.get("rent") or p.get("buy")) else 0,
-                    "f": franchise(m["title"]), "k": tokens(m)})
+                    "f": franchise(m["title"]), "k": tokens(m), "o": site.other_service(m)})
     return out
 
 
@@ -127,6 +129,10 @@ def quiz_json(movies: list[dict]) -> str:
             del r["p"]
         if not r["f"]:
             del r["f"]
+        if r["w"] or not r["o"]:   # only needed when none of the big services has it
+            del r["o"]
+        if r["y"] is None:
+            del r["y"]
     return json.dumps({"spec": spec, "m": rs}, separators=(",", ":"), ensure_ascii=False)
 
 
@@ -141,13 +147,16 @@ def options(q: dict, pool: list[dict]) -> list[list]:
         opts = [["fav", "Crowd favorite", lambda m: m["pop"] >= cut, "Crowd pleaser, got it."],
                 ["gem", "Hidden gem", lambda m: m["pop"] < cut, "Hidden gems, nice."]]
     elif q.get("dynamic") == "era":
-        ys = sorted(m["y"] for m in pool)
+        # A movie with no known year fits no era (it lands in "Something else"), and doesn't move the cut-offs.
+        ys = sorted(m["y"] for m in pool if m.get("y"))
+        if not ys:
+            return []
         a, b = ys[len(ys) // 3], ys[2 * len(ys) // 3]
         if a == b:
             return []
-        opts = [[f"<{a}", f"Before {a}", lambda m: m["y"] < a, "Old school, love it."],
-                [f"{a}-{b}", f"{a} to {b - 1}", lambda m: a <= m["y"] < b, "Got it."],
-                [f"{b}+", f"{b} and newer", lambda m: m["y"] >= b, "Recent ones, got it."]]
+        opts = [[f"<{a}", f"Before {a}", lambda m: bool(m.get("y")) and m["y"] < a, "Old school, love it."],
+                [f"{a}-{b}", f"{a} to {b - 1}", lambda m: bool(m.get("y")) and a <= m["y"] < b, "Got it."],
+                [f"{b}+", f"{b} and newer", lambda m: bool(m.get("y")) and m["y"] >= b, "Recent ones, got it."]]
     else:
         opts = [[k, label, (lambda need: lambda m: bool(need & m["ks"]))(set(toks)), react] for k, label, toks, react in q["opts"]]
     sized = [(sum(1 for m in pool if o[2](m)), i, o) for i, o in enumerate(opts)]
@@ -251,8 +260,10 @@ class Engine:
         """(movie, the answer it misses): a movie that misses exactly one soft answer, keeps every hard one and
         scores CLOSE_MIN or more. Shown on its own line, never in the main picks."""
         ids = {m["id"] for m in self.pool}
+        series = {m["f"] for m in self.picks() if m.get("f")}   # never a sequel of a movie already picked
         answered = [(q, o, a) for q, o, a in self.hist if a is not None]
-        for m in rank([m for m in self.start if m["id"] not in ids and (m["s"] or 0) >= CLOSE_MIN]):
+        for m in rank([m for m in self.start if m["id"] not in ids and (m["s"] or 0) >= CLOSE_MIN
+                       and not (m.get("f") and m["f"] in series)]):
             miss = [(q, o, a) for q, o, a in answered if not self.fits(m, o, a)]
             if len(miss) == 1 and not miss[0][0].get("hard"):
                 return m, miss[0]

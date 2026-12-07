@@ -30,14 +30,14 @@
     const meta = [r.y, runtime(r.rt), r.c].filter(Boolean).join(" · ");
     const sv = r.w.map((k) => svcLabels[k]).filter(Boolean);
     const on = sv.length ? `<span class="on">${esc(sv[0])}${sv.length > 1 ? " +" + (sv.length - 1) : ""}</span>`
-      : r.b ? `<span class="on buy">Rent or buy</span>` : "";
+      : r.o ? `<span class="on">${esc(r.o)}</span>` : r.b ? `<span class="on buy">Rent or buy</span>` : "";
     a.innerHTML = `<div class="art">${art}${badge}</div><h3>${esc(r.t)}</h3><p class="meta">${esc(meta)}</p>${on}`;
     return a;
   }
   const cardFor = (r) => cards.get(r.id) ?? cards.set(r.id, makeCard(r)).get(r.id);
   // Accents fold away (Père → pere) but every script's letters stay, so 東京ゴッドファーザーズ finds
   // Tokyo Godfathers instead of matching everything. Punctuation is dropped: "36.15" finds "3615".
-  const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, "").replace(/\s+/g, " ");
+  const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, "").replace(/\s+/g, " ").trim();
   const params = new URLSearchParams(location.search);
   // Pills are multi-select: tap to add or remove; "All" / "Anywhere" clears that row.
   // Services match ANY picked (the ones you pay for). Vibes narrow: a movie needs EVERY picked
@@ -64,8 +64,11 @@
     if (state.vibe.size) p.set("vibe", [...state.vibe].join(","));
     const qs = p.toString().replace(/%2C/g, ",");
     history.replaceState(null, "", (qs ? `?${qs}` : location.pathname) + (location.hash === "#browse" ? "#browse" : ""));
-    try { localStorage.setItem(SAVED, [...state.svc].join(",")); } catch { /* private mode */ }
   };
+  // Remember services only when you pick them yourself: opening a friend's ?svc=disney link, typing a search
+  // or tapping "Clear all" must not overwrite the services you saved (here and in the Matchmaker).
+  const saveSvc = () => { try { localStorage.setItem(SAVED, [...state.svc].join(",")); } catch { /* private mode */ } };
+  const jump = document.querySelector(".jump");
   let rows = [];
   let loaded = false;
   const PAGE = 120;              // cards drawn at a time; the button loads the next page
@@ -124,7 +127,9 @@
     }
     count.textContent = main.length ? `${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}`
       : secret.length ? "Only in Secretly Christmas below." : "No movies match. Try another filter.";
-    if (fshow) fshow.textContent = main.length ? `Show ${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}` : "No matches yet";
+    if (fshow) fshow.textContent = main.length ? `Show ${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}`
+      : secret.length ? `Show ${secret.length} in Secretly Christmas` : "No matches yet";
+    if (jump) { jump.hidden = !secret.length; jump.textContent = `🎁 Secretly Christmas (${secret.length}) ↓`; }
   }
 
   // Chips for every filter in use (tap × to drop one), plus a count on each dropdown and on the phone's Filters button
@@ -165,6 +170,8 @@
     loaded = true;
     render();
   }).catch(() => {
+    // the grid can't be filtered now, so don't show a remembered service as if it were applied
+    state.svc.clear(); pressPills(); drawActive();
     count.textContent = "The full catalog could not load. Showing the initial picks. Reload to try search and filters again.";
     q.disabled = true;
     sort.disabled = true;
@@ -201,7 +208,7 @@
     else { key = "svc" in b.dataset ? "svc" : "vibe"; v = b.dataset[key]; }
     if (b.matches(".chipx")) state[key].delete(v); else toggle(state[key], v);
     limit = PAGE;
-    if (key === "svc") svcTapped = true;
+    if (key === "svc") { svcTapped = true; saveSvc(); }
     const prop = key === "svc" ? "service" : "vibe";
     track(key === "svc" ? "filter-service" : "filter-vibe", { [prop]: state[key].size ? [...state[key]].sort().join(",") : (key === "svc" ? "any" : "all") });
     syncUrl(); render();

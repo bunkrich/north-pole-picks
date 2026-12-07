@@ -224,7 +224,7 @@ def build_record(details: dict, omdb: dict | None = None) -> dict:
 def dedupe_ids(records: list[dict]) -> None:
     """Two movies with the same title and year get the TMDB id appended to the second slug."""
     seen: set[str] = set()
-    for r in sorted(records, key=lambda r: r["tmdb_id"]):
+    for r in sorted((r for r in records if "id" in r), key=lambda r: r["tmdb_id"]):
         if r["id"] in seen:
             r["id"] = f"{r['id']}-{r['tmdb_id']}"
         seen.add(r["id"])

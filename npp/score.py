@@ -25,7 +25,9 @@ benchmark (tests/test_benchmark.py): beloved crowd-pleasers like Elf and Christm
 should be near the top, the classics should stay there, and bad sequels should sink.
 
 Missing parts drop out and the remaining weights renormalise. A movie with no critics score
-at all is flagged `audience_only` so the site can say so.
+at all is flagged `audience_only` so the site can say so. A vote-based rating with no votes behind
+it isn't a rating (TMDB shows 10.0 for a movie nobody has rated): it's ignored, so the movie stays
+unscored ("Too new to score") instead of getting the catalog average.
 
 Every number shown on the site comes out of this file, and tests/test_score.py pins the
 behaviour down.
@@ -53,9 +55,16 @@ def catalog_means(records: list[dict]) -> dict[str, float]:
     """C for each source: the average 0–100 rating for that source across the catalog."""
     out = {}
     for src, (_, _, scale, _) in SOURCES.items():
-        vals = [r["ratings"][src]["value"] * scale for r in records if src in r.get("ratings", {})]
+        vals = [r["ratings"][src]["value"] * scale for r in records if usable(src, (r.get("ratings") or {}).get(src))]
         out[src] = mean(vals) if vals else DEFAULT_MEAN
     return out
+
+
+def usable(src: str, rating: dict | None) -> bool:
+    """A rating that means something: it has a value, and a vote-based one has at least one vote."""
+    if not rating or rating.get("value") is None or src not in SOURCES:
+        return False
+    return SOURCES[src][3] is None or (rating.get("votes") or 0) > 0
 
 
 def normalise(src: str, rating: dict, means: dict[str, float]) -> float:
@@ -68,8 +77,8 @@ def normalise(src: str, rating: dict, means: dict[str, float]) -> float:
 
 
 def audience_votes(ratings: dict) -> int:
-    imdb = (ratings.get("imdb") or {}).get("votes") or 0
-    tmdb = (ratings.get("tmdb") or {}).get("votes") or 0
+    imdb = (ratings.get("imdb") or {}).get("votes") or 0 if usable("imdb", ratings.get("imdb")) else 0
+    tmdb = (ratings.get("tmdb") or {}).get("votes") or 0 if usable("tmdb", ratings.get("tmdb")) else 0
     return max(imdb, tmdb * TMDB_VOTE_FACTOR)
 
 
@@ -89,8 +98,9 @@ def _blend(parts: dict[str, float], weights: dict[str, float]) -> float | None:
 
 def confidence(ratings: dict) -> str:
     """How much to trust the score: by number of independent sources and audience votes."""
-    votes = max((ratings.get(s, {}).get("votes") or 0) for s in ("imdb", "tmdb")) if ratings else 0
-    n = sum(1 for s in SOURCES if s in ratings)
+    # TMDB votes count ×8 here too, as everywhere else: TMDB has about an eighth of IMDb's voters
+    votes = audience_votes(ratings) if ratings else 0
+    n = sum(1 for s in SOURCES if usable(s, (ratings or {}).get(s)))
     if n >= 3 and votes >= 5000:
         return "high"
     if n >= 2 and votes >= 300:
@@ -108,7 +118,7 @@ def buzz(on_lists: int, total_lists: int) -> float:
 def score(ratings: dict, means: dict[str, float], on_lists: int = 0, total_lists: int = 0) -> dict:
     groups: dict[str, dict[str, float]] = {"audience": {}, "critics": {}}
     for src, rating in ratings.items():
-        if src in SOURCES and rating.get("value") is not None:
+        if usable(src, rating):
             groups[SOURCES[src][0]][src] = normalise(src, rating, means)
     sub = {g: _blend(parts, {s: SOURCES[s][1] for s in parts}) for g, parts in groups.items()}
     parts = {"audience": sub["audience"], "critics": sub["critics"]}

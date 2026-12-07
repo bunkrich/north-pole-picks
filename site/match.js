@@ -21,10 +21,13 @@
       const pops = pool.map((m) => m.pop).sort((a, b) => a - b), cut = pops[Math.floor(pops.length / 2)];
       opts = [["fav", "Crowd favorite", (m) => m.pop >= cut, "Crowd pleaser, got it."], ["gem", "Hidden gem", (m) => m.pop < cut, "Hidden gems, nice."]];
     } else if (q.dynamic === "era") {
-      const ys = pool.map((m) => m.y).sort((a, b) => a - b), a = ys[Math.floor(ys.length / 3)], b = ys[Math.floor((2 * ys.length) / 3)];
+      // a movie with no known year fits no era ("Something else") and doesn't move the cut-offs
+      const ys = pool.filter((m) => m.y).map((m) => m.y).sort((a, b) => a - b);
+      if (!ys.length) return [];
+      const a = ys[Math.floor(ys.length / 3)], b = ys[Math.floor((2 * ys.length) / 3)];
       if (a === b) return [];
-      opts = [[`<${a}`, `Before ${a}`, (m) => m.y < a, "Old school, love it."], [`${a}-${b}`, `${a} to ${b - 1}`, (m) => m.y >= a && m.y < b, "Got it."],
-        [`${b}+`, `${b} and newer`, (m) => m.y >= b, "Recent ones, got it."]];
+      opts = [[`<${a}`, `Before ${a}`, (m) => !!m.y && m.y < a, "Old school, love it."], [`${a}-${b}`, `${a} to ${b - 1}`, (m) => !!m.y && m.y >= a && m.y < b, "Got it."],
+        [`${b}+`, `${b} and newer`, (m) => !!m.y && m.y >= b, "Recent ones, got it."]];
     } else {
       opts = q.opts.map(([k, label, toks, react]) => [k, label, (m) => toks.some((t) => m.ks.has(t)), react]);
     }
@@ -80,19 +83,31 @@
     return { q: cands[0].q, opts: cands[0].opts };
   };
   const fits = (m, opts, a) => (a === "*" ? !opts.some((o) => o[2](m)) : opts.find((o) => o[0] === a)[2](m));
+  // Rebuild the pool from the answers. Each question's options are recomputed from the pool it was asked on,
+  // which gives the very same options on an unchanged path (Back), and fresh ones after a change of services.
+  // An answer that no longer fits anything there is dropped from the history, so "Why these?" never lists an
+  // answer the picks don't actually fit (until Dec 7 it was silently ignored but still listed).
   const replay = () => {
     const need = SPEC.who_needs[S.who], svc = S.svcs || new Set();
     S.start = ALL.filter((m) => (!need || m.ks.has(need)) && (m.w.some((w) => svc.has(w)) || (S.rent && m.r)));
     S.pool = S.start;
+    const kept = [];
     for (const h of S.hist) {
-      if (h.a == null) continue;
-      const sub = S.pool.filter((m) => fits(m, h.opts, h.a));
-      if (sub.length) S.pool = sub;
+      if (h.a == null) { kept.push(h); continue; }
+      let opts = options(h.q, S.pool);
+      if (S.who === "date" && h.q.id === "mood") opts = opts.filter((o) => h.q.date_opts.includes(o[0]));
+      if (h.a !== "*" && !opts.some((o) => o[0] === h.a)) continue;
+      const sub = S.pool.filter((m) => fits(m, opts, h.a));
+      if (!sub.length) continue;
+      kept.push({ ...h, opts });
+      S.pool = sub;
     }
+    S.hist = kept;
   };
   const closeCall = () => {
     const ids = new Set(S.pool.map((m) => m.id)), answered = S.hist.filter((h) => h.a != null);
-    for (const m of rank(S.start.filter((m) => !ids.has(m.id) && (m.s || 0) >= SPEC.close_min))) {
+    const series = new Set(rank(S.pool).slice(0, SPEC.target).map((m) => m.f).filter(Boolean));   // no sequel of a pick
+    for (const m of rank(S.start.filter((m) => !ids.has(m.id) && (m.s || 0) >= SPEC.close_min && !(m.f && series.has(m.f))))) {
       const miss = answered.filter((h) => !fits(m, h.opts, h.a));
       if (miss.length === 1 && !miss[0].q.hard) return { m, miss: miss[0] };
     }
@@ -108,6 +123,7 @@
     const mine = m.w.find((w) => S.svcs?.has(w));
     if (mine) return { text: mine === "free" ? "Free to stream" : `On ${LABEL[mine]}`, mine: "yes" };
     if (m.w.length) return { text: m.w[0] === "free" ? "Free to stream" : `On ${LABEL[m.w[0]]}`, mine: "no" };
+    if (m.o) return { text: `On ${m.o}`, mine: "no" };   // Hallmark+, MGM+...: not one of the big services
     return { text: m.r ? "Rent or buy" : "Where to watch", mine: "no" };
   };
   const reason = (m) => {
@@ -167,7 +183,8 @@
     </section>`;
     },
     rent: () => {
-      const extra = ALL.filter((m) => (!SPEC.who_needs[S.who] || m.ks.has(SPEC.who_needs[S.who])) && m.r).length;
+      const inStart = new Set(S.start.map((m) => m.id));
+      const extra = ALL.filter((m) => (!SPEC.who_needs[S.who] || m.ks.has(SPEC.who_needs[S.who])) && m.r && !inStart.has(m.id)).length;
       const kidWord = S.who === "kids" ? "kids' movies" : S.who === "teens" ? "teen-friendly movies" : "movies";
       return `<section class="mm-screen">${bar()}
       <h2 class="mm-q">${S.start.length ? `Only ${S.start.length} ${kidWord} match on your services.` : `No ${kidWord} match on your services.`} Include rentals?</h2>
@@ -206,7 +223,7 @@
         : n > picks.length ? `<p class="mm-lede">${n - picks.length === 1 ? "One more fits, but it's" : `${n - picks.length} more fit, but they're`} from the same series as a pick above, so we show just the best one.</p>` : ""}
       <ol class="mm-picks">${picks.map((m, i) => card(m, i)).join("")}</ol>
       ${cc ? `<p class="mm-close">One more if you're flexible on <b>${esc(cc.miss.a === "*" ? "Something else" : cc.miss.opts.find((o) => o[0] === cc.miss.a)[1])}</b>:
-        <a href="/movie/${esc(cc.m.id)}/" data-track="match-close" data-movie="${esc(cc.m.id)}">${esc(cc.m.t)} (${cc.m.y})</a>, Picks Score ${cc.m.s}.</p>` : ""}
+        <a href="/movie/${esc(cc.m.id)}/" data-track="match-close" data-movie="${esc(cc.m.id)}">${esc(cc.m.t)}${cc.m.y ? ` (${cc.m.y})` : ""}</a>, Picks Score ${cc.m.s}.</p>` : ""}
       <details class="mm-why"><summary>Why these?</summary><ul>
         <li><span>Who's watching?</span> ${esc(SPEC.who.find((w) => w[0] === S.who)?.[1] || "")}</li>
         <li><span>Where?</span> ${esc(svcList().join(", "))}${S.rent ? ", rentals" : ""}</li>${answered}</ul>
@@ -266,7 +283,8 @@
   };
   const advance = () => {
     replay();
-    if (!S.rentAsked && !S.rent && S.start.length < SPEC.few && ALL.some((m) => m.r && !S.start.includes(m))) { S.rentAsked = true; return go("rent"); }
+    const need = SPEC.who_needs[S.who], inStart = new Set(S.start.map((m) => m.id));
+    if (!S.rentAsked && !S.rent && S.start.length < SPEC.few && ALL.some((m) => m.r && (!need || m.ks.has(need)) && !inStart.has(m.id))) { S.rentAsked = true; return go("rent"); }
     S.cur = nextQuestion();
     go(S.cur ? "q" : "done");
   };
@@ -289,9 +307,14 @@
       S.hist.push({ q: S.cur.q, opts: S.cur.opts, a });
       return advance();
     }
-    if (act === "svc-done") { S.svcs = S.svcs || new Set(); if (!S.svcs.size && !S.rent) S.svcs.add("free"); saveSvcs(); S.rentAsked = false; return advance(); }
-    if (act === "svc") return go("svc");
-    if (act === "back-who" ) return go("who");
+    if (act === "svc-done") { S.svcs = S.svcs || new Set(); if (!S.svcs.size && !S.rent) S.svcs.add("free"); saveSvcs(); S.rentAsked = false; S.early = null; S.before = null; return advance(); }
+    // "Change" mid-quiz: Back on the services screen returns to where you were, with your services as they were
+    if (act === "svc") { S.before = { view: S.view, svcs: new Set(S.svcs || []), rent: S.rent }; return go("svc"); }
+    if (act === "back-who") {
+      const b = S.before; S.before = null;
+      if (b && b.view !== "who") { S.svcs = b.svcs; S.rent = b.rent; return go(b.view); }
+      return go("who");
+    }
     if (act === "back") {
       if (S.view === "done" && S.early) { S.cur = S.early; S.early = null; return go("q"); }
       if ((S.view === "done" || S.view === "q") && S.hist.length) { S.hist.pop(); replay(); S.cur = nextQuestion(); return go(S.cur ? "q" : "done"); }
@@ -300,7 +323,7 @@
     if (act === "rent-yes") { S.rent = true; return advance(); }
     if (act === "rent-no") return advance();
     if (act === "peek") { sheet.innerHTML = peekHtml(); sheet.showModal(); return; }
-    if (act === "restart") { history.replaceState(null, "", location.pathname); S.hist = []; S.who = null; S.early = null; S.rentAsked = false; return go("who"); }
+    if (act === "restart") { history.replaceState(null, "", location.pathname); S.hist = []; S.who = null; S.early = null; S.rent = false; S.rentAsked = false; return go("who"); }
     if (act === "share") return share(b.dataset.ids);
   });
 

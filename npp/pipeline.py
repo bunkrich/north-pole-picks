@@ -135,7 +135,7 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     from_lists, have = [], {d.get("id") for d in details}
     for item in missing:
         found = tmdb.find_imdb(item["imdb"]) if item.get("imdb") else tmdb.search(item["title"], item.get("year"))
-        tid = item.get("tmdb") or lists.pick(found, item["title"])
+        tid = item.get("tmdb") or lists.pick(found, item["title"], item.get("year"))
         if not tid or tid in exclude or tid in candidates:
             continue
         candidates[tid] = {"id": tid}
@@ -249,12 +249,16 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
             apply_facts(r, fact)
         r["vibes"] = tags.derive(r, cur.get("vibes", {}).get(str(r["tmdb_id"])))
         r["release"] = (fact or {}).get("release") or tags.release_type(r)
-        if r["release"] == "theatrical" and "theatrical" not in r["vibes"]:   # curation took it off
-            r["release"] = None
+        if r["release"] == "theatrical" and "theatrical" not in r["vibes"]:
+            if (fact or {}).get("release") == "theatrical":   # a reviewed fact says it opened in cinemas
+                r["vibes"] = sorted({*r["vibes"], "theatrical"})
+            else:                                             # curation took it off
+                r["release"] = None
         r["secretly"] = str(r["tmdb_id"]) in secretly or (
             # Critics and editors call it a Christmas movie but its plot summary never says so
             # (Kiss Kiss Bang Bang, About a Boy): it belongs in Secretly Christmas, not unpublished.
             require and r["tmdb_id"] in on_a_list and r["tmdb_id"] not in feature and not mentions_christmas(r))
+    catalog.dedupe_ids(records)   # after facts: a corrected year changes a URL and could collide with another
     score_all(records, total_lists=len(lists.scoring_lists(listed)))
     mark_featured(records, cur.get("launch_limit"), cur.get("secretly_launch_limit"),
                   require_mention=require, feature=feature)

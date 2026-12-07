@@ -149,6 +149,18 @@ def streams(m: dict) -> list[dict]:
     return p.get("flatrate", []) + p.get("free", []) + p.get("ads", [])
 
 
+# TMDB/JustWatch file some paid services under "ads" (ad-supported), next to Tubi and Pluto: Philo is a paid
+# live-TV bundle and the Lifetime app needs a TV-provider login. They must never count as "Free".
+PAID_IN_ADS = ("philo", "lifetime")
+# Live-TV bundles (cable replacements) come last when naming a movie's subscription: "MGM+" says more than "fuboTV".
+LIVE_TV = ("fubotv", "philo", "youtube tv", "sling", "directv")
+
+
+def is_free(p: dict) -> bool:
+    """A free-with-ads listing someone can watch without paying (not one of the big services' ad tiers)."""
+    return service_key(p["name"]) is None and not p["name"].lower().strip().startswith(PAID_IN_ADS)
+
+
 def service_key(name: str) -> str | None:
     n = name.lower()
     if "free with ads" in n:          # Prime Video's free tier is free, not Prime
@@ -167,9 +179,24 @@ def services(m: dict) -> list[str]:
     p = m.get("providers", {})
     keys = [k for x in p.get("flatrate", []) + p.get("ads", []) if (k := service_key(x["name"]))]
     out = [k for k, _, _ in SERVICES if k in keys]
-    if p.get("free") or any(service_key(x["name"]) is None for x in p.get("ads", [])):
+    if p.get("free") or any(is_free(x) for x in p.get("ads", [])):
         out.append("free")
     return out
+
+
+def other_service(m: dict) -> str | None:
+    """A subscription outside the 9 big services (Hallmark+, Criterion Channel, MGM+, Philo...), by name, for
+    movies services() has nothing for. Without it, a movie streaming on Hallmark+ was labelled "Rent or buy"."""
+    p = m.get("providers") or {}
+    paid = [x for x in p.get("flatrate", []) if service_key(x["name"]) is None]
+    paid += [x for x in p.get("ads", []) if service_key(x["name"]) is None and not is_free(x)]
+    paid.sort(key=lambda x: x["name"].lower().startswith(LIVE_TV))   # stable: keeps TMDB's order otherwise
+    return group_plans(paid)[0]["name"] if paid else None
+
+
+def with_year(m: dict) -> str:
+    """'Elf (2003)', or just the title when the year is unknown (never 'Elf (None)')."""
+    return f"{m['title']} ({m['year']})" if m.get("year") else m["title"]
 
 
 NAV = (("/on-tv/", '📺 <span class="lg">On TV now</span><span class="sm">On TV</span>', ""), ("/new/", "🆕 New", ""), ("/#browse", "Browse", ' class="nb"'), ("/drinking-games/", "🍻 Games", ' aria-label="Drinking games"'),
@@ -254,8 +281,10 @@ def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: boo
     sv = [SERVICE_LABELS[k] for k in services(m)]
     # Catalog cards: "Rent or buy" instead of a blank slot. Release lists skip it: their date line already
     # says where it premiered ("Dec 4 · In theaters"), and a premium rental would read as a contradiction.
-    on = f'<span class="on">{e(sv[0])}{" +" + str(len(sv) - 1) if len(sv) > 1 else ""}</span>' if sv else (
-        '<span class="on buy">Rent or buy</span>' if today is None and rent_or_buy(m) else "")
+    other = None if sv else other_service(m)
+    on = (f'<span class="on">{e(sv[0])}{" +" + str(len(sv) - 1) if len(sv) > 1 else ""}</span>' if sv else
+          f'<span class="on">{e(other)}</span>' if other else
+          '<span class="on buy">Rent or buy</span>' if today is None and rent_or_buy(m) else "")
     how = ""
     if today is not None:
         if seasons.in_theaters(m, today) == "now":
@@ -501,6 +530,8 @@ def watch_cta(m: dict, today: date) -> str:
         return f"📺 Stream on {SERVICE_LABELS[sv[0]]}"
     if sv:
         return "📺 Watch free"
+    if (other := other_service(m)):
+        return f"📺 Stream on {other}"
     if seasons.in_theaters(m, today) == "now":
         return "🎟️ In theaters now"
     if p.get("rent") or p.get("buy"):
@@ -725,12 +756,12 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
                    f'<a class="tag" href="/?vibe={v}#browse">{VIBE_LABELS[v]}</a>' for v in VIBE_LABELS if v in m["vibes"])
     if m.get("secretly"):
         tags = '<a class="tag" href="/#secretly">🎁 Secretly Christmas</a>' + tags
-    sv = streams(m)
+    sv = group_plans(streams(m))   # "Netflix", not "Netflix, Netflix Standard with Ads"
     where = f"Stream it on {', '.join(x['name'] for x in sv[:3])}." if sv else ""
     rated = f"Picks Score {s['picks']}." if s.get("picks") is not None else "New, not scored yet."
     if ranks and not ranks[0][0]:   # first entry is the overall rank
         rated = f"Picks Score {s['picks']}, #{ranks[0][2]:,} of {ranks[0][3]:,} Christmas movies."
-    desc = clip(f"{m['title']} ({m['year']}): {rated} {where} {m['overview']}".strip())
+    desc = clip(f"{with_year(m)}: {rated} {where} {m['overview']}".strip())
     body = f"""<main class="movie">
 <div class="backdrop"{backdrop}></div>
 <article class="wrap mv">
@@ -780,7 +811,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
 def movie_title(m: dict) -> str:
     """'Elf (2003): Where to Watch & Stream · North Pole Picks', shortened so Google shows the start in full:
     the brand goes first, then '& Stream', so the movie and 'Where to Watch' always survive."""
-    core = f"{m['title']} ({m['year']}): Where to Watch"
+    core = f"{with_year(m)}: Where to Watch"
     for t in (f"{core} & Stream · North Pole Picks", f"{core} · North Pole Picks", f"{core} & Stream"):
         if len(t) <= TITLE_MAX:
             return t
@@ -973,7 +1004,7 @@ def season_page(movies: list[dict], season: int, current: int, archive: list[int
 def load_games(path: Path = ROOT / "data" / "drinking_games.json") -> dict[str, list]:
     try:
         return json.loads(path.read_text()).get("games", {})
-    except (OSError, ValueError):
+    except FileNotFoundError:   # a typo in the JSON must fail the build, not quietly empty the page
         return {}
 
 
@@ -1117,8 +1148,15 @@ browse_links_cache = [""]
 ARTICLES = ("the ", "a ", "an ")
 
 
+def _picks(m: dict) -> int:
+    """Picks Score for sorting, unscored last (a real score of 0 still counts)."""
+    p = (m.get("score") or {}).get("picks")
+    return -1 if p is None else p
+
+
 def sort_title(t: str) -> str:
-    t = t.lower().strip()
+    # leading punctuation doesn't decide the letter: 'Twas the Night... is under T, #Xmas under X
+    t = re.sub(r"^[^\w]+", "", t.lower().strip()) or t.lower().strip()
     for a in ARTICLES:
         if t.startswith(a) and len(t) > len(a):
             return t[len(a):]
@@ -1150,9 +1188,11 @@ def az_nav(groups: dict[str, list[dict]], here: str = "") -> str:
 
 def az_row(m: dict) -> str:
     s = (m.get("score") or {}).get("picks")
-    extra = " · " + ", ".join(x["name"] for x in streams(m)[:2]) if streams(m) else ""
-    return (f'<li><a href="/movie/{e(m["id"])}/">{e(m["title"])}</a> <span class="muted">({e(m["year"])})'
-            f'{" · " + str(s) if s is not None else ""}{e(extra)}</span></li>')
+    sv = group_plans(streams(m))
+    bits = [str(m["year"])] if m.get("year") else []
+    bits += [str(s)] if s is not None else []
+    bits += [", ".join(x["name"] for x in sv[:2])] if sv else []
+    return (f'<li><a href="/movie/{e(m["id"])}/">{e(m["title"])}</a> <span class="muted">{e(" · ".join(bits))}</span></li>')
 
 
 def az_index_page(groups: dict[str, list[dict]]) -> str:
@@ -1208,7 +1248,7 @@ def load_aliases(path: Path = ROOT / "data" / "curation.json") -> dict[str, list
     """Extra search titles by TMDB id (data/curation.json "aliases"): US release titles and the like."""
     try:
         raw = json.loads(path.read_text()).get("aliases", {})
-    except (OSError, ValueError):
+    except FileNotFoundError:   # a typo in the JSON must fail the build, not quietly empty the page
         return {}
     return {k: v for k, v in raw.items() if not k.startswith("_") and isinstance(v, list)}
 
@@ -1223,7 +1263,9 @@ def client_json(movies: list[dict], aliases: dict[str, list[str]] | None = None)
         row = {"id": m["id"], "t": m["title"], "y": m["year"], "rt": m["runtime"], "c": m.get("certification"),
                "p": m["poster"], "s": (m.get("score") or {}).get("picks"), "pop": m["popularity"], "v": m["vibes"],
                "w": services(m), "x": bool(m.get("secretly"))}
-        if not row["w"] and rent_or_buy(m):
+        if not row["w"] and (sub := other_service(m)):
+            row["o"] = sub   # app.js names that subscription (Hallmark+, MGM+...)
+        elif not row["w"] and rent_or_buy(m):
             row["b"] = 1   # app.js shows "Rent or buy" instead of a blank slot
         if other:
             row["a"] = " ".join(other)
@@ -1250,8 +1292,12 @@ def data_updated(runlog: Path = ROOT / "data" / "runs.jsonl") -> str | None:
 def movie_ranks(movies: list[dict], lists: list[tuple[str, str, list[dict]]]) -> dict[str, list[tuple[str, str, int, int]]]:
     """movie id -> [("", "Christmas movies on North Pole Picks", rank, total), (list path, list name, rank, total), ...].
     Only scored movies are ranked; list ranks follow each list page's own order."""
+    # Secretly Christmas movies (Die Hard) are ranked apart, as on the home page: until Dec 7 Die Hard was
+    # "#1 of 2,598 Christmas movies" on its page while It's a Wonderful Life is #1 on the home page.
     scored = [m for m in movies if (m.get("score") or {}).get("picks") is not None]
-    out: dict[str, list] = {m["id"]: [("", "Christmas movies on North Pole Picks", i, len(scored))] for i, m in enumerate(scored, 1)}
+    main, secret = [m for m in scored if not m.get("secretly")], [m for m in scored if m.get("secretly")]
+    out: dict[str, list] = {m["id"]: [("", "Christmas movies on North Pole Picks", i, len(main))] for i, m in enumerate(main, 1)}
+    out |= {m["id"]: [("/#secretly", "Secretly Christmas movies", i, len(secret))] for i, m in enumerate(secret, 1)}
     for path, heading, ranked in lists:
         rs = [m for m in ranked if (m.get("score") or {}).get("picks") is not None]
         label = (f"Christmas movies on {SERVICE_LABELS[path.split('/')[2]]}" if path.startswith("/streaming/") else heading)
@@ -1266,7 +1312,7 @@ def movie_ranks(movies: list[dict], lists: list[tuple[str, str, list[dict]]]) ->
 def build(records: list[dict], out: Path = DIST, updated: str | None = None, games: dict | None = None,
           today: date | None = None) -> int:
     movies = [m for m in records if m.get("featured", True)]
-    movies.sort(key=lambda m: ((m.get("score") or {}).get("picks") or -1, m["popularity"]), reverse=True)
+    movies.sort(key=lambda m: (_picks(m), m["popularity"]), reverse=True)
     updated = updated or data_updated() or date.today().strftime("%b %-d, %Y")
     today = today or seasons.today_us()
     season, archive = seasons.current_season(today), seasons.archive_seasons(movies, today)

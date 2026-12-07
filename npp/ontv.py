@@ -36,7 +36,9 @@ def stream_line(m: dict | None) -> str:
         return '<span class="muted">Not in our guide yet</span>'
     keys = site.services(m)
     if not keys:
-        return '<span class="muted">Not streaming on a subscription right now</span>'
+        other = site.other_service(m)   # Hallmark+, MGM+...: a subscription, just not one of the big nine
+        return (f'<span class="on">Stream it: {e(other)}</span>' if other
+                else '<span class="muted">Not streaming on a subscription right now</span>')
     names = [site.SERVICE_LABELS[k] for k in keys[:3]]
     more = f" +{len(keys) - 3}" if len(keys) > 3 else ""
     return f'<span class="on">Stream it: {e(", ".join(names))}{more}</span>'

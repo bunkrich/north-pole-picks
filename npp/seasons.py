@@ -36,8 +36,17 @@ def current_season(today: date) -> int:
     return today.year if today.month >= SEASON_STARTS else today.year - 1
 
 
+def late_premiere(m: dict) -> bool:
+    """TMDB's "first US release" is years after the movie came out: an anniversary screening or a digital
+    re-release (White Christmas, 1954, back in theaters Dec 2024), not a debut. One year of slack covers
+    films that open abroad late in a year and in the US the next."""
+    raw, year = (m.get("premiere") or {}).get("date") or "", m.get("year")
+    return bool(year and raw[:4].isdigit() and int(raw[:4]) > year + 1)
+
+
 def premiere_date(m: dict) -> date | None:
-    raw = (m.get("premiere") or {}).get("date") or m.get("release_date")
+    raw = (m.get("premiere") or {}).get("date") if not late_premiere(m) else None
+    raw = raw or m.get("release_date")
     try:
         return date.fromisoformat(raw[:10]) if raw else None
     except ValueError:

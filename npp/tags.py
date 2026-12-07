@@ -22,7 +22,7 @@ from __future__ import annotations
 
 import re
 
-from . import catalog
+from . import catalog, seasons
 
 # -- label tables (the site reads these) -------------------------------------------------------
 KIND = ["classic", "comedy", "romance", "drama", "animated", "stop-motion", "musical", "concert", "magic", "adventure",
@@ -38,6 +38,7 @@ CURATED_ONLY = {"black-leads", "latino-leads"}
 ALL = KIND + ORIGIN + RELEASE + MOOD + AUDIENCE + STORY
 
 ORIGIN_SET = set(ORIGIN)
+KIND_OR_ORIGIN = set(KIND) | ORIGIN_SET
 
 # -- keyword sets (TMDB keyword names, lower case) -------------------------------------------------
 ANIMATION_KW = {"stop motion", "claymation", "3d animation", "cartoon", "anime", "animation", "computer animation",
@@ -210,6 +211,10 @@ def release_type(r: dict, vibes: set[str] | None = None) -> str | None:
         if (mins and mins < 40 and year >= 1960) or (votes < THEATRICAL_MIN_VOTES and 1980 <= year < THEATRICAL_NEW_FROM):
             return None
         return "theatrical"
+    if how == "streaming" and seasons.late_premiere(r):
+        # a 1998 movie "premiering on YouTube" in 2025 is a digital re-release; how it debuted is unknown.
+        # (A late US TV date still says it's a TV special, like The Snowman, so "tv" stays.)
+        return None
     if how in ("tv", "streaming", "video"):
         return how
     return "streaming" if "netflix-original" in vibes else None
@@ -271,6 +276,14 @@ def derive(r: dict, extra: list[str] | None = None) -> list[str]:
     # origin
     v |= origins(r, old)
 
+    # What the curator says a movie IS (kind and origin) applies before the audience and mood rules read it:
+    # a hand-tagged Hallmark movie is cozy like any other, a hand-removed "action" no longer makes it dark.
+    # Everything curated is applied again at the end, so moods and stories can still be added or removed.
+    for tag in extra or []:
+        base = tag[1:] if tag.startswith("-") else tag
+        if base in KIND_OR_ORIGIN:
+            (v.discard if tag.startswith("-") else v.add)(base)
+
     # audience
     grown = cert in GROWNUP_CERTS or bool(K & GROWNUP_KW)
     scary = bool(v & {"horror", "thriller"})
@@ -330,7 +343,7 @@ def derive(r: dict, extra: list[str] | None = None) -> list[str]:
     if K & HANUKKAH_KW or HANUKKAH_TEXT.search(text):
         v.add("hanukkah")
 
-    curated = set(extra or [])
+    curated = list(dict.fromkeys(extra or []))   # in the curator's order
     for tag in curated:
         if tag.startswith("-"):
             v.discard(tag[1:])

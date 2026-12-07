@@ -77,7 +77,8 @@ def match(item: dict, records_by_id: dict[int, dict], idx: dict[str, list[dict]]
     hits = idx.get(norm(item["title"]), [])
     if item.get("year"):
         hits = [r for r in hits if r.get("year") and abs(r["year"] - item["year"]) <= 1]
-    return max(hits, key=lambda r: r.get("popularity") or 0, default=None)
+    # the exact year beats a better-known namesake a year off (Jack Frost 1997, the horror one, vs 1998)
+    return max(hits, key=lambda r: (r.get("year") == item.get("year"), r.get("popularity") or 0), default=None)
 
 
 def apply(records: list[dict], data: dict) -> tuple[list[dict], set[int]]:
@@ -102,11 +103,13 @@ def apply(records: list[dict], data: dict) -> tuple[list[dict], set[int]]:
     return missing, matched
 
 
-def pick(results: list[dict], title: str) -> int | None:
-    """From TMDB search results, the id of the best-known movie whose title really is `title`."""
+def pick(results: list[dict], title: str, year: int | None = None) -> int | None:
+    """From TMDB search results, the id of the movie whose title really is `title`: the exact year first,
+    then the best-known."""
     key = norm(title)
     same = [m for m in results if key in (norm(m.get("title") or ""), norm(m.get("original_title") or ""))]
-    return max(same, key=lambda m: m.get("vote_count") or 0)["id"] if same else None
+    exact = lambda m: bool(year) and (m.get("release_date") or "")[:4] == str(year)
+    return max(same, key=lambda m: (exact(m), m.get("vote_count") or 0))["id"] if same else None
 
 
 def summary(records: list[dict], data: dict, missing: list[dict]) -> dict:

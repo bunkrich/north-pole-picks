@@ -7064,6 +7064,7 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "drama",
    "family",
    "santa",
@@ -20493,7 +20494,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "streaming",
+  "release": null,
   "secretly": false,
   "score": {
    "picks": 30,
@@ -33611,7 +33612,7 @@
   "secretly": false,
   "score": {
    "picks": 41,
-   "audience": 63,
+   "audience": 62,
    "critics": 40,
    "crowd": 20,
    "confidence": "medium",
@@ -41338,7 +41339,7 @@
   "secretly": false,
   "score": {
    "picks": 42,
-   "audience": 59,
+   "audience": 58,
    "critics": 50,
    "crowd": 21,
    "confidence": "medium",
@@ -44365,7 +44366,7 @@
   "secretly": false,
   "score": {
    "picks": 32,
-   "audience": 58,
+   "audience": 57,
    "critics": null,
    "crowd": 6,
    "confidence": "medium",
@@ -49257,7 +49258,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "streaming",
+  "release": null,
   "secretly": false,
   "score": {
    "picks": 34,
@@ -58304,7 +58305,7 @@
   "release": "tv",
   "secretly": false,
   "score": {
-   "picks": 31,
+   "picks": 30,
    "audience": 61,
    "critics": null,
    "crowd": 0,
@@ -68519,7 +68520,7 @@
   "release": "theatrical",
   "secretly": false,
   "score": {
-   "picks": 31,
+   "picks": 30,
    "audience": 61,
    "critics": null,
    "crowd": 0,
@@ -70636,6 +70637,7 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "drama",
    "family",
    "hallmark",
@@ -75824,7 +75826,7 @@
   "secretly": false,
   "score": {
    "picks": 29,
-   "audience": 59,
+   "audience": 58,
    "critics": null,
    "crowd": 0,
    "confidence": "medium",
@@ -88339,7 +88341,7 @@
   "secretly": false,
   "score": {
    "picks": 31,
-   "audience": 62,
+   "audience": 61,
    "critics": null,
    "crowd": 0,
    "confidence": "medium",
@@ -95445,7 +95447,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 60,
+   "audience": 59,
    "critics": null,
    "crowd": 1,
    "confidence": "medium",
@@ -107681,6 +107683,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "drama",
    "family",
    "hallmark",
@@ -115880,7 +115883,7 @@
   "secretly": false,
   "score": {
    "picks": 31,
-   "audience": 57,
+   "audience": 56,
    "critics": null,
    "crowd": 6,
    "confidence": "medium",
@@ -118603,7 +118606,7 @@
    "audience": 60,
    "critics": null,
    "crowd": 0,
-   "confidence": "low",
+   "confidence": "medium",
    "audience_only": true
   },
   "featured": true
@@ -119513,7 +119516,7 @@
    "audience": 60,
    "critics": null,
    "crowd": 0,
-   "confidence": "low",
+   "confidence": "medium",
    "audience_only": true
   },
   "featured": false
@@ -123292,7 +123295,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "streaming",
+  "release": null,
   "secretly": false,
   "score": {
    "picks": 30,
@@ -126280,7 +126283,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 60,
+   "audience": 59,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -135143,6 +135146,7 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
    "hallmark",
    "romance",
@@ -137850,7 +137854,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "streaming",
+  "release": null,
   "secretly": false,
   "score": {
    "picks": 30,
@@ -147053,7 +147057,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 61,
+   "audience": 60,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -148928,7 +148932,7 @@
   "secretly": false,
   "score": {
    "picks": 29,
-   "audience": 59,
+   "audience": 58,
    "critics": null,
    "crowd": 0,
    "confidence": "medium",
@@ -161326,7 +161330,7 @@
   "release": null,
   "secretly": false,
   "score": {
-   "picks": 31,
+   "picks": 30,
    "audience": 61,
    "critics": null,
    "crowd": 0,
@@ -172225,6 +172229,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "drama",
    "hallmark"
   ],
@@ -174337,7 +174342,7 @@
    "audience": 64,
    "critics": null,
    "crowd": 0,
-   "confidence": "low",
+   "confidence": "medium",
    "audience_only": true
   },
   "featured": true
@@ -183055,7 +183060,7 @@
   "release": "tv",
   "secretly": false,
   "score": {
-   "picks": 29,
+   "picks": 28,
    "audience": 57,
    "critics": null,
    "crowd": 0,
@@ -199950,7 +199955,7 @@
    "audience": 67,
    "critics": 55,
    "crowd": 28,
-   "confidence": "medium",
+   "confidence": "high",
    "audience_only": false
   },
   "featured": false
@@ -221648,7 +221653,7 @@
    "audience": 61,
    "critics": null,
    "crowd": 0,
-   "confidence": "low",
+   "confidence": "medium",
    "audience_only": true
   },
   "featured": true
@@ -227264,7 +227269,7 @@
    "audience": 58,
    "critics": null,
    "crowd": 0,
-   "confidence": "low",
+   "confidence": "medium",
    "audience_only": true
   },
   "featured": true
@@ -231911,7 +231916,7 @@
   "release": null,
   "secretly": false,
   "score": {
-   "picks": 36,
+   "picks": 35,
    "audience": 59,
    "critics": 60,
    "crowd": 0,
@@ -246283,7 +246288,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 61,
+   "audience": 60,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -255058,7 +255063,7 @@
    "audience": 62,
    "critics": null,
    "crowd": 5,
-   "confidence": "low",
+   "confidence": "medium",
    "audience_only": true
   },
   "featured": true
@@ -257372,6 +257377,7 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
    "drama",
    "hallmark",
@@ -274880,7 +274886,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 61,
+   "audience": 60,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -276732,7 +276738,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "streaming",
+  "release": null,
   "secretly": false,
   "score": {
    "picks": 30,
@@ -313545,7 +313551,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 60,
+   "audience": 59,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -313641,7 +313647,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 61,
+   "audience": 60,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -314459,7 +314465,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 61,
+   "audience": 60,
    "critics": null,
    "crowd": 0,
    "confidence": "medium",
@@ -320211,7 +320217,7 @@
   "release": "tv",
   "secretly": false,
   "score": {
-   "picks": 31,
+   "picks": 30,
    "audience": 61,
    "critics": null,
    "crowd": 0,
@@ -320471,7 +320477,7 @@
    "audience": 61,
    "critics": null,
    "crowd": 0,
-   "confidence": "low",
+   "confidence": "medium",
    "audience_only": true
   },
   "featured": true
@@ -333264,7 +333270,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 61,
+   "audience": 60,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -346986,7 +346992,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 61,
+   "audience": 60,
    "critics": null,
    "crowd": 0,
    "confidence": "low",
@@ -350247,7 +350253,7 @@
    "audience": 60,
    "critics": 56,
    "crowd": 7,
-   "confidence": "low",
+   "confidence": "medium",
    "audience_only": false
   },
   "featured": true
@@ -360160,7 +360166,7 @@
    "audience": 70,
    "critics": 46,
    "crowd": 11,
-   "confidence": "low",
+   "confidence": "medium",
    "audience_only": false,
    "buzz": {
     "lists": 1,
@@ -360357,7 +360363,7 @@
    "audience": 64,
    "critics": 33,
    "crowd": 0,
-   "confidence": "low",
+   "confidence": "medium",
    "audience_only": false
   },
   "featured": true
@@ -364300,12 +364306,12 @@
   "release": "streaming",
   "secretly": false,
   "score": {
-   "picks": 60,
-   "audience": 60,
+   "picks": null,
+   "audience": null,
    "critics": null,
    "crowd": null,
    "confidence": "low",
-   "audience_only": true
+   "audience_only": false
   },
   "featured": false
  },
@@ -367640,7 +367646,7 @@
   "secretly": false,
   "score": {
    "picks": 30,
-   "audience": 61,
+   "audience": 60,
    "critics": null,
    "crowd": 0,
    "confidence": "low",

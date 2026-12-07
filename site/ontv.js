@@ -95,7 +95,7 @@
       nextUp.textContent = "";
       if (next) {
         const name = next[0].querySelector("h3").textContent.trim();
-        const net = next[0].querySelector(".net").firstChild.textContent.trim();
+        const net = next[0].querySelector(".net")?.firstChild?.textContent.trim() || "TV";
         const when = fmtTime(shiftClock(next[0].dataset.et, SHIFT[tz]));
         const day = dayKey(shiftClock(next[0].dataset.et, SHIFT[tz]));
         nextUp.textContent = `Next up: ${name} on ${net}, ${day === today ? "at" : dayLabel(day, today) + " at"} ${when}.`;
