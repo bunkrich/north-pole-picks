@@ -94498,6 +94498,7 @@
   "tagline": null,
   "genres": [],
   "vibes": [
+   "concert",
    "faith"
   ],
   "keywords": [
@@ -97682,7 +97683,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "choreography",
    "christmas",
@@ -99834,6 +99837,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "concert",
    "musical"
   ],
   "keywords": [
@@ -99900,6 +99904,8 @@
    "TV Movie"
   ],
   "vibes": [
+   "concert",
+   "family",
    "magic"
   ],
   "keywords": [
@@ -103397,6 +103403,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "concert",
    "family",
    "musical"
   ],
@@ -103828,6 +103835,7 @@
   "vibes": [
    "family",
    "kids",
+   "musical",
    "santa"
   ],
   "keywords": [
@@ -105261,6 +105269,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "drama"
   ],
   "keywords": [
@@ -109560,6 +109569,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "fake-dating",
    "romance"
   ],
   "keywords": [
@@ -113813,7 +113823,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "true-story"
   ],
   "keywords": [
    "cave in",
@@ -115770,7 +115781,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "concert"
   ],
   "keywords": [
    "christmas",
@@ -122578,8 +122590,10 @@
    "TV Movie"
   ],
   "vibes": [
+   "black-leads",
    "drama",
-   "lifetime"
+   "lifetime",
+   "musical"
   ],
   "keywords": [
    "christmas"
@@ -126682,6 +126696,7 @@
    "Family"
   ],
   "vibes": [
+   "concert",
    "family",
    "kids"
   ],
@@ -137714,6 +137729,7 @@
   ],
   "vibes": [
    "comedy",
+   "grown-ups",
    "theatrical"
   ],
   "keywords": [
@@ -140477,6 +140493,7 @@
    "Family"
   ],
   "vibes": [
+   "concert",
    "documentary",
    "family"
   ],
@@ -141662,7 +141679,9 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "concert",
+   "family",
+   "kids"
   ],
   "keywords": [
    "christmas",
@@ -142194,6 +142213,7 @@
    "Family"
   ],
   "vibes": [
+   "black-leads",
    "cozy",
    "family",
    "kids",
@@ -147122,6 +147142,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "black-leads",
    "classic",
    "dogs",
    "drama",
@@ -152892,6 +152913,7 @@
    "drama",
    "family",
    "snowed-in",
+   "true-story",
    "wedding"
   ],
   "keywords": [
@@ -154769,7 +154791,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas music"
   ],
