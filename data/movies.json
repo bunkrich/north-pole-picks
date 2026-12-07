@@ -271612,8 +271612,8 @@
   "release_date": "2022-12-11",
   "premiere": {
    "date": "2022-12-11",
-   "how": "theaters",
-   "where": null
+   "how": "tv",
+   "where": "CBS"
   },
   "runtime": 85,
   "certification": null,
@@ -300596,7 +300596,7 @@
   "premiere": {
    "date": "2024-11-29",
    "how": "tv",
-   "where": null
+   "where": "Great American Family"
   },
   "runtime": 86,
   "certification": null,
@@ -300609,7 +300609,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "gaf",
    "romance",
    "royal"
   ],
@@ -307905,7 +307907,7 @@
   "premiere": {
    "date": "2023-10-28",
    "how": "tv",
-   "where": null
+   "where": "Great American Family"
   },
   "runtime": 84,
   "certification": null,
@@ -307919,7 +307921,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "gaf",
    "romance"
   ],
   "keywords": [
@@ -312577,7 +312581,7 @@
   "premiere": {
    "date": "2023-11-03",
    "how": "streaming",
-   "where": null
+   "where": "The Roku Channel"
   },
   "runtime": 88,
   "certification": null,
@@ -312703,7 +312707,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -348359,7 +348363,7 @@
   "premiere": {
    "date": "2025-12-07",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -348374,8 +348378,10 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
    "drama",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -349585,7 +349591,7 @@
   "premiere": {
    "date": "2025-11-29",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -349597,7 +349603,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -349827,7 +349835,7 @@
   "premiere": {
    "date": "2025-12-21",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -349839,7 +349847,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -351040,7 +351050,7 @@
   "premiere": {
    "date": "2025-12-13",
    "how": "tv",
-   "where": null
+   "where": "Lifetime"
   },
   "runtime": 90,
   "certification": null,
@@ -351054,6 +351064,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "lifetime",
    "romance",
    "tearjerker",
    "western"
@@ -358332,7 +358343,7 @@
   "premiere": {
    "date": "2026-10-16",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -358344,7 +358355,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -359025,7 +359038,7 @@
   "premiere": {
    "date": "2026-11-26",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -359041,6 +359054,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -359225,7 +359239,7 @@
   "premiere": {
    "date": "2026-11-21",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 85,
   "certification": null,
@@ -359239,8 +359253,10 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
    "dogs",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -359325,7 +359341,7 @@
   "premiere": {
    "date": "2026-11-20",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -359339,8 +359355,10 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
    "fake-dating",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -359623,7 +359641,7 @@
   "premiere": {
    "date": "2026-11-07",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -359634,7 +359652,9 @@
    "Romance"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -359711,7 +359731,7 @@
   "premiere": {
    "date": "2026-11-06",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -359725,7 +359745,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -359911,7 +359933,7 @@
   "premiere": {
    "date": "2026-10-31",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -359925,7 +359947,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "hallmark",
    "romance",
    "santa"
   ],
@@ -360109,7 +360133,7 @@
   "premiere": {
    "date": "2026-10-25",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -360122,7 +360146,9 @@
    "Science Fiction"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -360367,8 +360393,8 @@
   "release_date": "2026-11-08",
   "premiere": {
    "date": "2026-11-08",
-   "how": "streaming",
-   "where": null
+   "how": "tv",
+   "where": "Great American Family"
   },
   "runtime": 83,
   "certification": null,
@@ -360382,7 +360408,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "gaf",
    "romance"
   ],
   "keywords": [
@@ -360441,7 +360469,7 @@
   "premiere": {
    "date": "2026-11-05",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": 91,
   "certification": null,

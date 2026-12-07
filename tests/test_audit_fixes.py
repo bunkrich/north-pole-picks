@@ -146,5 +146,18 @@ class NetworkResearchBatch1(unittest.TestCase):
         self.assertNotIn("hallmark", MOVIES[890757]["vibes"])
 
 
+class NetworkResearchBatch2(unittest.TestCase):
+    """Dec 7 2026, batch 2: 2022-2026 TV romances, from TVLine, AOL and TV Insider premiere schedules."""
+
+    def test_networks_reach_the_shelves(self):
+        for tid in (1772765, 1773322, 1773330, 1773334, 1773357, 1773363, 1773374, 1773380, 1545997, 1547921, 1547929):
+            self.assertIn("hallmark", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        for tid in (1776532, 1142767, 1087092):
+            self.assertIn("gaf", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        self.assertIn("lifetime", MOVIES[1567245]["vibes"])
+        self.assertEqual(MOVIES[1178605]["release"], "streaming")   # Roku Channel original
+        self.assertEqual(MOVIES[971511]["premiere"]["where"], "CBS")
+
+
 if __name__ == "__main__":
     unittest.main()
