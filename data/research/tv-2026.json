@@ -3390,7 +3390,8 @@
    "date": "2026-12-13",
    "time_et": "14:00",
    "premiere": false,
-   "source": "https://www.geekyhobbies.com/?p=53155"
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1773286
   },
   {
    "title": "You, Me & The Christmas Trees",
@@ -3533,7 +3534,8 @@
    "date": "2026-12-14",
    "time_et": "20:00",
    "premiere": false,
-   "source": "https://www.geekyhobbies.com/?p=53155"
+   "source": "https://www.geekyhobbies.com/?p=53155",
+   "tmdb_id": 1545997
   },
   {
    "title": "The Sweetest Christmas",
@@ -3769,7 +3771,8 @@
    "date": "2026-12-16",
    "time_et": "20:00",
    "premiere": false,
-   "source": "https://www.hallmarkchannel.com/schedule"
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773286
   },
   {
    "title": "A Godwink Christmas",
@@ -4341,7 +4344,8 @@
    "date": "2026-12-24",
    "time_et": "18:00",
    "premiere": false,
-   "source": "https://www.hallmarkchannel.com/schedule"
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1545997
   },
   {
    "title": "The Nights Before Christmas",
@@ -4380,7 +4384,8 @@
    "date": "2026-12-25",
    "time_et": "02:00",
    "premiere": false,
-   "source": "https://www.hallmarkchannel.com/schedule"
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1773286
   },
   {
    "title": "Winter Wonderlanes",

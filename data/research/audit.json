@@ -469,6 +469,110 @@
    "field": "facts",
    "match": "jury award for best screenplay at QFest",
    "drop": true
+  },
+  {
+   "tmdb_id": 307655,
+   "field": "facts",
+   "match": "where audiences vote films",
+   "set": {
+    "text": "It was one of the first films offered through Ourscreen at Picturehouse cinemas, a service that lets viewers pick films to bring to the big screen and book seats ahead."
+   }
+  },
+  {
+   "tmdb_id": 475249,
+   "field": "facts",
+   "match": "Norwegian slasher",
+   "set": {
+    "text": "A Norwegian horror film about a psychopathic killer, produced by Sanctum Film."
+   }
+  },
+  {
+   "tmdb_id": 877833,
+   "field": "facts",
+   "match": "co-wrote the script",
+   "set": {
+    "text": "Nikki DeLoach wrote the script together with Megan McNulty."
+   }
+  },
+  {
+   "tmdb_id": 748897,
+   "field": "facts",
+   "match": "returned to East Aurora",
+   "set": {
+    "text": "Filmmakers made a special trip to East Aurora the December before to film its Carolcade celebration."
+   }
+  },
+  {
+   "tmdb_id": 748897,
+   "field": "facts",
+   "match": "Vidler's",
+   "set": {
+    "text": "East Aurora locations seen on screen include Vidler's, the Aurora Theatre, Fowler's Chocolates and Main Street."
+   }
+  },
+  {
+   "tmdb_id": 80170,
+   "field": "facts",
+   "match": "16 years",
+   "set": {
+    "text": "About 2.1 million people watched it on CTV, making it the biggest Canadian TV Christmas special audience in 16 years."
+   }
+  },
+  {
+   "tmdb_id": 1029231,
+   "field": "facts",
+   "match": "fourth queer holiday",
+   "set": {
+    "text": "It was the fourth queer Christmas romance in four years from creator and producer Christin Baker."
+   }
+  },
+  {
+   "tmdb_id": 426578,
+   "field": "facts",
+   "match": "XLrator Media",
+   "set": {
+    "text": "XLrator Media put it out on video on demand and iTunes on December 6."
+   }
+  },
+  {
+   "tmdb_id": 805403,
+   "field": "facts",
+   "match": "Christopher Gable",
+   "set": {
+    "text": "BBC Two aired a filmed version of the Northern Ballet Theatre production staged by Christopher Gable."
+   }
+  },
+  {
+   "tmdb_id": 422005,
+   "field": "facts",
+   "match": "Finnish family comedy",
+   "set": {
+    "text": "A family comedy from Finland, based on a popular series of Finnish children's books."
+   }
+  },
+  {
+   "tmdb_id": 811947,
+   "field": "facts",
+   "match": "fallen on hard times",
+   "set": {
+    "text": "Schneider plays a made-up version of himself: a one-time TV star whose career has slipped."
+   }
+  },
+  {
+   "tmdb_id": 571908,
+   "field": "facts",
+   "match": "killer St. Nick",
+   "set": {
+    "text": "A James Crow horror anthology with stories involving Krampus, a deadly Santa and carolers who kill."
+   }
+  },
+  {
+   "tmdb_id": 362883,
+   "field": "facts",
+   "match": "Jackie Turner",
+   "set": {
+    "text": "Based on Jackie Turner, a California college student without parents who placed an ad in December 2013 asking for a family to share the holidays with."
+   }
   }
  ]
 }
