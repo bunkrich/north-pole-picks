@@ -89,3 +89,18 @@ jobs:
           git commit -m "data: run log $(date -u +%Y-%m-%d) (refresh failed, catalog unchanged)"
           git pull -q --rebase --autostash origin main || true
           git push
+      # Failure alarm (added Dec 7, 2026; Brent approved): ping Healthchecks.io after every run, /fail if any step
+      # failed (fetch, tests, build or publish). The newest run-log line rides along as the message.
+      # Secret HC_NPP_URL; unset = skipped. Never fails the workflow. Pause the check in Healthchecks after the
+      # Christmas season, when this runs weekly instead of daily.
+      - name: Ping Healthchecks
+        if: always()
+        env:
+          HC_NPP_URL: ${{ secrets.HC_NPP_URL }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          if [ -z "$HC_NPP_URL" ]; then echo "no HC_NPP_URL secret set, skipping"; exit 0; fi
+          suffix=""
+          if [ "$JOB_STATUS" != "success" ]; then suffix="/fail"; fi
+          echo "job=$JOB_STATUS -> ping${suffix:- success}"
+          curl -fsS -m 10 --retry 3 --data-raw "$(tail -n 1 data/runs.jsonl 2>/dev/null | cut -c1-9000)" "$HC_NPP_URL$suffix" > /dev/null || echo "::warning::Healthchecks ping failed"
