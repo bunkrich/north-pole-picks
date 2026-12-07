@@ -1,20 +1,24 @@
-"""API clients for the two data sources.
+"""Data sources. Each one is used only on terms that allow it (see README, "Data and licenses").
 
-TMDB  — the catalog: which movies are Christmas movies, plus details, posters and
-        where-to-watch (US streaming data from JustWatch, served through TMDB).
-OMDb  — ratings TMDB doesn't carry: IMDb (with vote counts), Rotten Tomatoes critics
-        and Metacritic, looked up by IMDb id.
+TMDB      — the catalog: which movies are Christmas movies, plus details, directors, posters and
+            where-to-watch (US streaming data from JustWatch, served through TMDB).
+IMDb      — IMDb rating + vote count, only from IMDb's own downloadable dataset (title.ratings.tsv.gz),
+            never from a third-party API or the IMDb website.
+Wikidata  — Rotten Tomatoes Tomatometer and Metascore (CC0 review-score statements), plus original broadcaster.
 """
 from __future__ import annotations
 
-from collections.abc import Iterator
-
-from .http import Http, HttpError
-
+import gzip
 import re
+import time
+import urllib.request
+from collections.abc import Iterator
+from pathlib import Path
+
+from .http import USER_AGENT, Http
 
 TMDB_API = "https://api.themoviedb.org/3"
-OMDB_API = "https://www.omdbapi.com/"
+IMDB_RATINGS_URL = "https://datasets.imdbws.com/title.ratings.tsv.gz"
 WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
 
 
@@ -64,47 +68,59 @@ class TMDB:
 
     def details(self, tmdb_id: int) -> dict:
         return self.get(f"/movie/{tmdb_id}", language="en-US",
-                        append_to_response="external_ids,keywords,release_dates,watch/providers,videos")
+                        append_to_response="external_ids,keywords,release_dates,watch/providers,videos,credits")
 
 
-class OMDb:
-    def __init__(self, api_key: str, http: Http):
-        self.api_key = api_key
-        self.http = http
-        self.stopped: str | None = None   # why OMDb was switched off mid-run, for the log
+class IMDbRatings:
+    """IMDb rating and vote count from IMDb's official non-commercial dataset, title.ratings.tsv.gz
+    (columns: tconst, averageRating, numVotes; IMDb refreshes it daily). The file is downloaded once
+    per run (cached for 20 hours) and only the rows for our movies are kept."""
+    VIA = "imdb-dataset"
 
-    def _stop(self, reason: str) -> None:
-        self.api_key, self.stopped = "", reason
+    def __init__(self, cache_dir: Path, url: str = IMDB_RATINGS_URL, ttl_seconds: float = 20 * 3600):
+        self.path, self.url, self.ttl = cache_dir / "title.ratings.tsv.gz", url, ttl_seconds
+        self.failed: str | None = None
+        self.downloaded = False
 
-    @property
-    def enabled(self) -> bool:
-        return bool(self.api_key)
-
-    UNRATED_TTL = 2 * 24 * 3600   # how long a "no rating yet" answer is trusted
+    def _download(self) -> None:
+        if self.path.exists() and time.time() - self.path.stat().st_mtime < self.ttl:
+            return
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = self.path.with_suffix(".part")
+        req = urllib.request.Request(self.url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=120) as r, tmp.open("wb") as f:
+            while chunk := r.read(1 << 20):
+                f.write(chunk)
+        tmp.replace(self.path)
+        self.downloaded = True
 
     @classmethod
-    def cache_life(cls, res: dict) -> float:
-        """A rated answer is good for the whole cache life (30 days). "Not found" or "N/A" usually means the
-        movie is brand new (December premieres), so ask again in two days instead of locking it out for a month."""
-        rated = res.get("Response") == "True" and res.get("imdbRating") not in (None, "", "N/A")
-        return float("inf") if rated else cls.UNRATED_TTL
+    def parse(cls, lines, wanted: set[str]) -> dict[str, dict]:
+        """TSV lines → {imdb_id: {"value": 7.8, "votes": 223594, "via": "imdb-dataset"}} for the wanted ids."""
+        out: dict[str, dict] = {}
+        for line in lines:
+            parts = line.rstrip("\n").split("\t")
+            if len(parts) != 3 or parts[0] not in wanted:
+                continue
+            try:
+                value, votes = float(parts[1]), int(parts[2])
+            except ValueError:
+                continue
+            if 0 < value <= 10 and votes >= 0:
+                out[parts[0]] = {"value": value, "votes": votes, "via": cls.VIA}
+        return out
 
-    def by_imdb_id(self, imdb_id: str) -> dict | None:
-        if not (self.enabled and imdb_id):
-            return None
+    def ratings(self, imdb_ids: list[str]) -> dict[str, dict]:
+        """Never raises: if the download fails, the run keeps the IMDb values it saved last time."""
+        wanted = {i for i in imdb_ids if i and re.fullmatch(r"tt\d+", i)}
         try:
-            res = self.http.get_json(OMDB_API, {"i": imdb_id, "apikey": self.api_key},
-                                     cache_if=lambda d: "limit" not in d.get("Error", "").lower(),
-                                     ttl_for=self.cache_life)
-        except (HttpError, OSError) as e:
-            # 401 = bad key or daily limit; anything else is an outage that outlasted the retries. Either way,
-            # finish the run without OMDb: saved ratings are kept, and one bad response can't fail the refresh.
-            self._stop(str(e)[:200])
-            return None
-        if res.get("Response") == "False" and "limit" in res.get("Error", "").lower():
-            self._stop(res["Error"])
-            return None
-        return res if res.get("Response") == "True" else None
+            self._download()
+            with gzip.open(self.path, "rt", encoding="utf-8") as f:
+                next(f, None)   # header row
+                return self.parse(f, wanted)
+        except Exception as e:  # network, HTTP or a damaged file: keep saved values
+            self.failed = f"{type(e).__name__}: {str(e)[:120]}"
+            return {}
 
 
 class Wikidata:

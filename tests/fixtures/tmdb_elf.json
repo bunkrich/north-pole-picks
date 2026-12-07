@@ -12,5 +12,7 @@
                         {"site": "YouTube", "type": "Trailer", "key": "trailer1", "official": true}]},
  "watch/providers": {"results": {"US": {"link": "https://www.themoviedb.org/movie/10719/watch?locale=US",
    "flatrate": [{"provider_id": 384, "provider_name": "Max", "logo_path": "/max.jpg", "display_priority": 2}],
-   "rent": [{"provider_id": 2, "provider_name": "Apple TV", "logo_path": "/apple.jpg", "display_priority": 1}]}}}
+   "rent": [{"provider_id": 2, "provider_name": "Apple TV", "logo_path": "/apple.jpg", "display_priority": 1}]}}},
+ "credits": {"cast": [{"name": "Will Ferrell", "character": "Buddy"}],
+   "crew": [{"name": "Jon Favreau", "job": "Director"}, {"name": "David Berenbaum", "job": "Screenplay"}]}
 }

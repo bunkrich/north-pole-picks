@@ -1,4 +1,4 @@
-"""The catalog: turns raw TMDB + OMDb responses into one clean, flat record per movie,
+"""The catalog: turns raw TMDB responses (plus IMDb dataset and Wikidata ratings) into one clean, flat record per movie,
 and reads/writes the committed dataset (data/movies.json).
 
 The record shape is the contract between the pipeline and the site. It's documented in
@@ -34,14 +34,37 @@ def _year(date: str | None) -> int | None:
     return int(date[:4]) if date and len(date) >= 4 and date[:4].isdigit() else None
 
 
-def _num(v: str | None, cast=float):
-    """OMDb returns everything as strings, with 'N/A' for missing and commas in vote counts."""
-    if not v or v == "N/A":
-        return None
-    try:
-        return cast(v.replace(",", "").replace("%", "").split("/")[0])
-    except ValueError:
-        return None
+# Where each rating may come from. A rating with any other provenance (for example a value saved
+# from OMDb before Dec 2026) is dropped and never scored: every number behind the Picks Score has
+# to come from a source whose terms allow this use. TMDB's own rating carries no "via" tag.
+# To stop using a source, delete its line here: its saved values are dropped on the next run.
+LICENSED_RATINGS = {"tmdb": None, "rt": "wikidata", "metacritic": "wikidata"}
+# IMDb is off: its dataset terms allow personal, non-commercial use only, and Brent asked IMDb for
+# permission in Dec 2026. If IMDb says yes, add this line back and the IMDb ratings, the credit line
+# and the About page text all come back on the next refresh and build.
+IMDB_LICENSED = {"imdb": "imdb-dataset"}
+
+
+def licensed(source: str, rating: dict) -> bool:
+    return source in LICENSED_RATINGS and rating.get("via") == LICENSED_RATINGS[source]
+
+
+def strip_unlicensed(record: dict) -> int:
+    """Drop ratings that didn't come from a licensed source. Returns how many were dropped."""
+    ratings = record.get("ratings", {})
+    bad = [s for s, r in ratings.items() if not licensed(s, r)]
+    for s in bad:
+        del ratings[s]
+    return len(bad)
+
+
+def _directors(details: dict) -> str | None:
+    """Director(s) from TMDB's credits, comma-separated like "Chris Columbus" or "Phil Lord, Christopher Miller"."""
+    names: list[str] = []
+    for c in details.get("credits", {}).get("crew", []):
+        if c.get("job") == "Director" and c.get("name") and c["name"] not in names:
+            names.append(c["name"])
+    return ", ".join(names[:3]) or None
 
 
 def _certification(details: dict) -> str | None:
@@ -116,26 +139,19 @@ def _providers(details: dict) -> dict:
     return out
 
 
-def _omdb_ratings(omdb: dict | None) -> dict:
-    if not omdb:
-        return {}
-    r: dict = {}
-    imdb, votes = _num(omdb.get("imdbRating")), _num(omdb.get("imdbVotes"), int)
-    if imdb is not None:
-        r["imdb"] = {"value": imdb, "votes": votes or 0}
-    for src in omdb.get("Ratings", []):
-        if src.get("Source") == "Rotten Tomatoes" and (v := _num(src.get("Value"), int)) is not None:
-            r["rt"] = {"value": v}
-    if (mc := _num(omdb.get("Metascore"), int)) is not None:
-        r["metacritic"] = {"value": mc}
-    return r
+def add_imdb(record: dict, rating: dict | None) -> bool:
+    """Set the IMDb rating from IMDb's dataset (replacing any saved value). Returns True if set."""
+    if rating and "imdb" in LICENSED_RATINGS and rating.get("via") == LICENSED_RATINGS["imdb"]:
+        record["ratings"]["imdb"] = {"value": rating["value"], "votes": rating["votes"], "via": rating["via"]}
+        return True
+    return False
 
 
 def add_critics(record: dict, extra: dict | None, via: str) -> int:
     """Fill in critics scores the record is missing from a second source. Returns how many were added."""
     added = 0
     for src, val in (extra or {}).items():
-        if src in ("rt", "metacritic") and src not in record["ratings"]:
+        if src in ("rt", "metacritic") and src not in record["ratings"] and LICENSED_RATINGS.get(src) == via:
             record["ratings"][src] = {"value": val, "via": via}
             added += 1
     return added
@@ -185,13 +201,14 @@ def derived_vibes(r: dict) -> list[str]:
     return sorted(v)
 
 
-def build_record(details: dict, omdb: dict | None = None) -> dict:
-    """One movie, flattened. Everything the site needs and nothing it doesn't."""
+def build_record(details: dict, extra: dict | None = None) -> dict:
+    """One movie, flattened. Everything the site needs and nothing it doesn't.
+    extra: ratings from the other sources, already tagged with their "via" (unlicensed ones are ignored)."""
     year = _year(details.get("release_date"))
     ratings = {"tmdb": {"value": details.get("vote_average") or None, "votes": details.get("vote_count") or 0}}
     if not ratings["tmdb"]["value"]:
         ratings.pop("tmdb")
-    ratings |= _omdb_ratings(omdb)
+    ratings |= {s: dict(r) for s, r in (extra or {}).items() if s != "tmdb" and licensed(s, r)}
     return {
         "id": slugify(details["title"], year),
         "tmdb_id": details["id"],
@@ -213,7 +230,7 @@ def build_record(details: dict, omdb: dict | None = None) -> dict:
         "poster": details.get("poster_path"),
         "backdrop": details.get("backdrop_path"),
         "trailer": _trailer(details),
-        "director": omdb.get("Director") if omdb and omdb.get("Director") != "N/A" else None,
+        "director": _directors(details),
         "studios": [c["name"] for c in details.get("production_companies", []) if c.get("name")],
         "popularity": round(details.get("popularity") or 0, 2),
         "ratings": ratings,

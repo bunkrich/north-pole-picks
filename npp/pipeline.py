@@ -1,12 +1,12 @@
 """The data pipeline: discover → enrich → score → save.
 
-    python -m npp fetch      pull everything from TMDB + OMDb into data/movies.json
+    python -m npp fetch      pull everything from TMDB, IMDb's dataset and Wikidata into data/movies.json
     python -m npp score      re-score data/movies.json without any network calls
     python -m npp build      render the static site into dist/ (no network)
 
-Raw API responses are cached in .cache/ (keyed without API keys), so a re-run only pays
-for what changed, and OMDb's 1,000-requests-a-day free tier fills in over a few runs:
-movies people actually know are looked up first.
+Raw API responses are cached in .cache/ (keyed without API keys), so a same-day re-run only pays
+for what changed. Every rating is tagged with where it came from, and only licensed sources are kept
+(catalog.LICENSED_RATINGS).
 """
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ from pathlib import Path
 from . import catalog, lists, tags
 from .http import Http, HttpError
 from .score import score_all
-from .sources import TMDB, OMDb, Wikidata
+from .sources import TMDB, IMDbRatings, Wikidata
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -40,7 +40,7 @@ def load_curation() -> dict:
 
 
 def notability(r: dict) -> int:
-    """How well known a movie is. Drives the launch set and OMDb lookup order."""
+    """How well known a movie is. Drives the launch set."""
     rt = r.get("ratings", {})
     return max(rt.get("imdb", {}).get("votes", 0), rt.get("tmdb", {}).get("votes", 0) * 8)
 
@@ -87,7 +87,7 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     # TMDB is re-fetched every run (20h cache, so a same-day re-run is still free): where-to-watch changes daily in
     # December, and with the default 6-day cache the site showed week-old streaming data and npp/changes.py saw nothing.
     tmdb = TMDB(os.environ.get("TMDB_TOKEN", "").strip(), Http(CACHE / "tmdb", ttl_seconds=20 * 3600, min_interval=0.03))
-    omdb = OMDb(os.environ.get("OMDB_API_KEY", "").strip(), Http(CACHE / "omdb", ttl_seconds=30 * 24 * 3600, min_interval=0.1))
+    imdb = IMDbRatings(CACHE / "imdb")
     wiki = Wikidata(Http(CACHE / "wikidata", min_interval=1.0))
     exclude, include = set(cur["exclude"]), set(cur["include"])
 
@@ -146,19 +146,16 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
             from_lists.append(tid)
     log(f"best-of lists: {len(missing)} titles not found by keyword, {len(from_lists)} added by title search")
 
-    # build without OMDb first so we can rank by notability, then enrich best-known first
     records = [catalog.build_record(d) for d in details]
-    order = sorted(range(len(details)), key=lambda i: notability(records[i]), reverse=True)
-    for i in order:
-        o = omdb.by_imdb_id(records[i]["imdb_id"])
-        if o:
-            records[i] = catalog.build_record(details[i], o)
-    if omdb.stopped:
-        log(f"OMDb stopped early ({omdb.stopped}); using saved ratings where available")
-    elif not omdb.enabled:
-        log("OMDb: no OMDB_API_KEY set; using other sources and saved ratings")
 
-    # Wikidata fills critics scores OMDb doesn't have (OMDb rarely returns Rotten Tomatoes now)
+    # IMDb rating + votes, only from IMDb's official dataset (skipped if catalog.LICENSED_RATINGS drops IMDb)
+    imdb_set = 0
+    if "imdb" in catalog.LICENSED_RATINGS:
+        found = imdb.ratings([r["imdb_id"] for r in records])
+        imdb_set = sum(catalog.add_imdb(r, found.get(r["imdb_id"])) for r in records)
+        log(f"IMDb dataset: ratings for {imdb_set} movies" + (f" (failed: {imdb.failed})" if imdb.failed else ""))
+
+    # Rotten Tomatoes + Metacritic: Wikidata only (CC0)
     extra = wiki.critics([r["imdb_id"] for r in records])
     added = sum(catalog.add_critics(r, extra.get(r["imdb_id"]), "wikidata") for r in records)
     log(f"Wikidata: {added} critics scores added for {len(extra)} movies"
@@ -173,9 +170,11 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
         + (f" (stopped early: {wiki.broadcaster_failed})" if wiki.broadcaster_failed else ""))
 
     # Fill gaps only after both enrichment services have supplied their current values.
-    # A corrected IMDb match must never inherit ratings from the former match.
+    # A corrected IMDb match must never inherit ratings from the former match, and a saved value
+    # from a source we no longer use (OMDb, before Dec 2026) is never carried forward.
     prior = {r["tmdb_id"]: r for r in previous}
     retained = certs_retained = 0
+    unlicensed = sum(1 for r in previous for s, v in r.get("ratings", {}).items() if not catalog.licensed(s, v))
     for record in records:
         old = prior.get(record["tmdb_id"])
         if old is None:
@@ -191,16 +190,17 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
         for source, rating in old.get("ratings", {}).items():
             if source != "tmdb" and record["imdb_id"] and old.get("imdb_id") != record["imdb_id"]:
                 continue
-            if source not in record["ratings"]:
+            if source not in record["ratings"] and catalog.licensed(source, rating):
                 record["ratings"][source] = rating
                 retained += 1
 
     catalog.dedupe_ids(records)
     still_missing = finalise(records, cur)
     log(f"done: {len(records)} movies, {sum(r['featured'] for r in records)} featured, "
-        f"{tmdb.http.live_requests} TMDB + {omdb.http.live_requests} OMDb live requests")
-    stats = {"ratings_retained": retained, "tmdb_requests": tmdb.http.live_requests, "omdb_requests": omdb.http.live_requests,
-             "omdb": "ok" if omdb.enabled else ("stopped: " + omdb.stopped if omdb.stopped else "no key"),
+        f"{tmdb.http.live_requests} TMDB live requests")
+    stats = {"ratings_retained": retained, "unlicensed_dropped": unlicensed, "tmdb_requests": tmdb.http.live_requests,
+             "imdb": ("failed: " + imdb.failed if imdb.failed else "ok") if "imdb" in catalog.LICENSED_RATINGS else "off",
+             "imdb_matched": imdb_set,
              "wikidata_added": added, "wikidata": "failed: " + wiki.failed if wiki.failed else "ok",
              "wikidata_broadcaster": ("failed: " + wiki.broadcaster_failed) if wiki.broadcaster_failed else "ok",
              "with_broadcaster": sum(bool(r.get("broadcaster")) for r in records),
@@ -244,6 +244,7 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
     require = cur.get("require_christmas_mention", False)
     facts = {k: v for k, v in cur.get("facts", {}).items() if not k.startswith("_")}
     for r in records:
+        catalog.strip_unlicensed(r)   # nothing from an unlicensed source is ever scored
         fact = facts.get(str(r["tmdb_id"]))
         if fact:
             apply_facts(r, fact)
@@ -277,7 +278,7 @@ def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None 
     changed = sum(1 for k in before.keys() & after.keys()
                   if (before[k].get("score"), before[k].get("providers")) != (after[k].get("score"), after[k].get("providers")))
     if status is None:
-        status = "ok" if (stats.get("omdb") == "ok" and stats.get("wikidata", "ok") == "ok"
+        status = "ok" if (stats.get("imdb", "ok") in ("ok", "off") and stats.get("wikidata", "ok") == "ok"
                          and stats.get("wikidata_broadcaster", "ok") == "ok" and not stats.get("tmdb_gone")) else "partial"
     entry = {
         "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),

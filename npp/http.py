@@ -43,8 +43,8 @@ class Http:
 
     def get_json(self, url: str, params: dict | None = None, headers: dict | None = None,
                  cache_if=lambda data: True, ttl_for=None) -> dict:
-        """ttl_for(data) -> seconds: how long this cached answer stays good (default ttl_seconds). OMDb uses
-        it to re-ask about a movie it had no rating for after a day or two instead of a month."""
+        """ttl_for(data) -> seconds: how long this cached answer stays good (default ttl_seconds), so an
+        answer that is likely to change soon can be re-asked after a day or two instead of a month."""
         full = f"{url}?{urllib.parse.urlencode(params)}" if params else url
         cached = self._read_cache(full, ttl_for)
         if cached is not None:

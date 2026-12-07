@@ -120,7 +120,7 @@ class EngineRules(unittest.TestCase):
 
 class Page(unittest.TestCase):
     def test_build_writes_quiz_and_page(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         pipeline.finalise([elf], {"launch_limit": None})
         with tempfile.TemporaryDirectory() as d:
             out = Path(d) / "dist"

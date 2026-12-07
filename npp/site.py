@@ -21,7 +21,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote_plus
 
-from . import changes, leaving, lists, research, seasons
+from . import catalog, changes, leaving, lists, research, seasons
 from . import tags as tags_mod
 from .similar import similar
 
@@ -93,6 +93,17 @@ SERVICE_LABELS = {k: label for k, label, _ in SERVICES} | {"free": "Free"}
 # Third-party ratings allowed to appear as raw numbers on the site. Add a source here only once its
 # terms (or a written grant) cover public display.
 PUBLIC_RATINGS = {"tmdb"}
+
+
+def imdb_on() -> bool:
+    """IMDb ratings are used only once IMDb allows it (see catalog.IMDB_LICENSED)."""
+    return "imdb" in catalog.LICENSED_RATINGS
+
+
+def imdb_credit() -> str:
+    """The credit line IMDb asks for, shown only while IMDb ratings are in use."""
+    return ('Information courtesy of IMDb (<a href="https://www.imdb.com">https://www.imdb.com</a>). Used with permission.\n  '
+            if imdb_on() else "")
 
 e = lambda s: escape(str(s), quote=True) if s is not None else ""
 
@@ -260,8 +271,8 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
   src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg"
   width="120" height="16" alt="TMDB" loading="lazy"></a>
   Movie data and images from <a href="https://www.themoviedb.org">TMDB</a>. Streaming availability from
-  <a href="https://www.justwatch.com">JustWatch</a>. Ratings via <a href="https://www.omdbapi.com">OMDb</a> and
-  <a href="https://www.wikidata.org">Wikidata</a>. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+  <a href="https://www.justwatch.com">JustWatch</a>. Critics scores via <a href="https://www.wikidata.org">Wikidata</a>.
+  {imdb_credit()}  This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
 </div></footer>
 <script>window.NPP_ANALYTICS={json.dumps(SETTINGS["analytics"])}</script>
 <script src="{asset("track.js")}" defer></script>
@@ -707,6 +718,11 @@ def places_index_page(places: list[tuple[str, str, int]]) -> str:
                 "/set-in/", body)
 
 
+def critics_outlets(ratings: dict) -> int:
+    """How many critics outlets (Rotten Tomatoes, Metacritic) have scored a movie."""
+    return sum(1 for k in ("rt", "metacritic") if (ratings.get(k) or {}).get("value") is not None)
+
+
 def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None,
                today: date | None = None, moves: list[dict] | None = None,
                ranks: list[tuple[str, str, int, int]] | None = None, extra: dict | None = None,
@@ -719,10 +735,15 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     if "tmdb" in r and "tmdb" in PUBLIC_RATINGS:
         src.append(("TMDB", f'{r["tmdb"]["value"]:.1f}<small> · {r["tmdb"]["votes"]:,} votes</small>'))
     srcs = "".join(f"<li><span>{n}</span><b>{v}</b></li>" for n, v in src)
-    note = ('<p class="muted small">The Picks Score also draws on IMDb, Rotten Tomatoes and Metacritic. '
+    also = "IMDb, Rotten Tomatoes and Metacritic" if imdb_on() else "Rotten Tomatoes and Metacritic"
+    note = (f'<p class="muted small">The Picks Score also draws on {also}. '
             '<a href="/about/">How we score</a></p>')
+    # The Critics sub-score is shown only when it blends two outlets: with Rotten Tomatoes alone it would
+    # just be the Tomatometer under another name. It still counts toward the Picks Score either way.
+    shown = {"audience", "crowd"} | ({"critics"} if critics_outlets(r) >= 2 else set())
     sub = "".join(f'<li><span>{n}</span><b>{s[k]}</b></li>'
-                  for n, k in (("Audience", "audience"), ("Critics", "critics"), ("Crowd", "crowd")) if s.get(k) is not None)
+                  for n, k in (("Audience", "audience"), ("Critics", "critics"), ("Crowd", "crowd"))
+                  if k in shown and s.get(k) is not None)
     if s.get("buzz"):
         b = s["buzz"]
         sub += (f'<li title="Named on {b["lists"]} of the {b["of"]} best-of lists we track: +{b["bonus"]:g} points">'
@@ -831,20 +852,20 @@ def about_page() -> str:
 <p>Every movie gets one number out of 100 that answers one question: <b>how good is this to watch at Christmas?</b>
 Not "is it great cinema", but "will you be glad you put it on". It's built from three parts, plus a bonus.</p>
 <h2>1. Audience (40%)</h2>
-<p>IMDb and TMDB ratings, mapped onto 0–100. A TV movie with 40 votes averaging 8.9 shouldn't outrank <em>Home Alone</em>,
+<p>{audience_sources}, mapped onto 0–100. A TV movie with 40 votes averaging 8.9 shouldn't outrank <em>Home Alone</em>,
 so ratings are pulled toward the average Christmas movie until they have enough votes to stand on their own. It's the
 same idea IMDb uses for its Top 250:</p>
 <pre>adjusted = v/(v+m) × rating + m/(v+m) × average</pre>
-<p>where <code>v</code> is the movie's vote count and <code>m</code> is 2,500 for IMDb and 150 for TMDB.</p>
+<p>where <code>v</code> is the movie's vote count and <code>m</code> is {priors}.</p>
 <h2>2. Crowd (40%)</h2>
 <p>How many people have actually rated it, on a log scale: 1,000 ratings scores 0 and a million or more scores 100.
 It counts ratings, not views, but it's a good sign of how widely a movie is known and loved. Christmas movies get
 rewatched every year, and a movie millions of people have rated is a safer pick for tonight than one critics loved
 and almost nobody has seen. That's why <em>Elf</em> and <em>Christmas Vacation</em> rank where people expect.</p>
 <h2>3. Critics (20%)</h2>
-<p>Rotten Tomatoes (55%) and Metacritic (45%), from OMDb and Wikidata. Critics still count, and every movie page shows
-the Critics score on its own, so you can see where they disagree with everyone else. If a movie has no critics score
-yet, it's marked <b>Audience-only</b>.</p>
+<p>Rotten Tomatoes (55%) and Metacritic (45%), from Wikidata. Critics still count, and when both have scored a
+movie its page shows the Critics score on its own, so you can see where they disagree with everyone else. If a movie
+has no critics score yet, it's marked <b>Audience-only</b>.</p>
 <h2>4. Best-of lists (bonus, up to +10)</h2>
 <p>Critics and editors publish "best Christmas movies" lists every year. We track {nlists} of them, and a movie
 gets a bonus for every list that names it: on all of them is +10, on a quarter of them is +5, on one is +2. The first
@@ -867,7 +888,10 @@ while our own data still lists the movie on that service.</p>
 Everything else is <b>low</b>, so treat it as a rough guide.</p>
 <p class="muted">Built by Brent Unkrich. Movie data and ratings are refreshed regularly throughout December.</p>
 </main>"""
-    body = (body.replace("{nlists}", str(len(scoring))).replace("{sources}", sources)
+    body = (body.replace("{audience_sources}", "IMDb ratings (from IMDb's own dataset) and TMDB ratings" if imdb_on()
+                         else "TMDB ratings")
+            .replace("{priors}", "2,500 for IMDb and 150 for TMDB" if imdb_on() else "150")
+            .replace("{nlists}", str(len(scoring))).replace("{sources}", sources)
             .replace("{checked}", e(listed.get("checked", "")))
             .replace("{leaving_url}", leaving.CREDIT_URL).replace("{leaving_name}", leaving.CREDIT_NAME))
     return page("How the Picks Score Works · North Pole Picks",

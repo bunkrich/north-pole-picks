@@ -93,7 +93,7 @@ class Season(unittest.TestCase):
 
 class Pages(unittest.TestCase):
     def test_build_renders_new_page_archive_and_sitemap(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         new = []
         for i, day in enumerate(["2026-11-14", "2026-12-10"] + ["2025-12-01"] * seasons.MIN_ARCHIVE):
             r = catalog.build_record(fixture("tmdb_elf.json") | {"id": 900 + i, "title": f"Snow <Day> {i}", "release_date": day})

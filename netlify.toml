@@ -1,4 +1,4 @@
-# Netlify only renders the committed dataset; it never calls TMDB or OMDb.
+# Netlify only renders the committed dataset; it never calls TMDB, IMDb or Wikidata.
 [build]
   command = "python3 -m npp build"
   publish = "dist"

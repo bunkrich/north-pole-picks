@@ -11,38 +11,25 @@ from unittest.mock import patch
 from npp import catalog, pipeline
 from npp.__main__ import main
 from npp.http import Http, HttpError, _retry_after
-from npp.sources import OMDb, Wikidata
+from npp.sources import Wikidata
 from tests.helpers import fixture
 
 
-class OmdbCacheLife(unittest.TestCase):
-    def test_rated_answers_last_the_month_unrated_ones_two_days(self):
-        self.assertEqual(OMDb.cache_life({"Response": "True", "imdbRating": "7.0"}), float("inf"))
-        self.assertEqual(OMDb.cache_life({"Response": "True", "imdbRating": "N/A"}), OMDb.UNRATED_TTL)
-        self.assertEqual(OMDb.cache_life({"Response": "False", "Error": "Error getting data."}), OMDb.UNRATED_TTL)
-
-    def test_stale_unrated_answer_is_asked_again(self):
+class CacheLife(unittest.TestCase):
+    def test_a_short_lived_answer_is_asked_again(self):
+        life = lambda d: float("inf") if d.get("rated") else 2 * 24 * 3600
         with tempfile.TemporaryDirectory() as d:
             http = Http(Path(d), ttl_seconds=30 * 24 * 3600)
-            url = "https://www.omdbapi.com/?i=tt1"
-            http._write_cache(url, {"Response": "True", "imdbRating": "N/A"})
+            url = "https://example.org/?i=tt1"
+            http._write_cache(url, {"rated": False})
             old = time.time() - 3 * 24 * 3600
             for f in Path(d).iterdir():
                 os.utime(f, (old, old))
-            self.assertIsNone(http._read_cache(url, OMDb.cache_life))       # 3 days old: re-ask
-            http._write_cache(url, {"Response": "True", "imdbRating": "7.1"})
+            self.assertIsNone(http._read_cache(url, life))       # 3 days old, short-lived: re-ask
+            http._write_cache(url, {"rated": True})
             for f in Path(d).iterdir():
                 os.utime(f, (old, old))
-            self.assertIsNotNone(http._read_cache(url, OMDb.cache_life))    # rated: still good
-
-    def test_outage_stops_omdb_for_the_run_instead_of_failing_it(self):
-        class Down:
-            def get_json(self, *a, **k):
-                raise HttpError(503, "https://www.omdbapi.com/")
-        o = OMDb("key", Down())
-        self.assertIsNone(o.by_imdb_id("tt1"))
-        self.assertFalse(o.enabled)
-        self.assertIn("503", o.stopped)
+            self.assertIsNotNone(http._read_cache(url, life))    # long-lived: still good
 
 
 class HttpRetries(unittest.TestCase):
@@ -108,15 +95,13 @@ class StaleTmdbId(unittest.TestCase):
             patch.object(pipeline, "load_curation", return_value=curation),
             patch.object(pipeline.lists, "load", return_value={"lists": []}),
             patch.object(pipeline, "TMDB") as tmdb,
-            patch.object(pipeline, "OMDb") as omdb,
+            patch.object(pipeline, "IMDbRatings") as imdb,
             patch.object(pipeline, "Wikidata") as wiki,
         ):
             tmdb.return_value.discover.return_value = []
             tmdb.return_value.details.side_effect = details
             tmdb.return_value.http.live_requests = 0
-            omdb.return_value.by_imdb_id.return_value = None
-            omdb.return_value.enabled, omdb.return_value.stopped = True, None
-            omdb.return_value.http.live_requests = 0
+            imdb.return_value.ratings.return_value, imdb.return_value.failed = {}, None
             wiki.return_value.critics.return_value, wiki.return_value.failed = {}, None
             wiki.return_value.broadcasters.return_value, wiki.return_value.broadcaster_failed = {}, None
             catalog.save(pipeline.CATALOG, [])

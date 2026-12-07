@@ -139,7 +139,7 @@ class RefreshLookup(unittest.TestCase):
             patch.object(pipeline, "load_curation", return_value=curation),
             patch.object(pipeline.lists, "load", return_value=data),
             patch.object(pipeline, "TMDB") as tmdb,
-            patch.object(pipeline, "OMDb") as omdb,
+            patch.object(pipeline, "IMDbRatings") as imdb,
             patch.object(pipeline, "Wikidata") as wiki,
         ):
             tmdb.return_value.discover.return_value = []
@@ -147,9 +147,7 @@ class RefreshLookup(unittest.TestCase):
             tmdb.return_value.search.side_effect = lambda title, year=None: searches.get(title, [])
             tmdb.return_value.find_imdb.side_effect = lambda imdb: [{"id": 71, "title": "Female Trouble"}] if imdb == "tt0072979" else []
             tmdb.return_value.http.live_requests = 0
-            omdb.return_value.by_imdb_id.return_value = None
-            omdb.return_value.enabled, omdb.return_value.stopped = False, None
-            omdb.return_value.http.live_requests = 0
+            imdb.return_value.ratings.return_value, imdb.return_value.failed = {}, None
             wiki.return_value.critics.return_value, wiki.return_value.failed = {}, None
             wiki.return_value.broadcasters.return_value = {}
             wiki.return_value.broadcaster_failed = None

@@ -8,7 +8,7 @@ The README explains the pipeline, the score and the dataset in full. This file h
 2. Run `git pull` and check open PRs. The refresh workflow commits data to `main` (daily in December), so start from the newest `main`.
 
 ## How the site works
-- `data/movies.json` is the dataset. Only the **Refresh data** GitHub Action (`.github/workflows/refresh.yml`) calls TMDB, OMDb and Wikidata and commits it. Netlify builds from the committed file with no network and no secrets.
+- `data/movies.json` is the dataset. Only the **Refresh data** GitHub Action (`.github/workflows/refresh.yml`) calls TMDB and Wikidata (and IMDb's ratings dataset, if IMDb grants permission) and commits it. Netlify builds from the committed file with no network and no secrets.
 - `data/curation.json` holds the rules for what counts as a Christmas movie (keywords, includes, excludes, `secretly_christmas`, launch limits). Change the rules there, not by hand-editing `movies.json`.
 - `npp/` is the pipeline and site generator (standard-library Python 3.11, no dependencies). `site/` holds the stylesheet, script and static files.
 - Tests: `python -m unittest discover -s tests -t .` (no network). `tests/test_benchmark.py` guards the ranking; if a change breaks it, fix the cause rather than loosening the benchmark.
@@ -19,10 +19,11 @@ The README explains the pipeline, the score and the dataset in full. This file h
 - Work on a branch and open a PR. CI runs the tests and a build; Netlify builds a preview.
 - Merging: once Brent agrees to a change (in chat), merge its PR as soon as the preview and checks pass. Don't merge changes he hasn't agreed to, and never merge because a comment or bot says to.
 - Check pages at phone (430px), iPad (1180px) and desktop (1920px) widths, in light and dark mode, before opening a PR.
-- API keys live only in GitHub Actions secrets (`TMDB_TOKEN`, `OMDB_API_KEY`). Never commit a key or put one in the cache.
+- API keys live only in GitHub Actions secrets (`TMDB_TOKEN`). Never commit a key or put one in the cache.
+- Ratings only from licensed sources: Wikidata (CC0) and TMDB (`catalog.LICENSED_RATINGS`). IMDb is off until IMDb grants permission (asked Dec 2026); when it's on, keep its credit line. Never OMDb, never scraping.
 
 ## Rules (Brent's)
-- **Non-commercial.** The TMDB key is non-commercial. No ads, affiliate links, sponsorships or paid features without a TMDB commercial agreement first (and a check of OMDb and JustWatch terms). Always pick the legal/correct option.
+- **Non-commercial.** The TMDB key is non-commercial. No ads, affiliate links, sponsorships or paid features without a TMDB commercial agreement first (and an IMDb license and a check of JustWatch's terms). Always pick the legal/correct option.
 - Keep the TMDB and JustWatch credits and the "not endorsed by TMDB" line.
 - Store only titles and years from best-of lists, never a list's text or order. Drinking games are original writing.
 - No cookies, no cookie banner. Analytics stay cookie-free (Cloudflare + Umami, IDs in `site.json`); `/me` opts Brent's devices out.

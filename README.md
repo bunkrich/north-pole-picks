@@ -14,7 +14,7 @@ the US right now.
 flowchart LR
   subgraph "GitHub Actions · daily in December"
     A[TMDB<br/>discover by keyword] --> B[TMDB details<br/>posters · providers · trailers]
-    B --> C[OMDb + Wikidata<br/>IMDb · RT · Metacritic]
+    B --> C[Wikidata<br/>RT · Metacritic]
     C --> D[score.py<br/>Picks Score]
     D --> E[(data/movies.json)]
   end
@@ -28,8 +28,9 @@ flowchart LR
   Netlify builds from the committed file with no network and no secrets, so a deploy can't be
   broken by an API outage.
 - **Cached and polite.** Raw API responses are cached (never including API keys) and reused
-  between runs, so OMDb's 1,000-a-day free tier fills in the long tail over a few runs, best-known
-  movies first.
+  within a day, so a re-run only pays for what changed. IMDb's ratings file is downloaded once a run, but only while IMDb is switched on (it's off until IMDb grants permission).
+- **Licensed sources only.** Every rating carries a `via` tag saying where it came from, and
+  `catalog.LICENSED_RATINGS` lists the only sources allowed into the score (see "Data and licenses").
 - **Zero dependencies.** The pipeline is standard-library Python 3.11. The site is plain HTML,
   one stylesheet and about 60 lines of JavaScript. Every page works with JavaScript off.
 
@@ -40,9 +41,9 @@ for readers at [/about](https://northpolepicks.com/about/)):
 
 | Part | Weight | From |
 |---|---|---|
-| **Audience** | 40% | IMDb (65%) + TMDB (35%), Bayesian-shrunk toward the catalog average: `adjusted = v/(v+m)·R + m/(v+m)·C`, so a 40-vote TV movie at 8.9 can't outrank *Home Alone* |
+| **Audience** | 40% | TMDB (IMDb at 65% joins it if IMDb grants permission), Bayesian-shrunk toward the catalog average: `adjusted = v/(v+m)·R + m/(v+m)·C`, so a 40-vote TV movie at 8.9 can't outrank *Home Alone* |
 | **Crowd** | 40% | how many people rated it, log-scaled: 1,000 ratings = 0, 1,000,000+ = 100. Christmas movies are rewatched every year, and that is the signal critics miss |
-| **Critics** | 20% | Rotten Tomatoes (55%) + Metacritic (45%), from OMDb and Wikidata. Also shown on its own |
+| **Critics** | 20% | Rotten Tomatoes (55%) + Metacritic (45%), from Wikidata. Shown on its own only when both have scored the movie (one outlet alone would just be its number under another name) |
 | **Buzz** | bonus, up to +10 | how many of the 23 editorial "best Christmas movies" lists in [`data/lists.json`](data/lists.json) name it, on a √ curve (all = +10, a quarter = +5, one = +2). Only ever adds, so unranked TV movies keep their score |
 
 Missing parts drop out and the rest renormalise; movies with no critics score are flagged
@@ -73,8 +74,8 @@ python -m unittest discover -s tests -t .   # unit tests, no network
 python -m npp build                          # render dist/ from data/movies.json
 python -m http.server -d dist                # open http://localhost:8000
 
-# refresh the data (needs free keys from themoviedb.org and omdbapi.com)
-export TMDB_TOKEN=... OMDB_API_KEY=...
+# refresh the data (needs a free TMDB key; IMDb's dataset and Wikidata need no key)
+export TMDB_TOKEN=...
 python -m npp fetch
 ```
 
@@ -89,8 +90,9 @@ Visiting `/me` on a device stops counting it, so the owner's own browsing doesn'
 
 Every scheduled refresh appends one line to [`data/runs.jsonl`](data/runs.jsonl), even when nothing
 changed or the run failed: status (`ok` / `partial` / `failed`), how many movies were added, removed or
-changed (score or where-to-watch), how many have IMDb ratings, live API requests, and why OMDb stopped
-if it did (bad key vs. daily limit). It's the project's honest operating history.
+changed (score or where-to-watch), how many have IMDb ratings, whether IMDb's dataset and Wikidata
+answered (`imdb`, `wikidata`: `ok` or `failed: why`), how many saved ratings from a source we no longer
+use were dropped (`unlicensed_dropped`), and live API requests. It's the project's honest operating history.
 
 ## What counts as a Christmas movie
 
@@ -171,7 +173,7 @@ fix single movies in `curation.json` under `vibes` ("musical" adds, "-kids" remo
 ```
 npp/
   http.py       cached JSON client with retries and rate limiting
-  sources.py    TMDB + OMDb clients
+  sources.py    TMDB client, IMDb dataset reader, Wikidata queries
   catalog.py    raw API responses → clean records; load/save the dataset
   score.py      the Picks Score
   seasons.py    new releases by season: upcoming vs out now, rolling yearly archive
@@ -183,11 +185,20 @@ data/           movies.json (the dataset), curation.json (the rules), lists.json
 tests/          unit tests with fixtures
 ```
 
-## Licensing note: non-commercial
+## Data and licenses
 
-The TMDB API key is registered for **non-commercial use**. Before adding anything that earns money
-(ads, affiliate links such as Amazon or streaming referral links, sponsorships, paid features),
-get a commercial agreement with TMDB first and check OMDb's and JustWatch's terms too.
+| Source | What we take | Terms |
+|---|---|---|
+| [TMDB API](https://www.themoviedb.org/api-terms-of-use) | catalog, details, directors, posters, TMDB rating, where-to-watch (JustWatch) | non-commercial key; credit + "not endorsed" line |
+| [IMDb non-commercial datasets](https://developer.imdb.com/non-commercial-datasets/) | **Off for now.** `title.ratings.tsv.gz` (rating + vote count, inside the Picks Score only) once IMDb grants permission | personal and non-commercial use only, so Brent asked IMDb for permission in Dec 2026. To switch it on, add `catalog.IMDB_LICENSED` back into `catalog.LICENSED_RATINGS`; the credit line "Information courtesy of IMDb (https://www.imdb.com). Used with permission." then appears by itself. |
+| [Wikidata](https://www.wikidata.org) | Rotten Tomatoes and Metacritic review-score statements, original broadcaster | CC0 |
+
+Raw IMDb, Rotten Tomatoes and Metacritic numbers are never published (`site.PUBLIC_RATINGS`); the public
+`/movies.json` holds only the Picks Score. OMDb was removed in Dec 2026 (its terms don't allow this use).
+
+**Non-commercial.** The TMDB key is for non-commercial use. Before adding anything
+that earns money (ads, affiliate links such as Amazon or streaming referral links, sponsorships, paid
+features), get a commercial agreement with TMDB and a license from IMDb first, and check JustWatch's terms too.
 
 ## Credits
 
@@ -195,5 +206,5 @@ Built by **Brent Unkrich** ([@bunkrich](https://github.com/bunkrich)) with Claud
 [Clubhouse Tonight](https://clubhousetonight.com).
 
 Movie data and images from [TMDB](https://www.themoviedb.org). Streaming availability from
-[JustWatch](https://www.justwatch.com). Ratings via [OMDb](https://www.omdbapi.com) and [Wikidata](https://www.wikidata.org) (CC0).
+[JustWatch](https://www.justwatch.com). Critics scores via [Wikidata](https://www.wikidata.org) (CC0).
 This product uses the TMDB API but is not endorsed or certified by TMDB.

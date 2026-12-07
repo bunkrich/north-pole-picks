@@ -1,4 +1,4 @@
-# Pulls fresh data from TMDB + OMDb + Wikidata and commits data/movies.json if anything changed.
+# Pulls fresh data from TMDB + IMDb's ratings dataset + Wikidata and commits data/movies.json if anything changed.
 # Netlify sees the commit and redeploys. Daily in December, weekly the rest of the year.
 name: Refresh data
 on:
@@ -23,8 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      # API responses are cached between runs (keys are never part of the cache), so OMDb's
-      # 1,000/day free tier fills in the long tail over a few days instead of failing.
+      # API responses and IMDb's ratings file are cached between runs (keys are never part of the cache).
       - uses: actions/cache@v4
         with:
           path: .cache
@@ -34,9 +33,19 @@ jobs:
         id: fetch
         env:
           TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
-          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
           SA_RAPIDAPI_KEY: ${{ secrets.SA_RAPIDAPI_KEY }}
         run: python -m npp fetch
+      # Keep this run's fetched data for 7 days, so a run the tests reject can still be inspected
+      # (the failure step below puts movies.json back before anything is committed).
+      - name: Keep fetched data for inspection
+        if: always() && steps.fetch.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: fetched-data
+          path: |
+            data/movies.json
+            data/runs.jsonl
+          retention-days: 7
       - name: Tests still pass on fresh data
         id: validate
         # The tests must never write to the freshly fetched data files (until Dec 7 one test wiped

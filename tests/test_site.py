@@ -4,12 +4,12 @@ import unittest
 from pathlib import Path
 
 from npp import catalog, pipeline, site
-from tests.helpers import fixture
+from tests.helpers import fixture, imdb_on
 
 
 class SiteBuild(unittest.TestCase):
     def test_build_renders_pages_and_escapes_text(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         evil = catalog.build_record(fixture("tmdb_elf.json") | {"id": 1, "title": '<script>x</script> "Noël"'})
         records = [elf, evil]
         pipeline.finalise(records, {"launch_limit": None})
@@ -44,7 +44,7 @@ class SiteBuild(unittest.TestCase):
                 self.assertIn('twitter:card" content="summary_large_image"', html)
 
     def test_drinking_game_and_similar_movies(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         twin = catalog.build_record(fixture("tmdb_elf.json") | {"id": 2, "title": "Elf Two"})
         records = [elf, twin]
         pipeline.finalise(records, {"launch_limit": None})
@@ -83,7 +83,7 @@ if __name__ == "__main__":
 
 class SecretlyChristmas(unittest.TestCase):
     def test_flagged_movies_get_their_own_section(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         dh = catalog.build_record(fixture("tmdb_elf.json") | {"id": 562, "title": "Die Hard", "release_date": "1988-07-15"})
         records = [elf, dh]
         pipeline.finalise(records, {"launch_limit": None, "secretly_christmas": {"562": "Die Hard"}})
@@ -104,9 +104,11 @@ class RunLog(unittest.TestCase):
         old = [{"tmdb_id": 1, "score": {"picks": 70}, "providers": {}}, {"tmdb_id": 2, "score": {}, "providers": {}}]
         new = [{"tmdb_id": 1, "score": {"picks": 75}, "providers": {}, "ratings": {"imdb": {}}},
                {"tmdb_id": 3, "score": {}, "providers": {}, "ratings": {}}]
-        e = pipeline.run_entry(old, new, {"omdb": "ok"})
+        e = pipeline.run_entry(old, new, {"imdb": "ok", "wikidata": "ok"})
         self.assertEqual((e["status"], e["added"], e["removed"], e["changed"], e["with_imdb"]), ("ok", 1, 1, 1, 1))
-        self.assertEqual(pipeline.run_entry(old, new, {"omdb": "no key"})["status"], "partial")
+        self.assertEqual(pipeline.run_entry(old, new, {"imdb": "failed: HTTP 503"})["status"], "partial")
+        self.assertEqual(pipeline.run_entry(old, new, {"wikidata": "failed: timeout"})["status"], "partial")
+        self.assertEqual(pipeline.run_entry(old, new, {"imdb": "off", "wikidata": "ok"})["status"], "ok")
 
 
 class Services(unittest.TestCase):
@@ -153,7 +155,7 @@ class MoviePage(unittest.TestCase):
         self.assertIn('<main id="main" class="wrap">', html)
 
     def test_scores_badge_and_streaming_date(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         pipeline.finalise([elf], {"launch_limit": None})
         html = site.movie_page(elf, "Dec 1, 2026")
         self.assertIn("Crowd", html)
@@ -162,12 +164,40 @@ class MoviePage(unittest.TestCase):
         elf["score"]["audience_only"] = True
         self.assertIn("Audience-only", site.movie_page(elf))
 
+    def test_critics_subscore_needs_two_outlets(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
+        pipeline.finalise([elf], {"launch_limit": None})
+        self.assertIn("<span>Critics</span>", site.movie_page(elf))
+        del elf["ratings"]["metacritic"]           # Rotten Tomatoes alone: still scored, not shown on its own
+        pipeline.finalise([elf], {"launch_limit": None})
+        self.assertIsNotNone(elf["score"]["critics"])
+        html = site.movie_page(elf)
+        self.assertNotIn("<span>Critics</span>", html)
+        self.assertIn("<span>Audience</span>", html)
+
+    def test_no_imdb_credit_while_imdb_is_off(self):
+        html = site.page("t", "d", "/", "<main></main>")
+        self.assertNotIn("courtesy of IMDb", html)
+        self.assertNotIn("omdbapi", html)
+        self.assertNotIn("IMDb ratings", site.about_page())
+
+    def test_imdb_credit_line_in_footer_once_licensed(self):
+        with imdb_on():
+            html = site.page("t", "d", "/", "<main></main>")
+        self.assertIn('Information courtesy of IMDb (<a href="https://www.imdb.com">https://www.imdb.com</a>). '
+                      'Used with permission.', " ".join(html.split()))
+        self.assertNotIn("omdbapi", html)
+
 
 class RatingsDisplay(unittest.TestCase):
-    """Only TMDB's rating is republished; IMDb, RT and Metacritic numbers stay out of every page."""
+    """Only TMDB's rating is republished; IMDb, RT and Metacritic numbers stay out of every page.
+    Run with IMDb switched on, since that's when its numbers could leak."""
+
+    def setUp(self):
+        self.enterContext(imdb_on())
 
     def test_only_tmdb_rating_is_shown(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         pipeline.finalise([elf], {"launch_limit": None})
         r = elf["ratings"]
         self.assertTrue({"imdb", "rt", "metacritic"} <= set(r))   # the fixture has all of them
@@ -180,7 +210,7 @@ class RatingsDisplay(unittest.TestCase):
         self.assertNotIn("aggregateRating", html)
 
     def test_built_site_leaks_no_raw_third_party_ratings(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         pipeline.finalise([elf], {"launch_limit": None})
         with tempfile.TemporaryDirectory() as d:
             out = Path(d) / "dist"
@@ -199,7 +229,7 @@ class CacheBusting(unittest.TestCase):
 
 class BigCatalog(unittest.TestCase):
     def test_index_server_renders_only_the_top_cards(self):
-        base = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        base = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         records = [base | {"tmdb_id": i, "id": f"m-{i}", "popularity": i} for i in range(site.SSR_CARDS + 30)]
         with tempfile.TemporaryDirectory() as d:
             out = Path(d) / "dist"
@@ -227,7 +257,7 @@ class Unrated(unittest.TestCase):
 
 class ListPages(unittest.TestCase):
     def test_az_index_links_every_indexable_movie(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         other = catalog.build_record(fixture("tmdb_elf.json") | {"id": 2, "title": "The Holiday"})
         odd = catalog.build_record(fixture("tmdb_elf.json") | {"id": 3, "title": "東京ゴッドファーザーズ"})
         records = [elf, other, odd]
@@ -246,7 +276,7 @@ class ListPages(unittest.TestCase):
             self.assertIn('href="/movies/"', (out / "about" / "index.html").read_text())   # footer link on every page
 
     def test_decade_list_and_short_movie_titles(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         records = [elf]
         pipeline.finalise(records, {"launch_limit": None})
         self.assertEqual(site.movie_title(elf), "Elf (2003): Where to Watch & Stream · North Pole Picks")
@@ -274,7 +304,7 @@ class ListPages(unittest.TestCase):
         self.assertTrue(out.endswith("word…"))
 
     def test_list_pages_sitemap_and_404(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         records = [elf]
         pipeline.finalise(records, {"launch_limit": None})
         old = site.LIST_MIN
@@ -338,7 +368,7 @@ class OriginShelvesInData(unittest.TestCase):
 
 class MovieSeo(unittest.TestCase):
     def test_structured_data_escaping_nav_and_icons(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         evil = catalog.build_record(fixture("tmdb_elf.json") | {"id": 1, "title": "</script><b>x"})
         records = [elf, evil]
         pipeline.finalise(records, {"launch_limit": None})
@@ -359,7 +389,7 @@ class MovieSeo(unittest.TestCase):
 
 class IndexablePages(unittest.TestCase):
     def test_rank_box_and_ranked_description(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         pipeline.finalise([elf], {"launch_limit": None})
         ranks = [("", "Christmas movies on North Pole Picks", 3, 2400), ("/streaming/max/", "Christmas movies on Max", 1, 90)]
         html = site.movie_page(elf, "Dec 1, 2026", ranks=ranks)
@@ -377,7 +407,7 @@ class IndexablePages(unittest.TestCase):
         self.assertNotIn("b", r)
 
     def test_empty_pages_are_noindexed_and_left_out_of_sitemap(self):
-        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("omdb_elf.json"))
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         bare = catalog.build_record(fixture("tmdb_elf.json") | {"id": 2, "title": "Nobody Saw This"})
         records = [elf, bare]
         pipeline.finalise(records, {"launch_limit": None})
