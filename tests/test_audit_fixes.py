@@ -97,6 +97,7 @@ class GeminiRound2(unittest.TestCase):
         m = MOVIES[14267]
         self.assertEqual((m["year"], m["id"], m["certification"]), (1974, "female-trouble-1974", "NC-17"))
         self.assertIn("grown-ups", m["vibes"])
+        self.assertTrue(m["secretly"])   # Brent (Dec 7): "do what you think" → Secretly Christmas, only the opening is at Christmas
         self.assertIn("/movie/female-trouble-1976/  /movie/female-trouble-1974/  301",
                       (ROOT / "site" / "_redirects").read_text())
 
