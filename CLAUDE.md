@@ -14,6 +14,7 @@ The README explains the pipeline, the score and the dataset in full. This file h
 - Tests: `python -m unittest discover -s tests -t .` (no network). `tests/test_benchmark.py` guards the ranking; if a change breaks it, fix the cause rather than loosening the benchmark.
 - Build: `python -m npp build`, then `python -m http.server -d dist` to preview.
 - Every refresh appends one line to `data/runs.jsonl`. Never trim it; it's the honest run log.
+- `data/cost-log.csv` is the measured cost log (same columns and rules as Clubhouse Tonight's, Brent asked Dec 7, 2026): one row per Claude session or scheduled run that works on this repo. Append-only, never estimated, prices are "API list prices, not my bill". The Refresh data Action uses no Claude tokens, so it gets no row. `data/tag-review-runs.csv` is the daily tag check's run log.
 
 ## Shipping changes
 - Work on a branch and open a PR. CI runs the tests and a build; Netlify builds a preview.
@@ -35,4 +36,5 @@ The README explains the pipeline, the score and the dataset in full. This file h
 - Only decisions Brent actually made count as decisions.
 
 ## End of every session (or when Brent says "log the handoff")
+Run `python tools/cost_row.py --kind build --note "<what the session did>"` as the last step before the final commit, so the session's measured cost lands in `data/cost-log.csv` (scheduled runs use their own kind, e.g. `tagcheck`). If it can't find a transcript, add no row and say so; never type numbers in by hand.
 In Notion: add a Handoff Log entry (what we did, decisions, next steps) linked to North Pole Picks. Tick finished Tasks and set Completed On to today. Update the project's Next Step. If Notion isn't reachable, give Brent the entry as text to paste in.

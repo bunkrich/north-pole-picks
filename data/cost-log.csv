@@ -1,0 +1,2 @@
+date,kind,minutes,model,steps,tokens_new,tokens_reread,tokens_written,tokens_out,cost_usd_list,cost_by_model,session,note
+2026-12-07,build,72,claude-opus-5-5,222,514,94401359,620135,120759,26.26,claude-opus-5-5 26.26,c4b12aff-26a9-5511-b534-fdffbdd592ad,"Dec 7 session: Clubhouse Christmas page PR #52 plus NPP refresh-rebase #52, guardrails #54, tag review of all 2,809 main-list movies #55-#62, daily tag check #64, cost log; harness total at its last checkpoint $23.83; measured through the logging step"
