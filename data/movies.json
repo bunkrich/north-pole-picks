@@ -37808,7 +37808,6 @@
   "vibes": [
    "comedy",
    "family",
-   "horror",
    "spooky"
   ],
   "keywords": [
@@ -42940,7 +42939,9 @@
    "TV Movie"
   ],
   "vibes": [
-   "magic"
+   "concert",
+   "magic",
+   "musical"
   ],
   "keywords": [
    "caretaker",
@@ -45769,7 +45770,6 @@
    "carol",
    "classic",
    "drama",
-   "horror",
    "magic",
    "spooky",
    "theatrical"
@@ -211362,7 +211362,6 @@
    "animated",
    "comedy",
    "international",
-   "kids",
    "romance",
    "short"
   ],
@@ -215057,8 +215056,9 @@
    "TV Movie"
   ],
   "vibes": [
-   "horror",
-   "spooky"
+   "comedy",
+   "spooky",
+   "thriller"
   ],
   "keywords": [
    "christmas",
@@ -230524,7 +230524,9 @@
   ],
   "vibes": [
    "cozy",
-   "hallmark"
+   "date-night",
+   "hallmark",
+   "romance"
   ],
   "keywords": [
    "aircraft carrier",
@@ -248699,7 +248701,8 @@
   ],
   "vibes": [
    "comedy",
-   "drama"
+   "drama",
+   "musical"
   ],
   "keywords": [
    "christmas",
@@ -258789,6 +258792,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "netflix-original",
@@ -268102,7 +268106,7 @@
    "animated",
    "comedy",
    "family",
-   "horror",
+   "kids",
    "magic",
    "santa",
    "short",

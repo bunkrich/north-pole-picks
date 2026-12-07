@@ -719,7 +719,9 @@
    "latino-leads"
   ],
   "746467": [
-   "-mystery"
+   "-mystery",
+   "romance",
+   "date-night"
   ],
   "751126": [
    "-hanukkah"
@@ -1030,6 +1032,37 @@
   ],
   "427561": [
    "kids"
+  ],
+  "643058": [
+   "-kids"
+  ],
+  "653765": [
+   "-horror",
+   "thriller",
+   "comedy"
+  ],
+  "872130": [
+   "musical"
+  ],
+  "925946": [
+   "-horror",
+   "spooky"
+  ],
+  "882102": [
+   "black-leads"
+  ],
+  "28559": [
+   "-horror",
+   "spooky"
+  ],
+  "35966": [
+   "concert",
+   "musical"
+  ],
+  "41118": [
+   "-horror",
+   "spooky",
+   "-cozy"
   ]
  },
  "facts": {
