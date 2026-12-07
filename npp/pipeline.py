@@ -150,21 +150,29 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
         + (f" (stopped early: {wiki.failed})" if wiki.failed else ""))
 
     # Original broadcaster (Wikidata P449): where a TV movie first aired, for the Hallmark/Lifetime/GAF shelves
-    nets = wiki.broadcasters([r["imdb_id"] for r in records]) if not wiki.failed else {}
+    # Runs even when the critics query failed: until Dec 6 a critics timeout skipped this too, so no movie had a network.
+    nets = wiki.broadcasters([r["imdb_id"] for r in records])
     for r in records:
         r["broadcaster"] = nets.get(r["imdb_id"]) or []
-    log(f"Wikidata: original broadcaster for {sum(bool(r['broadcaster']) for r in records)} movies")
+    log(f"Wikidata: original broadcaster for {sum(bool(r['broadcaster']) for r in records)} movies"
+        + (f" (stopped early: {wiki.broadcaster_failed})" if wiki.broadcaster_failed else ""))
 
     # Fill gaps only after both enrichment services have supplied their current values.
     # A corrected IMDb match must never inherit ratings from the former match.
     prior = {r["tmdb_id"]: r for r in previous}
-    retained = 0
+    retained = certs_retained = 0
     for record in records:
         old = prior.get(record["tmdb_id"])
         if old is None:
             continue
         if not record.get("broadcaster") and old.get("broadcaster") and old.get("imdb_id") == record["imdb_id"]:
             record["broadcaster"] = old["broadcaster"]   # a Wikidata outage shouldn't drop a known network
+        same_film = not record["imdb_id"] or old.get("imdb_id") == record["imdb_id"]
+        if not record.get("certification") and old.get("certification") and same_film:
+            record["certification"] = old["certification"]   # TMDB dropping a rating isn't evidence it has none
+            certs_retained += 1
+        if not record.get("advisories") and old.get("advisories") and same_film:
+            record["advisories"] = old["advisories"]
         for source, rating in old.get("ratings", {}).items():
             if source != "tmdb" and record["imdb_id"] and old.get("imdb_id") != record["imdb_id"]:
                 continue
@@ -179,6 +187,9 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     stats = {"ratings_retained": retained, "tmdb_requests": tmdb.http.live_requests, "omdb_requests": omdb.http.live_requests,
              "omdb": "ok" if omdb.enabled else ("stopped: " + omdb.stopped if omdb.stopped else "no key"),
              "wikidata_added": added, "wikidata": "failed: " + wiki.failed if wiki.failed else "ok",
+             "wikidata_broadcaster": ("failed: " + wiki.broadcaster_failed) if wiki.broadcaster_failed else "ok",
+             "with_broadcaster": sum(bool(r.get("broadcaster")) for r in records),
+             "certifications_retained": certs_retained,
              "list_titles_added": len(from_lists), **lists.summary(records, listed, still_missing)}
     return records, stats
 
@@ -246,7 +257,8 @@ def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None 
     changed = sum(1 for k in before.keys() & after.keys()
                   if (before[k].get("score"), before[k].get("providers")) != (after[k].get("score"), after[k].get("providers")))
     if status is None:
-        status = "ok" if stats.get("omdb") == "ok" and stats.get("wikidata", "ok") == "ok" else "partial"
+        status = "ok" if (stats.get("omdb") == "ok" and stats.get("wikidata", "ok") == "ok"
+                         and stats.get("wikidata_broadcaster", "ok") == "ok") else "partial"
     entry = {
         "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "status": status,                      # ok | partial | failed

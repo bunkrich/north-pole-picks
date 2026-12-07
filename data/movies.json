@@ -2680,7 +2680,7 @@
    "where": null
   },
   "runtime": 128,
-  "certification": null,
+  "certification": "R",
   "advisories": [],
   "overview": "Women enter and exit a science fiction author's life over the course of a few years after the author loses the woman he considers his one true love.",
   "tagline": "Are you still in the mood for love?",
@@ -2692,6 +2692,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "grown-ups",
    "international",
    "romance",
    "scifi",
@@ -23043,17 +23044,17 @@
   "featured": true
  },
  {
-  "id": "female-trouble-1976",
+  "id": "female-trouble-1974",
   "tmdb_id": 14267,
   "imdb_id": "tt0072979",
   "title": "Female Trouble",
   "original_title": "Female Trouble",
   "lang": "en",
-  "year": 1976,
+  "year": 1974,
   "release_date": "1976-02-15",
   "premiere": null,
   "runtime": 98,
-  "certification": null,
+  "certification": "NC-17",
   "advisories": [],
   "overview": "Teenage delinquent Dawn Davenport, incensed after her parents do not give her the cha-cha heels she wanted for Christmas, runs away from home. After an illegitimate child and hairstylist husband bring her more misery, she's enticed into a life of crime when the owners of her husband's salon promise her fame and fortune.",
   "tagline": "Nice girls don't wear cha-cha heels.",
@@ -23062,8 +23063,10 @@
    "Crime"
   ],
   "vibes": [
+   "classic",
    "comedy",
    "crime",
+   "grown-ups",
    "lgbtq"
   ],
   "keywords": [
@@ -205630,7 +205633,7 @@
    "where": "Netflix"
   },
   "runtime": 92,
-  "certification": null,
+  "certification": "TV-14",
   "advisories": [],
   "overview": "A medieval English knight is magically transported to present day where he ends up falling for a high school science teacher.",
   "tagline": "A modern day romance with a medieval twist.",
@@ -250576,7 +250579,7 @@
    "where": "Netflix"
   },
   "runtime": 99,
-  "certification": null,
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "Desperate to avoid his family’s judgment about his perpetual single status, Peter convinces his best friend Nick to join him for the holidays and pretend that they’re now in a relationship. But when Peter’s mother sets him up on a blind date with her handsome trainer James, the plan goes awry.",
   "tagline": "Peter and Nick are just friends. Peter's family knows better.",
@@ -366837,7 +366840,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "santa-claude-2026",
@@ -370050,9 +370053,9 @@
   "original_title": "Fraggle Rock: A Holiday Gift",
   "lang": "en",
   "year": 2026,
-  "release_date": "2026-12-03",
+  "release_date": "2026-12-04",
   "premiere": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "how": "streaming",
    "where": "Apple TV"
   },

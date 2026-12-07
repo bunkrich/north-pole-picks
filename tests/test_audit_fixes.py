@@ -1,4 +1,6 @@
-"""The Dec 6 2026 catalog audit: 27 verified errors, fixed in data/curation.json ("vibes", "facts", "feature").
+"""The Dec 6 2026 catalog audit: 31 verified errors, fixed in data/curation.json ("vibes", "facts", "feature").
+
+The first 27 shipped in PR #35 (A Midnight Clear's R in PR #39); the last three ratings in the follow-up.
 
 Each case checks the committed dataset, so a refresh or re-score that loses a fix fails CI.
 Negative controls make sure the fixes stayed narrow (first films aren't sequels, a TNT film isn't Hallmark).
@@ -50,8 +52,16 @@ class AuditFixes(unittest.TestCase):
                 self.assertLessEqual(want, set(MOVIES[tid]["vibes"]))
 
     def test_ratings(self):
-        for tid in (734265, 615665):   # Love Hard, Holidate: Netflix US TV-MA
-            self.assertEqual(MOVIES[tid]["certification"], "TV-MA")
+        want = {734265: "TV-MA", 615665: "TV-MA",   # Love Hard, Holidate (Netflix US)
+                611207: "TV-14", 810873: "TV-PG",   # The Knight Before Christmas, Single All the Way (Netflix US)
+                23908: "R", 844: "R"}               # A Midnight Clear, 2046
+        for tid, cert in want.items():
+            with self.subTest(MOVIES[tid]["title"]):
+                self.assertEqual(MOVIES[tid]["certification"], cert)
+        for tid in (734265, 615665, 23908, 844):    # TV-MA and R → the grown-ups shelf
+            self.assertIn("grown-ups", MOVIES[tid]["vibes"])
+        for tid in (611207, 810873):                # TV-14 / TV-PG don't make a movie grown-ups only
+            self.assertNotIn("grown-ups", MOVIES[tid]["vibes"])
 
     def test_release(self):
         self.assertEqual(MOVIES[364067]["release"], "streaming")      # A Very Murray Christmas
@@ -78,6 +88,23 @@ class AuditFixes(unittest.TestCase):
         if carol_1999:
             self.assertNotIn("hallmark", carol_1999["vibes"])
         self.assertIn("theatrical", MOVIES[5255]["vibes"])   # The Polar Express really opened in theaters
+
+
+class GeminiRound2(unittest.TestCase):
+    """Dec 6 evening Gemini QA, checked against sources before fixing (see PR #43)."""
+
+    def test_female_trouble_year_rating_and_old_url(self):
+        m = MOVIES[14267]
+        self.assertEqual((m["year"], m["id"], m["certification"]), (1974, "female-trouble-1974", "NC-17"))
+        self.assertIn("grown-ups", m["vibes"])
+        self.assertIn("/movie/female-trouble-1976/  /movie/female-trouble-1974/  301",
+                      (ROOT / "site" / "_redirects").read_text())
+
+    def test_fraggle_rock_premiere_date(self):
+        self.assertEqual(MOVIES[1801852]["premiere"]["date"], "2026-12-04")   # Apple TV, Fri Dec 4
+
+    def test_unverifiable_listing_stays_off_the_site(self):
+        self.assertFalse(MOVIES[1761463]["featured"])   # A GRCmas Carol
 
 
 class Facts(unittest.TestCase):

@@ -224,7 +224,8 @@
   2609,
   539181,
   396940,
-  11326
+  11326,
+  1761463
  ],
  "exclude_why": {
   "_about": "Why each exclude is there (Dec 6 2026 Gemini audit review, docs/BUILD-NOTE-2026-12-06-gemini-audit.md).",
@@ -233,7 +234,8 @@
   "2609": "Planes, Trains and Automobiles: a Thanksgiving movie (Brent's Dec 4 rule: list entries that aren't Christmas movies stay out)",
   "539181": "Relic (2020): not set at Christmas; one 'christmas tree' TMDB keyword",
   "396940": "Super Dark Times (2017): not set at Christmas; one 'christmas tree' TMDB keyword",
-  "11326": "Tommy (1975): one Christmas song scene in a rock opera, not set at Christmas"
+  "11326": "Tommy (1975): one Christmas song scene in a rock opera, not set at Christmas",
+  "1761463": "A GRCmas Carol (2026): no IMDb entry, no distributor and no trace of a real release (checked Dec 6); TMDB's 'in theaters Dec 24' put it in the New for 2026 strip"
  },
  "secretly_christmas": {
   "844": "2046",
@@ -1011,6 +1013,21 @@
    "source": "https://www.netflix.com/title/81034553",
    "why": "Holidate: Netflix US rates it TV-MA; TMDB has no US rating"
   },
+  "611207": {
+   "certification": "TV-14",
+   "source": "https://www.netflix.com/title/81026188",
+   "why": "The Knight Before Christmas: Netflix US rates it TV-14; TMDB has no US rating (checked Dec 6, 2026)"
+  },
+  "810873": {
+   "certification": "TV-PG",
+   "source": "https://www.netflix.com/title/81148358",
+   "why": "Single All the Way: Netflix US rates it TV-PG; TMDB has no US rating (checked Dec 6, 2026)"
+  },
+  "844": {
+   "certification": "R",
+   "source": "https://www.metacritic.com/movie/2046/details",
+   "why": "2046: rated R for its US release (Sony Pictures Classics, Aug 5, 2005); TMDB has no US rating (checked Dec 6, 2026)"
+  },
   "364067": {
    "premiere": {
     "date": "2015-12-04",
@@ -1039,6 +1056,22 @@
    },
    "source": "https://en.wikipedia.org/wiki/Mickey%27s_Twice_Upon_a_Christmas",
    "why": "Mickey's Twice Upon a Christmas: direct-to-video (Walt Disney Home Entertainment, Nov 9, 2004)"
+  },
+  "14267": {
+   "year": 1974,
+   "certification": "NC-17",
+   "source": "https://en.wikipedia.org/wiki/List_of_NC-17_films",
+   "why": "Female Trouble: released 1974 (TMDB's 1976 is a later date); originally rated X, re-rated NC-17 in 1999"
+  },
+  "1801852": {
+   "release_date": "2026-12-04",
+   "premiere": {
+    "date": "2026-12-04",
+    "how": "streaming",
+    "where": "Apple TV"
+   },
+   "source": "https://macdailynews.com/2026/11/10/apple-tv-debuts-fraggle-rock-a-holiday-gift-premiering-december-4th/",
+   "why": "Fraggle Rock: A Holiday Gift: Apple TV premiered it globally Friday Dec 4, 2026; TMDB's Dec 3 is a time-zone shift"
   },
   "28042": {
    "year": 1992,

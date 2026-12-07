@@ -11,9 +11,14 @@ from tests.helpers import fixture
 
 
 class RefreshTests(unittest.TestCase):
-    def refresh(self, omdb_response=None, wiki_response=None, imdb_id="tt0319343"):
+    def refresh(self, omdb_response=None, wiki_response=None, imdb_id="tt0319343", drop_cert=False,
+                critics_failed=None, nets=None):
         details = fixture("tmdb_elf.json")
         saved = catalog.build_record(details, fixture("omdb_elf.json"))
+        if drop_cert:   # this fetch: TMDB no longer lists a US rating
+            for country in details.get("release_dates", {}).get("results", []):
+                for rel in country.get("release_dates", []):
+                    rel["certification"] = ""
         saved["ratings"]["rt"]["via"] = "wikidata"
         details["external_ids"]["imdb_id"] = imdb_id
         details["vote_average"] = 7.8
@@ -36,8 +41,9 @@ class RefreshTests(unittest.TestCase):
             omdb.return_value.stopped = None if omdb_response else "quota"
             omdb.return_value.http.live_requests = 0
             wiki.return_value.critics.return_value = wiki_response or {}
-            wiki.return_value.broadcasters.return_value = {}
-            wiki.return_value.failed = None
+            wiki.return_value.broadcasters.return_value = nets or {}
+            wiki.return_value.failed = critics_failed
+            wiki.return_value.broadcaster_failed = None
             catalog.save(pipeline.CATALOG, [saved])
             main(["fetch"])
             return saved, catalog.load(pipeline.CATALOG)[0], json.loads(pipeline.RUNLOG.read_text())
@@ -63,6 +69,23 @@ class RefreshTests(unittest.TestCase):
         _, updated, run = self.refresh(imdb_id="tt9999999")
         self.assertEqual(set(updated["ratings"]), {"tmdb"})
         self.assertEqual(run["ratings_retained"], 0)
+
+
+    def test_known_rating_survives_a_fetch_without_one(self):
+        saved, updated, run = self.refresh(drop_cert=True)
+        self.assertTrue(saved["certification"])
+        self.assertEqual(updated["certification"], saved["certification"])
+        self.assertEqual(run["certifications_retained"], 1)
+
+    def test_rating_is_not_inherited_by_a_different_imdb_match(self):
+        _, updated, _ = self.refresh(drop_cert=True, imdb_id="tt9999999")
+        self.assertIsNone(updated["certification"])
+
+    def test_broadcaster_still_fetched_when_critics_query_fails(self):
+        _, updated, run = self.refresh(critics_failed="TimeoutError", nets={"tt0319343": ["Hallmark Channel"]})
+        self.assertEqual(updated["broadcaster"], ["Hallmark Channel"])
+        self.assertEqual((run["wikidata_broadcaster"], run["with_broadcaster"]), ("ok", 1))
+        self.assertEqual(run["status"], "partial")
 
 
 class FailedRunLog(unittest.TestCase):

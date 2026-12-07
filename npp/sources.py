@@ -105,7 +105,8 @@ class Wikidata:
 
     def __init__(self, http: Http):
         self.http = http
-        self.failed: str | None = None
+        self.failed: str | None = None              # critics query
+        self.broadcaster_failed: str | None = None  # broadcaster query, tracked apart so one timeout can't skip both
 
     def query(self, imdb_ids: list[str]) -> str:
         values = " ".join(f'"{i}"' for i in imdb_ids if re.fullmatch(r"tt\d+", i or ""))
@@ -158,17 +159,22 @@ class Wikidata:
         return {k: sorted(v) for k, v in out.items()}
 
     def broadcasters(self, imdb_ids: list[str]) -> dict[str, list[str]]:
-        """Which network first aired each movie. Never raises, like critics()."""
+        """Which network first aired each movie. Never raises, like critics().
+
+        Each batch gets one retry: Wikidata's public endpoint times out now and then, and a single slow batch
+        used to cost every movie its network for the run."""
         ids = sorted({i for i in imdb_ids if i})
         out: dict[str, list[str]] = {}
         for n in range(0, len(ids), self.BATCH):
-            try:
-                res = self.http.get_json(WIKIDATA_SPARQL, {"query": self.broadcaster_query(ids[n:n + self.BATCH]),
-                                                           "format": "json"},
-                                         {"Accept": "application/sparql-results+json"})
-            except Exception as e:  # network, HTTP or JSON error: keep what we have
-                self.failed = f"{type(e).__name__}: {str(e)[:120]}"
-                break
+            params = {"query": self.broadcaster_query(ids[n:n + self.BATCH]), "format": "json"}
+            for attempt in (1, 2):
+                try:
+                    res = self.http.get_json(WIKIDATA_SPARQL, params, {"Accept": "application/sparql-results+json"})
+                    break
+                except Exception as e:  # network, HTTP or JSON error
+                    if attempt == 2:
+                        self.broadcaster_failed = f"{type(e).__name__}: {str(e)[:120]}"
+                        return out   # keep what we have; the pipeline keeps saved networks for the rest
             out.update(self.parse_broadcasters(res))
         return out
 
