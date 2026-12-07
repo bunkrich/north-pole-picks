@@ -63149,6 +63149,7 @@
   ],
   "vibes": [
    "animated",
+   "black-leads",
    "comedy",
    "family",
    "kids",
@@ -67741,7 +67742,9 @@
   ],
   "vibes": [
    "comedy",
+   "date-night",
    "family",
+   "romance",
    "santa"
   ],
   "keywords": [
@@ -70135,7 +70138,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "concert"
   ],
   "keywords": [
    "christmas"
@@ -126006,6 +126010,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "santa"
   ],
   "keywords": [
@@ -154736,6 +154741,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "short"
   ],
   "keywords": [
@@ -154856,7 +154862,9 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "date-night",
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -155186,7 +155194,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "concert"
   ],
   "keywords": [
    "christmas",
@@ -156951,7 +156960,9 @@
    "Music"
   ],
   "vibes": [
-   "classic"
+   "classic",
+   "faith",
+   "musical"
   ],
   "keywords": [
    "christmas",
@@ -157685,6 +157696,8 @@
    "Fantasy"
   ],
   "vibes": [
+   "concert",
+   "family",
    "magic"
   ],
   "keywords": [
@@ -159600,6 +159613,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "faith"
   ],
   "keywords": [
@@ -168665,7 +168679,9 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "concert",
+   "family",
+   "musical"
   ],
   "keywords": [
    "christmas"
@@ -171610,6 +171626,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "black-leads",
    "comedy"
   ],
   "keywords": [
@@ -172585,7 +172602,11 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert",
+   "family",
+   "kids"
+  ],
   "keywords": [
    "christmas",
    "festival"
@@ -172860,7 +172881,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas",
    "jazz",
@@ -173226,7 +173249,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "classic"
+   "classic",
+   "concert"
   ],
   "keywords": [
    "christmas",
@@ -174159,7 +174183,9 @@
    "Music",
    "TV Movie"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas"
   ],
@@ -175666,6 +175692,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "concert",
    "family",
    "kids",
    "magic"
@@ -179873,6 +179900,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "concert",
    "family",
    "musical"
   ],
@@ -186681,9 +186709,11 @@
   ],
   "vibes": [
    "comedy",
+   "date-night",
    "drama",
    "family",
-   "lifetime"
+   "lifetime",
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -188735,7 +188765,9 @@
    "Music",
    "TV Movie"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "caroling",
    "christmas",
@@ -190327,6 +190359,8 @@
    "Music"
   ],
   "vibes": [
+   "concert",
+   "lgbtq",
    "musical"
   ],
   "keywords": [
@@ -194209,7 +194243,9 @@
   "overview": "Neil Diamond performs Christmas songs in informal settings, joined by choirs from around the country.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas",
    "concert film",
@@ -194271,7 +194307,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas",
    "christmas music",
@@ -195700,7 +195738,9 @@
    "Music"
   ],
   "vibes": [
-   "carol"
+   "carol",
+   "concert",
+   "musical"
   ],
   "keywords": [
    "christmas"
@@ -197596,6 +197636,7 @@
    "Family"
   ],
   "vibes": [
+   "concert",
    "family"
   ],
   "keywords": [
@@ -198237,6 +198278,7 @@
    "Family"
   ],
   "vibes": [
+   "concert",
    "family"
   ],
   "keywords": [
@@ -198678,7 +198720,9 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "date-night",
+   "drama",
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -215791,7 +215835,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas"
   ],
@@ -215938,7 +215984,8 @@
    "Music"
   ],
   "vibes": [
-   "classic"
+   "classic",
+   "concert"
   ],
   "keywords": [
    "christmas"
@@ -221412,6 +221459,8 @@
    "Fantasy"
   ],
   "vibes": [
+   "concert",
+   "family",
    "magic"
   ],
   "keywords": [
@@ -233012,6 +233061,9 @@
    "Mystery"
   ],
   "vibes": [
+   "concert",
+   "cozy",
+   "hallmark",
    "short"
   ],
   "keywords": [
@@ -234684,7 +234736,11 @@
   "genres": [
    "TV Movie"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert",
+   "cozy",
+   "hallmark"
+  ],
   "keywords": [
    "christmas"
   ],
@@ -237088,7 +237144,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "cozy"
+   "cozy",
+   "documentary"
   ],
   "keywords": [
    "christmas lights",
@@ -237559,7 +237616,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas"
   ],
@@ -239096,6 +239155,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "short"
   ],
   "keywords": [
@@ -240040,7 +240100,8 @@
   ],
   "vibes": [
    "concert",
-   "grown-ups"
+   "grown-ups",
+   "lgbtq"
   ],
   "keywords": [
    "christmas concert",
@@ -241023,6 +241084,8 @@
   "tagline": null,
   "genres": [],
   "vibes": [
+   "concert",
+   "lgbtq",
    "short"
   ],
   "keywords": [
@@ -241092,6 +241155,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "concert",
    "documentary",
    "family"
   ],
@@ -244893,6 +244957,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "santa"
   ],
   "keywords": [
@@ -248679,6 +248744,7 @@
   ],
   "vibes": [
    "animated",
+   "black-leads",
    "comedy",
    "family",
    "kids",
@@ -251299,6 +251365,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "cozy",
    "date-night",
@@ -257556,9 +257623,12 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "date-night",
    "drama",
+   "faith",
    "lifetime",
+   "musical",
    "romance"
   ],
   "keywords": [
@@ -260990,6 +261060,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "international"
   ],
   "keywords": [
@@ -262873,6 +262944,7 @@
    "Comedy"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "drama"
   ],
@@ -263646,6 +263718,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "romance",
@@ -264796,6 +264869,7 @@
   ],
   "vibes": [
    "animated",
+   "black-leads",
    "kids",
    "short"
   ],
@@ -265155,6 +265229,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "short"
   ],
   "keywords": [
@@ -267556,7 +267631,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas music"
   ],
@@ -276390,8 +276467,10 @@
    "TV Movie"
   ],
   "vibes": [
+   "date-night",
    "family",
-   "kids"
+   "kids",
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -276640,7 +276719,8 @@
    "cozy",
    "drama",
    "family",
-   "kids"
+   "kids",
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -278206,6 +278286,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "lifetime",
@@ -278885,7 +278966,9 @@
   ],
   "vibes": [
    "comedy",
-   "family"
+   "concert",
+   "family",
+   "musical"
   ],
   "keywords": [
    "christmas"
@@ -286568,6 +286651,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "drama",
@@ -296859,7 +296943,9 @@
   "overview": "This December, the beloved annual “Christmas with The Tabernacle Choir” special returns to PBS. Tony® Award-nominated performer Megan Hilty and well-known film and television actor Neal McDonough join the iconic 500-person Tabernacle Choir and Orchestra at Temple Square in a soulful celebration of the season.  McDonough and Hilty, who each share Irish heritage and traditions, join the Choir and Orchestra, trumpeters and bell ringers in delivering a deeply personal program that weaves together well-known holiday tunes, classic Christmas carols and hymns with some traditional Irish musical numbers.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas concert",
    "christmas music"
@@ -296943,6 +297029,7 @@
    "Family"
   ],
   "vibes": [
+   "concert",
    "family",
    "kids",
    "short"
@@ -297122,7 +297209,9 @@
   "overview": "Hosts Dean Cain and Laura McKenzie host this all-new holiday special which showcases how Christmas is celebrated around the United States of America.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "documentary"
+  ],
   "keywords": [
    "christmas special"
   ],
@@ -297961,7 +298050,9 @@
   "overview": "The 3rd Annual Christmas in Washington Special.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas special"
   ],
@@ -298518,7 +298609,10 @@
   "genres": [
    "TV Movie"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert",
+   "family"
+  ],
   "keywords": [
    "ballet",
    "christmas"
@@ -300095,7 +300189,10 @@
   "overview": "An exclusive holiday special, featuring lush live performances from sold-out concerts in Los Angeles and London. Plus never-before-seen behind-the-scenes footage, interviews and special appearances by Michelle Visage and Jackie Beat. Oh and by the way - it's a sing along! Follow the bouncy balls and you can join the queens on stage in this one of a kind spectacular.",
   "tagline": "No Christmas tree, no shade!",
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "concert",
+   "lgbtq"
+  ],
   "keywords": [
    "christmas",
    "concert",
@@ -318528,6 +318625,7 @@
    "Music"
   ],
   "vibes": [
+   "faith",
    "family"
   ],
   "keywords": [
@@ -319388,6 +319486,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "cozy",
    "drama",
@@ -326126,7 +326225,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "concert"
   ],
   "keywords": [
    "christmas",
@@ -327215,6 +327315,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "musical"
   ],
   "keywords": [
@@ -327843,6 +327944,7 @@
    "Comedy"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "drama",
@@ -338209,8 +338311,10 @@
    "Romance"
   ],
   "vibes": [
+   "cozy",
    "date-night",
    "drama",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -338276,8 +338380,10 @@
    "Romance"
   ],
   "vibes": [
+   "cozy",
    "date-night",
    "drama",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -338875,8 +338981,7 @@
    "Documentary"
   ],
   "vibes": [
-   "documentary",
-   "time-loop"
+   "documentary"
   ],
   "keywords": [
    "christmas"
@@ -339141,7 +339246,9 @@
   "tagline": null,
   "genres": [],
   "vibes": [
-   "international"
+   "concert",
+   "international",
+   "kids"
   ],
   "keywords": [
    "christmas"
@@ -340544,6 +340651,7 @@
   ],
   "vibes": [
    "concert",
+   "documentary",
    "netflix-original"
   ],
   "keywords": [
@@ -340780,6 +340888,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "concert",
    "international",
    "magic"
   ],
@@ -340932,6 +341041,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "magic"
   ],
   "keywords": [
@@ -341676,6 +341786,7 @@
    "Comedy"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "drama",
@@ -344431,6 +344542,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "international"
   ],
   "keywords": [
@@ -348012,7 +348124,6 @@
   ],
   "vibes": [
    "comedy",
-   "family",
    "horror",
    "spooky"
   ],
@@ -353742,6 +353853,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "international"
   ],
   "keywords": [
@@ -354306,7 +354418,9 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "concert",
+   "lgbtq"
   ],
   "keywords": [
    "christmas",
@@ -354660,6 +354774,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "black-leads",
    "concert",
    "family"
   ],
@@ -354713,6 +354828,7 @@
   "tagline": "Mr Fraser decides Alfie is the right man to direct the Abbey Grove Christmas play.",
   "genres": [],
   "vibes": [
+   "comedy",
    "short"
   ],
   "keywords": [
@@ -354844,6 +354960,7 @@
    "Family"
   ],
   "vibes": [
+   "concert",
    "documentary",
    "family"
   ],
@@ -355617,7 +355734,10 @@
   "genres": [
    "TV Movie"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert",
+   "family"
+  ],
   "keywords": [
    "christmas special"
   ],
@@ -357072,6 +357192,7 @@
   ],
   "vibes": [
    "animated",
+   "black-leads",
    "comedy",
    "kids",
    "santa"
