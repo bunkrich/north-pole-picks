@@ -109,7 +109,10 @@ class Pages(unittest.TestCase):
             self.assertLess(page.index("Coming up"), page.index("Out now"))
             self.assertIn("Dec 10 · Hallmark Channel", page)
             self.assertNotIn("<Day>", page)
-            self.assertNotIn("/movie/elf-2003/", page)
+            # Elf (2003) isn't new, so it stays out of the new-movie grids. The page's "Leaving soon" and
+            # "Streaming moves" sections read the real data/leaving.json and changes.json, and can rightly list it.
+            grids = page.split('<ul class="moves')[0]
+            self.assertNotIn("/movie/elf-2003/", grids)
             self.assertIn('"@type": "ItemList"', page)
             self.assertTrue((out / "new" / "2025" / "index.html").exists())
             sitemap = (out / "sitemap.xml").read_text()
