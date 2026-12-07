@@ -104,7 +104,11 @@ class GeminiRound2(unittest.TestCase):
         self.assertEqual(MOVIES[1801852]["premiere"]["date"], "2026-12-04")   # Apple TV, Fri Dec 4
 
     def test_unverifiable_listing_stays_off_the_site(self):
-        self.assertFalse(MOVIES[1761463]["featured"])   # A GRCmas Carol
+        # A GRCmas Carol is excluded in curation.json, so a fresh refresh drops it from movies.json entirely.
+        # Check the rule itself, and that it's never featured if an older movies.json still has it
+        # (until Dec 7 this test needed the row to exist, which failed every refresh after the exclude).
+        self.assertIn(1761463, pipeline.load_curation()["exclude"])
+        self.assertFalse(MOVIES.get(1761463, {}).get("featured", False))
 
 
 class Facts(unittest.TestCase):
