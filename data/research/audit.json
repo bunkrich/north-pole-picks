@@ -424,6 +424,51 @@
    "set": {
     "text": "Christopher Lloyd and Lea Thompson, who starred together in Back to the Future, reunite for another time-travel tale."
    }
+  },
+  {
+   "tmdb_id": 899235,
+   "field": "set_in",
+   "match": "farm in Queensland",
+   "set": {
+    "place": "A farm in Queensland",
+    "country": "AU"
+   }
+  },
+  {
+   "tmdb_id": 1027338,
+   "field": "set_in",
+   "match": "\"Vermont\"",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1537081,
+   "field": "facts",
+   "match": "Reunites Erin Krakow",
+   "set": {
+    "text": "Pairs Erin Krakow with Tyler Hynes for a second time; their first film together was It Was Always You (2021)."
+   }
+  },
+  {
+   "tmdb_id": 746048,
+   "field": "facts",
+   "match": "gargled hydrogen peroxide",
+   "set": {
+    "text": "Danica McKellar recalled having to gargle hydrogen peroxide before a possible kiss scene."
+   }
+  },
+  {
+   "tmdb_id": 477623,
+   "field": "facts",
+   "match": "on US video",
+   "set": {
+    "text": "A UK production that opened in Britain in October 2017; Cinedigm put it out on video that November as Mother Krampus."
+   }
+  },
+  {
+   "tmdb_id": 426576,
+   "field": "facts",
+   "match": "jury award for best screenplay at QFest",
+   "drop": true
   }
  ]
 }

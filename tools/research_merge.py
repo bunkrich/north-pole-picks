@@ -32,7 +32,7 @@ MIRRORS = re.compile(r"^https?://(?:www\.wikiwand\.com/en(?:/articles)?|[^/]+/ip
 # Sites we don't treat as reliable enough to cite (content farms, SEO listicles, hobby blogs). Items citing them are
 # dropped even if a checker passed them: we'd rather show less than show something we can't stand behind.
 UNRELIABLE = re.compile(r"(^|\.)(ibtimes\.com|thecinemaholic\.com|distractify\.com|readysteadycut\.com|"
-                        r"hollywoodnorthbuzz\.com|604now\.com|movie-locations\.com)$")
+                        r"hollywoodnorthbuzz\.com|604now\.com|movie-locations\.com|tvcheddar\.com|cheatsheet\.com)$")
 
 
 def reliable(url: str | None) -> bool:
