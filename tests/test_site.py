@@ -391,11 +391,11 @@ class IndexablePages(unittest.TestCase):
     def test_rank_box_and_ranked_description(self):
         elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         pipeline.finalise([elf], {"launch_limit": None})
-        ranks = [("", "Christmas movies on North Pole Picks", 3, 2400), ("/streaming/max/", "Christmas movies on Max", 1, 90)]
+        ranks = [("/streaming/max/", "Christmas movies on Max", 1, 90)]
         html = site.movie_page(elf, "Dec 1, 2026", ranks=ranks)
         self.assertIn("Where Elf ranks", html)
         self.assertIn('<a href="/streaming/max/">Christmas movies on Max</a>', html)
-        self.assertIn("#3 of 2,400 Christmas movies", html)   # in the meta description
+        self.assertIn('content="Elf (2003): TMDB ★ 6.6. Stream it on', html)   # meta description: the rating people know
         self.assertNotIn('name="robots"', html)
 
     def test_movie_ranks_follow_scored_order(self):
@@ -403,7 +403,7 @@ class IndexablePages(unittest.TestCase):
         b = {"id": "b", "score": {"picks": None}}
         c = {"id": "c", "score": {"picks": 70}}
         r = site.movie_ranks([a, b, c], [("/best/comedy/", "Christmas Comedies", [a, b, c])])
-        self.assertEqual(r["c"], [("", "Christmas movies on North Pole Picks", 2, 2), ("/best/comedy/", "Christmas Comedies", 2, 2)])
+        self.assertEqual(r["c"], [("/best/comedy/", "Christmas Comedies", 2, 2)])   # list ranks only, no overall "#x of all"
         self.assertNotIn("b", r)
 
     def test_empty_pages_are_noindexed_and_left_out_of_sitemap(self):

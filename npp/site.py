@@ -13,6 +13,7 @@ No framework and no network. Every page is plain HTML that works without JavaScr
 from __future__ import annotations
 
 import json
+import math
 import re
 import shutil
 import unicodedata
@@ -93,6 +94,54 @@ SERVICE_LABELS = {k: label for k, label, _ in SERVICES} | {"free": "Free"}
 # Third-party ratings allowed to appear as raw numbers on the site. Add a source here only once its
 # terms (or a written grant) cover public display.
 PUBLIC_RATINGS = {"tmdb"}
+# How a public rating reads, best-known first: the first one a movie has goes on its card.
+RATING_LABELS = {"rt": "Rotten Tomatoes", "metacritic": "Metacritic", "imdb": "IMDb", "tmdb": "TMDB"}
+VOTE_SOURCES = {"imdb", "tmdb"}
+CARD_MIN_VOTES = 25          # a handful of votes says nothing: no rating on the card until then
+TOP_PICK_SHARE = 0.02        # the best-scored 2% (about 50 movies) wear a quiet "Top pick" tag
+
+
+def public_ratings(m: dict) -> list[tuple[str, str, dict]]:
+    """[(key, label, rating)] for the third-party ratings this site may display (PUBLIC_RATINGS)."""
+    r = m.get("ratings") or {}
+    return [(k, label, r[k]) for k, label in RATING_LABELS.items()
+            if k in PUBLIC_RATINGS and (r.get(k) or {}).get("value") is not None
+            and (k not in VOTE_SOURCES or (r[k].get("votes") or 0) > 0)]
+
+
+def rating_text(k: str, v: dict) -> str:
+    return f'{v["value"]}%' if k == "rt" else str(v["value"]) if k == "metacritic" else f'{v["value"]:.1f}'
+
+
+def card_rating(m: dict) -> str:
+    """'TMDB ★ 6.7' (or the best-known public source): the one rating a card has room for."""
+    for k, label, v in public_ratings(m):
+        if k in VOTE_SOURCES and v["votes"] < CARD_MIN_VOTES:
+            continue
+        return f"🍅 {rating_text(k, v)}" if k == "rt" else f"{label} ★ {rating_text(k, v)}" if k in VOTE_SOURCES \
+            else f"{label} {rating_text(k, v)}"
+    return ""
+
+
+def mark_tiers(movies: list[dict]) -> None:
+    """In memory, for the pages: m["top_pick"] for the best-scored TOP_PICK_SHARE of the main list (by rank,
+    not a fixed number: without IMDb only a handful of movies score 75+), and m["hot"], the popularity the
+    home page sorts by: TMDB popularity (what's trending now) blended with TMDB votes (how well known it is),
+    both on a log scale, so Home Alone and this week's new Netflix hit both make the first rows."""
+    main = sorted((m for m in movies if not m.get("secretly") and (m.get("score") or {}).get("picks") is not None),
+                  key=lambda m: m["score"]["picks"], reverse=True)
+    cut = main[max(0, round(len(main) * TOP_PICK_SHARE) - 1)]["score"]["picks"] if main else None
+    votes = lambda m: ((m.get("ratings") or {}).get("tmdb") or {}).get("votes") or 0
+    top_pop = math.log1p(max((m.get("popularity") or 0 for m in movies), default=0)) or 1
+    top_votes = math.log1p(max((votes(m) for m in movies), default=0)) or 1
+    for m in movies:
+        p = (m.get("score") or {}).get("picks")
+        m["top_pick"] = bool(cut is not None and p is not None and p >= cut and not m.get("secretly"))
+        m["hot"] = round(500 * (math.log1p(m.get("popularity") or 0) / top_pop + math.log1p(votes(m)) / top_votes))
+
+
+def hot(m: dict) -> int:
+    return m.get("hot", round(m.get("popularity") or 0))
 
 
 def imdb_on() -> bool:
@@ -135,13 +184,6 @@ def poster(path: str | None, title: str, size: str = "card", year: int | str | N
     loading = 'loading="lazy" decoding="async"' if size == "card" else 'fetchpriority="high"'
     return (f'<img class="poster" src="{IMG}/w342{e(path)}" srcset="{IMG}/w185{e(path)} 185w, {IMG}/w342{e(path)} 342w, '
             f'{IMG}/w500{e(path)} 500w" sizes="{sizes}" width="342" height="513" alt="{e(title)} poster" {loading}>')
-
-
-def score_badge(s: dict | None, cls: str = "") -> str:
-    if not s or s.get("picks") is None:
-        return ""
-    tier = "hi" if s["picks"] >= 75 else "mid" if s["picks"] >= 60 else "lo"
-    return f'<span class="score {tier} {cls}" title="Picks Score">{s["picks"]}</span>'
 
 
 def meta_line(m: dict) -> str:
@@ -234,7 +276,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
     else:
         og = (f'<meta property="og:image" content="{BASE_URL}/share.png"><meta property="og:image:width" content="1200">'
               f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="North Pole Picks: '
-              f'every Christmas movie, ranked.">')
+              f'every Christmas movie and where to watch it.">')
     og += '<meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="North Pole Picks">'
     lds = jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else []
     ld = "".join(f'<script type="application/ld+json">{ld_json(x)}</script>' for x in lds)
@@ -301,10 +343,12 @@ def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: boo
         if seasons.in_theaters(m, today) == "now":
             on = '<span class="on th">🎟️ In theaters now</span>'
         how = f' data-how="{e((m.get("premiere") or {}).get("how") or "other")}"'
-    badge = '<span class="score new" title="Too new to score">New</span>' if fresh else score_badge(m.get("score"))
+    badge = ('<span class="score new" title="Too new to score">New</span>' if fresh else
+             '<span class="score pick" title="Top pick: one of the best-scored Christmas movies" aria-label="Top pick">🎄</span>' if m.get("top_pick") else "")
+    stars = f'<p class="stars">{e(rating)}</p>' if (rating := card_rating(m)) else ""
     return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="{e(track)}" data-movie="{e(m["id"])}"{how}>'
             f'<div class="art">{poster(m["poster"], m["title"], year=m.get("year"), key=m["id"])}{badge}</div>'
-            f'<h3>{f"<span class=rank>{rank}.</span> " if rank else ""}{e(m["title"])}</h3><p class="meta">{e(meta_line(m) if meta is None else meta)}</p>{on}</a>')
+            f'<h3>{f"<span class=rank>{rank}.</span> " if rank else ""}{e(m["title"])}</h3><p class="meta">{e(meta_line(m) if meta is None else meta)}</p>{stars}{on}</a>')
 
 
 def release_card(m: dict, today: date, track: str = "open-new") -> str:
@@ -337,8 +381,9 @@ def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
 
 
 def index_page(movies: list[dict], updated: str, today: date | None = None) -> str:
-    main = [m for m in movies if not m.get("secretly")]
-    secret = [m for m in movies if m.get("secretly")]
+    # Discovery first: the home page opens on what's popular; "Picks Score" is one of the sort options.
+    main = sorted((m for m in movies if not m.get("secretly")), key=hot, reverse=True)
+    secret = sorted((m for m in movies if m.get("secretly")), key=hot, reverse=True)
     present = {v for m in movies for v in m["vibes"]}
     have = {k for m in movies for k in services(m)}
     def vibe_pills(tags) -> str:
@@ -382,7 +427,7 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
       <div class="fbody">{panel}</div>
       <div class="ffoot"><button class="btn fshow" id="fshow" type="button">Show movies</button></div>
     </div>
-    <label class="sortby"><span>Sort</span><select id="sort"><option value="picks">Picks Score</option><option value="popular">Most popular</option>
+    <label class="sortby"><span>Sort</span><select id="sort"><option value="popular">Most popular</option><option value="picks">Picks Score</option>
       <option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select></label>
   </div>
   <div class="fscrim" id="fscrim" hidden></div>
@@ -560,7 +605,7 @@ def thin(m: dict, today: date | None = None) -> bool:
 
 
 def rank_box(m: dict, ranks: list[tuple[str, str, int, int]] | None) -> str:
-    """Where this movie stands: overall and on each list page it appears on, with links (our own data, our own words)."""
+    """Where this movie stands on each best-of list page it appears on, with links (our own data, our own words)."""
     if not ranks:
         return ""
     items = "".join(f'<li><b>#{n:,}</b> of {t:,} · ' + (f'<a href="{e(path)}">{e(label)}</a>' if path else e(label)) + '</li>'
@@ -731,28 +776,36 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     # Only TMDB's rating is shown as a raw number: its API terms cover display with attribution.
     # IMDb, Rotten Tomatoes and Metacritic feed the Picks Score but are never republished as-is
     # until there's written permission to display them (see PUBLIC_RATINGS).
-    src = []
-    if "tmdb" in r and "tmdb" in PUBLIC_RATINGS:
-        src.append(("TMDB", f'{r["tmdb"]["value"]:.1f}<small> · {r["tmdb"]["votes"]:,} votes</small>'))
-    srcs = "".join(f"<li><span>{n}</span><b>{v}</b></li>" for n, v in src)
-    also = "IMDb, Rotten Tomatoes and Metacritic" if imdb_on() else "Rotten Tomatoes and Metacritic"
-    note = (f'<p class="muted small">The Picks Score also draws on {also}. '
-            '<a href="/about/">How we score</a></p>')
+    srcs = "".join(f'<li><span>{label}</span><b>{"★ " if k in VOTE_SOURCES else ""}{rating_text(k, v)}'
+                   + (f'<small> · {v["votes"]:,} votes</small>' if k in VOTE_SOURCES else "") + "</b></li>"
+                   for k, label, v in public_ratings(m))
+    hidden = [label for k, label in RATING_LABELS.items() if k not in PUBLIC_RATINGS and k != "tmdb"
+              and (k != "imdb" or imdb_on())]
+    also = ", ".join(hidden[:-1]) + " and " + hidden[-1] if len(hidden) > 1 else "".join(hidden)
+    note = (f'<p class="muted small">The Picks Score also draws on {also}. ' if also else '<p class="muted small">') + \
+        '<a href="/about/">How we score</a></p>'
     # The Critics sub-score is shown only when it blends two outlets: with Rotten Tomatoes alone it would
     # just be the Tomatometer under another name. It still counts toward the Picks Score either way.
     shown = {"audience", "crowd"} | ({"critics"} if critics_outlets(r) >= 2 else set())
     sub = "".join(f'<li><span>{n}</span><b>{s[k]}</b></li>'
                   for n, k in (("Audience", "audience"), ("Critics", "critics"), ("Crowd", "crowd"))
                   if k in shown and s.get(k) is not None)
+    lists_li = ""
     if s.get("buzz"):
         b = s["buzz"]
-        sub += (f'<li title="Named on {b["lists"]} of the {b["of"]} best-of lists we track: +{b["bonus"]:g} points">'
-                f'<span>Best-of lists</span><b>{b["lists"]}/{b["of"]}</b></li>')
-    scorebox = (f'<div class="scorebox">{score_badge(s, "big")}<div><h2>Picks Score</h2><ul class="sub">{sub}</ul>'
-                f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/about/">how it works</a></p></div></div>'
-                if s.get("picks") is not None else
-                '<p class="muted noscore"><span class="badge">Too new to score</span> Not enough ratings yet. '
-                'We\'ll score it once people start watching.</p>')
+        lists_li = (f'<li title="Named on {b["lists"]} of the {b["of"]} best-of lists we track">'
+                    f'<span>Best-of lists</span><b>{b["lists"]} of {b["of"]}</b></li>')
+    pick_tag = '<span class="badge pick">🎄 Top pick</span>' if m.get("top_pick") else ""
+    noscore = ('<p class="muted noscore"><span class="badge">Too new to score</span> Not enough ratings yet. '
+               'We\'ll score it once people start watching.</p>')
+    # Up top: the ratings people know (only sources whose terms allow display) and best-of lists.
+    # The Picks Score sits lower down, with how it was worked out: the site is for finding a movie.
+    ratebox = (f'<div class="ratebox"><ul class="sub">{srcs}{lists_li}</ul>{pick_tag}</div>'
+               if srcs or lists_li or pick_tag else noscore if s.get("picks") is None else "")
+    scorebox = (f'<div class="scorebox"><h2>Picks Score <b class="pnum">{s["picks"]}</b></h2>'
+                f'<ul class="sub">{sub}</ul>'
+                f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/about/">how it works</a></p></div>'
+                if s.get("picks") is not None else noscore)
     only = ('<p class="muted aonly"><span class="badge">Audience-only</span> No critics score yet, so this one is '
             'based on audience ratings alone.</p>' if s.get("audience_only") else "")
     row = lambda label, items: provider_row(label, items, p.get("link"), m["id"])
@@ -779,10 +832,8 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
         tags = '<a class="tag" href="/#secretly">🎁 Secretly Christmas</a>' + tags
     sv = group_plans(streams(m))   # "Netflix", not "Netflix, Netflix Standard with Ads"
     where = f"Stream it on {', '.join(x['name'] for x in sv[:3])}." if sv else ""
-    rated = f"Picks Score {s['picks']}." if s.get("picks") is not None else "New, not scored yet."
-    if ranks and not ranks[0][0]:   # first entry is the overall rank
-        rated = f"Picks Score {s['picks']}, #{ranks[0][2]:,} of {ranks[0][3]:,} Christmas movies."
-    desc = clip(f"{with_year(m)}: {rated} {where} {m['overview']}".strip())
+    rated = (f"{card_rating(m)}." if card_rating(m) else "") + (" A North Pole Picks top pick." if m.get("top_pick") else "")
+    desc = clip(f"{with_year(m)}: " + " ".join(x for x in (rated, where, m["overview"]) if x))
     body = f"""<main class="movie">
 <div class="backdrop"{backdrop}></div>
 <article class="wrap mv">
@@ -793,7 +844,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     {f'<p class="tagline">{e(m["tagline"])}</p>' if m.get("tagline") else ""}
     {f'<p class="premiere"><a href="/new/">🆕</a> {e(prem)}</p>' if (prem := seasons.premiere_sentence(m, today or seasons.today_us())) else ""}
   </div>
-  <div class="mv-score">{scorebox}{only}</div>
+  <div class="mv-score">{ratebox}</div>
   <div class="mv-body">
     <div class="acts"><a class="btn" href="#watch" data-track="watch-jump" data-movie="{e(m["id"])}">{e(watch_cta(m, today or seasons.today_us()))}</a>{trailer}{'<a class="btn ghost" href="#drinking-game">🍻 Drinking game</a>' if game else ""}</div>
     <p class="overview">{e(m["overview"])}</p>
@@ -804,7 +855,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
 </article>
 <section class="wrap two">
   <div id="watch"><h2>Where to watch {e(m["title"])}</h2>{watch}</div>
-  <div><h2>Ratings</h2><ul class="srcs">{srcs}</ul>{note}</div>
+  <div class="picks-col">{scorebox}{only}{note}</div>
 </section>
 {research_box(m, extra, places or {}, tv_checked)}
 {rank_box(m, ranks)}
@@ -1211,10 +1262,9 @@ def az_nav(groups: dict[str, list[dict]], here: str = "") -> str:
 
 
 def az_row(m: dict) -> str:
-    s = (m.get("score") or {}).get("picks")
     sv = group_plans(streams(m))
     bits = [str(m["year"])] if m.get("year") else []
-    bits += [str(s)] if s is not None else []
+    bits += [rating] if (rating := card_rating(m)) else []
     bits += [", ".join(x["name"] for x in sv[:2])] if sv else []
     return (f'<li><a href="/movie/{e(m["id"])}/">{e(m["title"])}</a> <span class="muted">{e(" · ".join(bits))}</span></li>')
 
@@ -1285,7 +1335,7 @@ def client_json(movies: list[dict], aliases: dict[str, list[str]] | None = None)
     for m in movies:
         other = [t for t in (m.get("original_title"), *aliases.get(str(m.get("tmdb_id")), [])) if t and t != m["title"]]
         row = {"id": m["id"], "t": m["title"], "y": m["year"], "rt": m["runtime"], "c": m.get("certification"),
-               "p": m["poster"], "s": (m.get("score") or {}).get("picks"), "pop": m["popularity"], "v": m["vibes"],
+               "p": m["poster"], "s": (m.get("score") or {}).get("picks"), "pop": hot(m), "v": m["vibes"],
                "w": services(m), "x": bool(m.get("secretly"))}
         if not row["w"] and (sub := other_service(m)):
             row["o"] = sub   # app.js names that subscription (Hallmark+, MGM+...)
@@ -1293,6 +1343,10 @@ def client_json(movies: list[dict], aliases: dict[str, list[str]] | None = None)
             row["b"] = 1   # app.js shows "Rent or buy" instead of a blank slot
         if other:
             row["a"] = " ".join(other)
+        if rating := card_rating(m):
+            row["g"] = rating
+        if m.get("top_pick"):
+            row["tp"] = 1
         rows.append(row)
     return json.dumps(rows, separators=(",", ":"), ensure_ascii=False)
 
@@ -1318,18 +1372,16 @@ def movie_ranks(movies: list[dict], lists: list[tuple[str, str, list[dict]]]) ->
     Only scored movies are ranked; list ranks follow each list page's own order."""
     # Secretly Christmas movies (Die Hard) are ranked apart, as on the home page: until Dec 7 Die Hard was
     # "#1 of 2,598 Christmas movies" on its page while It's a Wonderful Life is #1 on the home page.
-    scored = [m for m in movies if (m.get("score") or {}).get("picks") is not None]
-    main, secret = [m for m in scored if not m.get("secretly")], [m for m in scored if m.get("secretly")]
-    out: dict[str, list] = {m["id"]: [("", "Christmas movies on North Pole Picks", i, len(main))] for i, m in enumerate(main, 1)}
-    out |= {m["id"]: [("/#secretly", "Secretly Christmas movies", i, len(secret))] for i, m in enumerate(secret, 1)}
+    # No overall "#37 of 2,500": the site is for finding a movie, not a leaderboard (Brent, Dec 7).
+    # Each best-of list page still ranks its own movies, and the movie page says where it stands there.
+    out: dict[str, list] = {}
     for path, heading, ranked in lists:
         rs = [m for m in ranked if (m.get("score") or {}).get("picks") is not None]
         label = (f"Christmas movies on {SERVICE_LABELS[path.split('/')[2]]}" if path.startswith("/streaming/") else heading)
         if label == "Christmas movies on Free":
             label = "Free Christmas movies to stream"
         for i, m in enumerate(rs, 1):
-            if m["id"] in out:
-                out[m["id"]].append((path, label, i, len(rs)))
+            out.setdefault(m["id"], []).append((path, label, i, len(rs)))
     return out
 
 
@@ -1337,6 +1389,7 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
           today: date | None = None) -> int:
     movies = [m for m in records if m.get("featured", True)]
     movies.sort(key=lambda m: (_picks(m), m["popularity"]), reverse=True)
+    mark_tiers(movies)
     updated = updated or data_updated() or date.today().strftime("%b %-d, %Y")
     today = today or seasons.today_us()
     season, archive = seasons.current_season(today), seasons.archive_seasons(movies, today)

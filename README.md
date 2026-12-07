@@ -153,6 +153,14 @@ Nothing is hard-coded to a year ([`npp/seasons.py`](npp/seasons.py)): the season
 US Eastern time, and the archive window rolls forward on its own. Movies too new to score show a **New** tag
 instead of a low-confidence number.
 
+## Discovery first (Dec 7, 2026)
+The home page opens on **Most popular**: TMDB popularity (what's trending now) blended with TMDB vote count
+(how well known it is), both on a log scale (`site.mark_tiers`). The Picks Score is one of the sort options,
+orders the best-of list pages and the Matchmaker, and is explained on each movie page below the watch options.
+Cards show the one rating the site may display (`PUBLIC_RATINGS`, TMDB today) once it has 25+ votes, plus a
+small 🎄 for the best-scored 2% (**Top pick**, by rank rather than a fixed number). Movie pages list each list
+page the movie ranks on, but no overall "#x of all" rank.
+
 ## Ranked list pages (SEO)
 
 Every streaming service and every vibe also gets its own static, crawlable page: `/streaming/netflix/`,

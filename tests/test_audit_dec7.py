@@ -41,12 +41,40 @@ class StreamingLabels(unittest.TestCase):
 
 
 class Ranks(unittest.TestCase):
-    def test_secretly_christmas_movies_are_ranked_apart(self):
+    def test_no_overall_rank_only_list_ranks(self):
+        # Dec 7: discovery first. No "#37 of 2,500 Christmas movies"; each list page still ranks its own movies.
         die_hard = rec(id="die-hard-1988", secretly=True, score={"picks": 90})
         wonderful = rec(id="its-a-wonderful-life-1946", score={"picks": 89})
-        ranks = site.movie_ranks([die_hard, wonderful], [])
-        self.assertEqual(ranks["its-a-wonderful-life-1946"][0][2:], (1, 1))
-        self.assertEqual(ranks["die-hard-1988"][0], ("/#secretly", "Secretly Christmas movies", 1, 1))
+        ranks = site.movie_ranks([die_hard, wonderful], [("/best/classic/", "Classic Christmas Movies", [wonderful])])
+        self.assertEqual(ranks, {"its-a-wonderful-life-1946": [("/best/classic/", "Classic Christmas Movies", 1, 1)]})
+
+
+class DiscoveryFirst(unittest.TestCase):
+    def test_home_opens_on_most_popular(self):
+        old = rec(id="old-1950", title="Old Gem", popularity=0.5, score={"picks": 90},
+                  ratings={"tmdb": {"value": 8.0, "votes": 40}})
+        hit = rec(id="hit-2026", title="New Hit", popularity=90.0, score={"picks": 50},
+                  ratings={"tmdb": {"value": 6.0, "votes": 4000}})
+        site.mark_tiers([old, hit])
+        html = site.index_page([old, hit], "Dec 7, 2026")
+        grid = html.split('id="grid"')[1]
+        self.assertLess(grid.index("New Hit"), grid.index("Old Gem"))
+        self.assertIn('<option value="popular">Most popular</option><option value="picks">Picks Score</option>', html)
+
+    def test_top_pick_tag_goes_to_the_best_scored_share(self):
+        ms = [rec(id=f"m{i}", score={"picks": i}) for i in range(100)]
+        site.mark_tiers(ms)
+        self.assertEqual(sorted(m["id"] for m in ms if m["top_pick"]), ["m98", "m99"])
+        self.assertIn('aria-label="Top pick"', site.card(ms[99]))
+        self.assertNotIn('aria-label="Top pick"', site.card(ms[50]))
+
+    def test_cards_show_only_ratings_cleared_for_display(self):
+        m = rec(ratings={"tmdb": {"value": 6.7, "votes": 4831}, "rt": {"value": 86, "via": "wikidata"}})
+        self.assertIn("TMDB ★ 6.7", site.card(m))
+        self.assertNotIn("86%", site.card(m))
+        self.assertNotIn("86%", site.movie_page(m))
+        few = rec(ratings={"tmdb": {"value": 9.0, "votes": 3}})
+        self.assertNotIn("★", site.card(few))        # three votes say nothing
 
 
 class Years(unittest.TestCase):

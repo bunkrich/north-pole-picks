@@ -25,13 +25,13 @@
     const art = r.p
       ? `<img class="poster" src="${IMG}/w342${esc(r.p)}" srcset="${IMG}/w185${esc(r.p)} 185w, ${IMG}/w342${esc(r.p)} 342w, ${IMG}/w500${esc(r.p)} 500w" sizes="(max-width:600px) 45vw, 200px" width="342" height="513" alt="${esc(r.t)} poster" loading="lazy" decoding="async">`
       : placeholder(r);
-    const tier = r.s >= 75 ? "hi" : r.s >= 60 ? "mid" : "lo";
-    const badge = r.s == null ? "" : `<span class="score ${tier}" title="Picks Score">${r.s}</span>`;
+    const badge = r.tp ? `<span class="score pick" title="Top pick: one of the best-scored Christmas movies" aria-label="Top pick">🎄</span>` : "";
+    const stars = r.g ? `<p class="stars">${esc(r.g)}</p>` : "";
     const meta = [r.y, runtime(r.rt), r.c].filter(Boolean).join(" · ");
     const sv = r.w.map((k) => svcLabels[k]).filter(Boolean);
     const on = sv.length ? `<span class="on">${esc(sv[0])}${sv.length > 1 ? " +" + (sv.length - 1) : ""}</span>`
       : r.o ? `<span class="on">${esc(r.o)}</span>` : r.b ? `<span class="on buy">Rent or buy</span>` : "";
-    a.innerHTML = `<div class="art">${art}${badge}</div><h3>${esc(r.t)}</h3><p class="meta">${esc(meta)}</p>${on}`;
+    a.innerHTML = `<div class="art">${art}${badge}</div><h3>${esc(r.t)}</h3><p class="meta">${esc(meta)}</p>${stars}${on}`;
     return a;
   }
   const cardFor = (r) => cards.get(r.id) ?? cards.set(r.id, makeCard(r)).get(r.id);
@@ -50,7 +50,7 @@
   const saved = (() => { try { return localStorage.getItem(SAVED) || ""; } catch { return ""; } })();
   const state = {
     q: params.get("q") || "",
-    sort: [...sort.options].some((option) => option.value === params.get("sort")) ? params.get("sort") : "picks",
+    sort: [...sort.options].some((option) => option.value === params.get("sort")) ? params.get("sort") : "popular",
     vibe: pick("vibe", params.get("vibe") ?? legacy),
     svc: pick("svc", params.has("svc") ? params.get("svc") : saved),
   };
@@ -59,7 +59,7 @@
   const syncUrl = () => {
     const p = new URLSearchParams();
     if (state.q) p.set("q", state.q);
-    if (state.sort !== "picks") p.set("sort", state.sort);
+    if (state.sort !== "popular") p.set("sort", state.sort);
     if (state.svc.size) p.set("svc", [...state.svc].join(","));
     if (state.vibe.size) p.set("vibe", [...state.vibe].join(","));
     const qs = p.toString().replace(/%2C/g, ",");
@@ -107,7 +107,7 @@
     // The New for 2026 strip sits between the filters and the results, so it steps aside once someone
     // filters. A service remembered from a past visit doesn't count, or regulars would never see it.
     const strip = document.querySelector(".newstrip");
-    if (strip) strip.hidden = Boolean(state.q || state.vibe.size || state.sort !== "picks" || (svcTapped && state.svc.size));
+    if (strip) strip.hidden = Boolean(state.q || state.vibe.size || state.sort !== "popular" || (svcTapped && state.svc.size));
     pressPills();
     drawActive();
     if (!loaded) return; // Keep the server-rendered cards while loading, including after a failure.
@@ -145,7 +145,7 @@
         b.innerHTML = `${esc(labelOf(attr, v))}<span aria-hidden="true">×</span>`;
         active.append(b);
       }
-      if (picks.length || state.q || state.sort !== "picks") {
+      if (picks.length || state.q || state.sort !== "popular") {
         const clear = document.createElement("button");
         clear.type = "button"; clear.className = "linkbtn"; clear.dataset.clear = ""; clear.textContent = "Clear all";
         active.append(clear);
@@ -184,9 +184,9 @@
     grid.children[previousCount]?.focus();
   });
   const clearAll = () => {
-    state.q = ""; state.sort = "picks";
+    state.q = ""; state.sort = "popular";
     state.svc.clear(); state.vibe.clear();
-    q.value = ""; sort.value = "picks"; limit = PAGE;
+    q.value = ""; sort.value = "popular"; limit = PAGE;
     syncUrl(); render();
   };
 

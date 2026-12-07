@@ -93,6 +93,7 @@ img{display:block;max-width:100%}
 .card h3{margin:10px 0 0;font-size:15px;line-height:1.3;font-weight:650}
 .card .meta{margin:2px 0 0;color:var(--mut);font-size:13px}
 .card .on{margin-top:4px;font-size:12.5px;font-weight:600;color:var(--hi)}
+.card .stars{margin:2px 0 0;font-size:12.5px;color:var(--mut);font-variant-numeric:tabular-nums}
 
 .secretly{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
 .secretly h2{margin:0;font-size:clamp(24px,3.5vw,32px);letter-spacing:-.02em}
@@ -112,19 +113,23 @@ img{display:block;max-width:100%}
 .mv h1{margin:0;font-size:24px;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
 .mv .meta{color:var(--mut);margin:6px 0 0;font-size:14px}
 .mv .tagline{font-size:14px;margin-top:6px}
-.mv-score .scorebox{margin:18px 0 14px;padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2)}
+.mv-score .ratebox{margin:18px 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.mv-score .noscore{margin:18px 0 14px}
 .mv-body .acts{margin:4px 0 6px}
 .mv-body .acts .btn{flex:1 1 auto;justify-content:center;font-size:15px;padding:0 14px}
 @media(min-width:720px){
   .mv{grid-template-columns:minmax(0,260px) minmax(0,1fr);grid-template-rows:auto auto 1fr;grid-template-areas:"art head" "art score" "art body";column-gap:40px;margin-top:clamp(-140px,-14vw,-90px)}
   .mv-head{padding-top:clamp(60px,9vw,120px);align-self:start}
   .mv h1{font-size:clamp(30px,4.2vw,44px)}.mv .meta{font-size:16px}.mv .tagline{font-size:16px}
-  .mv-score .scorebox{display:inline-flex;margin:20px 0 14px;padding:0;border:0;background:none}
+  .mv-score .ratebox{margin:20px 0 14px;padding:0;border:0;background:none}
   .mv-body .acts .btn{flex:none}
 }
 .tagline{font-style:italic;color:var(--mut);margin:10px 0 0}
-.scorebox{display:flex;gap:14px;align-items:center;margin:20px 0}
-.scorebox h2{margin:0;font-size:15px}
+.scorebox{margin:0 0 10px}
+.picks-col .scorebox h2{margin:0 0 6px}
+.pnum{display:inline-block;margin-left:6px;padding:0 8px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);font-variant-numeric:tabular-nums}
+.ratebox .sub li{font-size:15px}
+.badge.pick{border-color:var(--hi);color:var(--hi);margin:0}
 .sub{display:flex;flex-wrap:wrap;gap:2px 14px;list-style:none;padding:0;margin:2px 0}
 .sub li{font-size:14px;color:var(--mut)}.sub b{color:var(--ink);margin-left:4px;font-variant-numeric:tabular-nums}
 .conf{margin:2px 0 0}
@@ -182,6 +187,7 @@ button:disabled,input:disabled,select:disabled{opacity:.65;cursor:not-allowed}
   .pill{min-height:34px;padding:0 12px}.count{margin:6px 0 10px}
 }
 /* New releases (/new/, home strip, movie-page premiere line) */
+.score.pick{min-width:30px;width:30px;padding:0;border-radius:99px;background:rgba(14,17,22,.72);font-size:15px}
 .score.new{background:var(--red);font-size:12.5px;letter-spacing:.04em;text-transform:uppercase}
 .seasons{margin-top:16px}.seasons .pill{display:inline-flex;align-items:center;text-decoration:none}
 .pill[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
