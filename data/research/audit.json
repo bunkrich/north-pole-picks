@@ -1,0 +1,429 @@
+{
+ "about": "Fixes from the independent audit of 100 random new movies and a check of every 'fictional' place label (Dec 6, 2026). Same format as corrections.json; applied after the research is merged.",
+ "fixes": [
+  {
+   "tmdb_id": 11155,
+   "field": "set_in",
+   "match": "King Halihalki Island",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 13383,
+   "field": "set_in",
+   "match": "Santa's Toyland castle in outer space",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 13706,
+   "field": "set_in",
+   "match": "Hundred Acre Wood",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 20785,
+   "field": "set_in",
+   "match": "Frogtown Hollow",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 21448,
+   "field": "set_in",
+   "match": "House of Mouse",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 24833,
+   "field": "set_in",
+   "match": "Fernfield",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 26547,
+   "field": "set_in",
+   "match": "Junctionville",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 26809,
+   "field": "set_in",
+   "match": "North Pole",
+   "drop": true
+  },
+  {
+   "tmdb_id": 26847,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 26984,
+   "field": "set_in",
+   "match": "Toyland",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 28042,
+   "field": "set_in",
+   "match": "Beansboro",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 30059,
+   "field": "set_in",
+   "match": "Archipelago of Last Years",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 32611,
+   "field": "set_in",
+   "match": "Mother Goose Village",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 32611,
+   "field": "set_in",
+   "match": "Toyland",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 33719,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 40246,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 40934,
+   "field": "set_in",
+   "match": "North Pole City",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 43575,
+   "field": "set_in",
+   "match": "North Pole",
+   "drop": true
+  },
+  {
+   "tmdb_id": 43575,
+   "field": "set_in",
+   "match": "Island of Misfit Toys",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 48880,
+   "field": "set_in",
+   "match": "Forest of Burzee",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 80357,
+   "field": "set_in",
+   "match": "Hundred Acre Wood",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 85181,
+   "field": "set_in",
+   "match": "Calvin Finishing School for Girls",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 88096,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 120055,
+   "field": "set_in",
+   "match": "South Woodbourne",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 146405,
+   "field": "set_in",
+   "match": "Bethlehem",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 149235,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 238302,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 282848,
+   "field": "set_in",
+   "match": "Trenzalore",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 299582,
+   "field": "set_in",
+   "match": "Cordinia",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 366018,
+   "field": "set_in",
+   "match": "Silver Falls",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 369057,
+   "field": "set_in",
+   "match": "Balemont",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 370071,
+   "field": "set_in",
+   "match": "Pottersglen",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 453191,
+   "field": "set_in",
+   "match": "A French farm",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 479606,
+   "field": "set_in",
+   "match": "Bramble",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 479607,
+   "field": "set_in",
+   "match": "Carlton Heath",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 480623,
+   "field": "set_in",
+   "match": "Pine Bluff",
+   "drop": true
+  },
+  {
+   "tmdb_id": 484510,
+   "field": "set_in",
+   "match": "Bergen Town",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 554279,
+   "field": "set_in",
+   "match": "Christmas Creek",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 635885,
+   "field": "set_in",
+   "match": "Unnamed rust-belt town on the Monongahela River",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 656561,
+   "field": "set_in",
+   "match": "Christmas Town",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 767896,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 870358,
+   "field": "set_in",
+   "match": "Gotham City",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 936059,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 973471,
+   "field": "set_in",
+   "match": "Blackvale Academy",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 1028556,
+   "field": "set_in",
+   "match": "Evergreen Lane",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 1033052,
+   "field": "set_in",
+   "match": "Newville",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 1038627,
+   "field": "set_in",
+   "match": "Cobbledon Village",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 1045944,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 1180841,
+   "field": "set_in",
+   "match": "Christmas Island",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 125504,
+   "field": "facts",
+   "match": "won't watch it",
+   "set": {
+    "text": "Peter Billingsley, the original Ralphie, had no part in it and has refused to watch it."
+   }
+  },
+  {
+   "tmdb_id": 421631,
+   "field": "facts",
+   "match": "glacier sequence",
+   "set": {
+    "text": "Getting to the snowy set meant daily trips by helicopter, snow cat or snowmobile."
+   }
+  },
+  {
+   "tmdb_id": 80357,
+   "field": "connections",
+   "match": "The New Adventures of Winnie the Pooh",
+   "set": {
+    "type": "based_on"
+   }
+  },
+  {
+   "tmdb_id": 6976,
+   "field": "connections",
+   "match": "Hansel and Gretel",
+   "drop": true
+  },
+  {
+   "tmdb_id": 877004,
+   "field": "facts",
+   "match": "Christopher Lloyd",
+   "set": {
+    "text": "Christopher Lloyd and Lea Thompson, who starred together in Back to the Future, reunite for another time-travel tale."
+   }
+  }
+ ]
+}

@@ -8,7 +8,9 @@ Outputs:
   data/research/web.json        {tmdb_id: cleaned record}
   data/research/tv-2026.json    {"checked_at", "sources", "gaps", "airings": [... with tmdb_id when matched]}
 
-Usage:  python tools/research_merge.py /path/to/research/out
+  <all>/out/*.json + <all>/verify/*-v.json   (optional) research on the rest of the list and its fact checks
+
+Usage:  python tools/research_merge.py /path/to/research/out [/path/to/research/all]
 """
 from __future__ import annotations
 
@@ -25,6 +27,16 @@ OUT = ROOT / "data" / "research"
 # Copies of Wikipedia articles: cite the original article instead of the mirror we happened to read.
 MIRRORS = re.compile(r"^https?://(?:www\.wikiwand\.com/en(?:/articles)?|[^/]+/ipns/en\.wikipedia-on-ipfs\.org/wiki|"
                      r"wiki\.krisyotam\.com/wiki|en\.m\.wikipedia\.org/wiki)/(.+)$")
+
+
+# Sites we don't treat as reliable enough to cite (content farms, SEO listicles, hobby blogs). Items citing them are
+# dropped even if a checker passed them: we'd rather show less than show something we can't stand behind.
+UNRELIABLE = re.compile(r"(^|\.)(ibtimes\.com|thecinemaholic\.com|distractify\.com|readysteadycut\.com|"
+                        r"hollywoodnorthbuzz\.com|604now\.com|movie-locations\.com)$")
+
+
+def reliable(url: str | None) -> bool:
+    return bool(url) and not UNRELIABLE.search(urllib.parse.urlsplit(url).netloc.lower())
 
 
 def canon_source(url: str | None) -> str | None:
@@ -60,7 +72,7 @@ def clean(r: dict) -> dict:
         "set_in": clean_list(r.get("set_in"), ("place", "region", "country", "fictional")),
         "filmed_in": clean_list(r.get("filmed_in"), ("place", "region", "country")),
         "facts": [f for f in clean_list(r.get("facts"), ("text",)) if len(f.get("text", "")) <= 220],
-        "connections": clean_list(r.get("connections"), ("type", "title", "year")),
+        "connections": [c for c in clean_list(r.get("connections"), ("type", "title", "year")) if c.get("title") and c.get("type")],
         "christmas_level": {"value": int(lvl["value"]), "why": lvl.get("why") or ""}
         if isinstance(lvl.get("value"), (int, float)) and 1 <= lvl["value"] <= 5 else None,
         "box_office": ({k: box.get(k) for k in ("worldwide_usd", "budget_usd")} | {"source": canon_source(box.get("source"))})
@@ -156,7 +168,93 @@ def apply_checks(web: dict, path: Path) -> dict:
     return n
 
 
-def main(src: Path) -> None:
+def apply_verdicts(r: dict, verdicts: list[dict]) -> None:
+    """Apply one movie's fact-check verdicts to its raw research record, in place (indexes refer to the raw lists)."""
+    by: dict[str, list[dict]] = {}
+    for c in verdicts:
+        by.setdefault(c["field"], []).append(c)
+    for field, cs in by.items():
+        if field == "box_office":
+            c = cs[0]
+            if c["verdict"] == "drop":
+                r["box_office"] = None
+            elif c["verdict"] == "fix" and isinstance(c.get("fixed"), dict):
+                r["box_office"] = (r.get("box_office") or {}) | c["fixed"]
+            continue
+        items = list(r.get(field) or [])
+        for c in cs:
+            if c["verdict"] == "fix" and isinstance(c.get("fixed"), dict) and 0 <= (c.get("index") or 0) < len(items):
+                i = c.get("index") or 0
+                items[i] = items[i] | c["fixed"]
+        drop = {c.get("index") or 0 for c in cs if c["verdict"] == "drop"}
+        r[field] = [x for i, x in enumerate(items) if i not in drop]
+
+
+def load_checked_research(root: Path) -> tuple[dict, dict]:
+    """New-movie research (<root>/out/*.json) with its fact checks (<root>/verify/<name>-v.json). Only records that
+    a checker covered and that read at least one source are kept; verdicts are applied before cleaning."""
+    best: dict[str, dict] = {}
+    stats = {"records": 0, "unchecked": 0, "no_source": 0, "fix": 0, "drop": 0}
+    for f in sorted((root / "out").glob("*.json")):
+        vf = root / "verify" / f"{f.stem}-v.json"
+        recs = json.loads(f.read_text())
+        if not vf.exists():
+            stats["unchecked"] += len(recs)
+            continue
+        v = json.loads(vf.read_text())
+        covered = {str(t) for t in v["covered"]} if "covered" in v else None
+        by: dict[str, list[dict]] = {}
+        for c in v["checked"]:
+            by.setdefault(str(c["tmdb_id"]), []).append(c)
+        for r in recs:
+            tid = str(r["tmdb_id"])
+            stats["records"] += 1
+            if covered is not None and tid not in covered and tid not in by:
+                stats["unchecked"] += 1
+                continue
+            if not r.get("sources_read"):
+                stats["no_source"] += 1
+                continue
+            for c in by.get(tid, []):
+                if c["verdict"] in ("fix", "drop"):
+                    stats[c["verdict"]] += 1
+            apply_verdicts(r, by.get(tid, []))
+            rec = clean(r)
+            rec["checked"] = True
+            rec["notes"] = ""   # researcher notes can quote pages; they're internal and never shown
+            size = sum(len(rec[k]) for k in ("set_in", "filmed_in", "facts", "connections", "awards"))
+            if tid not in best or size > best[tid][0]:   # same movie researched twice: keep the fuller checked record
+                best[tid] = (size, rec)
+    return {k: v[1] for k, v in best.items()}, stats
+
+
+def drop_unreliable(web: dict) -> int:
+    n = 0
+    for r in web.values():
+        for k in ("set_in", "filmed_in", "facts", "connections", "awards"):
+            keep = [x for x in r.get(k) or [] if reliable(x.get("source"))]
+            n += len(r.get(k) or []) - len(keep)
+            r[k] = keep
+        if r.get("box_office") and not reliable(r["box_office"].get("source")):
+            r["box_office"] = None
+            n += 1
+        r["researched"] = bool(r.get("facts") or r.get("set_in") or r.get("filmed_in"))
+    return n
+
+
+def fix_sequel_direction(web: dict) -> int:
+    """'sequel'/'prequel' name the linked film relative to this one. A film released before this one can't be its
+    sequel, so that's relabelled 'prequel' (the earlier film). A 'prequel' released later can be a true story
+    prequel, so it's left alone."""
+    n = 0
+    for r in web.values():
+        for c in r.get("connections") or []:
+            if c.get("type") == "sequel" and c.get("year") and r.get("year") and c["year"] < r["year"]:
+                c["type"] = "prequel"
+                n += 1
+    return n
+
+def main(src: Path, all_root: Path | None = None) -> None:
     movies = [m for m in json.loads((ROOT / "data" / "movies.json").read_text()) if m.get("featured", True)]
     web = {}
     for f in sorted(src.glob("batch-*.json")):
@@ -164,6 +262,14 @@ def main(src: Path) -> None:
             web[str(r["tmdb_id"])] = clean(r)
     fixed = apply_fixes(web, OUT / "corrections.json")
     checked = apply_checks(web, OUT / "checks.json")
+    more: dict = {}
+    if all_root:
+        new, more = load_checked_research(all_root)
+        for tid, rec in new.items():
+            web.setdefault(tid, rec)   # the top 300 keep their own (already checked) records
+    more["sequel_direction"] = fix_sequel_direction(web)
+    more["audit_fixes"] = apply_fixes(web, OUT / "audit.json")
+    more["unreliable_dropped"] = drop_unreliable(web)   # last, so check indexes above still line up
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "web.json").write_text(json.dumps(
         {"meta": {"researched_at": "2026-12-06", "movies": len(web),
@@ -194,10 +300,10 @@ def main(src: Path) -> None:
     (OUT / "tv-2026.json").write_text(json.dumps(
         {"checked_at": tv.get("checked_at"), "sources": [s | {"url": canon_source(s.get("url"))} for s in tv.get("sources", [])],
          "gaps": tv.get("gaps", []), "airings": airings}, indent=1, ensure_ascii=False) + "\n")
-    print(json.dumps({"fixed": fixed, "checked": checked, "web": len(web), "researched": sum(r["researched"] for r in web.values()),
+    print(json.dumps({"fixed": fixed, "checked": checked, "more": more, "web": len(web), "researched": sum(r["researched"] for r in web.values()),
                       "airings": len(airings), "matched": matched, "ambiguous": ambiguous,
                       "movies_on_tv": len({a["tmdb_id"] for a in airings if a.get("tmdb_id")})}))
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]), Path(sys.argv[2]) if len(sys.argv) > 2 else None)

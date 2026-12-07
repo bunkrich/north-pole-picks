@@ -3631,7 +3631,8 @@
    "date": "2026-12-15",
    "time_et": "16:00",
    "premiere": false,
-   "source": "https://www.hallmarkchannel.com/schedule"
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1547918
   },
   {
    "title": "A Veteran's Christmas",
@@ -4703,7 +4704,8 @@
    "date": "2026-12-27",
    "time_et": "22:00",
    "premiere": false,
-   "source": "https://www.hallmarkchannel.com/schedule"
+   "source": "https://www.hallmarkchannel.com/schedule",
+   "tmdb_id": 1547918
   },
   {
    "title": "Christmas Under the Lights",

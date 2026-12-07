@@ -55,3 +55,17 @@ class ResearchTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MergeVerdictsTest(unittest.TestCase):
+    def test_fix_and_drop_use_raw_indexes(self):
+        import importlib.util, pathlib
+        spec = importlib.util.spec_from_file_location("rm", pathlib.Path(__file__).resolve().parents[1] / "tools" / "research_merge.py")
+        rm = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(rm)
+        r = {"facts": [{"text": "a"}, {"text": "b"}, {"text": "c"}], "box_office": {"worldwide_usd": 5}}
+        rm.apply_verdicts(r, [{"field": "facts", "index": 0, "verdict": "drop"},
+                              {"field": "facts", "index": 2, "verdict": "fix", "fixed": {"text": "C"}},
+                              {"field": "box_office", "index": 0, "verdict": "drop"}])
+        self.assertEqual([f["text"] for f in r["facts"]], ["b", "C"])
+        self.assertIsNone(r["box_office"])
