@@ -1,0 +1,2 @@
+date,started_et,finished_et,outcome,new_movies,checked,fixes,pr,merged,notes
+2026-12-07,12:20,15:15,ok,2810,2810,123,#55 #56 #58 #60 #62,yes,"Initial hand review of every main-list movie (batches by Picks Score rank)"
