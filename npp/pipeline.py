@@ -16,7 +16,7 @@ import os
 import sys
 from pathlib import Path
 
-from . import catalog, lists, tags
+from . import catalog, lists, seasons, tags
 from .http import Http, HttpError
 from .score import score_all
 from .sources import TMDB, IMDbRatings, Wikidata
@@ -361,9 +361,33 @@ def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None 
         "with_critics": sum(1 for r in new if {"rt", "metacritic"} & r.get("ratings", {}).keys()),
         **stats,
     }
+    blank_before, blank_after = blank_where(old), blank_where(new)
+    entry["blank_where"] = blank_after          # featured movies with no US where-to-watch at all
+    warnings = []
+    if old and blank_before and (blank_after - blank_before) / blank_before > BLANK_JUMP:
+        warnings.append(f"blank where-to-watch slots jumped from {blank_before} to {blank_after} "
+                        f"(+{(blank_after - blank_before) / blank_before:.0%}); check the TMDB providers fetch")
+    unplaced = sorted(r["title"] for r in new if r.get("featured") and seasons.season_of(r) == season_now()
+                      and seasons.unplaced_streaming(r))
+    if unplaced:
+        warnings.append(f"{len(unplaced)} streaming premiere(s) with no platform and no US provider: "
+                        + "; ".join(unplaced[:10]) + ("; ..." if len(unplaced) > 10 else ""))
+    if warnings:
+        entry["warnings"] = warnings
     if error:
         entry["error"] = error
     return entry
+
+
+BLANK_JUMP = 0.10   # warn when blank where-to-watch slots grow more than 10% between refreshes
+
+
+def blank_where(records: list[dict]) -> int:
+    return sum(1 for r in records if r.get("featured") and not seasons.watchable_somewhere(r))
+
+
+def season_now() -> int:
+    return seasons.current_season(seasons.today_us())
 
 
 def mark_last_failed(error: str, new: bool = False) -> dict:

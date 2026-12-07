@@ -370,7 +370,7 @@ def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
     # What you can watch now leads (newest first), then up to 4 coming soon (soonest first).
     # Cards with a real poster go ahead of placeholders, so the row doesn't open on blank art.
     out = sorted(out, key=lambda m: not m.get("poster"))   # stable: keeps newest-first within each group
-    soon = sorted(upcoming[:STRIP_SOON], key=lambda m: not m.get("poster"))
+    soon = sorted([m for m in upcoming if seasons.placed(m)][:STRIP_SOON], key=lambda m: not m.get("poster"))
     picks = out[:n - len(soon)] + soon
     if not picks:
         return ""

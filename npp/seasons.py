@@ -148,6 +148,24 @@ def archive_seasons(movies: list[dict], today: date) -> list[int]:
     return [y for y in range(cur - 1, cur - 1 - ARCHIVE_YEARS, -1) if counts.get(y, 0) >= MIN_ARCHIVE]
 
 
+def placed(m: dict) -> bool:
+    """Enough proof that an upcoming title is real and findable: an IMDb id, or a named network or platform.
+    The home page's "coming soon" cards need this (Gemini QA, Dec 6: a title with neither, like the
+    first A GRCmas Carol record, shouldn't be promoted). /new/ still lists everything."""
+    return bool(m.get("imdb_id") or (m.get("premiere") or {}).get("where") or m.get("broadcaster"))
+
+
+def watchable_somewhere(m: dict) -> bool:
+    p = m.get("providers") or {}
+    return any(p.get(k) for k in ("flatrate", "free", "ads", "rent", "buy"))
+
+
+def unplaced_streaming(m: dict) -> bool:
+    """A streaming premiere we can't point anyone to: no named platform and no US provider at all."""
+    p = m.get("premiere") or {}
+    return p.get("how") == "streaming" and not p.get("where") and not watchable_somewhere(m)
+
+
 def is_fresh(m: dict) -> bool:
     """Too new for its score to mean much: show a 'New' tag instead of a number on release lists."""
     s = m.get("score") or {}
