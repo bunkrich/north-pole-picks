@@ -1,5 +1,17 @@
 {
-  "checked": "",
+  "checked": "2026-12-06",
   "items": [
+    {"tmdb_id": 1150019, "service": "netflix", "date": "2026-12-15"},
+    {"tmdb_id": 1173912, "service": "netflix", "date": "2026-12-15"},
+    {"tmdb_id": 899382, "service": "prime", "date": "2026-12-16"},
+    {"tmdb_id": 9656, "service": "peacock", "date": "2026-12-26"},
+    {"tmdb_id": 850, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 909, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 5255, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 5825, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 10719, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 12193, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 29381, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 450322, "service": "max", "date": "2027-01-01"}
   ]
 }
