@@ -225,17 +225,19 @@
   539181,
   396940,
   11326,
-  1761463
+  1761463,
+  494678
  ],
  "exclude_why": {
-  "_about": "Why each exclude is there (Dec 6 2026 Gemini audit review, docs/BUILD-NOTE-2026-12-06-gemini-audit.md).",
+  "_about": "Why each exclude is there: 'Title (year): reason'. Every exclude needs one; the hidden page /removed/ lists them all.",
   "1859724": "A Hever Castle Christmas: UK ITV Studios one-hour factual special, not a movie, no US release",
   "9089": "Home for the Holidays (1995): a Thanksgiving movie",
   "2609": "Planes, Trains and Automobiles: a Thanksgiving movie (Brent's Dec 4 rule: list entries that aren't Christmas movies stay out)",
   "539181": "Relic (2020): not set at Christmas; one 'christmas tree' TMDB keyword",
   "396940": "Super Dark Times (2017): not set at Christmas; one 'christmas tree' TMDB keyword",
   "11326": "Tommy (1975): one Christmas song scene in a rock opera, not set at Christmas",
-  "1761463": "A GRCmas Carol (2026): no IMDb entry, no distributor and no trace of a real release (checked Dec 6); TMDB's 'in theaters Dec 24' put it in the New for 2026 strip"
+  "1761463": "A GRCmas Carol (2026): no IMDb entry, no distributor and no trace of a real release (checked Dec 6); TMDB's 'in theaters Dec 24' put it in the New for 2026 strip",
+  "494678": "Santa Claus: Serial Rapist (2016): not something we want on a Christmas movie site (Brent, Dec 7 2026)"
  },
  "secretly_christmas": {
   "844": "2046",

@@ -1318,6 +1318,22 @@ def not_found_page() -> str:
                 '<main class="wrap prose"><h1>That one\'s not on the list.</h1><p><a href="/">Browse every Christmas movie →</a></p></main>')
 
 
+def removed_page(path: Path = ROOT / "data" / "curation.json") -> str:
+    """/removed/: every movie we took off the site on purpose, and why (curation "exclude" + "exclude_why").
+
+    Hidden: not linked anywhere, not in the sitemap, noindex. It's Brent's reference, so the reasons
+    survive after a removed movie drops out of the dataset on the next refresh."""
+    cur = json.loads(path.read_text())
+    why = cur.get("exclude_why", {})
+    rows = "".join(f'<li><a href="https://www.themoviedb.org/movie/{i}" rel="nofollow">TMDB {i}</a> · '
+                   f'{escape(why.get(str(i), "no reason recorded"))}</li>' for i in cur.get("exclude", []))
+    return page("Removed movies · North Pole Picks", "Movies taken off the list on purpose, and why.", "/removed/",
+                noindex=True, body=f'<main class="wrap prose"><h1>Removed movies</h1><p class="muted">'
+                f'{len(cur.get("exclude", []))} movies we took off the site on purpose, newest last. Hidden page: not '
+                f'linked and not in search. Edit <code>data/curation.json</code> (exclude + exclude_why) to change it.</p>'
+                f'<ol>{rows}</ol></main>')
+
+
 def load_aliases(path: Path = ROOT / "data" / "curation.json") -> dict[str, list[str]]:
     """Extra search titles by TMDB id (data/curation.json "aliases"): US release titles and the like."""
     try:
@@ -1415,6 +1431,8 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     (out / "about").mkdir(exist_ok=True)
     (out / "about" / "index.html").write_text(about_page())
     (out / "404.html").write_text(not_found_page())
+    (out / "removed").mkdir(parents=True, exist_ok=True)
+    (out / "removed" / "index.html").write_text(removed_page())
     (out / "drinking-games").mkdir(exist_ok=True)
     (out / "drinking-games" / "index.html").write_text(games_page(with_game))
     browse_links_cache[0] = browse_links(movies)
