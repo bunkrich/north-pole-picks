@@ -124,9 +124,12 @@ def _premiere(details: dict) -> dict | None:
 
 
 def _trailer(details: dict) -> str | None:
+    """The best YouTube trailer: English first, then any language (many international and older movies
+    only have one in their own language), official before fan uploads, a trailer before a teaser."""
     vids = [v for v in details.get("videos", {}).get("results", [])
-            if v.get("site") == "YouTube" and v.get("type") == "Trailer"]
-    vids.sort(key=lambda v: (not v.get("official"), v.get("published_at", "")))
+            if v.get("site") == "YouTube" and v.get("type") in ("Trailer", "Teaser")]
+    vids.sort(key=lambda v: (v.get("iso_639_1") not in ("en", None), v.get("type") != "Trailer",
+                             not v.get("official"), v.get("published_at", "")))
     return vids[0]["key"] if vids else None
 
 

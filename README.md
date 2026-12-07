@@ -109,6 +109,14 @@ added (minimum runtime still applies, so cartoon shorts stay out). A listed movi
 mentions Christmas goes to Secretly Christmas instead of staying unpublished. Titles still unmatched are
 named in the run log (`missing_titles`). Only titles and years are stored, never a list's text or order.
 
+**This season's premieres.** TMDB adds keywords to a new TV movie days or weeks after its entry appears,
+so the keyword search can't see this week's Hallmark or Lifetime premiere. Each refresh also searches TMDB
+titles for Christmas words ("christmas", "mistletoe", "merry"…) among last year's, this year's and next
+year's releases, and looks up the TV schedule's unmatched titles (`data/airings_runs.jsonl`) by exact
+title. A hit still needs a Christmas word in its title or plot summary. TMDB leaves runtime empty until a
+movie airs, so an empty runtime is accepted for this year's and next year's releases only. The run log
+counts them (`new_releases_added`).
+
 ## More like this and drinking games
 
 Every movie page ends with **More like this**: six similar movies picked at build time, no API calls

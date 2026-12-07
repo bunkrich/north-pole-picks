@@ -63,6 +63,57 @@ def mentions_christmas(r: dict) -> bool:
     return bool(WINTER_WORDS.search(text)) and any(CHRISTMAS_KEYWORD.search(k) for k in r.get("keywords", []))
 
 
+# New releases: TMDB adds keywords to a new TV movie days or weeks after its entry appears, so the keyword
+# search misses this season's premieres (Dec 7 2026: Christmas in Canterbury, Mending Hearts for Christmas).
+# A title search on these words for recent years finds them; a hit still needs a Christmas word in its title
+# or plot summary (CHRISTMAS_WORDS), so "Merry" alone doesn't let in a summer comedy.
+NEW_RELEASE_WORDS = ("christmas", "xmas", "santa", "claus", "mistletoe", "noel", "yule", "jingle", "merry",
+                     "holiday", "nutcracker", "sleigh", "reindeer", "north pole", "tinsel", "eggnog", "carol")
+AIRINGS_RUNLOG = DATA / "airings_runs.jsonl"
+
+
+def new_release_hits(results, have: set[int], exclude: set[int]) -> dict[int, dict]:
+    """TMDB search results → {id: result} for movies we don't have whose title or plot names Christmas."""
+    out: dict[int, dict] = {}
+    for m in results:
+        tid = m.get("id")
+        if not tid or tid in have or tid in exclude or m.get("adult"):
+            continue
+        if CHRISTMAS_WORDS.search(f"{m.get('title') or ''}\n{m.get('original_title') or ''}\n{m.get('overview') or ''}"):
+            out[tid] = m
+    return out
+
+
+def unmatched_airing_titles(path: Path | None = None) -> list[str]:
+    """Titles from the latest TV-schedule run that matched no movie of ours ("Christmas in Canterbury ·
+    Hallmark Channel · Dec 11 20:00"). Hand-entered rows ("(manual)") are reruns of movies we chose to
+    leave out (Frozen, Ice Age), so they're skipped."""
+    path = path or AIRINGS_RUNLOG
+    try:
+        lines = path.read_text().splitlines()
+        last = json.loads(lines[-1]) if lines else {}
+    except (OSError, ValueError):
+        return []
+    titles: list[str] = []
+    for row in last.get("unmatched_titles") or []:
+        if row.endswith("(manual)"):
+            continue
+        title = row.split(" · ")[0].strip()
+        if title and title not in titles:
+            titles.append(title)
+    return titles
+
+
+def long_enough(d: dict, min_runtime: int, this_year: int) -> bool:
+    """A movie night, not a short. TMDB leaves runtime empty until a new movie airs, so an empty
+    runtime is fine for this year's and next year's releases (otherwise this week's premieres vanish)."""
+    mins = d.get("runtime") or 0
+    if mins:
+        return mins >= min_runtime
+    year = (d.get("release_date") or "")[:4]
+    return year.isdigit() and int(year) >= this_year
+
+
 def mark_featured(records: list[dict], limit: int | None, secretly_limit: int | None = None,
                   require_mention: bool = False, feature: set[int] | None = None) -> None:
     """The launch set: the `limit` best-known Christmas movies, plus the `secretly_limit` best-known
@@ -118,15 +169,33 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
             log(f"  TMDB has no movie {tid} any more (404): skipped")
             return None
 
+    # This season's premieres TMDB hasn't keyworded yet: a title search for recent years, plus the TV
+    # schedule's unmatched titles (an exact title match from this year or last only).
+    from datetime import date
+    this_year = date.today().year
+    recent: dict[int, dict] = {}
+    for word in NEW_RELEASE_WORDS:
+        for year in (this_year - 1, this_year, this_year + 1):
+            recent.update(new_release_hits(tmdb.search_year(word, year), set(candidates) | set(recent), exclude))
+    aired = unmatched_airing_titles()
+    for title in aired:
+        found = new_release_hits(tmdb.search(title, this_year), set(candidates) | set(recent), exclude)
+        tid = lists.pick(list(found.values()), title, this_year)
+        if tid:
+            recent[tid] = found[tid]
+    candidates.update(recent)
+    log(f"new releases: {len(recent)} candidates the keywords missed ({len(aired)} unmatched TV titles checked)")
+
     details = []
     for i, tid in enumerate(candidates, 1):
         d = details_of(tid)
         if d is None:
             continue
-        if (d.get("runtime") or 0) >= cur["min_runtime"] or tid in include:
+        if long_enough(d, cur["min_runtime"], this_year) or tid in include:
             details.append(d)
         if i % 250 == 0:
             log(f"  details {i}/{len(candidates)}")
+    from_recent = sorted({d["id"] for d in details} & set(recent))
 
     # Best-of list titles the keywords missed: look them up by title + year and add them as candidates.
     # They still need the minimum runtime (a list's 9-minute cartoon short isn't a movie night).
@@ -206,6 +275,7 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
              "with_broadcaster": sum(bool(r.get("broadcaster")) for r in records),
              "certifications_retained": certs_retained,
              **({"tmdb_gone": sorted(gone)} if gone else {}),
+             "new_releases_added": len(from_recent),
              "list_titles_added": len(from_lists), **lists.summary(records, listed, still_missing)}
     return records, stats
 

@@ -20,6 +20,8 @@ from .http import USER_AGENT, Http
 TMDB_API = "https://api.themoviedb.org/3"
 IMDB_RATINGS_URL = "https://datasets.imdbws.com/title.ratings.tsv.gz"
 WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
+# Trailer languages to ask TMDB for: English, no language, then the catalog's most common original languages
+VIDEO_LANGUAGES = "en,null,fr,de,es,it,sv,no,ja,fi,nl,pl,ru,da,pt,ko,cs,tl,el,uk,zh,hi"
 
 
 class TMDB:
@@ -62,12 +64,25 @@ class TMDB:
                    and abs(int(m["release_date"][:4]) - year) <= 1]
         return res
 
+    def search_year(self, query: str, year: int, max_pages: int = 25) -> Iterator[dict]:
+        """Every TMDB title match for `query` among movies first released in `year`. Brand-new TV movies
+        often have no TMDB keywords yet, so discover() can't see them; their titles usually say Christmas."""
+        page, total = 1, 1
+        while page <= min(total, max_pages):
+            res = self.get("/search/movie", query=query, primary_release_year=year,
+                           include_adult="false", language="en-US", page=page)
+            total = res.get("total_pages", 1)
+            yield from res.get("results", [])
+            page += 1
+
     def find_imdb(self, imdb_id: str) -> list[dict]:
         """TMDB movies for an IMDb id (for list titles TMDB search hides, e.g. adult-flagged cult films)."""
         return self.get(f"/find/{imdb_id}", external_source="imdb_id").get("movie_results", [])
 
     def details(self, tmdb_id: int) -> dict:
-        return self.get(f"/movie/{tmdb_id}", language="en-US",
+        # include_video_language: TMDB otherwise returns only English videos for language=en-US, so a
+        # French or Japanese film's only trailer was invisible (Dec 7 2026: 691 recent movies had none)
+        return self.get(f"/movie/{tmdb_id}", language="en-US", include_video_language=VIDEO_LANGUAGES,
                         append_to_response="external_ids,keywords,release_dates,watch/providers,videos,credits")
 
 

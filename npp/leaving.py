@@ -10,7 +10,7 @@ and don't allow redistributing the dataset, so:
 - We keep only movies that are already in our catalog AND still on that service in our own
   data, and store just (tmdb_id, service, date) in data/leaving.json. Never the raw response.
 - The free plan is 1,000 requests a month, hard limit. MAX_PAGES per run (25 changes a page)
-  keeps a daily December refresh around 250 a month, and the HTTP cache (20h) makes a same-day
+  keeps a daily December refresh under 500 a month (half the plan, room for re-runs), and the HTTP cache (20h) makes a same-day
   re-run free. If the list is longer than MAX_PAGES, we keep the soonest dates and the run log says so.
 - No key, or the API fails: the previous file stays as it was and the run log says why.
   Dates in the past are never shown, so an old file just shrinks quietly.
@@ -23,7 +23,8 @@ from pathlib import Path
 
 HOST = "streaming-availability.p.rapidapi.com"
 URL = f"https://{HOST}/changes"
-MAX_PAGES = 8           # 8 pages x 25 = up to 200 expiring movies per run; ~250 requests a month in December
+MAX_PAGES = 16          # 16 pages x 25 = up to 400 expiring movies per run; ~496 requests a month in December
+# (raised from 8 on Dec 7 2026: 8 pages (200 movies) left later dates unchecked, so pre-Christmas departures were missed)
 
 # The API's service ids for our 1-tap services (site.SERVICES keys). Subscription catalogs only:
 # a movie leaving a rent/buy store isn't what anyone means by "leaving Netflix".
