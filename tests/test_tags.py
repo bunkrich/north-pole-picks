@@ -23,6 +23,16 @@ class KindRules(unittest.TestCase):
         self.assertIn("thriller", tags.derive(movie(genres=["Thriller", "Drama"])))
         self.assertIn("action", tags.derive(movie(genres=["Action", "Thriller"])))
 
+    def test_unrated_horror_is_grown_ups(self):
+        # Dec 7 2026: 83 unrated slashers (Christmas Bloody Christmas, Santa's Village of Madness) were missing
+        # from Grown-ups only because indie horror never gets an MPA rating
+        for cert in (None, "NR"):
+            self.assertIn("grown-ups", tags.derive(movie(genres=["Horror"], certification=cert)))
+        self.assertNotIn("grown-ups", tags.derive(movie(genres=["Horror"], certification="PG-13")))   # Krampus
+        self.assertNotIn("grown-ups", tags.derive(movie(genres=["Horror", "Family"])))     # The Munsters
+        self.assertNotIn("grown-ups", tags.derive(movie(genres=["Horror", "Animation"])))  # Billy and Mandy
+        self.assertNotIn("grown-ups", tags.derive(movie(genres=["Horror"], keywords=["scrooge"])))  # a Carol
+
     def test_music_genre_is_not_a_musical(self):
         # It Happened on Fifth Avenue (1947): TMDB "Music", no songs-as-story
         self.assertNotIn("musical", tags.derive(movie(genres=["Music", "Comedy"])))

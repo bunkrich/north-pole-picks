@@ -286,6 +286,11 @@ def derive(r: dict, extra: list[str] | None = None) -> list[str]:
 
     # audience
     grown = cert in GROWNUP_CERTS or bool(K & GROWNUP_KW)
+    # Unrated horror (no US rating, or "NR") is almost always made for adults: indie slashers never go to the
+    # MPA. Family and animated horror (The Munsters, Billy and Mandy) and Christmas Carols stay out of it.
+    if (not grown and cert in (None, "NR") and "horror" in v and not G & {"Family", "Animation"}
+            and "animated" not in v and not (K & CAROL_KW or CAROL_TEXT.search(text))):
+        grown = True
     scary = bool(v & {"horror", "thriller"})
     if "Family" in G and not grown:
         v.add("family")
