@@ -39,7 +39,16 @@ jobs:
         run: python -m npp fetch
       - name: Tests still pass on fresh data
         id: validate
-        run: python -m unittest discover -s tests -t . && python -m npp build
+        # The tests must never write to the freshly fetched data files (until Dec 7 one test wiped
+        # data/changes.json here, right before the commit): snapshot them and fail the run if they change.
+        run: |
+          snap="$RUNNER_TEMP/data-snapshot"; mkdir -p "$snap"
+          cp data/movies.json data/runs.jsonl data/changes.json data/leaving.json "$snap"/
+          python -m unittest discover -s tests -t .
+          for f in movies.json runs.jsonl changes.json leaving.json; do
+            cmp -s "data/$f" "$snap/$f" || { echo "::error::the test suite modified data/$f"; exit 1; }
+          done
+          python -m npp build
       - name: Commit data + run log
         id: publish
         if: success()

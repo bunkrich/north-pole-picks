@@ -80,17 +80,27 @@ class OMDb:
     def enabled(self) -> bool:
         return bool(self.api_key)
 
+    UNRATED_TTL = 2 * 24 * 3600   # how long a "no rating yet" answer is trusted
+
+    @classmethod
+    def cache_life(cls, res: dict) -> float:
+        """A rated answer is good for the whole cache life (30 days). "Not found" or "N/A" usually means the
+        movie is brand new (December premieres), so ask again in two days instead of locking it out for a month."""
+        rated = res.get("Response") == "True" and res.get("imdbRating") not in (None, "", "N/A")
+        return float("inf") if rated else cls.UNRATED_TTL
+
     def by_imdb_id(self, imdb_id: str) -> dict | None:
         if not (self.enabled and imdb_id):
             return None
         try:
             res = self.http.get_json(OMDB_API, {"i": imdb_id, "apikey": self.api_key},
-                                     cache_if=lambda d: "limit" not in d.get("Error", "").lower())
-        except HttpError as e:
-            if e.status == 401:   # bad/unactivated key or daily limit: finish the run without OMDb
-                self._stop(str(e))
-                return None
-            raise
+                                     cache_if=lambda d: "limit" not in d.get("Error", "").lower(),
+                                     ttl_for=self.cache_life)
+        except (HttpError, OSError) as e:
+            # 401 = bad key or daily limit; anything else is an outage that outlasted the retries. Either way,
+            # finish the run without OMDb: saved ratings are kept, and one bad response can't fail the refresh.
+            self._stop(str(e)[:200])
+            return None
         if res.get("Response") == "False" and "limit" in res.get("Error", "").lower():
             self._stop(res["Error"])
             return None
@@ -158,36 +168,31 @@ class Wikidata:
                 out[imdb].append(label)
         return {k: sorted(v) for k, v in out.items()}
 
-    def broadcasters(self, imdb_ids: list[str]) -> dict[str, list[str]]:
-        """Which network first aired each movie. Never raises, like critics().
-
-        Each batch gets one retry: Wikidata's public endpoint times out now and then, and a single slow batch
-        used to cost every movie its network for the run."""
+    def _batches(self, imdb_ids: list[str], build, parse) -> tuple[dict, str | None]:
+        """Run a SPARQL query per batch of 100 ids. Each batch gets one retry (Wikidata's public endpoint times
+        out now and then); a batch that fails twice is skipped and the rest still run. Never raises."""
         ids = sorted({i for i in imdb_ids if i})
-        out: dict[str, list[str]] = {}
+        out: dict = {}
+        failed: str | None = None
         for n in range(0, len(ids), self.BATCH):
-            params = {"query": self.broadcaster_query(ids[n:n + self.BATCH]), "format": "json"}
+            params = {"query": build(ids[n:n + self.BATCH]), "format": "json"}
             for attempt in (1, 2):
                 try:
                     res = self.http.get_json(WIKIDATA_SPARQL, params, {"Accept": "application/sparql-results+json"})
-                    break
                 except Exception as e:  # network, HTTP or JSON error
                     if attempt == 2:
-                        self.broadcaster_failed = f"{type(e).__name__}: {str(e)[:120]}"
-                        return out   # keep what we have; the pipeline keeps saved networks for the rest
-            out.update(self.parse_broadcasters(res))
+                        failed = f"{type(e).__name__}: {str(e)[:120]}"
+                    continue
+                out.update(parse(res))
+                break
+        return out, failed
+
+    def broadcasters(self, imdb_ids: list[str]) -> dict[str, list[str]]:
+        """Which network first aired each movie. Never raises; the pipeline keeps saved networks for any gaps."""
+        out, self.broadcaster_failed = self._batches(imdb_ids, self.broadcaster_query, self.parse_broadcasters)
         return out
 
     def critics(self, imdb_ids: list[str]) -> dict[str, dict]:
-        """Never raises: a Wikidata outage just means no extra critics scores this run."""
-        ids = sorted({i for i in imdb_ids if i})
-        out: dict[str, dict] = {}
-        for n in range(0, len(ids), self.BATCH):
-            try:
-                res = self.http.get_json(WIKIDATA_SPARQL, {"query": self.query(ids[n:n + self.BATCH]), "format": "json"},
-                                         {"Accept": "application/sparql-results+json"})
-            except Exception as e:  # network, HTTP or JSON error: keep what we have
-                self.failed = f"{type(e).__name__}: {str(e)[:120]}"
-                break
-            out.update(self.parse(res))
+        """Never raises: a Wikidata outage just means fewer extra critics scores this run (saved ones are kept)."""
+        out, self.failed = self._batches(imdb_ids, self.query, self.parse)
         return out

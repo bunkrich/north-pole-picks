@@ -37,11 +37,20 @@ class Diff(unittest.TestCase):
 
 
 class History(unittest.TestCase):
-    def test_merge_replaces_a_rerun_day_and_drops_old_events(self):
+    def test_merge_keeps_todays_earlier_events_and_drops_old_ones(self):
+        # A second refresh the same day diffs against the dataset the first run saved, so it sees nothing
+        # new: the morning's events must survive it (until Dec 7 a re-run, or the test suite, wiped them).
         old = [{"date": "2026-09-01", "tmdb_id": 9, "service": "hulu", "change": "left"},
                {"date": "2026-12-04", "tmdb_id": 1, "service": "hulu", "change": "added"}]
+        self.assertEqual(changes.merge(old, [], "2026-12-04"), old[1:])
         new = [{"date": "2026-12-04", "tmdb_id": 2, "service": "max", "change": "left"}]
-        self.assertEqual(changes.merge(old, new, "2026-12-04"), new)
+        self.assertEqual(changes.merge(old, new, "2026-12-04"), [old[1], new[0]])
+        self.assertEqual(changes.merge(old[1:], old[1:], "2026-12-04"), old[1:])   # no duplicates
+
+    def test_same_day_flip_flop_cancels_out(self):
+        left = {"date": "2026-12-04", "tmdb_id": 1, "service": "netflix", "change": "left"}
+        back = {**left, "change": "added"}
+        self.assertEqual(changes.merge([left], [back], "2026-12-04"), [])
 
     def test_recent_keeps_only_the_latest_change_per_service(self):
         h = [{"date": "2026-12-01", "tmdb_id": 1, "service": "netflix", "change": "left"},

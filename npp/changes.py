@@ -53,11 +53,23 @@ def diff(old: list[dict], new: list[dict], day: str) -> tuple[list[dict], str | 
 
 
 def merge(history: list[dict], events: list[dict], today: str) -> list[dict]:
-    """Add today's events, drop old ones, and collapse flip-flops (left + back the same day cancel out)."""
+    """Add today's events to the history, drop old ones, and collapse flip-flops.
+
+    A second refresh on the same day compares against the dataset the first run already saved, so it only
+    sees what changed since then: today's earlier events are kept, never replaced. A movie that leaves a
+    service and comes back the same day (or the reverse) cancels out: nothing changed for a visitor.
+    """
     cutoff = (date.fromisoformat(today) - timedelta(days=KEEP_DAYS)).isoformat()
-    keep = [e for e in history if e["date"] >= cutoff and e["date"] != today]   # re-running a day replaces it
-    seen = {(e["date"], e["tmdb_id"], e["service"], e["change"]) for e in keep}
-    keep += [e for e in events if (e["date"], e["tmdb_id"], e["service"], e["change"]) not in seen]
+    keep = [e for e in history if e["date"] >= cutoff]
+    opposite = {"added": "left", "left": "added"}
+    for ev in events:
+        key = (ev["date"], ev["tmdb_id"], ev["service"])
+        undo = next((e for e in keep if (e["date"], e["tmdb_id"], e["service"]) == key
+                     and e["change"] == opposite[ev["change"]]), None)
+        if undo is not None:
+            keep.remove(undo)
+        elif not any((e["date"], e["tmdb_id"], e["service"], e["change"]) == (*key, ev["change"]) for e in keep):
+            keep.append(ev)
     return sorted(keep, key=lambda e: (e["date"], e["tmdb_id"], e["service"], e["change"]))
 
 

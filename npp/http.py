@@ -23,6 +23,14 @@ class HttpError(RuntimeError):
         self.status = status
 
 
+def _retry_after(header: str | None, default: float) -> float:
+    """Seconds to wait from a Retry-After header: a number, or (rarely) an HTTP date we don't parse."""
+    try:
+        return min(60.0, max(0.0, float(header))) if header else default
+    except ValueError:
+        return default
+
+
 @dataclass
 class Http:
     cache_dir: Path | None = None
@@ -34,9 +42,11 @@ class Http:
     live_requests: int = field(default=0, init=False)
 
     def get_json(self, url: str, params: dict | None = None, headers: dict | None = None,
-                 cache_if=lambda data: True) -> dict:
+                 cache_if=lambda data: True, ttl_for=None) -> dict:
+        """ttl_for(data) -> seconds: how long this cached answer stays good (default ttl_seconds). OMDb uses
+        it to re-ask about a movie it had no rating for after a day or two instead of a month."""
         full = f"{url}?{urllib.parse.urlencode(params)}" if params else url
-        cached = self._read_cache(full)
+        cached = self._read_cache(full, ttl_for)
         if cached is not None:
             return cached
         data = self._fetch(full, headers or {})
@@ -52,13 +62,19 @@ class Http:
         clean = urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(sorted(q))))
         return hashlib.sha256(clean.encode()).hexdigest()
 
-    def _read_cache(self, url: str) -> dict | None:
+    def _read_cache(self, url: str, ttl_for=None) -> dict | None:
         if not self.cache_dir:
             return None
         p = self.cache_dir / f"{self._cache_key(url)}.json"
-        if p.exists() and time.time() - p.stat().st_mtime < self.ttl_seconds:
-            return json.loads(p.read_text())
-        return None
+        if not p.exists():
+            return None
+        age = time.time() - p.stat().st_mtime
+        if age >= self.ttl_seconds:
+            return None
+        data = json.loads(p.read_text())
+        if ttl_for is not None and age >= ttl_for(data):
+            return None
+        return data
 
     def _write_cache(self, url: str, data: dict) -> None:
         if self.cache_dir:
@@ -80,8 +96,10 @@ class Http:
                 retryable = e.code == 429 or e.code >= 500
                 if not retryable or attempt == self.retries:
                     raise HttpError(e.code, url.split("?")[0], e.read().decode(errors="replace")) from None
-                time.sleep(float(e.headers.get("Retry-After") or 2 ** attempt))
-            except urllib.error.URLError:
+                time.sleep(_retry_after(e.headers.get("Retry-After"), 2 ** attempt))
+            # URLError covers failures while connecting; a timeout or dropped connection while reading the
+            # body raises TimeoutError / ConnectionError instead, which skipped every retry until Dec 7.
+            except (urllib.error.URLError, TimeoutError, ConnectionError):
                 if attempt == self.retries:
                     raise
                 time.sleep(2 ** attempt)

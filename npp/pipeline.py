@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 from . import catalog, lists, tags
-from .http import Http
+from .http import Http, HttpError
 from .score import score_all
 from .sources import TMDB, OMDb, Wikidata
 
@@ -101,13 +101,28 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     for m in tmdb.discover(list(kw.values())):
         if m["id"] not in exclude and (m.get("vote_count", 0) >= cur["min_votes"] or m["id"] in include):
             candidates[m["id"]] = m
-    for tid in include - set(candidates):
+    for tid in include - exclude - set(candidates):
         candidates[tid] = {"id": tid}
     log(f"candidates: {len(candidates)}")
 
+    gone: list[int] = []   # TMDB ids that no longer exist (merged or deleted entries)
+
+    def details_of(tid: int) -> dict | None:
+        """TMDB details, or None for an id TMDB no longer has: one stale id mustn't fail the whole refresh."""
+        try:
+            return tmdb.details(tid)
+        except HttpError as e:
+            if e.status != 404:
+                raise
+            gone.append(tid)
+            log(f"  TMDB has no movie {tid} any more (404): skipped")
+            return None
+
     details = []
     for i, tid in enumerate(candidates, 1):
-        d = tmdb.details(tid)
+        d = details_of(tid)
+        if d is None:
+            continue
         if (d.get("runtime") or 0) >= cur["min_runtime"] or tid in include:
             details.append(d)
         if i % 250 == 0:
@@ -124,8 +139,8 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
         if not tid or tid in exclude or tid in candidates:
             continue
         candidates[tid] = {"id": tid}
-        d = tmdb.details(tid)
-        if d.get("id") not in have and (d.get("runtime") or 0) >= cur["min_runtime"]:
+        d = details_of(tid)
+        if d is not None and d.get("id") not in have and (d.get("runtime") or 0) >= cur["min_runtime"]:
             details.append(d)
             have.add(d.get("id"))
             from_lists.append(tid)
@@ -190,6 +205,7 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
              "wikidata_broadcaster": ("failed: " + wiki.broadcaster_failed) if wiki.broadcaster_failed else "ok",
              "with_broadcaster": sum(bool(r.get("broadcaster")) for r in records),
              "certifications_retained": certs_retained,
+             **({"tmdb_gone": sorted(gone)} if gone else {}),
              "list_titles_added": len(from_lists), **lists.summary(records, listed, still_missing)}
     return records, stats
 
@@ -258,7 +274,7 @@ def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None 
                   if (before[k].get("score"), before[k].get("providers")) != (after[k].get("score"), after[k].get("providers")))
     if status is None:
         status = "ok" if (stats.get("omdb") == "ok" and stats.get("wikidata", "ok") == "ok"
-                         and stats.get("wikidata_broadcaster", "ok") == "ok") else "partial"
+                         and stats.get("wikidata_broadcaster", "ok") == "ok" and not stats.get("tmdb_gone")) else "partial"
     entry = {
         "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "status": status,                      # ok | partial | failed

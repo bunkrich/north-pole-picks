@@ -132,6 +132,10 @@ class RefreshLookup(unittest.TestCase):
             tempfile.TemporaryDirectory() as tmp,
             patch.object(pipeline, "CATALOG", Path(tmp) / "movies.json"),
             patch.object(pipeline, "RUNLOG", Path(tmp) / "runs.jsonl"),
+            patch.object(pipeline, "CHANGES", Path(tmp) / "changes.json"),   # never the real data files
+            patch.object(pipeline, "LEAVING", Path(tmp) / "leaving.json"),
+            patch.object(pipeline, "CACHE", Path(tmp) / "cache"),
+            patch.dict("os.environ", {"SA_RAPIDAPI_KEY": ""}),
             patch.object(pipeline, "load_curation", return_value=curation),
             patch.object(pipeline.lists, "load", return_value=data),
             patch.object(pipeline, "TMDB") as tmdb,
