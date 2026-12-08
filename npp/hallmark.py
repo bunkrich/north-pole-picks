@@ -13,6 +13,9 @@ after the research ran) fall back to the title, but only onto a movie that premi
 so a Hallmark "Road to Christmas" never links to someone else's film of the same name. Rows that still
 don't match show unlinked ("Not in our guide yet"): Hallmark's December channels air only holiday movies.
 Nothing here is invented: no row exists without a source page.
+
+/on-tv/ reuses schedule() with keys=ONTV_KEYS, which adds Great American Family (title fallback only onto
+movies that premiered on GAF), so both pages show the same merged, de-duplicated rows.
 """
 from __future__ import annotations
 
@@ -27,6 +30,9 @@ e = site.e
 ROOT = Path(__file__).resolve().parent.parent
 RESEARCH_TV = ROOT / "data" / "research" / "tv-2026.json"
 CHANNELS = (("hc", "Hallmark Channel"), ("hm", "Hallmark Mystery"), ("hf", "Hallmark Family"))
+ONTV_CHANNELS = CHANNELS + (("gaf", "Great American Family"),)   # the research channels /on-tv/ shows
+HALLMARK_KEYS = tuple(k for k, _ in CHANNELS)
+ONTV_KEYS = tuple(k for k, _ in ONTV_CHANNELS)
 SLOT_MINUTES = 120   # Hallmark's schedule runs in two-hour slots
 MAX_SLOT = 180       # a gap longer than this between rows on a channel means a missing row, not a long movie
 
@@ -43,8 +49,16 @@ def channel_key(network: str) -> str | None:
     return "hc"
 
 
+def network_key(network: str) -> str | None:
+    """channel_key() plus Great American Family ('gaf'; once GAC Family)."""
+    n = (network or "").lower()
+    if "great american" in n or "gac family" in n:
+        return "gaf"
+    return channel_key(network)
+
+
 def label(key: str) -> str:
-    return dict(CHANNELS)[key]
+    return dict(ONTV_CHANNELS)[key]
 
 
 def load_research(path: Path = RESEARCH_TV) -> dict:
@@ -55,15 +69,20 @@ def is_hallmark_movie(m: dict) -> bool:
     return "hallmark" in ((m.get("premiere") or {}).get("where") or "").lower() or "hallmark" in (m.get("vibes") or [])
 
 
-def from_research(rows: list[dict], movies: list[dict], days: list[date]) -> list[dict]:
-    """Research schedule rows on a Hallmark channel in the window -> airing rows (the /on-tv/ shape)."""
+def is_gaf_movie(m: dict) -> bool:
+    return network_key((m.get("premiere") or {}).get("where") or "") == "gaf" or "gaf" in (m.get("vibes") or [])
+
+
+def from_research(rows: list[dict], movies: list[dict], days: list[date], keys: tuple[str, ...] = HALLMARK_KEYS) -> list[dict]:
+    """Research schedule rows on one of `keys`' channels in the window -> airing rows (the /on-tv/ shape)."""
     by_tmdb = {m["tmdb_id"]: m for m in movies}
-    idx = air.title_index([m for m in movies if is_hallmark_movie(m)])
+    idx = {"hallmark": air.title_index([m for m in movies if is_hallmark_movie(m)]),
+           "gaf": air.title_index([m for m in movies if is_gaf_movie(m)])}
     first, last = days[0].isoformat(), days[-1].isoformat()
     out = []
     for r in rows:
-        key = channel_key(r.get("channel") or "")
-        if not key or not r.get("date") or not (first <= r["date"] <= last):
+        key = network_key(r.get("channel") or "")
+        if key not in keys or not r.get("date") or not (first <= r["date"] <= last):
             continue
         d = date.fromisoformat(r["date"])
         tbc = not r.get("time_et")
@@ -71,7 +90,8 @@ def from_research(rows: list[dict], movies: list[dict], days: list[date]) -> lis
         start = datetime(d.year, d.month, d.day, hh, mm, tzinfo=air.ET)
         m = by_tmdb.get(r.get("tmdb_id"))
         if not m and not r.get("tmdb_id"):
-            m, _ = air.match([r["title"]], idx, year=r.get("year"), network=r.get("channel"))
+            m, _ = air.match([r["title"]], idx["gaf" if key == "gaf" else "hallmark"], year=r.get("year"),
+                             network=r.get("channel"))
         a = air.airing(m, label(key), start, SLOT_MINUTES, "research", tbc=tbc, premiere=bool(r.get("premiere")),
                        url=r.get("source"))
         out.append(a if m else {**a, "title": r["title"]})
@@ -92,14 +112,16 @@ def fit_ends(rows: list[dict]) -> None:
                 a["end"] = b["start"]
 
 
-def schedule(movies: list[dict], tv_now: dict, research: dict, today: date) -> list[dict]:
-    """Hallmark airings from today through the 14-day window, one row per showing, best sources merged."""
+def schedule(movies: list[dict], tv_now: dict, research: dict, today: date,
+             keys: tuple[str, ...] = HALLMARK_KEYS) -> list[dict]:
+    """Airings on `keys`' channels (Hallmark's by default) from today through the 14-day window, one row per
+    showing, research and airings.json merged (a showing both list keeps both sources and URLs)."""
     days = air.window(today)
-    rows = from_research(research.get("airings", []), movies, days)
+    rows = from_research(research.get("airings", []), movies, days, keys)
     first, last = days[0].isoformat(), days[-1].isoformat()
     for a in tv_now.get("airings", []):
-        key = channel_key(a["network"])
-        if not key or not (first <= a["et"][:10] <= last):
+        key = network_key(a["network"])
+        if key not in keys or not (first <= a["et"][:10] <= last):
             continue
         a = {**a, "network": label(key)}
         twin = next((r for r in rows if (r["movie"] or air.norm(r["title"])) == (a["movie"] or air.norm(a["title"]))
@@ -115,7 +137,7 @@ def schedule(movies: list[dict], tv_now: dict, research: dict, today: date) -> l
         if twin["tbc"] and not a["tbc"]:
             twin.update({f: a[f] for f in ("start", "end", "et", "tbc")})
     fit_ends(rows)
-    rows.sort(key=lambda a: (a["start"], [k for k, _ in CHANNELS].index(channel_key(a["network"])), a["title"]))
+    rows.sort(key=lambda a: (a["start"], ONTV_KEYS.index(network_key(a["network"])), a["title"]))
     return rows
 
 
@@ -227,12 +249,12 @@ def hallmark_page(movies: list[dict], tv_now: dict, research: dict, today: date)
                      scripts=f'<script src="{site.asset("ontv.js")}" defer></script>')
 
 
-def coverage_note(rows: list[dict]) -> str:
+def coverage_note(rows: list[dict], channels: tuple[tuple[str, str], ...] = CHANNELS) -> str:
     """'Listed so far: Hallmark Channel 12 days (through Dec 20), Hallmark Mystery 8 days (through Dec 15).
     No Hallmark Family schedule found yet.'"""
     parts, missing = [], []
-    for k, lab in CHANNELS:
-        ds = sorted({a["et"][:10] for a in rows if channel_key(a["network"]) == k})
+    for k, lab in channels:
+        ds = sorted({a["et"][:10] for a in rows if network_key(a["network"]) == k})
         if not ds:
             missing.append(lab)
             continue
