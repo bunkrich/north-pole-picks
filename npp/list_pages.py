@@ -1,0 +1,122 @@
+"""The ranked list pages: /best/<vibe>/, decades and /streaming/<service>/, plus the "browse all lists" block."""
+from __future__ import annotations
+
+import re
+
+from .layout import (
+    BASE_URL, SERVICE_LABELS, TITLE_MAX, VIBE_LABELS, VIBE_ROWS, card, clip, decade_path, e, item_list, page,
+    service_path, services, vibe_path,
+)
+
+
+# -- list pages: one crawlable, ranked page per vibe and per streaming service -----------------
+# These answer the searches people make in December ("best Hallmark Christmas movies",
+# "Christmas movies on Netflix"). Netflix originals come from the premiere network (catalog.derived_vibes).
+LIST_VIBES = list(VIBE_LABELS)
+VIBE_TITLES = {"classic": "Classic Christmas Movies (Before 1975)", "netflix-original": "Netflix Original Christmas Movies",
+               "concert": "Christmas Concerts and Specials", "comedy": "Christmas Comedies", "romance": "Christmas Romance Movies",
+               "family": "Family Christmas Movies", "animated": "Animated Christmas Movies",
+               "hallmark": "Hallmark Christmas Movies", "lifetime": "Lifetime Christmas Movies",
+               "musical": "Christmas Musicals", "drama": "Christmas Drama Movies", "action": "Christmas Action Movies",
+               "horror": "Christmas Horror Movies", "magic": "Christmas Fantasy Movies",
+               "thriller": "Christmas Thrillers", "mystery": "Christmas Mystery Movies",
+               "documentary": "Christmas Documentaries", "gaf": "Great American Family Christmas Movies",
+               "theatrical": "Christmas Movies Released in Theaters",
+               "cozy": "Cozy Christmas Movies", "tearjerker": "Sad Christmas Movies That Make You Cry",
+               "spooky": "Spooky Christmas Movies", "kids": "Christmas Movies for Kids",
+               "date-night": "Christmas Movies for Date Night", "grown-ups": "Christmas Movies for Grown-Ups",
+               "short": "Short Christmas Movies and Specials", "santa": "Santa Claus Movies",
+               "carol": "Versions of A Christmas Carol", "small-town": "Small-Town Christmas Movies",
+               "royal": "Royal Christmas Romance Movies", "fake-dating": "Fake-Dating Christmas Romances",
+               "swap": "Christmas Swap and Switch Movies", "time-loop": "Christmas Time-Loop and Time-Travel Movies",
+               "snowed-in": "Snowed-In Christmas Movies", "faith": "Faith-Based Christmas Movies",
+               "lgbtq": "LGBTQ+ Christmas Movies",
+               "adventure": "Christmas Adventure Movies", "scifi": "Sci-Fi Christmas Movies",
+               "crime": "Christmas Crime and Heist Movies", "history": "Christmas War and History Movies",
+               "western": "Christmas Westerns and Ranch Movies", "stop-motion": "Stop-Motion Christmas Movies and Specials",
+               "international": "Non-English Christmas Movies", "wedding": "Christmas Wedding Movies",
+               "dogs": "Christmas Movies with Dogs and Pets", "true-story": "Christmas Movies Based on True Stories",
+               "sequel": "Christmas Movie Sequels", "hanukkah": "Hanukkah and Interfaith Holiday Movies",
+               "black-leads": "Christmas Movies with Black Leads", "latino-leads": "Christmas Movies with Latino Leads"}
+# Words a list page's "Best ..." heading keeps capitalised (names, not ordinary words)
+KEEP_CASE = ("Great American Family", "Black", "Latino", "Hanukkah", "Sci-Fi", "A Christmas Carol", "Christmas", "Hallmark", "Lifetime", "Netflix", "Santa", "Claus",
+             "LGBTQ+", "Non-English")
+DECADES = range(1900, 2030, 10)   # /best/1990s/ etc.; a decade with fewer than LIST_MIN movies is skipped
+LIST_MIN = 6     # skip a list page with fewer movies than this
+LIST_MAX = 100   # cards per list page; keeps every page light (the home page browses the rest)
+
+
+def list_targets(movies: list[dict]) -> list[tuple[str, str, list[dict]]]:
+    """(path, heading, movies best first) for every list page with enough movies."""
+    main = [m for m in movies if not m.get("secretly")]
+    out = [(vibe_path(v), VIBE_TITLES[v], [m for m in main if v in m["vibes"]]) for v in LIST_VIBES]
+    out += [(service_path(k), f"Christmas Movies on {label}", [m for m in main if k in services(m)])
+            for k, label in SERVICE_LABELS.items()]
+    out += [(decade_path(d), f"{d}s Christmas Movies", [m for m in main if d <= (m.get("year") or 0) < d + 10])
+            for d in DECADES]
+    return [t for t in out if len(t[2]) >= LIST_MIN]
+
+
+def browse_links(movies: list[dict]) -> str:
+    """Plain links to every list page, so search engines (and people without JS) can reach them."""
+    targets = list_targets(movies)
+    vibes = [(p, h) for p, h, _ in targets if p.startswith("/best/") and p.split("/")[2] in VIBE_LABELS]
+    decades = [(p, p.split("/")[2]) for p, _, _ in targets if p.startswith("/best/") and p.split("/")[2] not in VIBE_LABELS]
+    svcs = [(p, SERVICE_LABELS[p.split("/")[2]]) for p, _, _ in targets if p.startswith("/streaming/")]
+    link = lambda p, t: f'<a class="pill" href="{p}">{e(t)}</a>'
+    have = {p.split("/")[2] for p, _ in vibes}
+    vibe_navs = "".join(
+        f'<p class="muted small">{cap}</p><nav class="pills wrapline" aria-label="{cap}">'
+        + "".join(link(vibe_path(v), VIBE_LABELS[v]) for v in tags if v in have) + "</nav>"
+        for cap, (_, tags) in zip(("Best by kind", "Best by mood and audience", "Best by story"), VIBE_ROWS)
+        if have & set(tags))
+    return ('<section class="wrap lists"><h2>Christmas movie lists</h2>'
+            f'<p class="muted small">Streaming on</p><nav class="pills wrapline" aria-label="By streaming service">'
+            f'{"".join(link(p, t) for p, t in svcs)}</nav>'
+            '<p class="muted small">On TV</p><nav class="pills wrapline" aria-label="On TV">'
+            f'{link("/on-tv/", "On TV now")}{link("/hallmark/", "Hallmark tonight")}</nav>'
+            f'{vibe_navs}'
+            f'<p class="muted small">Best by decade</p><nav class="pills wrapline" aria-label="By decade">'
+            f'{"".join(link(p, t) for p, t in decades)}</nav>'
+            '<p class="muted small"><a href="/movies/">Every Christmas movie, A–Z →</a></p></section>')
+
+
+def list_page(path: str, heading: str, ranked: list[dict], updated: str, season: int, links: str = "") -> str:
+    is_svc = path.startswith("/streaming/")
+    if is_svc:
+        label = SERVICE_LABELS[path.split("/")[2]]
+        h1 = f"Christmas movies on {label}" if label != "Free" else "Free Christmas movies to stream"
+        title = (f"Best Christmas Movies on {label} ({season}), Ranked" if label != "Free"
+                 else f"Free Christmas Movies to Stream ({season}), Ranked")
+        lede = (f"All {len(ranked)} Christmas movies streaming on {label} in the US right now, best first. "
+                f"Checked {e(updated)}; December catalogs change fast, so check before you settle in."
+                if label != "Free" else
+                f"All {len(ranked)} Christmas movies you can stream free (with ads) in the US right now, best first. Checked {e(updated)}.")
+    else:
+        plain = heading.lower()
+        for name in KEEP_CASE:
+            plain = re.sub(rf"(?<![\w-]){re.escape(name.lower())}(?![\w])", name, plain)
+        h1, title = f"Best {plain}", f"Best {heading}, Ranked ({season})"
+        lede = f"All {len(ranked)} {plain} ranked by Picks Score, with where to stream each one in the US."
+        if heading[:4].isdigit():   # decade lists: "Best 1990s Christmas movies", "All 212 ... from the 1990s"
+            lede = (f"All {len(ranked)} Christmas movies from the {heading[:5]}, ranked by Picks Score, "
+                    "with where to stream each one in the US.")
+    on_tv_link = ' <a href="/hallmark/">What\'s on Hallmark tonight →</a>' if path == vibe_path("hallmark") else ""
+    top =", ".join(m["title"] for m in ranked[:3])
+    desc = clip(f"{lede.split('.')[0]}. Top picks: {top}.")
+    grid = "".join(card(m, "open-list", rank=i) for i, m in enumerate(ranked[:LIST_MAX], 1))
+    more = (f'<p class="muted small">Showing the top {LIST_MAX} of {len(ranked)}. '
+            f'<a href="/#browse">Search and filter all of them →</a></p>' if len(ranked) > LIST_MAX else "")
+    body = f"""<main>
+<section class="hero wrap">
+  <h1>{e(h1)}</h1>
+  <p>{lede}{on_tv_link}</p>
+</section>
+<section class="wrap"><div class="grid">{grid}</div>{more}</section>
+{links}
+</main>"""
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},
+        {"@type": "ListItem", "position": 2, "name": h1, "item": f"{BASE_URL}{path}"}]}
+    full = f"{title} · North Pole Picks"
+    return page(full if len(full) <= TITLE_MAX else title, desc, path, body, jsonld=[item_list(ranked, h1), crumbs])

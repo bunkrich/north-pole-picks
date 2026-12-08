@@ -209,7 +209,15 @@ npp/
   seasons.py    new releases by season: upcoming vs out now, rolling yearly archive
   similar.py    "More like this" on every movie page (keywords, vibes, director, franchise × quality)
   pipeline.py   discover → enrich → score → save
-  site.py       static site generator
+  site.py       static site generator: build() writes every page into dist/
+  layout.py     shared page parts: page shell, nav, posters, cards, ratings, where-to-watch helpers
+  home.py       the home page and browse grid
+  movie_page.py one page per movie
+  list_pages.py ranked list pages (/best/…, decades, /streaming/…)
+  new_pages.py  /new/ and past seasons, with streaming moves
+  az.py         the A–Z index (/movies/)
+  places.py     "set in" pages (/set-in/…)
+  info_pages.py /about/, /drinking-games/, /removed/, 404
 site/           stylesheet, script and static files copied into dist/
 data/           movies.json (the dataset), curation.json (the rules), lists.json (best-of lists), drinking_games.json (hand-written games)
 tests/          unit tests with fixtures
