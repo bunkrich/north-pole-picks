@@ -81349,6 +81349,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "concert",
    "international",
    "latino-leads"
   ],
@@ -136635,7 +136636,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas",
    "london, england"
@@ -142164,6 +142167,7 @@
   ],
   "vibes": [
    "black-leads",
+   "concert",
    "cozy",
    "family",
    "kids",
@@ -157235,6 +157239,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "faith"
   ],
   "keywords": [
@@ -159581,6 +159586,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "faith",
    "family"
   ],
@@ -159642,6 +159648,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "faith",
    "family"
   ],
@@ -180027,7 +180034,8 @@
    "Music"
   ],
   "vibes": [
-   "carol"
+   "carol",
+   "concert"
   ],
   "keywords": [
    "christmas",
@@ -213442,6 +213450,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "dogs",
    "short"
   ],
@@ -243505,6 +243514,7 @@
   ],
   "vibes": [
    "classic",
+   "concert",
    "international"
   ],
   "keywords": [
@@ -244941,7 +244951,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "christmas music"
   ],
@@ -267070,7 +267082,7 @@
    "Documentary"
   ],
   "vibes": [
-   "documentary"
+   "concert"
   ],
   "keywords": [
    "christmas",
@@ -298898,9 +298910,9 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "cozy",
    "international",
-   "musical",
    "short"
   ],
   "keywords": [
@@ -318581,6 +318593,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "faith",
    "family"
   ],
@@ -320980,6 +320993,7 @@
    "Drama"
   ],
   "vibes": [
+   "concert",
    "drama",
    "faith",
    "sequel",
@@ -339742,6 +339756,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "cozy",
    "family"
   ],
@@ -343407,6 +343422,7 @@
   ],
   "vibes": [
    "carol",
+   "concert",
    "cozy",
    "magic"
   ],
@@ -370626,6 +370642,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "santa"
   ],
   "keywords": [],
@@ -370799,6 +370816,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "santa"
   ],
   "keywords": [],
@@ -371470,7 +371488,8 @@
   "tagline": "Colin Baker gives a mesmerising performance… Peter Purves sets the scene perfectly… Storytelling magic…",
   "genres": [],
   "vibes": [
-   "carol"
+   "carol",
+   "concert"
   ],
   "keywords": [],
   "poster": "/dCic0uBWudfrIVoq81PUTC3HEWB.jpg",
@@ -371584,6 +371603,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "international",
    "santa"
   ],
