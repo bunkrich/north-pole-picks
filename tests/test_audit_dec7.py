@@ -113,6 +113,17 @@ class Curation(unittest.TestCase):
         self.assertEqual(r["release"], "theatrical")
         self.assertIn("theatrical", r["vibes"])
 
+    def test_a_video_fact_beats_a_theatrical_tmdb_date(self):
+        # Dec 8 2026 refresh: Krampus: The Christmas Devil had a reviewed "release": "video" fact, but once its
+        # premiere fact was trimmed, TMDB's theatrical date (plus 30+ votes) put "theatrical" back in its vibes.
+        r = rec(tmdb_id=8, genres=["Horror"], studios=[], year=2013, runtime=85,
+                premiere={"date": "2013-11-01", "how": "theaters", "where": None},
+                ratings={"tmdb": {"value": 4.1, "votes": 120}})
+        self.assertEqual(tags.release_type(r, set()), "theatrical")   # what TMDB alone says
+        pipeline.finalise([r], {"facts": {"8": {"release": "video", "source": "https://example.org"}}}, {"lists": []})
+        self.assertEqual(r["release"], "video")
+        self.assertNotIn("theatrical", r["vibes"])
+
     def test_list_entry_prefers_the_exact_year(self):
         horror = rec(tmdb_id=27318, title="Jack Frost", year=1997, popularity=2.3)
         family = rec(tmdb_id=9745, title="Jack Frost", year=1998, popularity=6.5)
