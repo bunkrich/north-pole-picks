@@ -8,6 +8,7 @@ The README explains the pipeline, the score and the dataset in full. This file h
 2. Run `git pull` and check open PRs. The refresh workflow commits data to `main` (daily in December), so start from the newest `main`.
 
 ## How the site works
+- The repo is `bunkrich/north-pole-picks` (public). It was re-created on Dec 8, 2026 with a fresh history; the old repo `bunkrich/northpolepicks` is gone, and its full history (old commits, PRs) is in the private archive `bunkrich/north-pole-picks-history`. Don't push to or edit the archive.
 - `data/movies.json` is the dataset. Only the **Refresh data** GitHub Action (`.github/workflows/refresh.yml`) calls TMDB and Wikidata (and IMDb's ratings dataset, if IMDb grants permission) and commits it. Netlify builds from the committed file with no network and no secrets.
 - `data/curation.json` holds the rules for what counts as a Christmas movie (keywords, includes, excludes, `secretly_christmas`, launch limits). Change the rules there, not by hand-editing `movies.json`.
 - `npp/` is the pipeline and site generator (standard-library Python 3.11, no dependencies). `site/` holds the stylesheet, script and static files.
