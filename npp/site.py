@@ -17,10 +17,16 @@ import math
 import re
 import shutil
 import unicodedata
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 from urllib.parse import quote_plus
+
+try:
+    from zoneinfo import ZoneInfo
+    ET = ZoneInfo("America/New_York")
+except Exception:  # no tz database: fixed EST is close enough in Nov-Jan
+    ET = timezone(timedelta(hours=-5))
 
 from . import catalog, changes, leaving, lists, research, seasons
 from . import tags as tags_mod
@@ -329,6 +335,26 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 UNSCORED_LABEL = "Not scored yet"   # same words in site/app.js and site/match.js
 
 
+def next_on_tv(airings: list[dict], now: datetime) -> dict[str, str]:
+    """movie id -> "📺 Freeform · Dec 12" for its next airing that hasn't ended yet (data/airings.json).
+    Cards show it when the movie isn't on a main streaming service: Rudolph on CBS, a Hallmark premiere
+    tonight. The site rebuilds after each airings refresh (twice a day), so the label stays current."""
+    out: dict[str, tuple[str, str]] = {}
+    for a in airings:
+        if not a.get("movie") or not a.get("network") or not a.get("et"):
+            continue
+        end = a.get("end") or a.get("start")
+        if end and datetime.fromisoformat(end.replace("Z", "+00:00")) <= now:
+            continue
+        if a["movie"] not in out or a["et"] < out[a["movie"]][0]:
+            out[a["movie"]] = (a["et"], a["network"])
+    today_et = now.astimezone(ET).date()
+    def label(et: str, network: str) -> str:
+        d = date.fromisoformat(et[:10])
+        return f"📺 {network} · " + ("Today" if d == today_et else "Tomorrow" if (d - today_et).days == 1 else f"{d:%b}\u00a0{d.day}")   # "Dec 11" never splits
+    return {k: label(*v) for k, v in out.items()}
+
+
 def card(m: dict, track: str = "open-movie", meta: str | None = None,
          today: date | None = None, rank: int | None = None) -> str:
     """meta replaces the year line (release lists show the premiere date).
@@ -339,7 +365,10 @@ def card(m: dict, track: str = "open-movie", meta: str | None = None,
     # Catalog cards: "Rent or buy" instead of a blank slot. Release lists skip it: their date line already
     # says where it premiered ("Dec 4 · In theaters"), and a premium rental would read as a contradiction.
     other = None if sv else other_service(m)
+    # Not on a main service but airing soon: "📺 CBS · Dec 12" beats "fuboTV" or "Rent or buy".
+    # Release lists skip it too: their date line already names the network ("Dec 12 · Lifetime").
     on = (f'<span class="on">{e(sv[0])}{" +" + str(len(sv) - 1) if len(sv) > 1 else ""}</span>' if sv else
+          f'<span class="on soon-tv">{e(m["on_tv"])}</span>' if today is None and m.get("on_tv") else
           f'<span class="on">{e(other)}</span>' if other else
           '<span class="on buy">Rent or buy</span>' if today is None and rent_or_buy(m) else "")
     how = ""
@@ -1374,7 +1403,9 @@ def client_json(movies: list[dict], aliases: dict[str, list[str]] | None = None)
         row = {"id": m["id"], "t": m["title"], "y": m["year"], "rt": m["runtime"], "c": m.get("certification"),
                "p": m["poster"], "s": (m.get("score") or {}).get("picks"), "pop": hot(m), "v": m["vibes"],
                "w": services(m), "x": bool(m.get("secretly"))}
-        if not row["w"] and (sub := other_service(m)):
+        if not row["w"] and m.get("on_tv"):
+            row["tv"] = m["on_tv"]   # app.js: same "📺 CBS · Dec 12" label as card()
+        elif not row["w"] and (sub := other_service(m)):
             row["o"] = sub   # app.js names that subscription (Hallmark+, MGM+...)
         elif not row["w"] and rent_or_buy(m):
             row["b"] = 1   # app.js shows "Rent or buy" instead of a blank slot
@@ -1431,8 +1462,15 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     mark_tiers(movies)
     updated = updated or data_updated() or date.today().strftime("%b %-d, %Y")
     today = today or seasons.today_us()
+    from . import airings, ontv   # the "on TV right now" page (data/airings.json, refreshed twice a day)
+    tv_now = airings.load()
+    # A build for a given day (tests, rebuilds) reads TV as of that day's noon ET; a normal build reads now.
+    now = (datetime.now(timezone.utc) if today is None or today == seasons.today_us() else
+           datetime(today.year, today.month, today.day, 12, tzinfo=ET).astimezone(timezone.utc))
+    on_tv = next_on_tv(tv_now.get("airings", []), now)
     for m in movies:   # in memory, like top_pick: every card and movies.json read the same flag
         m["is_new"] = seasons.is_new(m, today)
+        m["on_tv"] = None if services(m) else on_tv.get(m["id"])
     season, archive = seasons.current_season(today), seasons.archive_seasons(movies, today)
     games = load_games() if games is None else games
     by_id = {m["id"]: m for m in movies}
@@ -1472,9 +1510,8 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     for k, ms in groups.items():
         (out / "movies" / k).mkdir(exist_ok=True)
         (out / "movies" / k / "index.html").write_text(az_page(k, ms, groups))
-    from . import airings, ontv   # the "on TV right now" page (data/airings.json, refreshed twice a day)
     (out / "on-tv").mkdir(exist_ok=True)
-    (out / "on-tv" / "index.html").write_text(ontv.ontv_page(movies, airings.load(), today))
+    (out / "on-tv" / "index.html").write_text(ontv.ontv_page(movies, tv_now, today))
     from . import quiz   # the Matchmaker quiz: dist/quiz.json + /match/ (site/match.js runs it)
     qdata = quiz.quiz_json(movies)
     (out / "quiz.json").write_text(qdata)

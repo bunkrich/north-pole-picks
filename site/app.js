@@ -32,7 +32,7 @@
     const meta = [r.y, runtime(r.rt), r.c].filter(Boolean).join(" · ");
     const sv = r.w.map((k) => svcLabels[k]).filter(Boolean);
     const on = sv.length ? `<span class="on">${esc(sv[0])}${sv.length > 1 ? " +" + (sv.length - 1) : ""}</span>`
-      : r.o ? `<span class="on">${esc(r.o)}</span>` : r.b ? `<span class="on buy">Rent or buy</span>` : "";
+      : r.tv ? `<span class="on soon-tv">${esc(r.tv)}</span>` : r.o ? `<span class="on">${esc(r.o)}</span>` : r.b ? `<span class="on buy">Rent or buy</span>` : "";
     a.innerHTML = `<div class="art">${art}${badge}</div><h3>${esc(r.t)}</h3><p class="meta">${esc(meta)}</p>${stars}${on}`;
     return a;
   }
