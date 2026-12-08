@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:16:07Z",
+ "generated": "2026-12-08T22:05:17Z",
  "window": [
   "2026-12-08",
   "2026-12-21"
@@ -22,11 +22,11 @@
    ]
   },
   {
-   "movie": null,
+   "movie": "the-legend-of-frosty-the-snowman-2005",
    "title": "The Legend of Frosty the Snowman",
    "network": "Freeform",
    "start": "2026-12-08T15:30:00Z",
-   "end": "2026-12-08T17:30:00Z",
+   "end": "2026-12-08T16:37:00Z",
    "et": "2026-12-08T10:30",
    "tbc": false,
    "premiere": false,
@@ -509,9 +509,10 @@
    "end": "2026-12-12T02:25:00Z",
    "et": "2026-12-11T20:00",
    "tbc": false,
-   "premiere": false,
+   "premiere": true,
    "sources": [
-    "tvmaze"
+    "tvmaze",
+    "tmdb"
    ],
    "urls": [
     "https://www.tvmaze.com/episodes/3795368/hallmark-channels-countdown-to-christmas-2026-12-11-christmas-in-canterbury"
@@ -612,6 +613,20 @@
    "urls": [
     "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
    ]
+  },
+  {
+   "movie": "making-christmas-bright-2026",
+   "title": "Making Christmas Bright",
+   "network": "Great American Family",
+   "start": "2026-12-13T01:00:00Z",
+   "end": "2026-12-13T02:30:00Z",
+   "et": "2026-12-12T20:00",
+   "tbc": true,
+   "premiere": true,
+   "sources": [
+    "tmdb"
+   ],
+   "urls": []
   },
   {
    "movie": "snow-globe-town-2026",
@@ -821,6 +836,20 @@
    ]
   },
   {
+   "movie": "a-very-evergreen-christmas-2026",
+   "title": "A Very Evergreen Christmas",
+   "network": "Great American Family",
+   "start": "2026-12-14T01:00:00Z",
+   "end": "2026-12-14T02:24:00Z",
+   "et": "2026-12-13T20:00",
+   "tbc": true,
+   "premiere": true,
+   "sources": [
+    "tmdb"
+   ],
+   "urls": []
+  },
+  {
    "movie": "noelle-nomads-2026",
    "title": "Noelle Nomads",
    "network": "Hallmark Channel",
@@ -828,9 +857,10 @@
    "end": "2026-12-14T02:25:00Z",
    "et": "2026-12-13T20:00",
    "tbc": false,
-   "premiere": false,
+   "premiere": true,
    "sources": [
-    "tvmaze"
+    "tvmaze",
+    "tmdb"
    ],
    "urls": [
     "https://www.tvmaze.com/episodes/3795370/hallmark-channels-countdown-to-christmas-2026-12-13-noelle-nomads"
@@ -1299,11 +1329,11 @@
    ]
   },
   {
-   "movie": null,
+   "movie": "the-legend-of-frosty-the-snowman-2005",
    "title": "The Legend of Frosty the Snowman",
    "network": "Freeform",
    "start": "2026-12-17T05:30:00Z",
-   "end": "2026-12-17T07:30:00Z",
+   "end": "2026-12-17T06:37:00Z",
    "et": "2026-12-17T00:30",
    "tbc": false,
    "premiere": false,
@@ -1315,11 +1345,11 @@
    ]
   },
   {
-   "movie": null,
+   "movie": "the-legend-of-frosty-the-snowman-2005",
    "title": "The Legend of Frosty the Snowman",
    "network": "Freeform",
    "start": "2026-12-17T12:00:00Z",
-   "end": "2026-12-17T14:00:00Z",
+   "end": "2026-12-17T13:07:00Z",
    "et": "2026-12-17T07:00",
    "tbc": false,
    "premiere": false,
@@ -1592,9 +1622,10 @@
    "end": "2026-12-19T02:25:00Z",
    "et": "2026-12-18T20:00",
    "tbc": false,
-   "premiere": false,
+   "premiere": true,
    "sources": [
-    "tvmaze"
+    "tvmaze",
+    "tmdb"
    ],
    "urls": [
     "https://www.tvmaze.com/episodes/3795371/hallmark-channels-countdown-to-christmas-2026-12-18-hearts-all-aglow"
@@ -1782,9 +1813,10 @@
    "end": "2026-12-20T02:25:00Z",
    "et": "2026-12-19T20:00",
    "tbc": false,
-   "premiere": false,
+   "premiere": true,
    "sources": [
-    "tvmaze"
+    "tvmaze",
+    "tmdb"
    ],
    "urls": [
     "https://www.tvmaze.com/episodes/3795372/hallmark-channels-countdown-to-christmas-2026-12-19-barking-all-the-way"
@@ -1954,13 +1986,28 @@
    "end": "2026-12-21T02:25:00Z",
    "et": "2026-12-20T20:00",
    "tbc": false,
-   "premiere": false,
+   "premiere": true,
    "sources": [
-    "tvmaze"
+    "tvmaze",
+    "tmdb"
    ],
    "urls": [
     "https://www.tvmaze.com/episodes/3795373/hallmark-channels-countdown-to-christmas-2026-12-20-save-the-date-for-christmas"
    ]
+  },
+  {
+   "movie": "christmas-at-mistletoe-hall-2025",
+   "title": "Christmas at Mistletoe Hall",
+   "network": "Lifetime",
+   "start": "2026-12-21T01:00:00Z",
+   "end": "2026-12-21T02:27:00Z",
+   "et": "2026-12-20T20:00",
+   "tbc": true,
+   "premiere": true,
+   "sources": [
+    "tmdb"
+   ],
+   "urls": []
   },
   {
    "movie": "rudolph-the-red-nosed-reindeer-1964",
