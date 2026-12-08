@@ -13,3 +13,6 @@ npp = "npp.__main__:main"
 [tool.ruff]
 line-length = 125
 target-version = "py311"
+
+[tool.ruff.lint]
+select = ["F", "E9"]       # real errors only (undefined or unused names, syntax errors); CI runs it on every PR
