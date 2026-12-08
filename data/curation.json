@@ -2754,6 +2754,9 @@
   "46327": [
    "animated",
    "kids"
+  ],
+  "77848": [
+   "lifetime"
   ]
  },
  "thanksgiving": {
@@ -4579,6 +4582,24 @@
    },
    "source": "https://www.americantv.com/how-to-watch-and-love-knocked-on-peacock.php",
    "why": "And Love Knocked: premieres on Peacock Fri Nov 27, 2026; TMDB had a streaming date but no platform (flagged by the run-log 'unplaced streaming premiere' guardrail)"
+  },
+  "426808": {
+   "premiere": {
+    "date": "2016-12-04",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://www.broadwayworld.com/bwwtv/article/ION-Television-Will-Brighten-Your-Holiday-Season-With-Fi",
+   "why": "A Cinderella Christmas (2016): ION Television premiere. BroadwayWorld, Sep 19 2016, ION's holiday slate: '\"A Cinderella Christmas\" - Sunday, Dec. 4, at 9/8c PM'. Restored Dec 8 2026: #78 had it sourced, #79 removed it with Gemini's one-row-off entries"
+  },
+  "1157181": {
+   "premiere": {
+    "date": "2024-12-08",
+    "how": "tv",
+    "where": "UPtv"
+   },
+   "source": "https://www.movieguide.org/news-articles/grab-the-popcorn-uptv-is-launching-12-new-christmas-movies.html",
+   "why": "12 Dares of Christmas: UPtv premiere. Movieguide's 2024 UPtv lineup: '12 DARES OF CHRISTMAS with Brittany Underwood, Sean Yves Lessard and Marnie Mahannah, on Sunday, Dec. 8 at 7 p.m. ET' (Dec 8 2024 was a Sunday). Restored Dec 8 2026: #78 had it sourced, #79 removed it with Gemini's one-row-off entries"
   }
  },
  "aliases": {

@@ -187,7 +187,6 @@ class FilterAudit20261207(unittest.TestCase):
             (429275, 2006, "mickey-mouse-clubhouse-mickey-saves-santa-2013", "mickey-mouse-clubhouse-mickey-saves-santa-2006"),
             (510030, 1994, "solstice-2018", "solstice-1994"),
             (552365, 2020, "lina-from-lima-2022", "lina-from-lima-2020"),
-            (562466, 2017, "christmas-on-the-coast-2018", "christmas-on-the-coast-2017"),
             (753926, 2020, "toys-of-terror-2021", "toys-of-terror-2020"),
             (834001, 1995, "nutcracker-on-ice", "nutcracker-on-ice-1995"),
             (1015539, 2023, "santastein-2024", "santastein-2023"),
@@ -201,6 +200,10 @@ class FilterAudit20261207(unittest.TestCase):
                 self.assertEqual((MOVIES[tid]["year"], MOVIES[tid]["id"]), (year, new_slug))
                 self.assertIn(f"/movie/{old_slug}/  /movie/{new_slug}/  301", redirects)
                 self.assertIn(f"/movie/{old_slug}   /movie/{new_slug}/  301", redirects)
+        # Christmas on the Coast: #68 moved it to 2017, #83 undid that (it first aired Nov 18, 2018 on UPtv; no 2017
+        # release found). The 2017 URL was live for a day, so it now redirects back to the 2018 page.
+        self.assertEqual((MOVIES[562466]["year"], MOVIES[562466]["id"]), (2018, "christmas-on-the-coast-2018"))
+        self.assertIn("/movie/christmas-on-the-coast-2017/  /movie/christmas-on-the-coast-2018/  301", redirects)
 
     def test_certification_fixes(self):
         for tid in (653765, 765123, 485504, 1051909, 56830, 40154, 888652, 1053419, 1050266, 656968, 1015539, 450545):

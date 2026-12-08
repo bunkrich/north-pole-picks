@@ -377,6 +377,10 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
                 r["vibes"] = sorted({*r["vibes"], "theatrical"})
             else:                                             # curation took it off
                 r["release"] = None
+        elif r["release"] != "theatrical" and "theatrical" in r["vibes"] and (fact or {}).get("release"):
+            # A reviewed fact says it never opened in cinemas (direct-to-video, TV): TMDB's theatrical date must not
+            # put it back on the Theaters filter. Dec 8 2026: a refresh re-tagged Krampus: The Christmas Devil.
+            r["vibes"] = [v for v in r["vibes"] if v != "theatrical"]
         r["secretly"] = str(r["tmdb_id"]) in secretly or (
             # Critics and editors call it a Christmas movie but its plot summary never says so
             # (Kiss Kiss Bang Bang, About a Boy): it belongs in Secretly Christmas, not unpublished.
