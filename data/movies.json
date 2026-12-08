@@ -29866,7 +29866,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "the-merry-gentleman-2008",
@@ -37679,7 +37679,7 @@
   },
   "broadcaster": [],
   "release": "theatrical",
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 43,
    "audience": 61,
@@ -37688,7 +37688,7 @@
    "confidence": "medium",
    "audience_only": false
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "crazy-for-christmas-2005",
@@ -41138,7 +41138,7 @@
   },
   "broadcaster": [],
   "release": "theatrical",
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 42,
    "audience": 64,
@@ -41147,7 +41147,7 @@
    "confidence": "medium",
    "audience_only": false
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "santa-claus-conquers-the-martians-1964",
@@ -62681,7 +62681,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "never-say-goodbye-1946",
@@ -78500,7 +78500,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "felix-the-cat-saves-christmas-2004",
@@ -90946,7 +90946,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "christmas-with-holly-2012",
@@ -119554,7 +119554,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "christmas-on-the-danube-2013",
@@ -168301,7 +168301,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "dreaming-of-a-jewish-christmas-2017",
@@ -171698,7 +171698,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "four-christmases-and-a-wedding-2017",
@@ -196150,7 +196150,10 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "family",
+   "kids",
+   "magic"
   ],
   "keywords": [
    "child labor",
@@ -196254,7 +196257,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "brer-rabbits-christmas-carol-1992",
@@ -230322,7 +230325,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "uss-christmas-2020",
@@ -253911,7 +253914,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "exposure-2021",
@@ -304572,7 +304575,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "the-fabric-of-christmas-2023",
@@ -317377,7 +317380,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "holiday-hotline-2023",
@@ -334906,7 +334909,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "a-carol-for-two-2024",
@@ -353472,7 +353475,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "melt-my-heart-this-christmas-2025",
@@ -362143,7 +362146,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "forever-2026",

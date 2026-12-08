@@ -223,7 +223,22 @@
   "1773280": "An Angel in My Stocking (2026): Hallmark Countdown to Christmas premiere, Dec 6 2026 (entertainmentnow.com)",
   "26538": "Jack Frost (1979): Rankin/Bass holiday special",
   "70984": "Silent Night, Deadly Night 5: The Toy Maker (1991): Christmas horror sequel, a killer Santa toy maker",
-  "1255775": "Merv (2025): Prime Video holiday rom-com about second chances at Christmas (Christian Post, Dec 2025)"
+  "1255775": "Merv (2025): Prime Video holiday rom-com about second chances at Christmas (Christian Post, Dec 2025)",
+  "60825": "Mr. St. Nick (2002): Santa's son must take over the North Pole",
+  "1360772": "This Time Each Year (2024): Hallmark Mystery's first holiday movie of 2024 (lifetimeuncorked.com)",
+  "149762": "A Chance of Snow (1998): TV movie about a family stranded at the airport on the way home for Christmas",
+  "570556": "Buttons (2018): released as Buttons: A Christmas Tale, guardian angels help two orphans",
+  "746466": "The Angel Tree (2020): Hallmark Movies & Mysteries Christmas movie (TMDB premiere: Hallmark, Nov 21 2020), from the Scholastic book",
+  "1547915": "Tidings for the Season (2025): Hallmark Christmas movie, premiered Nov 16 2025 (lifetimeuncorked.com)",
+  "876444": "One December Night (2021): Hallmark Christmas movie about a holiday reunion concert",
+  "1180798": "A Season for Family (2023): Hallmark Movies & Mysteries; a boy wants to meet his brother for Christmas (Yahoo)",
+  "103409": "Unlikely Angel (1996): Dolly Parton CBS Christmas movie, an angel's Christmas good deed",
+  "303601": "Naughty & Nice (2014): Christmas radio rom-com",
+  "485034": "A Very Merry Toy Store (2017): Lifetime Christmas movie about rival toy shops",
+  "1586820": "Elmo and Mark Rober's Merry Giftmas (2025): Sesame Street Christmas special",
+  "1131755": "A Creature Was Stirring (2023): Christmas horror, title from 'Twas the Night Before Christmas",
+  "489146": "That Time of Year (2018): Danish comedy about a family's Christmas Eve gathering",
+  "24046": "Bernard and the Genie (1991): BBC Christmas TV film with Lenny Henry as the genie"
  },
  "include": [
   162
@@ -362,7 +377,9 @@
   "26319": "The Man Who Came to Dinner (1942)",
   "453191": "The Big Bad Fox and Other Tales: only 1 of its 3 stories is about Christmas",
   "32764": "71 Fragments of a Chronology of Chance: set Oct-Dec 1993, ends Dec 23; Christmas is backdrop",
-  "15875": "Donovan's Reef (1963): John Ford comedy whose climax is the island's Christmas pageant"
+  "15875": "Donovan's Reef (1963): John Ford comedy whose climax is the island's Christmas pageant",
+  "28436": "The Curse of the Cat People (1944): set over Christmas, with caroling and a Christmas Eve climax",
+  "32008": "Blast of Silence (1961): a hitman's job in New York during Christmas week"
  },
  "vibes": {
   "1104171": [
@@ -2674,6 +2691,10 @@
    "magic"
   ],
   "60695": [
+   "magic"
+  ],
+  "570556": [
+   "family",
    "magic"
   ]
  },
