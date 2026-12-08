@@ -4468,6 +4468,35 @@
    },
    "source": "https://de.wikipedia.org/wiki/Weihnachts%C3%BCberraschungen",
    "why": "Weihnachtsüberraschungen: first streamed on ARD Mediathek (Germany) 2025-12-10; no US release, so this is home_premiere, not premiere (Dec 8 2026 network research, batch 3)"
+  },
+  "306986": {
+   "home_premiere": {
+    "date": "2014-11-28",
+    "how": "tv",
+    "where": "Das Erste",
+    "country": "Germany"
+   },
+   "source": "https://www.filmportal.de/en/movie/weihnachten-fur-einsteiger_e323833e40d2478a8f4df538c99e569e",
+   "why": "Steal Your Way to Christmas (Weihnachten für Einsteiger): first aired on Das Erste (ARD) 2014-11-28 per filmportal \"TV-Erstsendung (DE): 28.11.2014, ARD\" (Dec 8 2026 network research, batch 5); German TV movie, no US premiere found, so home_premiere not premiere"
+  },
+  "1582700": {
+   "premiere": {
+    "date": "2026-12-20",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "source": "https://www.tvguide.com/news/lifetime-christmas-movie-calendar-2026-the-full-schedule/",
+   "why": "Christmas at Mistletoe Hall: Lifetime original premiering 2026-12-20 8pm per TV Guide's 2026 Lifetime calendar (TVLine's 2026 Lifetime list agrees) (Dec 8 2026 network research, batch 5); TMDB had no network and dates it 2025-11-03, no earlier airing found; re-check after Dec 20"
+  },
+  "944936": {
+   "home_premiere": {
+    "date": "2022-12-12",
+    "how": "streaming",
+    "where": "CBC Gem",
+    "country": "Canada"
+   },
+   "source": "https://mediacentre.cbc.ca/announcement/5118/new-to-cbc-gem-in-december-2022",
+   "why": "The Christmas Checklist: 'Exclusive Canadian Premiere' on CBC Gem 2022-12-12 per CBC media centre (Dec 8 2026 network research, batch 5); UPtv's 2025-11-29 airing is billed only as a 'cable premiere' and an earlier undated US streaming release (Peacock) is likely, so no US premiere recorded"
   }
  },
  "aliases": {

@@ -121235,7 +121235,13 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": true,
+  "home_premiere": {
+   "date": "2014-11-28",
+   "how": "tv",
+   "where": "Das Erste",
+   "country": "Germany"
+  }
  },
  {
   "id": "the-tree-that-saved-christmas-2014",
@@ -270090,7 +270096,13 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": true,
+  "home_premiere": {
+   "date": "2022-12-12",
+   "how": "streaming",
+   "where": "CBC Gem",
+   "country": "Canada"
+  }
  },
  {
   "id": "torino-una-citta-si-accende-1998",
@@ -361953,7 +361965,11 @@
   "lang": "en",
   "year": 2025,
   "release_date": "2025-11-03",
-  "premiere": null,
+  "premiere": {
+   "date": "2026-12-20",
+   "how": "tv",
+   "where": "Lifetime"
+  },
   "runtime": 87,
   "certification": null,
   "advisories": [],
@@ -361965,6 +361981,7 @@
   ],
   "vibes": [
    "date-night",
+   "lifetime",
    "romance"
   ],
   "keywords": [],
