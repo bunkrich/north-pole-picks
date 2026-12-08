@@ -742,7 +742,9 @@ def research_box(m: dict, x: dict | None, places: dict[str, str], tv_checked: st
             for a in x["tv"])
         when = f" as listed {e(tv_checked)}" if tv_checked else ""
         blocks.append(f'<h3>On TV this December</h3><ul class="tv">{items}</ul>'
-                      f'<p class="muted small">US cable schedules{when}. Channels shuffle times, so check your guide.</p>')
+                      f'<p class="muted small">US cable schedules{when}. Channels shuffle times, so check your guide.'
+                      + (' <a href="/hallmark/">Hallmark tonight and this week →</a>'
+                         if any("hallmark" in (a.get("channel") or "").lower() for a in x["tv"]) else "") + '</p>')
     if not blocks:
         return ""
     refs = "".join(f'<li><a href="{e(u)}" rel="noopener nofollow">{e(_host(u))}</a></li>' for u in srcs)
@@ -1218,6 +1220,8 @@ def browse_links(movies: list[dict]) -> str:
     return ('<section class="wrap lists"><h2>Christmas movie lists</h2>'
             f'<p class="muted small">Streaming on</p><nav class="pills wrapline" aria-label="By streaming service">'
             f'{"".join(link(p, t) for p, t in svcs)}</nav>'
+            '<p class="muted small">On TV</p><nav class="pills wrapline" aria-label="On TV">'
+            f'{link("/on-tv/", "On TV now")}{link("/hallmark/", "Hallmark tonight")}</nav>'
             f'{vibe_navs}'
             f'<p class="muted small">Best by decade</p><nav class="pills wrapline" aria-label="By decade">'
             f'{"".join(link(p, t) for p, t in decades)}</nav>'
@@ -1244,7 +1248,8 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
         if heading[:4].isdigit():   # decade lists: "Best 1990s Christmas movies", "All 212 ... from the 1990s"
             lede = (f"All {len(ranked)} Christmas movies from the {heading[:5]}, ranked by Picks Score, "
                     "with where to stream each one in the US.")
-    top = ", ".join(m["title"] for m in ranked[:3])
+    on_tv_link = ' <a href="/hallmark/">What\'s on Hallmark tonight →</a>' if path == vibe_path("hallmark") else ""
+    top =", ".join(m["title"] for m in ranked[:3])
     desc = clip(f"{lede.split('.')[0]}. Top picks: {top}.")
     grid = "".join(card(m, "open-list", rank=i) for i, m in enumerate(ranked[:LIST_MAX], 1))
     more = (f'<p class="muted small">Showing the top {LIST_MAX} of {len(ranked)}. '
@@ -1252,7 +1257,7 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
     body = f"""<main>
 <section class="hero wrap">
   <h1>{e(h1)}</h1>
-  <p>{lede}</p>
+  <p>{lede}{on_tv_link}</p>
 </section>
 <section class="wrap"><div class="grid">{grid}</div>{more}</section>
 {links}
@@ -1509,6 +1514,9 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         (out / "movies" / k / "index.html").write_text(az_page(k, ms, groups))
     (out / "on-tv").mkdir(exist_ok=True)
     (out / "on-tv" / "index.html").write_text(ontv.ontv_page(movies, tv_now, today))
+    from . import hallmark   # /hallmark/: the Hallmark channels' schedule (research TV facts + airings.json)
+    (out / "hallmark").mkdir(exist_ok=True)
+    (out / "hallmark" / "index.html").write_text(hallmark.hallmark_page(movies, tv_now, hallmark.load_research(), today))
     from . import quiz   # lazy: quiz imports site. The Matchmaker quiz: dist/quiz.json + /match/ (site/match.js runs it)
     qdata = quiz.quiz_json(movies)
     (out / "quiz.json").write_text(qdata)
@@ -1532,7 +1540,7 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today,
                                                  moves_by.get(m["tmdb_id"]), ranks.get(m["id"]), extras.get(m["id"]),
                                                  places, tv_checked))
-    urls = ([f"{BASE_URL}/", f"{BASE_URL}/match/", f"{BASE_URL}/on-tv/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
+    urls = ([f"{BASE_URL}/", f"{BASE_URL}/match/", f"{BASE_URL}/on-tv/", f"{BASE_URL}/hallmark/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
             + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in targets]
             + [f"{BASE_URL}/movies/"] + [f"{BASE_URL}/movies/{k}/" for k in groups]
             + ([f"{BASE_URL}/set-in/"] + [f"{BASE_URL}/set-in/{s}/" for s, _, _ in summary] if summary else [])

@@ -108,6 +108,7 @@ def ontv_page(movies: list[dict], data: dict, today: date) -> str:
   <h1>Christmas movies on TV right now</h1>
   <p>What's on and coming up over the next two weeks: {len(rows)} airings of {n_movies} movies from our list, each with where
   to stream it if you'd rather not wait.{e(when)}</p>
+  <p class="small"><a href="/hallmark/">Hallmark Christmas movies tonight &amp; this week →</a> The full Hallmark Channel and Hallmark Mystery schedule.</p>
   <fieldset class="pills wrapline tz" aria-label="Your time zone"><legend class="ask">Your time zone</legend>{zones}</fieldset>
   <p class="muted small tz-note">Times follow each channel's East Coast feed. West Coast feeds air at the same clock time,
   so Pacific matches Eastern; Central and Mountain watch the East feed one and two hours earlier. Check your guide if your
