@@ -181,14 +181,16 @@ CONCERT_WORDS = re.compile(r"\bconcert|\blive\b|\bspecial\b|\bshow\b", re.I)
 
 
 def is_concert(r: dict) -> bool:
-    """Filmed concerts, variety specials and music documentaries: TMDB files them under "Music",
-    which used to put Garth & Trisha Live! on the Musicals shelf next to White Christmas."""
-    if "musical" in r.get("keywords", []):
+    """Filmed concerts, variety specials and music specials: TMDB files them under "Music",
+    which used to put Garth & Trisha Live! on the Musicals shelf next to White Christmas.
+    Animated specials (Santa, Baby!) and pure music documentaries (Wham!, Sacred Music) stay out."""
+    kw_set = {k.lower() for k in r.get("keywords", [])}
+    genres = r.get("genres", [])
+    if "musical" in kw_set or "Animation" in genres:
         return False
-    kw = " ".join(r.get("keywords", [])).lower()
-    return ("Music" in r.get("genres", []) and
-            ("concert" in kw or "special" in kw or "Documentary" in r.get("genres", [])
-             or bool(CONCERT_WORDS.search(r.get("title") or ""))))
+    kw = " ".join(kw_set)
+    return ("Music" in genres and
+            ("concert" in kw or "special" in kw or bool(CONCERT_WORDS.search(r.get("title") or ""))))
 
 
 def derived_vibes(r: dict) -> list[str]:

@@ -248,3 +248,162 @@ class SiteLabels(unittest.TestCase):
         elf = catalog.build_record(fixture("tmdb_elf.json"))
         elf["release"] = "theatrical"
         self.assertIn("Released in theaters", site.movie_page(elf))
+
+
+class FilterAudit20261207Rules(unittest.TestCase):
+    """Positive and negative regression tests for every rule change from the Dec 7 2026 full filter audit."""
+
+    def test_romance_kw_drops_generic_romance(self):
+        # A horror/drama with stray TMDB keyword "romance" is not a romance; holiday romance keywords still match
+        self.assertNotIn("romance", tags.derive(movie(genres=["Horror"], keywords=["romance"])))
+        self.assertIn("romance", tags.derive(movie(genres=["Drama"], keywords=["christmas romance"])))
+
+    def test_is_concert_excludes_animation_and_pure_music_docs(self):
+        # Animated special with Music genre is NOT a concert; pure music documentary is documentary, not concert
+        anim = movie(title="Mickey's Christmas Sing-Along", genres=["Animation", "Music", "Family"])
+        self.assertFalse(catalog.is_concert(anim))
+        self.assertNotIn("concert", tags.derive(anim))
+        doc = movie(title="Dreaming of a Jewish Christmas", genres=["Documentary", "Music"])
+        self.assertFalse(catalog.is_concert(doc))
+        v_doc = tags.derive(doc)
+        self.assertIn("documentary", v_doc)
+        self.assertNotIn("concert", v_doc)
+        # Real concert / variety specials still match concert and exclude musical/documentary
+        live = movie(title="Pentatonix: A Not So Silent Night", genres=["Music", "Documentary"],
+                     keywords=["concert", "tv special"])
+        self.assertTrue(catalog.is_concert(live))
+        v_live = tags.derive(live)
+        self.assertIn("concert", v_live)
+        self.assertNotIn("documentary", v_live)
+        self.assertNotIn("musical", v_live)
+
+    def test_musical_text_rejects_school_musical_and_musical_celebration(self):
+        self.assertNotIn("musical", tags.derive(movie(overview="Kids stage a school musical before Christmas.")))
+        self.assertNotIn("musical", tags.derive(movie(overview="Join hosts for a musical christmas celebration.")))
+        self.assertNotIn("musical", tags.derive(movie(overview="A magical musical journey through classic songs.")))
+        self.assertIn("musical", tags.derive(movie(overview="An animated musical about a young reindeer.")))
+        self.assertIn("musical", tags.derive(movie(overview="A spirited musical adaptation of Dickens.")))
+
+    def test_tearjerker_guards_nonhuman_dying_and_carol_funerals(self):
+        # Non-human dying and Christmas Carol funeral scenes are not tearjerkers
+        self.assertNotIn("tearjerker", tags.derive(movie(genres=["Drama"], overview="The town evergreens are dying.")))
+        self.assertNotIn("tearjerker", tags.derive(movie(genres=["Drama"], overview="He tries to save a dying parish.")))
+        carol_funeral = movie(genres=["Drama"], title="A Christmas Carol",
+                              overview="Scrooge witnesses his own lonely funeral and mourns his past.")
+        self.assertNotIn("tearjerker", tags.derive(carol_funeral))
+        # Genuine illness/grief still triggers tearjerker (including Alzheimer's / terminal diagnosis)
+        self.assertIn("tearjerker", tags.derive(movie(genres=["Drama"], keywords=["alzheimer's disease"])))
+        self.assertIn("tearjerker", tags.derive(movie(genres=["Drama"], overview="After a terminal diagnosis, she returns home.")))
+
+    def test_spooky_ghost_story_guard_on_carol(self):
+        carol = movie(genres=["Drama", "Family"], title="A Christmas Carol", keywords=["ghost story", "scrooge"])
+        self.assertNotIn("spooky", tags.derive(carol))
+        non_carol = movie(genres=["Drama"], title="Winter Manor", keywords=["ghost story"])
+        self.assertIn("spooky", tags.derive(non_carol))
+
+    def test_kids_rule_excludes_adult_shows_and_live_action_tv_networks(self):
+        # Concerts, documentaries, adult animation, curated romance, and live-action Hallmark/Lifetime/GAF stay out of kids
+        self.assertNotIn("kids", tags.derive(movie(genres=["Family", "Music"], keywords=["concert"], certification="G")))
+        self.assertNotIn("kids", tags.derive(movie(genres=["Family", "Documentary"], certification="G")))
+        self.assertNotIn("kids", tags.derive(movie(genres=["Animation", "Comedy"], keywords=["adult animation"])))
+        self.assertNotIn("kids", tags.derive(movie(genres=["Family", "TV Movie"], certification="G",
+                                                   premiere={"how": "tv", "where": "Hallmark Channel"})))
+        self.assertNotIn("kids", tags.derive(movie(genres=["Family"], certification="G"), ["romance"]))
+        # Animated Hallmark special and puppet kids' specials still qualify for kids
+        self.assertIn("kids", tags.derive(movie(genres=["Animation", "Family"],
+                                                premiere={"how": "tv", "where": "Hallmark Channel"})))
+        self.assertIn("kids", tags.derive(movie(genres=["Family", "Comedy"], keywords=["muppets"])))
+        # Removing family via curation prevents unrated horror from skipping grown-ups
+        slasher = movie(genres=["Horror", "Family"], certification=None)
+        self.assertIn("grown-ups", tags.derive(slasher, ["-family"]))
+        self.assertNotIn("kids", tags.derive(slasher, ["-family"]))
+
+    def test_date_night_and_cozy_exclusions(self):
+        # date-night excludes history, action, documentary, concert, short, animated, scary, family, kids
+        self.assertNotIn("date-night", tags.derive(movie(genres=["Romance", "History"])))
+        self.assertNotIn("date-night", tags.derive(movie(genres=["Romance", "Action"])))
+        self.assertNotIn("date-night", tags.derive(movie(genres=["Romance", "Documentary"])))
+        self.assertNotIn("date-night", tags.derive(movie(genres=["Romance"], runtime=20)))
+        self.assertIn("date-night", tags.derive(movie(genres=["Romance", "Comedy"], runtime=95)))
+        # cozy excludes history (e.g., WWII dramas on Hallmark)
+        self.assertNotIn("cozy", tags.derive(movie(genres=["Drama", "War"],
+                                                   premiere={"how": "tv", "where": "Hallmark Channel"})))
+        self.assertIn("cozy", tags.derive(movie(genres=["Romance", "Comedy"],
+                                                premiere={"how": "tv", "where": "Hallmark Channel"})))
+
+    def test_santa_excludes_secret_santa_and_place_names(self):
+        self.assertNotIn("santa", tags.derive(movie(overview="Coworkers run an office Secret Santa exchange.")))
+        self.assertNotIn("santa", tags.derive(movie(keywords=["secret santa"])))
+        self.assertNotIn("santa", tags.derive(movie(overview="She travels to Santa Fe and Santa Barbara for Christmas.")))
+        self.assertIn("santa", tags.derive(movie(overview="Saint Nick arrives on Christmas Eve.")))
+        self.assertIn("santa", tags.derive(movie(overview="Les enfants écrivent au Père Noël.")))
+
+    def test_carol_separates_adaptations_from_metaphors_and_carol_songs(self):
+        self.assertNotIn("carol", tags.derive(movie(genres=["Documentary"], title="The Story of A Christmas Carol")))
+        self.assertNotIn("carol", tags.derive(movie(overview="The story behind the beloved Christmas carol Silent Night.")))
+        self.assertNotIn("carol", tags.derive(movie(overview="A modern-day Scrooge learns to love Christmas.")))
+        self.assertNotIn("carol", tags.derive(movie(overview="She is a Scrooge-like boss who hates parties.")))
+        self.assertIn("carol", tags.derive(movie(title="A Sesame Street Christmas Carol")))
+        self.assertIn("carol", tags.derive(movie(title="We're Scrooged")))
+        self.assertIn("carol", tags.derive(movie(overview="Visited by the Ghosts of Christmas Past and Future.")))
+
+    def test_royal_excludes_idioms_and_place_names(self):
+        self.assertNotIn("royal", tags.derive(movie(genres=["Romance"], overview="She searches for her Prince Charming.")))
+        self.assertNotIn("royal", tags.derive(movie(genres=["Romance"], overview="A visit to Prince Edward Island.")))
+        self.assertNotIn("royal", tags.derive(movie(genres=["Romance"], overview="Two pop royalty stars reunite.")))
+        self.assertIn("royal", tags.derive(movie(genres=["Romance"], overview="She falls for a crown prince at the palace.")))
+
+    def test_story_regex_expansions(self):
+        # fake-dating
+        self.assertIn("fake-dating", tags.derive(movie(overview="She agrees to pose as the girlfriend for Christmas.")))
+        self.assertIn("fake-dating", tags.derive(movie(overview="He hires an actress to play his fiancée for the holidays.")))
+        self.assertIn("fake-dating", tags.derive(movie(overview="They pretend that they are still happily married.")))
+        # swap
+        self.assertIn("swap", tags.derive(movie(keywords=["house swapping"])))
+        self.assertIn("swap", tags.derive(movie(overview="Two sisters trade their lives for a week.")))
+        # time-loop
+        self.assertIn("time-loop", tags.derive(movie(keywords=["time jump"])))
+        self.assertIn("time-loop", tags.derive(movie(overview="A clock sends her 70 years into the past.")))
+        self.assertIn("time-loop", tags.derive(movie(overview="She travels from 1947 to 2023.")))
+        # snowed-in
+        self.assertIn("snowed-in", tags.derive(movie(overview="An ice storm knocks out power across the lodge.")))
+        self.assertIn("snowed-in", tags.derive(movie(overview="A huge storm suddenly traps them in the cabin.")))
+        # dogs & pets
+        self.assertIn("dogs", tags.derive(movie(overview="A retired K-9 officer saves Christmas.")))
+        self.assertIn("dogs", tags.derive(movie(overview="She opens a cozy cat café before Christmas.")))
+        self.assertNotIn("dogs", tags.derive(movie(overview="He runs a Christmas hot dog stand.")))
+        # true-story
+        self.assertIn("true-story", tags.derive(movie(genres=["Drama"], overview="Inspired by real-life events in 1944.")))
+        self.assertNotIn("true-story", tags.derive(movie(genres=["Documentary"], overview="Based on a true story.")))
+        # sequel (title, original_title, dash, overview)
+        self.assertIn("sequel", tags.derive(movie(title="All I Want for Christmas 2 - The Magic Time Machine")))
+        self.assertIn("sequel", tags.derive(movie(title="The Christmas Family", original_title="Familien Jul 2")))
+        self.assertIn("sequel", tags.derive(movie(overview="In this sequel to the beloved holiday hit...")))
+        self.assertNotIn("sequel", tags.derive(movie(title="Christmas 9 to 5")))
+        # stop-motion, faith, lgbtq
+        self.assertIn("stop-motion", tags.derive(movie(overview="A charming stop-motion holiday adventure.")))
+        self.assertIn("faith", tags.derive(movie(keywords=["faith-based movie"])))
+        self.assertIn("lgbtq", tags.derive(movie(keywords=["drag queen"])))
+
+    def test_origins_and_release_type_fixes(self):
+        # Direct-to-video movie with stray "hallmark" keyword does NOT get hallmark
+        dtv = movie(keywords=["hallmark"], premiere={"date": "2018-11-06", "how": "video", "where": None})
+        self.assertNotIn("hallmark", tags.derive(dtv))
+        # Hallmark Productions counts as a Hallmark studio
+        self.assertIn("hallmark", tags.derive(movie(studios=["Hallmark Productions"])))
+        # Streaming platform original tagged "TV Movie" by TMDB still resolves to "streaming"
+        hulu_tv = movie(genres=["TV Movie", "Comedy"], year=2023,
+                        premiere={"date": "2023-11-17", "how": "streaming", "where": "Hulu"})
+        self.assertEqual(tags.release_type(hulu_tv), "streaming")
+        # Direct-to-video keyword resolves to "video" instead of theatrical
+        dtv_kw = movie(year=2010, keywords=["direct to video"],
+                       premiere={"date": "2010-11-23", "how": "theaters", "where": None},
+                       ratings={"tmdb": {"value": 6.0, "votes": 200}})
+        self.assertEqual(tags.release_type(dtv_kw), "video")
+        # Yearless movie with a noisy theatrical premiere needs votes to count as theatrical
+        yearless = movie(year=None, premiere={"date": "2020-12-01", "how": "theaters", "where": None},
+                         ratings={"tmdb": {"value": 5.0, "votes": 3}})
+        self.assertIsNone(tags.release_type(yearless))
+        # Broadcaster fallback yields "tv" when premiere is absent
+        self.assertEqual(tags.release_type(movie(broadcaster=["BBC One"])), "tv")
+

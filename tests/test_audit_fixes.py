@@ -159,5 +159,146 @@ class NetworkResearchBatch2(unittest.TestCase):
         self.assertEqual(MOVIES[971511]["premiere"]["where"], "CBS")
 
 
+class FilterAudit20261207(unittest.TestCase):
+    """Dec 7 2026 full filter-data audit: per-movie facts, vibes, redirects, and catalog-wide invariants."""
+
+    def test_dtv_and_theatrical_release_fixes(self):
+        for tid in (48844, 142308, 24833, 73961, 238302, 27318, 353609, 13610, 12591, 78080, 77499,
+                    125504, 43575, 91417, 241742, 365754, 373048, 450545, 426576, 248561, 489420):
+            with self.subTest(MOVIES[tid]["title"]):
+                self.assertEqual(MOVIES[tid]["release"], "video")
+                self.assertNotIn("theatrical", MOVIES[tid]["vibes"])
+        for tid in (1192396, 127916, 13188, 1560148):
+            with self.subTest(MOVIES[tid]["title"]):
+                self.assertEqual(MOVIES[tid]["release"], "theatrical")
+                self.assertIn("theatrical", MOVIES[tid]["vibes"])
+        self.assertEqual(MOVIES[13368]["premiere"]["date"], "1954-10-14")   # White Christmas original release
+        self.assertEqual(MOVIES[1372857]["release"], "tv")                 # A Child Is Born (1956 CBS)
+
+    def test_year_fixes_and_redirects(self):
+        want = [
+            (21865, 1997, "santa-vs-the-snowman-2002", "santa-vs-the-snowman-1997"),
+            (52268, 2010, "the-dog-who-saved-christmas-vacation-2013", "the-dog-who-saved-christmas-vacation-2010"),
+            (81330, 2011, "desperately-seeking-santa-2012", "desperately-seeking-santa-2011"),
+            (178221, 2012, "silent-night-2013", "silent-night-2012-178221"),
+            (241999, 2012, "a-star-for-christmas-2013", "a-star-for-christmas-2012"),
+            (242555, 2013, "holidaze-2014", "holidaze-2013"),
+            (416011, 1969, "j-t-1971", "j-t-1969"),
+            (429275, 2006, "mickey-mouse-clubhouse-mickey-saves-santa-2013", "mickey-mouse-clubhouse-mickey-saves-santa-2006"),
+            (510030, 1994, "solstice-2018", "solstice-1994"),
+            (552365, 2020, "lina-from-lima-2022", "lina-from-lima-2020"),
+            (562466, 2017, "christmas-on-the-coast-2018", "christmas-on-the-coast-2017"),
+            (753926, 2020, "toys-of-terror-2021", "toys-of-terror-2020"),
+            (834001, 1995, "nutcracker-on-ice", "nutcracker-on-ice-1995"),
+            (1015539, 2023, "santastein-2024", "santastein-2023"),
+            (1032588, 2023, "a-belgian-chocolate-christmas-2022", "a-belgian-chocolate-christmas-2023"),
+            (1132388, 2023, "a-world-record-christmas-2025", "a-world-record-christmas-2023"),
+            (1547917, 2025, "melt-my-heart-this-christmas-2026", "melt-my-heart-this-christmas-2025"),
+        ]
+        redirects = (ROOT / "site" / "_redirects").read_text()
+        for tid, year, old_slug, new_slug in want:
+            with self.subTest(MOVIES[tid]["title"]):
+                self.assertEqual((MOVIES[tid]["year"], MOVIES[tid]["id"]), (year, new_slug))
+                self.assertIn(f"/movie/{old_slug}/  /movie/{new_slug}/  301", redirects)
+                self.assertIn(f"/movie/{old_slug}   /movie/{new_slug}/  301", redirects)
+
+    def test_certification_fixes(self):
+        for tid in (653765, 765123, 485504, 1051909, 56830, 40154, 888652, 1053419, 1050266, 656968, 1015539, 450545):
+            self.assertIn("grown-ups", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        # Bogus R ratings fixed to PG / TV-14
+        self.assertEqual(MOVIES[30278]["certification"], "PG")          # Comfort and Joy (1984)
+        self.assertNotIn("grown-ups", MOVIES[30278]["vibes"])
+        self.assertEqual(MOVIES[149722]["certification"], "TV-14")      # The 12 Disasters of Christmas
+        self.assertNotIn("grown-ups", MOVIES[149722]["vibes"])
+        # Bogus NC-17 fixed to NR (stays grown-ups as unrated horror)
+        self.assertEqual(MOVIES[248561]["certification"], "NR")
+        self.assertIn("grown-ups", MOVIES[248561]["vibes"])
+        # Bogus PG-13 -> TV-MA drops family
+        self.assertNotIn("family", MOVIES[1053419]["vibes"])
+
+    def test_origin_and_network_fixes(self):
+        for tid in (144256, 81416, 363476, 80589, 146405, 17639, 777361, 620667, 667247, 1028541):
+            self.assertIn("hallmark", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        for tid in (744955, 69016, 81307, 79987, 1394389, 1369064, 560447):
+            self.assertNotIn("hallmark", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        for tid in (744955, 69016, 82378, 150015, 150657, 744927, 764104, 993030, 1580225, 77848, 42854, 36494):
+            self.assertIn("lifetime", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        for tid in (1152738, 1131992, 1142366, 1129782, 1463182, 1535440, 1106722, 1032588):
+            self.assertIn("gaf", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        for tid in (1001865, 531438, 567141, 755339, 643058, 563766, 774259):
+            self.assertIn("netflix-original", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        for tid in (1560148, 1398264, 550385):
+            self.assertNotIn("netflix-original", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        # Garbage premiere.where cleaned
+        self.assertEqual(MOVIES[31066]["premiere"]["where"], "TBS")
+        self.assertEqual(MOVIES[13760]["premiere"]["where"], "CBS")
+        self.assertEqual(MOVIES[144758]["premiere"]["where"], "A&E")
+
+    def test_key_vibe_fixes(self):
+        # Lead-tag corrections
+        self.assertNotIn("black-leads", MOVIES[1187005]["vibes"])       # Ladies of the '80s (all-white cast)
+        self.assertNotIn("black-leads", MOVIES[1031046]["vibes"])       # Steppin' into the Holiday (Mario Lopez)
+        self.assertIn("latino-leads", MOVIES[1031046]["vibes"])
+        # High-visibility shelf accuracy
+        self.assertNotIn("horror", MOVIES[162]["vibes"])                # Edward Scissorhands
+        self.assertIn("date-night", MOVIES[162]["vibes"])
+        self.assertIn("tearjerker", MOVIES[9043]["vibes"])              # The Family Stone
+        self.assertNotIn("cozy", MOVIES[9043]["vibes"])
+        self.assertIn("tearjerker", MOVIES[549053]["vibes"])            # Last Christmas
+        self.assertNotIn("santa", MOVIES[549053]["vibes"])
+        self.assertIn("tearjerker", MOVIES[872130]["vibes"])            # Zoey's Extraordinary Christmas
+        self.assertIn("fake-dating", MOVIES[615665]["vibes"])           # Holidate
+        self.assertIn("hanukkah", MOVIES[145840]["vibes"])              # Hitched for the Holidays
+        self.assertIn("musical", MOVIES[13247]["vibes"])                # A Muppet Family Christmas
+        self.assertNotIn("concert", MOVIES[13247]["vibes"])
+        self.assertNotIn("true-story", MOVIES[369060]["vibes"])         # A Christmas Truce (fictional WWII romance)
+        self.assertIn("true-story", MOVIES[17639]["vibes"])             # Silent Night (2002)
+        self.assertNotIn("cozy", MOVIES[17639]["vibes"])
+        self.assertIn("dogs", MOVIES[13246]["vibes"])                   # A Garfield Christmas
+        self.assertIn("sequel", MOVIES[876119]["vibes"])                # The Nine Kittens of Christmas
+        self.assertNotIn("magic", MOVIES[876119]["vibes"])
+        self.assertIn("thriller", MOVIES[726653]["vibes"])              # Silent Tokyo
+        self.assertNotIn("horror", MOVIES[726653]["vibes"])
+
+    def test_catalog_has_zero_contradictions_and_no_banned_fact_sources(self):
+        from npp import tags
+        featured = [r for r in MOVIES.values() if r.get("featured")]
+        for r in featured:
+            v = set(r.get("vibes", []))
+            title = f"{r['tmdb_id']} {r['title']}"
+            if "kids" in v:
+                self.assertFalse(v & {"grown-ups", "horror", "thriller", "date-night", "documentary"}, title)
+                self.assertNotIn(r.get("certification"), tags.KID_UNSAFE_CERTS, title)
+            if "cozy" in v:
+                self.assertFalse(v & {"horror", "thriller", "grown-ups", "action", "history"}, title)
+            if "date-night" in v:
+                self.assertFalse(v & {"family", "kids", "short", "documentary", "concert",
+                                      "horror", "thriller", "history", "action"}, title)
+            if "documentary" in v:
+                self.assertFalse(v & {"romance", "concert"}, title)
+            if "concert" in v:
+                self.assertNotIn("musical", v, title)
+            if "classic" in v:
+                self.assertLess(r.get("year") or 9999, 1975, title)
+            if "short" in v:
+                self.assertLess(r.get("runtime") or 9999, 40, title)
+            self.assertLessEqual(len(v & tags.ORIGIN_SET), 1, title)
+            if "family" in v:
+                self.assertNotIn(r.get("certification"), tags.GROWNUP_CERTS, title)
+            self.assertEqual("theatrical" in v, r.get("release") == "theatrical", title)
+            if r.get("release") == "theatrical":
+                self.assertNotIn((r.get("premiere") or {}).get("how"), ("tv", "video", "streaming"), title)
+
+        banned = ("ibtimes.com", "thecinemaholic.com", "distractify.com", "readysteadycut.com",
+                  "hollywoodnorthbuzz.com", "604now.com", "movie-locations.com", "tvcheddar.com",
+                  "cheatsheet.com", "heavy.com", "sportskeeda.com")
+        for tid, fact in pipeline.load_curation().get("facts", {}).items():
+            if tid.startswith("_"):
+                continue
+            src = (fact.get("source") or "").lower()
+            self.assertFalse(any(b in src for b in banned), f"{tid}: banned source {src}")
+
+
 if __name__ == "__main__":
     unittest.main()
+

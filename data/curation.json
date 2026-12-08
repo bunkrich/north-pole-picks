@@ -330,13 +330,16 @@
    "musical"
   ],
   "26539": [
-   "musical"
+   "musical",
+   "-santa"
   ],
   "33719": [
-   "musical"
+   "musical",
+   "santa"
   ],
   "43575": [
-   "musical"
+   "musical",
+   "sequel"
   ],
   "667777": [
    "musical"
@@ -358,7 +361,8 @@
    "-faith"
   ],
   "1399914": [
-   "-faith"
+   "-faith",
+   "-cozy"
   ],
   "1585": [
    "-kids"
@@ -370,7 +374,8 @@
    "-theatrical"
   ],
   "51210": [
-   "-theatrical"
+   "-theatrical",
+   "sequel"
   ],
   "14813": [
    "theatrical"
@@ -395,7 +400,9 @@
   ],
   "1039571": [
    "true-story",
-   "-carol"
+   "-carol",
+   "-magic",
+   "faith"
   ],
   "10426": [
    "black-leads"
@@ -407,7 +414,8 @@
    "mystery"
   ],
   "1056827": [
-   "-history"
+   "-history",
+   "-santa"
   ],
   "1065524": [
    "-mystery"
@@ -429,7 +437,8 @@
    "latino-leads"
   ],
   "1205925": [
-   "-true-story"
+   "-true-story",
+   "tearjerker"
   ],
   "1235137": [
    "-scifi"
@@ -441,7 +450,9 @@
    "-mystery"
   ],
   "13247": [
-   "-dogs"
+   "-dogs",
+   "-concert",
+   "musical"
   ],
   "13394": [
    "-dogs"
@@ -475,7 +486,9 @@
   "146304": [
    "black-leads",
    "-wedding",
-   "sequel"
+   "sequel",
+   "tearjerker",
+   "drama"
   ],
   "1466266": [
    "black-leads"
@@ -495,10 +508,12 @@
   ],
   "1588461": [
    "-scifi",
-   "-adventure"
+   "-adventure",
+   "-cozy"
   ],
   "159802": [
-   "mystery"
+   "mystery",
+   "sequel"
   ],
   "1598050": [
    "-scifi",
@@ -510,7 +525,8 @@
   ],
   "17379": [
    "-adventure",
-   "black-leads"
+   "black-leads",
+   "-tearjerker"
   ],
   "175541": [
    "black-leads"
@@ -550,7 +566,9 @@
   ],
   "23719": [
    "-adventure",
-   "-cozy"
+   "-cozy",
+   "-date-night",
+   "snowed-in"
   ],
   "24053": [
    "-mystery"
@@ -562,7 +580,8 @@
    "latino-leads"
   ],
   "26984": [
-   "-wedding"
+   "-wedding",
+   "-snowed-in"
   ],
   "26990": [
    "black-leads"
@@ -571,10 +590,12 @@
    "-crime"
   ],
   "286572": [
-   "-western"
+   "-western",
+   "stop-motion"
   ],
   "296100": [
-   "-adventure"
+   "-adventure",
+   "-magic"
   ],
   "30452": [
    "-dogs"
@@ -601,17 +622,16 @@
    "-wedding"
   ],
   "368809": [
-   "-western"
+   "-western",
+   "faith"
   ],
   "369052": [
    "-mystery",
    "-dogs"
   ],
-  "369060": [
-   "true-story"
-  ],
   "373975": [
-   "-true-story"
+   "-true-story",
+   "-santa"
   ],
   "374313": [
    "-crime"
@@ -644,7 +664,8 @@
    "-history"
   ],
   "474994": [
-   "-mystery"
+   "-mystery",
+   "snowed-in"
   ],
   "480973": [
    "-dogs"
@@ -656,7 +677,8 @@
    "-history"
   ],
   "51398": [
-   "-dogs"
+   "-dogs",
+   "-family"
   ],
   "549319": [
    "black-leads"
@@ -665,7 +687,8 @@
    "-crime"
   ],
   "555850": [
-   "black-leads"
+   "black-leads",
+   "magic"
   ],
   "561297": [
    "-western"
@@ -682,12 +705,12 @@
    "-santa"
   ],
   "568850": [
-   "-history"
+   "-history",
+   "-concert"
   ],
   "568928": [
    "-dogs",
-   "concert",
-   "musical"
+   "concert"
   ],
   "58799": [
    "-western"
@@ -704,7 +727,8 @@
   "656676": [
    "-scifi",
    "-mystery",
-   "-crime"
+   "-crime",
+   "-royal"
   ],
   "68591": [
    "-scifi"
@@ -744,7 +768,8 @@
    "-adventure",
    "romance",
    "date-night",
-   "cozy"
+   "cozy",
+   "royal"
   ],
   "762797": [
    "black-leads"
@@ -759,7 +784,8 @@
    "-dogs"
   ],
   "792570": [
-   "-mystery"
+   "-mystery",
+   "-santa"
   ],
   "79579": [
    "-scifi"
@@ -773,7 +799,9 @@
   "82219": [
    "-scifi",
    "-kids",
-   "-swap"
+   "-swap",
+   "-cozy",
+   "-family"
   ],
   "823657": [
    "-true-story",
@@ -783,16 +811,19 @@
    "-spooky"
   ],
   "853079": [
-   "-hanukkah"
+   "-hanukkah",
+   "tearjerker"
   ],
   "861900": [
    "lgbtq"
   ],
   "880545": [
-   "black-leads"
+   "black-leads",
+   "sequel"
   ],
   "881239": [
-   "latino-leads"
+   "latino-leads",
+   "romance"
   ],
   "883936": [
    "lgbtq"
@@ -805,7 +836,9 @@
    "-history"
   ],
   "9043": [
-   "lgbtq"
+   "lgbtq",
+   "-cozy",
+   "tearjerker"
   ],
   "927": [
    "-dogs"
@@ -859,7 +892,9 @@
    "family"
   ],
   "549053": [
-   "lgbtq"
+   "lgbtq",
+   "tearjerker",
+   "-santa"
   ],
   "734265": [
    "fake-dating"
@@ -925,7 +960,9 @@
    "latino-leads"
   ],
   "1588413": [
-   "latino-leads"
+   "latino-leads",
+   "carol",
+   "sequel"
   ],
   "127036": [
    "latino-leads"
@@ -934,13 +971,16 @@
    "latino-leads"
   ],
   "755339": [
-   "latino-leads"
+   "latino-leads",
+   "tearjerker",
+   "-kids"
   ],
   "911928": [
    "latino-leads"
   ],
   "1042984": [
-   "latino-leads"
+   "latino-leads",
+   "fake-dating"
   ],
   "1062892": [
    "latino-leads"
@@ -958,7 +998,8 @@
    "latino-leads"
   ],
   "1638148": [
-   "latino-leads"
+   "latino-leads",
+   "-date-night"
   ],
   "1537081": [
    "carol"
@@ -991,7 +1032,8 @@
    "sequel"
   ],
   "51505": [
-   "sequel"
+   "sequel",
+   "tearjerker"
   ],
   "96114": [
    "sequel"
@@ -1009,7 +1051,8 @@
    "hallmark"
   ],
   "299579": [
-   "hallmark"
+   "hallmark",
+   "kids"
   ],
   "339543": [
    "hallmark"
@@ -1033,11 +1076,11 @@
    "concert"
   ],
   "120055": [
-   "romance",
-   "date-night"
+   "romance"
   ],
   "217720": [
-   "grown-ups"
+   "grown-ups",
+   "-santa"
   ],
   "308979": [
    "grown-ups"
@@ -1054,7 +1097,9 @@
    "comedy"
   ],
   "872130": [
-   "musical"
+   "musical",
+   "tearjerker",
+   "magic"
   ],
   "925946": [
    "-horror",
@@ -1068,8 +1113,7 @@
    "spooky"
   ],
   "35966": [
-   "concert",
-   "musical"
+   "concert"
   ],
   "41118": [
    "-horror",
@@ -1108,7 +1152,8 @@
    "family"
   ],
   "239346": [
-   "concert"
+   "concert",
+   "carol"
   ],
   "239617": [
    "musical"
@@ -1143,7 +1188,8 @@
    "concert"
   ],
   "374075": [
-   "black-leads"
+   "black-leads",
+   "kids"
   ],
   "426670": [
    "true-story"
@@ -1224,8 +1270,7 @@
    "lgbtq"
   ],
   "1023803": [
-   "concert",
-   "musical"
+   "concert"
   ],
   "313736": [
    "concert"
@@ -1269,7 +1314,8 @@
    "lgbtq"
   ],
   "832465": [
-   "concert"
+   "concert",
+   "-santa"
   ],
   "920326": [
    "concert"
@@ -1306,22 +1352,20 @@
    "concert"
   ],
   "552013": [
-   "romance",
-   "date-night"
+   "romance"
   ],
   "594485": [
    "romance"
   ],
   "1014038": [
-   "romance",
-   "date-night"
-  ],
-  "1015190": [
    "romance"
   ],
-  "76706": [
+  "1015190": [
    "romance",
-   "date-night"
+   "small-town"
+  ],
+  "76706": [
+   "romance"
   ],
   "428260": [
    "romance",
@@ -1348,13 +1392,11 @@
    "black-leads"
   ],
   "1020473": [
-   "black-leads"
+   "black-leads",
+   "faith"
   ],
   "1031046": [
-   "black-leads"
-  ],
-  "1187005": [
-   "black-leads"
+   "latino-leads"
   ],
   "1252382": [
    "black-leads"
@@ -1363,7 +1405,8 @@
    "black-leads"
   ],
   "1716604": [
-   "black-leads"
+   "black-leads",
+   "family"
   ],
   "62238": [
    "black-leads"
@@ -1388,7 +1431,8 @@
   ],
   "485517": [
    "musical",
-   "family"
+   "family",
+   "-concert"
   ],
   "431221": [
    "musical",
@@ -1405,6 +1449,925 @@
   ],
   "1391408": [
    "-time-loop"
+  ],
+  "301958": [
+   "romance"
+  ],
+  "1567245": [
+   "romance",
+   "-tearjerker"
+  ],
+  "135675": [
+   "musical",
+   "sequel"
+  ],
+  "894620": [
+   "concert",
+   "-santa"
+  ],
+  "146405": [
+   "hallmark"
+  ],
+  "777361": [
+   "hallmark"
+  ],
+  "620667": [
+   "hallmark"
+  ],
+  "667247": [
+   "hallmark"
+  ],
+  "1001865": [
+   "netflix-original"
+  ],
+  "1044116": [
+   "concert"
+  ],
+  "1801852": [
+   "-concert"
+  ],
+  "306685": [
+   "-concert"
+  ],
+  "13189": [
+   "-kids"
+  ],
+  "1567113": [
+   "-kids"
+  ],
+  "25842": [
+   "-kids"
+  ],
+  "59700": [
+   "-kids"
+  ],
+  "572488": [
+   "-kids",
+   "-animated"
+  ],
+  "757972": [
+   "-kids"
+  ],
+  "245934": [
+   "-kids"
+  ],
+  "26987": [
+   "-kids"
+  ],
+  "249042": [
+   "romance"
+  ],
+  "13755": [
+   "-kids",
+   "-cozy",
+   "-santa"
+  ],
+  "671": [
+   "family"
+  ],
+  "654974": [
+   "kids",
+   "crime"
+  ],
+  "134375": [
+   "kids"
+  ],
+  "26386": [
+   "kids"
+  ],
+  "431763": [
+   "kids"
+  ],
+  "427279": [
+   "kids"
+  ],
+  "306220": [
+   "kids"
+  ],
+  "147939": [
+   "kids"
+  ],
+  "143569": [
+   "kids"
+  ],
+  "312817": [
+   "magic"
+  ],
+  "416774": [
+   "magic"
+  ],
+  "1048418": [
+   "magic"
+  ],
+  "74352": [
+   "kids"
+  ],
+  "237710": [
+   "kids"
+  ],
+  "249059": [
+   "kids",
+   "swap"
+  ],
+  "300441": [
+   "kids"
+  ],
+  "144712": [
+   "kids"
+  ],
+  "284": [
+   "-cozy"
+  ],
+  "245": [
+   "-cozy"
+  ],
+  "10033": [
+   "-cozy"
+  ],
+  "419680": [
+   "-cozy"
+  ],
+  "11421": [
+   "-cozy"
+  ],
+  "26934": [
+   "-cozy"
+  ],
+  "891708": [
+   "-cozy"
+  ],
+  "1429903": [
+   "-cozy"
+  ],
+  "1271528": [
+   "-cozy"
+  ],
+  "1323872": [
+   "-cozy"
+  ],
+  "273747": [
+   "-cozy",
+   "tearjerker"
+  ],
+  "51317": [
+   "-cozy"
+  ],
+  "666793": [
+   "-cozy"
+  ],
+  "241737": [
+   "-cozy"
+  ],
+  "9714": [
+   "-cozy"
+  ],
+  "1203612": [
+   "-cozy"
+  ],
+  "544185": [
+   "-cozy"
+  ],
+  "543745": [
+   "-cozy"
+  ],
+  "760263": [
+   "-cozy"
+  ],
+  "1219621": [
+   "-cozy"
+  ],
+  "895089": [
+   "-cozy"
+  ],
+  "52320": [
+   "-cozy"
+  ],
+  "144082": [
+   "-cozy"
+  ],
+  "917792": [
+   "-cozy",
+   "lgbtq"
+  ],
+  "127916": [
+   "-family"
+  ],
+  "56830": [
+   "-date-night"
+  ],
+  "844": [
+   "-date-night"
+  ],
+  "285020": [
+   "-date-night"
+  ],
+  "159775": [
+   "-date-night"
+  ],
+  "507903": [
+   "-date-night"
+  ],
+  "55151": [
+   "-date-night"
+  ],
+  "1446472": [
+   "-date-night"
+  ],
+  "9287": [
+   "-romance"
+  ],
+  "227655": [
+   "-date-night"
+  ],
+  "1035369": [
+   "family",
+   "time-loop"
+  ],
+  "52925": [
+   "romance"
+  ],
+  "237709": [
+   "romance"
+  ],
+  "363480": [
+   "romance",
+   "-swap"
+  ],
+  "550096": [
+   "romance",
+   "magic"
+  ],
+  "881246": [
+   "romance"
+  ],
+  "654502": [
+   "romance",
+   "-santa"
+  ],
+  "393196": [
+   "romance"
+  ],
+  "646732": [
+   "comedy",
+   "romance"
+  ],
+  "1020182": [
+   "-romance"
+  ],
+  "1218114": [
+   "-romance"
+  ],
+  "149427": [
+   "-tearjerker"
+  ],
+  "309770": [
+   "-tearjerker"
+  ],
+  "555183": [
+   "-tearjerker"
+  ],
+  "535808": [
+   "-tearjerker"
+  ],
+  "197857": [
+   "-tearjerker"
+  ],
+  "1180750": [
+   "-tearjerker"
+  ],
+  "331482": [
+   "tearjerker"
+  ],
+  "9587": [
+   "tearjerker"
+  ],
+  "149229": [
+   "tearjerker",
+   "faith"
+  ],
+  "81182": [
+   "tearjerker",
+   "magic",
+   "family"
+  ],
+  "1028549": [
+   "tearjerker"
+  ],
+  "495003": [
+   "tearjerker"
+  ],
+  "239285": [
+   "tearjerker"
+  ],
+  "1178148": [
+   "tearjerker"
+  ],
+  "1378332": [
+   "tearjerker"
+  ],
+  "1036281": [
+   "tearjerker"
+  ],
+  "508997": [
+   "tearjerker"
+  ],
+  "294828": [
+   "tearjerker"
+  ],
+  "1067114": [
+   "tearjerker"
+  ],
+  "1702771": [
+   "tearjerker"
+  ],
+  "287903": [
+   "-santa"
+  ],
+  "1123093": [
+   "-santa"
+  ],
+  "2334": [
+   "-santa"
+  ],
+  "17037": [
+   "-santa"
+  ],
+  "606117": [
+   "-santa",
+   "-magic"
+  ],
+  "10872": [
+   "-santa"
+  ],
+  "1028547": [
+   "-santa"
+  ],
+  "14645": [
+   "-santa",
+   "grown-ups"
+  ],
+  "489204": [
+   "-santa"
+  ],
+  "744927": [
+   "-santa",
+   "-carol"
+  ],
+  "1361125": [
+   "-santa"
+  ],
+  "249046": [
+   "-santa"
+  ],
+  "29822": [
+   "-santa"
+  ],
+  "30351": [
+   "-santa"
+  ],
+  "431605": [
+   "-santa"
+  ],
+  "102431": [
+   "-santa"
+  ],
+  "762469": [
+   "-santa"
+  ],
+  "479607": [
+   "-santa"
+  ],
+  "549304": [
+   "-santa"
+  ],
+  "421630": [
+   "-santa"
+  ],
+  "1359867": [
+   "-santa"
+  ],
+  "874238": [
+   "-santa"
+  ],
+  "744952": [
+   "-santa"
+  ],
+  "746480": [
+   "-santa"
+  ],
+  "744949": [
+   "-santa"
+  ],
+  "881500": [
+   "-santa"
+  ],
+  "28694": [
+   "-santa"
+  ],
+  "149187": [
+   "-santa"
+  ],
+  "1065242": [
+   "-santa"
+  ],
+  "1175703": [
+   "-santa"
+  ],
+  "1179604": [
+   "-santa"
+  ],
+  "744929": [
+   "-santa"
+  ],
+  "626327": [
+   "-santa"
+  ],
+  "1307631": [
+   "-santa",
+   "lgbtq"
+  ],
+  "82375": [
+   "-santa"
+  ],
+  "426578": [
+   "-santa"
+  ],
+  "1817690": [
+   "-santa"
+  ],
+  "1413988": [
+   "-santa"
+  ],
+  "114680": [
+   "-santa"
+  ],
+  "447211": [
+   "-santa"
+  ],
+  "1408020": [
+   "-santa"
+  ],
+  "102404": [
+   "-santa"
+  ],
+  "1604266": [
+   "-santa"
+  ],
+  "35830": [
+   "-santa"
+  ],
+  "744931": [
+   "-santa"
+  ],
+  "61550": [
+   "-santa"
+  ],
+  "427513": [
+   "-santa"
+  ],
+  "767896": [
+   "santa"
+  ],
+  "881180": [
+   "santa"
+  ],
+  "30059": [
+   "santa"
+  ],
+  "1142164": [
+   "-carol"
+  ],
+  "996806": [
+   "carol"
+  ],
+  "151071": [
+   "carol"
+  ],
+  "86778": [
+   "carol"
+  ],
+  "901544": [
+   "carol"
+  ],
+  "626483": [
+   "carol"
+  ],
+  "1328877": [
+   "carol"
+  ],
+  "874162": [
+   "carol"
+  ],
+  "554288": [
+   "carol"
+  ],
+  "566389": [
+   "carol"
+  ],
+  "1031460": [
+   "-royal"
+  ],
+  "1359243": [
+   "-royal"
+  ],
+  "565918": [
+   "-royal"
+  ],
+  "472449": [
+   "-fake-dating"
+  ],
+  "615665": [
+   "fake-dating"
+  ],
+  "13669": [
+   "fake-dating"
+  ],
+  "70809": [
+   "fake-dating"
+  ],
+  "1028550": [
+   "fake-dating"
+  ],
+  "1359717": [
+   "fake-dating"
+  ],
+  "550655": [
+   "fake-dating"
+  ],
+  "70417": [
+   "fake-dating"
+  ],
+  "1547927": [
+   "fake-dating"
+  ],
+  "1032581": [
+   "fake-dating"
+  ],
+  "243306": [
+   "fake-dating"
+  ],
+  "567324": [
+   "fake-dating"
+  ],
+  "1032489": [
+   "fake-dating"
+  ],
+  "1038157": [
+   "fake-dating"
+  ],
+  "1028544": [
+   "fake-dating"
+  ],
+  "1028176": [
+   "fake-dating"
+  ],
+  "881233": [
+   "fake-dating"
+  ],
+  "13356": [
+   "-swap"
+  ],
+  "485612": [
+   "swap"
+  ],
+  "80663": [
+   "swap"
+  ],
+  "7088": [
+   "swap"
+  ],
+  "1032588": [
+   "swap"
+  ],
+  "773910": [
+   "swap"
+  ],
+  "85348": [
+   "swap"
+  ],
+  "1003352": [
+   "swap"
+  ],
+  "210061": [
+   "swap"
+  ],
+  "727246": [
+   "-time-loop"
+  ],
+  "1185538": [
+   "-time-loop"
+  ],
+  "421758": [
+   "time-loop"
+  ],
+  "239347": [
+   "time-loop"
+  ],
+  "535809": [
+   "time-loop"
+  ],
+  "282848": [
+   "time-loop"
+  ],
+  "613080": [
+   "time-loop"
+  ],
+  "355068": [
+   "-snowed-in"
+  ],
+  "105357": [
+   "-snowed-in"
+  ],
+  "474977": [
+   "snowed-in",
+   "small-town"
+  ],
+  "145018": [
+   "snowed-in",
+   "faith"
+  ],
+  "760556": [
+   "snowed-in"
+  ],
+  "13400": [
+   "-wedding"
+  ],
+  "235662": [
+   "-wedding"
+  ],
+  "149786": [
+   "-wedding",
+   "small-town"
+  ],
+  "79384": [
+   "wedding",
+   "sequel"
+  ],
+  "374251": [
+   "-dogs"
+  ],
+  "748901": [
+   "-dogs"
+  ],
+  "78080": [
+   "dogs"
+  ],
+  "13246": [
+   "dogs"
+  ],
+  "44418": [
+   "dogs"
+  ],
+  "145037": [
+   "dogs"
+  ],
+  "917482": [
+   "dogs"
+  ],
+  "650809": [
+   "dogs"
+  ],
+  "27531": [
+   "-faith"
+  ],
+  "666416": [
+   "-faith"
+  ],
+  "766385": [
+   "-faith"
+  ],
+  "1559980": [
+   "faith"
+  ],
+  "355547": [
+   "faith",
+   "-musical"
+  ],
+  "19490": [
+   "faith",
+   "comedy",
+   "romance"
+  ],
+  "48881": [
+   "faith"
+  ],
+  "759872": [
+   "faith"
+  ],
+  "15216": [
+   "faith"
+  ],
+  "913407": [
+   "faith"
+  ],
+  "309768": [
+   "faith"
+  ],
+  "145840": [
+   "hanukkah"
+  ],
+  "1958": [
+   "lgbtq"
+  ],
+  "1547929": [
+   "lgbtq"
+  ],
+  "1437688": [
+   "lgbtq"
+  ],
+  "673737": [
+   "true-story"
+  ],
+  "178221": [
+   "true-story"
+  ],
+  "190879": [
+   "true-story"
+  ],
+  "1132388": [
+   "true-story"
+  ],
+  "1357356": [
+   "true-story"
+  ],
+  "266796": [
+   "true-story"
+  ],
+  "57860": [
+   "true-story"
+  ],
+  "62952": [
+   "true-story"
+  ],
+  "1132366": [
+   "-sequel"
+  ],
+  "73961": [
+   "sequel"
+  ],
+  "587693": [
+   "sequel"
+  ],
+  "896221": [
+   "sequel"
+  ],
+  "305355": [
+   "sequel",
+   "musical"
+  ],
+  "882096": [
+   "sequel"
+  ],
+  "52752": [
+   "sequel"
+  ],
+  "205868": [
+   "sequel"
+  ],
+  "1192396": [
+   "sequel"
+  ],
+  "627493": [
+   "sequel"
+  ],
+  "369064": [
+   "sequel"
+  ],
+  "147763": [
+   "sequel"
+  ],
+  "347340": [
+   "sequel"
+  ],
+  "876119": [
+   "-magic",
+   "sequel"
+  ],
+  "1037929": [
+   "stop-motion"
+  ],
+  "80529": [
+   "stop-motion"
+  ],
+  "80589": [
+   "stop-motion"
+  ],
+  "947552": [
+   "stop-motion"
+  ],
+  "661187": [
+   "stop-motion"
+  ],
+  "1052933": [
+   "stop-motion"
+  ],
+  "1780060": [
+   "-international"
+  ],
+  "355924": [
+   "-international"
+  ],
+  "162": [
+   "-horror",
+   "-spooky"
+  ],
+  "15749": [
+   "-horror",
+   "thriller",
+   "crime"
+  ],
+  "726653": [
+   "-horror",
+   "-spooky",
+   "thriller"
+  ],
+  "1219483": [
+   "-horror",
+   "mystery",
+   "crime"
+  ],
+  "15167": [
+   "-musical",
+   "magic"
+  ],
+  "13759": [
+   "-musical",
+   "magic"
+  ],
+  "13313": [
+   "musical"
+  ],
+  "77499": [
+   "musical"
+  ],
+  "845781": [
+   "-crime"
+  ],
+  "1403003": [
+   "-small-town"
+  ],
+  "996767": [
+   "-magic"
+  ],
+  "1596426": [
+   "-thriller"
+  ],
+  "431294": [
+   "concert"
+  ],
+  "13767": [
+   "magic"
+  ],
+  "611207": [
+   "magic"
+  ],
+  "874260": [
+   "magic"
+  ],
+  "24696": [
+   "magic"
+  ],
+  "1018403": [
+   "magic"
+  ],
+  "79218": [
+   "comedy"
+  ],
+  "26809": [
+   "comedy"
+  ],
+  "144758": [
+   "comedy"
+  ],
+  "11910": [
+   "comedy"
+  ],
+  "1443151": [
+   "crime"
+  ],
+  "476919": [
+   "crime"
+  ],
+  "1031443": [
+   "mystery"
+  ],
+  "145132": [
+   "western",
+   "drama"
+  ],
+  "1155086": [
+   "small-town",
+   "magic"
+  ],
+  "139455": [
+   "small-town"
+  ],
+  "332325": [
+   "history",
+   "family"
+  ],
+  "50105": [
+   "grown-ups"
   ]
  },
  "facts": {
@@ -1830,6 +2793,1169 @@
    "source": "https://www.tvline.com/2287622/2026-lifetime-christmas-movies-schedule-full-cast-photos-list/",
    "why": "The Toymaker's Christmas Romance: Lifetime premiere Dec 5, 2026; Lifetime's title has no leading 'A'",
    "title": "The Toymaker's Christmas Romance"
+  },
+  "48844": {
+   "premiere": {
+    "date": "2010-11-23",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/The_Search_for_Santa_Paws",
+   "why": "The Search for Santa Paws: Walt Disney Studios Home Entertainment direct-to-DVD/Blu-ray release on Nov 23, 2010; TMDB filed it as theatrical"
+  },
+  "142308": {
+   "premiere": {
+    "date": "2012-11-20",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Santa_Paws_2:_The_Santa_Pups",
+   "why": "Santa Paws 2: The Santa Pups: Walt Disney direct-to-DVD/Blu-ray release on Nov 20, 2012; TMDB filed it as theatrical"
+  },
+  "24833": {
+   "premiere": {
+    "date": "2009-11-24",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Santa_Buddies",
+   "why": "Santa Buddies: Walt Disney direct-to-DVD/Blu-ray release on Nov 24, 2009; TMDB filed it as theatrical"
+  },
+  "73961": {
+   "premiere": {
+    "date": "1998-11-10",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Richie_Rich%27s_Christmas_Wish",
+   "why": "Richie Rich's Christmas Wish: Warner Home Video direct-to-VHS release on Nov 10, 1998; TMDB filed it as theatrical"
+  },
+  "238302": {
+   "premiere": {
+    "date": "2013-11-05",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Saving_Santa",
+   "why": "Saving Santa: Anchor Bay direct-to-video US release on Nov 5, 2013; TMDB filed it as theatrical"
+  },
+  "27318": {
+   "premiere": {
+    "date": "1997-11-18",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Jack_Frost_(1997_film)",
+   "why": "Jack Frost (1997): A-Pix Entertainment direct-to-video release on Nov 18, 1997; TMDB filed it as theatrical"
+  },
+  "353609": {
+   "premiere": {
+    "date": "2015-11-17",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Santa%27s_Little_Helper_(film)",
+   "why": "Santa's Little Helper: WWE Studios / Fox direct-to-DVD release on Nov 17, 2015; TMDB filed it as theatrical"
+  },
+  "13610": {
+   "premiere": {
+    "date": "2008-11-11",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Christmas_Cottage",
+   "why": "Thomas Kinkade's Christmas Cottage: Lionsgate direct-to-DVD release on Nov 11, 2008; TMDB filed it as theatrical"
+  },
+  "12591": {
+   "premiere": {
+    "date": "2005-12-20",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Santa%27s_Slay",
+   "why": "Santa's Slay: Lions Gate Home Entertainment direct-to-DVD US release on Dec 20, 2005; TMDB filed it as theatrical"
+  },
+  "78080": {
+   "premiere": {
+    "date": "2011-11-08",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Beethoven_(franchise)",
+   "why": "Beethoven's Christmas Adventure: Universal Studios Home Entertainment direct-to-DVD release on Nov 8, 2011; TMDB filed it as theatrical"
+  },
+  "77499": {
+   "premiere": {
+    "date": "2011-11-08",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/List_of_Barbie_films",
+   "why": "Barbie: A Perfect Christmas: Universal direct-to-DVD release on Nov 8, 2011; TMDB filed it as theatrical"
+  },
+  "125504": {
+   "premiere": {
+    "date": "2012-10-30",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/A_Christmas_Story_2",
+   "why": "A Christmas Story 2: Warner Premiere direct-to-DVD/Blu-ray release on Oct 30, 2012; TMDB filed it as theatrical"
+  },
+  "43575": {
+   "premiere": {
+    "date": "2001-10-30",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_and_the_Island_of_Misfit_Toys",
+   "why": "Rudolph the Red-Nosed Reindeer & the Island of Misfit Toys: GoodTimes direct-to-VHS/DVD release on Oct 30, 2001; TMDB filed it as theatrical"
+  },
+  "91417": {
+   "premiere": {
+    "date": "2011-11-15",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Dragons:_Gift_of_the_Night_Fury",
+   "why": "Dragons: Gift of the Night Fury: DreamWorks direct-to-DVD/Blu-ray short released Nov 15, 2011; TMDB filed it as theatrical"
+  },
+  "241742": {
+   "premiere": {
+    "date": "2013-10-15",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Alone_for_Christmas",
+   "why": "Alone for Christmas (Bone Alone): The Asylum direct-to-DVD release on Oct 15, 2013; TMDB filed it as theatrical"
+  },
+  "365754": {
+   "premiere": {
+    "date": "2015-11-03",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://www.blu-ray.com/Christmas-Trade/544328/",
+   "why": "Christmas Trade: direct-to-DVD/digital release on Nov 3, 2015; TMDB filed it as theatrical"
+  },
+  "373048": {
+   "premiere": {
+    "date": "2015-12-01",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://theschlockpit.com/2015/12/03/all-through-the-house-2015/",
+   "why": "All Through the House (2015): direct-to-VOD/video slasher released Dec 2015; TMDB filed it as theatrical"
+  },
+  "450545": {
+   "premiere": {
+    "date": "2018-12-04",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "certification": "TV-MA",
+   "source": "https://www.backseatmafia.com/dvd-review-secret-santa/",
+   "why": "Secret Santa (2018): indie horror-comedy released direct to DVD/VOD on Dec 4, 2018 (rated TV-MA on Prime Video US: https://www.primevideo.com/detail/0IIHEANKT3GKP4UFMO7ABPEKBO); TMDB filed it as theatrical with no US rating"
+  },
+  "426576": {
+   "premiere": {
+    "date": "2016-11-15",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Wolfe_Video",
+   "why": "Shared Rooms: Wolfe Video direct-to-DVD/VOD release in Nov 2016; TMDB filed it as theatrical"
+  },
+  "248561": {
+   "premiere": {
+    "date": "2013-11-01",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "certification": "NR",
+   "source": "https://www.blu-ray.com/Krampus-The-Christmas-Devil/373642/",
+   "why": "Krampus: The Christmas Devil: unrated direct-to-DVD release in Nov 2013; TMDB wrongly tagged it NC-17 and theatrical"
+  },
+  "489420": {
+   "premiere": {
+    "date": "2017-12-12",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://modernhorrors.com/mr-mrs-claus-naughty-upon-time-christmas-trailer/",
+   "why": "Once Upon a Time at Christmas: Blue Fox Entertainment direct-to-DVD/VOD release on Dec 12, 2017; TMDB filed it as theatrical"
+  },
+  "1372857": {
+   "premiere": {
+    "date": "1956-12-23",
+    "how": "tv",
+    "where": "CBS"
+   },
+   "release": "tv",
+   "source": "https://cometoverhollywood.com/2016/12/12/musical-monday-general-electric-theater-presents-a-child-is-born-1955/",
+   "why": "A Child Is Born (1956): General Electric Theater TV broadcast on CBS, not a theatrical feature"
+  },
+  "834001": {
+   "year": 1995,
+   "certification": "TV-G",
+   "premiere": {
+    "date": "1995-12-01",
+    "how": "tv",
+    "where": null
+   },
+   "release": "tv",
+   "source": "https://tubitv.com/movies/564293/nutcracker-on-ice",
+   "why": "Nutcracker on Ice: 1995 TV-G figure-skating television special; TMDB had no year and misfiled a later theatrical date"
+  },
+  "1192396": {
+   "premiere": {
+    "date": "2023-12-12",
+    "how": "theaters",
+    "where": null
+   },
+   "release": "theatrical",
+   "source": "https://www.fathomentertainment.com/news/tickets-on-sale-today-nov-20-for-christmas-with-the-chosen-holy-night-in-theaters-nationwide-and-in-canada-dec-12-17/",
+   "why": "Christmas with The Chosen: Holy Night: Fathom Events nationwide US theatrical release Dec 12-17, 2023"
+  },
+  "127916": {
+   "premiere": {
+    "date": "2012-12-07",
+    "how": "theaters",
+    "where": null
+   },
+   "release": "theatrical",
+   "source": "https://en.wikipedia.org/wiki/The_Fitzgerald_Family_Christmas",
+   "why": "The Fitzgerald Family Christmas: Edward Burns indie film released theatrically in the US by Tribeca Film on Dec 7, 2012"
+  },
+  "13188": {
+   "premiere": {
+    "date": "1951-11-28",
+    "how": "theaters",
+    "where": null
+   },
+   "release": "theatrical",
+   "source": "https://en.wikipedia.org/wiki/Scrooge_(1951_film)",
+   "why": "Scrooge (1951): classic British theatrical release (opened in US cinemas Nov 28, 1951 as A Christmas Carol); TMDB had a later TV/re-release date"
+  },
+  "13368": {
+   "premiere": {
+    "date": "1954-10-14",
+    "how": "theaters",
+    "where": null
+   },
+   "source": "https://en.wikipedia.org/wiki/White_Christmas_(film)",
+   "why": "White Christmas (1954): Paramount theatrical premiere on Oct 14, 1954; TMDB had a 2024 re-release date in premiere"
+  },
+  "21865": {
+   "year": 1997,
+   "premiere": {
+    "date": "1997-12-13",
+    "how": "tv",
+    "where": "ABC"
+   },
+   "source": "https://en.wikipedia.org/wiki/Santa_vs._the_Snowman_3D",
+   "why": "Santa vs. the Snowman: original animated special premiered on ABC on Dec 13, 1997; TMDB used the 2002 IMAX 3D re-release year"
+  },
+  "753926": {
+   "year": 2020,
+   "source": "https://screen-connections.com/2021/01/12/toys-of-terror-trailer-release-details/",
+   "why": "Toys of Terror: Warner Bros. Home Entertainment released digitally on Oct 27, 2020; TMDB used the Jan 2021 DVD date"
+  },
+  "81330": {
+   "year": 2011,
+   "premiere": {
+    "date": "2011-11-27",
+    "how": "tv",
+    "where": "ABC Family"
+   },
+   "source": "https://en.wikipedia.org/wiki/Desperately_Seeking_Santa",
+   "why": "Desperately Seeking Santa: premiered on ABC Family on Nov 27, 2011; TMDB had 2012"
+  },
+  "52268": {
+   "year": 2010,
+   "release_date": "2010-11-28",
+   "premiere": {
+    "date": "2010-11-28",
+    "how": "tv",
+    "where": "ABC Family"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Dog_Who_Saved_Christmas_Vacation",
+   "why": "The Dog Who Saved Christmas Vacation: premiered on ABC Family on Nov 28, 2010; TMDB had 2013"
+  },
+  "1547917": {
+   "year": 2025,
+   "certification": "TV-G",
+   "source": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA037964/melt-my-heart-this-christmas",
+   "why": "Melt My Heart This Christmas: 2025 Hallmark Channel TV-G Countdown to Christmas premiere; TMDB had 2026"
+  },
+  "1132388": {
+   "year": 2023,
+   "certification": "TV-G",
+   "source": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036944/a-world-record-christmas",
+   "why": "A World Record Christmas: 2023 Hallmark Movies & Mysteries TV-G premiere; TMDB had 2025"
+  },
+  "242555": {
+   "year": 2013,
+   "source": "https://en.wikipedia.org/wiki/25_Days_of_Christmas",
+   "why": "Holidaze: premiered on ABC Family during 25 Days of Christmas in Dec 2013; TMDB had 2014"
+  },
+  "416011": {
+   "year": 1969,
+   "source": "https://en.wikipedia.org/wiki/Jane_Wagner",
+   "why": "J.T.: Peabody-winning CBS Children's Hour special aired Dec 13, 1969; TMDB had 1971"
+  },
+  "510030": {
+   "year": 1994,
+   "source": "https://www.solsticemovie.com/25th-anniversary",
+   "why": "Solstice: indie film originally released in 1994 (25th anniversary in 2019); TMDB had a 2018 re-release year"
+  },
+  "552365": {
+   "year": 2020,
+   "source": "https://en.wikipedia.org/wiki/Lina_from_Lima",
+   "why": "Lina from Lima: premiered 2019/2020 in Chile/festivals (2020 commercial release); TMDB had 2022"
+  },
+  "429275": {
+   "year": 2006,
+   "source": "https://www.dvdtalk.com/reviews/review/24987",
+   "why": "Mickey Mouse Clubhouse: Mickey Saves Santa: 2006 Disney Channel episode/DVD release; TMDB had 2013"
+  },
+  "178221": {
+   "year": 2012,
+   "certification": "TV-G",
+   "source": "https://en.wikipedia.org/wiki/Christian_Vuissa",
+   "why": "Silent Night (BYUtv): 2012 historical TV film by Christian Vuissa (rated TV-G on BYUtv: https://www.byutv.org/silent-night); TMDB had 2013"
+  },
+  "241999": {
+   "year": 2012,
+   "source": "https://en.wikipedia.org/wiki/Travis_Van_Winkle",
+   "why": "A Star for Christmas: premiered on ION Television in Dec 2012; TMDB had 2013"
+  },
+  "1015539": {
+   "year": 2023,
+   "certification": "TV-MA",
+   "source": "https://tubitv.com/movies/100025182/santastein",
+   "why": "Santastein: 2023 horror-comedy rated TV-MA on Tubi; TMDB had 2024 and no US rating"
+  },
+  "1032588": {
+   "year": 2023,
+   "premiere": {
+    "date": "2023-07-08",
+    "how": "tv",
+    "where": "Great American Family"
+   },
+   "source": "https://www.greatamericanfamily.com/2023/06/01/great-american-christmas-in-july-returns-june-30-with-around-the-clock-holiday-films-and-the-world-premiere-of-a-belgian-chocolate-christmas/",
+   "why": "A Belgian Chocolate Christmas: Great American Family world premiere on Jul 8, 2023; TMDB had 2022"
+  },
+  "562466": {
+   "year": 2017,
+   "source": "https://www.tvinsider.com/show/christmas-on-the-coast/",
+   "why": "Christmas on the Coast: INSP Films 2017 holiday movie; TMDB used the 2018 UPtv airing year"
+  },
+  "653765": {
+   "certification": "TV-MA",
+   "source": "https://www.disneyplus.com/browse/entity-dae23d5d-3f1c-4597-890c-4f17ca99cc0a",
+   "why": "A Nasty Piece of Work (Into the Dark): rated TV-MA on Hulu/Disney+ US; TMDB had no US rating"
+  },
+  "765123": {
+   "certification": "TV-MA",
+   "source": "https://www.metacritic.com/movie/christmas-crossfire/",
+   "why": "Christmas Crossfire (Wir können nicht anders): Netflix US rated TV-MA; TMDB had no US rating"
+  },
+  "485504": {
+   "certification": "TV-MA",
+   "source": "https://www.netflix.com/title/80178974",
+   "why": "El Camino Christmas: Netflix US rated TV-MA; TMDB had no US rating"
+  },
+  "1051909": {
+   "certification": "TV-MA",
+   "source": "https://www.paramountplus.com/movies/video/mcd9xnYz5e9u350mHVGFB7u3pM2Q1P4u/",
+   "why": "Reno 911!: It's a Wonderful Heist: Paramount+ US rated TV-MA; TMDB had no US rating"
+  },
+  "56830": {
+   "certification": "R",
+   "source": "http://www.thefilmfile.com/reviews/j/96_johns.htm",
+   "why": "Johns (1996): MPAA rated R for strong language, violence, drug use and sexuality; TMDB had no US rating"
+  },
+  "40154": {
+   "certification": "R",
+   "source": "https://www.blu-ray.com/movies/A-Midwinters-Tale-Blu-ray/348340/",
+   "why": "In the Bleak Midwinter (A Midwinter's Tale): MPAA rated R; TMDB had no US rating"
+  },
+  "888652": {
+   "certification": "TV-MA",
+   "source": "https://tv.apple.com/us/movie/twas-the-fight-before-christmas/umc.cmc.lvpflyaolcrevsfje3rt5l6p",
+   "why": "'Twas the Fight Before Christmas: Apple TV+ US rated TV-MA; TMDB had no US rating"
+  },
+  "149722": {
+   "certification": "TV-14",
+   "source": "https://www.rottentomatoes.com/m/the_12_disasters_of_christmas",
+   "why": "The 12 Disasters of Christmas: Syfy TV movie rated TV-14; TMDB wrongly had R (triggering grown-ups)"
+  },
+  "144097": {
+   "certification": "TV-G",
+   "source": "https://www.netflix.com/title/70223492",
+   "why": "All I Want for Christmas (2007): Hallmark TV movie rated TV-G; TMDB had no US rating"
+  },
+  "144253": {
+   "certification": "TV-PG",
+   "source": "https://www.rottentomatoes.com/m/christmas_in_canaan",
+   "why": "Christmas in Canaan: Hallmark Channel movie rated TV-PG; TMDB had no US rating"
+  },
+  "137475": {
+   "certification": "TV-PG",
+   "source": "https://www.primevideo.com/detail/0NYL4R159AY2R2PJ3WPD5M4NY9",
+   "why": "3 Holiday Tails: Hallmark TV movie rated TV-PG on Prime Video US; TMDB had no US rating"
+  },
+  "149490": {
+   "certification": "TV-14",
+   "source": "https://www.mylifetime.com/movies/all-about-christmas-eve",
+   "why": "All About Christmas Eve: Lifetime official page rates it TV-14; TMDB had no US rating"
+  },
+  "367543": {
+   "certification": "TV-PG",
+   "source": "https://www.rottentomatoes.com/m/wish_upon_a_christmas",
+   "why": "Wish Upon a Christmas: Lifetime TV movie rated TV-PG; TMDB had no US rating"
+  },
+  "30278": {
+   "certification": "PG",
+   "source": "https://www.wikidata.org/wiki/Q840983",
+   "why": "Comfort and Joy (1984): Bill Forsyth film is MPAA rated PG (certificate #27343); TMDB wrongly listed R"
+  },
+  "1053419": {
+   "certification": "TV-MA",
+   "source": "https://www.netflix.com/title/81517307",
+   "why": "A Not So Merry Christmas (Reviviendo la Navidad): Netflix US rated TV-MA; TMDB wrongly had PG-13"
+  },
+  "159802": {
+   "certification": "TV-14",
+   "source": "https://www.netflix.com/title/70210827",
+   "why": "Shadow Island Mysteries: The Last Christmas: Hallmark Movie Channel mystery rated TV-14; TMDB had no US rating"
+  },
+  "26934": {
+   "certification": "TV-PG",
+   "source": "https://www.rottentomatoes.com/m/christmas_visitor",
+   "why": "A Christmas Visitor: Hallmark Channel TV drama rated TV-PG; TMDB wrongly had PG-13"
+  },
+  "367544": {
+   "certification": "TV-PG",
+   "source": "https://www.rottentomatoes.com/m/the_spirit_of_christmas_2015",
+   "why": "The Spirit of Christmas (2015): Lifetime TV movie rated TV-PG; TMDB wrongly had PG-13"
+  },
+  "1358820": {
+   "certification": "TV-14",
+   "source": "https://www.netflix.com/title/81912861",
+   "why": "A Nonsense Christmas with Sabrina Carpenter: Netflix US rated TV-14; TMDB had no US rating"
+  },
+  "1050266": {
+   "certification": "TV-MA",
+   "source": "https://www.netflix.com/title/81629025",
+   "why": "Who Killed Santa? A Murderville Murder Mystery: Netflix US rated TV-MA; TMDB had no US rating"
+  },
+  "656968": {
+   "certification": "TV-MA",
+   "source": "https://www.tvguide.com/tvshows/a-christmas-carol/cast/1060522963/",
+   "why": "FX's A Christmas Carol (2019): FX/BBC miniseries rated TV-MA; TMDB had no US rating"
+  },
+  "1031046": {
+   "certification": "TV-14",
+   "source": "https://www.tvinsider.com/show/steppin-into-the-holiday/",
+   "why": "Steppin' into the Holiday: Lifetime TV movie rated TV-14 on TV Insider; TMDB wrongly had G"
+  },
+  "144256": {
+   "premiere": {
+    "date": "2010-12-04",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_Hallmark_Channel_Original_Movies_(2010s)",
+   "why": "Farewell Mr. Kringle: Hallmark Channel Original Movie premiere on Dec 4, 2010; TMDB omitted the network"
+  },
+  "81416": {
+   "premiere": {
+    "date": "2011-12-10",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_Hallmark_Channel_Original_Movies_(2010s)",
+   "why": "Annie Claus Is Coming to Town: Hallmark Channel Original Movie premiere on Dec 10, 2011; TMDB omitted the network"
+  },
+  "363476": {
+   "premiere": {
+    "date": "2015-11-08",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_Hallmark_Channel_Original_Movies_(2010s)",
+   "why": "Charming Christmas: Hallmark Channel Original Movie premiere on Nov 8, 2015; TMDB omitted the network"
+  },
+  "80589": {
+   "premiere": {
+    "date": "2011-11-25",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "source": "https://en.wikipedia.org/wiki/Jingle_All_the_Way_(2011_film)",
+   "why": "Jingle All the Way (2011): Hallmark Channel stop-motion special premiered Nov 25, 2011; TMDB omitted the network"
+  },
+  "146405": {
+   "premiere": {
+    "date": "1999-12-12",
+    "how": "tv",
+    "where": "CBS"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Season_for_Miracles",
+   "why": "A Season for Miracles: Hallmark Hall of Fame 201st presentation aired on CBS Dec 12, 1999 (Hallmark shelf via curation)"
+  },
+  "17639": {
+   "premiere": {
+    "date": "2002-12-11",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "source": "https://www.tvline.com/2334575/earliest-hallmark-christmas-movies-world-war-2-drama-silent-night-linda-hamilton/",
+   "why": "Silent Night (2002): Hallmark Channel original WWII drama premiered Dec 11, 2002; TMDB omitted the network"
+  },
+  "777361": {
+   "premiere": {
+    "date": "1977-12-16",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_Hallmark_Hall_of_Fame_episodes",
+   "why": "Have I Got a Christmas for You: Hallmark Hall of Fame presentation aired on NBC Dec 16, 1977"
+  },
+  "620667": {
+   "premiere": {
+    "date": "1958-12-14",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_Hallmark_Hall_of_Fame_episodes",
+   "why": "The Christmas Tree (1958): Hallmark Hall of Fame presentation aired on NBC Dec 14, 1958"
+  },
+  "667247": {
+   "premiere": {
+    "date": "1951-12-24",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_Hallmark_Hall_of_Fame_episodes",
+   "why": "Amahl and the Night Visitors (1951): inaugural Hallmark Hall of Fame live broadcast on NBC Dec 24, 1951; fixes truncated TMDB note"
+  },
+  "1028541": {
+   "premiere": {
+    "date": "2022-11-19",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "source": "https://en.wikipedia.org/wiki/Three_Wise_Men_and_a_Baby",
+   "why": "Three Wise Men and a Baby: Hallmark Channel Countdown to Christmas premiere on Nov 19, 2022; TMDB had no premiere record"
+  },
+  "744955": {
+   "premiere": {
+    "date": "2020-12-18",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/christmas-on-the-menu",
+   "why": "Christmas on the Menu: Lifetime original movie rated TV-PG; TMDB misfiled its premiere note as Hallmark Movie"
+  },
+  "69016": {
+   "premiere": {
+    "date": "2004-12-06",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "certification": "TV-PG",
+   "source": "https://www.primevideo.com/detail/0OWMSVDHWBP4Y72D2S5S4FSAT9",
+   "why": "Eve's Christmas: Lifetime original movie rated TV-PG (premiered Dec 6, 2004); TMDB wrongly attributed it to Hallmark"
+  },
+  "81307": {
+   "premiere": {
+    "date": "2000-12-17",
+    "how": "tv",
+    "where": "CBS"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Secret",
+   "why": "The Christmas Secret (Flight of the Reindeer): CBS original TV film premiered Dec 17, 2000 (not Hallmark Channel or Hall of Fame)"
+  },
+  "79987": {
+   "premiere": {
+    "date": "2011-10-11",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://www.blu-ray.com/Christmas-Lodge/142633/",
+   "why": "Christmas Lodge: indie faith film released direct to DVD on Oct 11, 2011; not a Hallmark original"
+  },
+  "1394389": {
+   "premiere": {
+    "date": "2024-12-14",
+    "how": "streaming",
+    "where": null
+   },
+   "release": "streaming",
+   "source": "https://www.tvguide.com/news/hallmark-christmas-movie-calendar-2024-the-full-schedule/",
+   "why": "A Jar Full of Christmas: Gemelli Films indie romance; Dec 14, 2024 on Hallmark Channel was The Santa Class, not this film"
+  },
+  "1369064": {
+   "premiere": {
+    "date": "2024-12-21",
+    "how": "tv",
+    "where": null
+   },
+   "source": "https://www.tvguide.com/news/hallmark-christmas-movie-calendar-2024-the-full-schedule/",
+   "why": "A Christmas in New Hope: indie holiday movie not on Hallmark's 2024 schedule (Dec 21, 2024 on Hallmark was Happy Howlidays)"
+  },
+  "82378": {
+   "premiere": {
+    "date": "1997-12-08",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "source": "https://en.wikipedia.org/wiki/On_the_2nd_Day_of_Christmas",
+   "why": "On the 2nd Day of Christmas: Lifetime original TV movie premiered Dec 8, 1997; TMDB omitted the network"
+  },
+  "150015": {
+   "premiere": {
+    "date": "2012-11-25",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/love-at-the-christmas-table",
+   "why": "Love at the Christmas Table: Lifetime original movie rated TV-PG, premiered Nov 25, 2012"
+  },
+  "150657": {
+   "premiere": {
+    "date": "2012-12-15",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "source": "https://en.wikipedia.org/wiki/Lucas_Bryant",
+   "why": "Merry In-Laws: Lifetime original movie premiered Dec 15, 2012; TMDB omitted the network"
+  },
+  "744927": {
+   "premiere": {
+    "date": "2020-10-30",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/a-crafty-christmas-romance",
+   "why": "A Crafty Christmas Romance: Lifetime original movie rated TV-PG, premiered Oct 30, 2020"
+  },
+  "764104": {
+   "premiere": {
+    "date": "2020-12-04",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "source": "https://www.tvinsider.com/973790/what-to-watch-friday-december-4/",
+   "why": "Too Close for Christmas: Lifetime original movie premiered Dec 4, 2020; TMDB omitted the network"
+  },
+  "993030": {
+   "premiere": {
+    "date": "2022-11-20",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/christmas-plus-one",
+   "why": "Christmas Plus One: Lifetime original movie rated TV-PG, premiered Nov 20, 2022"
+  },
+  "1580225": {
+   "premiere": {
+    "date": "2025-11-28",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/a-firefighters-christmas-calendar",
+   "why": "A Firefighter's Christmas Calendar: Lifetime original movie rated TV-PG, premiered Nov 28, 2025"
+  },
+  "77848": {
+   "premiere": {
+    "date": "2006-12-11",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "certification": "TV-PG",
+   "source": "https://www.blu-ray.com/Under-the-Mistletoe/1497470/",
+   "why": "Under the Mistletoe (2006): Lifetime TV movie rated TV-PG, premiered Dec 11, 2006"
+  },
+  "42854": {
+   "premiere": {
+    "date": "2008-12-21",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "source": "https://www.rottentomatoes.com/celebrity/caia_coley",
+   "why": "Will You Merry Me?: Lifetime original TV movie premiered Dec 21, 2008; TMDB omitted the network"
+  },
+  "36494": {
+   "premiere": {
+    "date": "1996-12-09",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "source": "https://www.mainliningchristmas.com/2025/11/a-different-kind-of-christmas-1996.html",
+   "why": "A Different Kind of Christmas (1996): Lifetime original TV movie premiered Dec 9, 1996"
+  },
+  "1152738": {
+   "premiere": {
+    "date": "2024-10-19",
+    "how": "tv",
+    "where": "Great American Family"
+   },
+   "source": "https://www.tvinsider.com/1152435/great-american-family-schedule-2024-christmas-movies-lineup/",
+   "why": "A Vintage Christmas: Great American Family 2024 Christmas lineup premiere on Oct 19, 2024"
+  },
+  "1131992": {
+   "premiere": {
+    "date": "2024-11-24",
+    "how": "tv",
+    "where": "Great American Family"
+   },
+   "source": "https://www.tvinsider.com/1152435/great-american-family-schedule-2024-christmas-movies-lineup/",
+   "why": "A Little Women's Christmas: Great American Family 2024 Christmas lineup premiere on Nov 24, 2024"
+  },
+  "1142366": {
+   "premiere": {
+    "date": "2024-12-21",
+    "how": "tv",
+    "where": "Great American Family"
+   },
+   "source": "https://www.tvinsider.com/1152435/great-american-family-schedule-2024-christmas-movies-lineup/",
+   "why": "Get Him Back for Christmas: Great American Family 2024 Christmas lineup premiere on Dec 21, 2024"
+  },
+  "1129782": {
+   "premiere": {
+    "date": "2025-11-16",
+    "how": "tv",
+    "where": "Great American Family"
+   },
+   "source": "https://www.tvguide.com/news/great-american-family-christmas-movie-calendar-2025-the-full-schedule/",
+   "why": "A Christmas Spark (2025): Great American Family 2025 schedule premiere on Nov 16, 2025"
+  },
+  "1463182": {
+   "premiere": {
+    "date": "2025-10-11",
+    "how": "tv",
+    "where": "Great American Family"
+   },
+   "source": "https://www.tvguide.com/news/great-american-family-christmas-movie-calendar-2025-the-full-schedule/",
+   "why": "A Wisconsin Christmas Pie: Great American Family 2025 schedule premiere on Oct 11, 2025"
+  },
+  "1535440": {
+   "premiere": {
+    "date": "2025-10-18",
+    "how": "tv",
+    "where": "Great American Family"
+   },
+   "source": "https://www.tvguide.com/news/great-american-family-christmas-movie-calendar-2025-the-full-schedule/",
+   "why": "A Royal Icing Christmas: Great American Family 2025 schedule premiere on Oct 18, 2025"
+  },
+  "1106722": {
+   "premiere": {
+    "date": "2023-12-16",
+    "how": "tv",
+    "where": "Great American Family"
+   },
+   "source": "https://www.greatamericanfamily.com/movie/christmas-in-maple-hills/",
+   "why": "Christmas in Maple Hills: Great American Family original movie premiered Dec 16, 2023"
+  },
+  "531438": {
+   "premiere": {
+    "date": "2019-11-01",
+    "how": "streaming",
+    "where": "Netflix"
+   },
+   "source": "https://en.wikipedia.org/wiki/Holiday_in_the_Wild",
+   "why": "Holiday in the Wild: Netflix Original film premiered Nov 1, 2019; TMDB omitted Netflix in premiere.where"
+  },
+  "567141": {
+   "premiere": {
+    "date": "2018-12-07",
+    "how": "streaming",
+    "where": "Netflix"
+   },
+   "source": "https://en.wikipedia.org/wiki/Super_Monsters",
+   "why": "Super Monsters and the Wish Star: Netflix Original children's special premiered Dec 7, 2018"
+  },
+  "755339": {
+   "premiere": {
+    "date": "2020-12-03",
+    "how": "streaming",
+    "where": "Netflix"
+   },
+   "source": "https://en.wikipedia.org/wiki/Just_Another_Christmas",
+   "why": "Just Another Christmas (Tudo Bem no Natal Que Vem): Netflix Original Brazilian film premiered Dec 3, 2020"
+  },
+  "643058": {
+   "premiere": {
+    "date": "2018-12-20",
+    "how": "streaming",
+    "where": "Netflix"
+   },
+   "source": "https://en.wikipedia.org/wiki/Aggretsuko",
+   "why": "Aggretsuko: We Wish You a Metal Christmas: Netflix Original anime special premiered Dec 20, 2018"
+  },
+  "563766": {
+   "premiere": {
+    "date": "2018-12-07",
+    "how": "streaming",
+    "where": "Netflix"
+   },
+   "certification": "TV-14",
+   "source": "https://www.netflix.com/title/81016408",
+   "why": "5 Star Christmas (Natale a 5 stelle): Netflix Original Italian comedy rated TV-14, premiered Dec 7, 2018"
+  },
+  "774259": {
+   "premiere": {
+    "date": "2020-12-17",
+    "how": "streaming",
+    "where": "Netflix"
+   },
+   "release": "streaming",
+   "certification": "TV-14",
+   "source": "https://www.netflix.com/title/81311782",
+   "why": "An Unremarkable Christmas (El mesero / Chichipatos Christmas special): Netflix Original rated TV-14, premiered Dec 17, 2020"
+  },
+  "1560148": {
+   "premiere": {
+    "date": "2025-12-25",
+    "how": "theaters",
+    "where": null
+   },
+   "release": "theatrical",
+   "source": "https://en.wikipedia.org/wiki/Rekonek",
+   "why": "Rekonek: Philippine Metro Manila Film Festival theatrical release on Dec 25, 2025; Netflix was only its later 2026 streaming window"
+  },
+  "1398264": {
+   "premiere": {
+    "date": "2024-12-14",
+    "how": "tv",
+    "where": "BBC Two"
+   },
+   "release": "tv",
+   "source": "https://www.theguardian.com/tv-and-radio/2024/dec/14/wham-last-christmas-unwrapped-review-special-tv-to-give-your-heart-to",
+   "why": "Wham!: Last Christmas Unwrapped: BBC Two documentary premiered Dec 14, 2024 in the UK before Netflix US streaming"
+  },
+  "550385": {
+   "premiere": {
+    "date": "2018-11-18",
+    "how": "tv",
+    "where": "UPtv"
+   },
+   "release": "tv",
+   "source": "https://www.tvinsider.com/show/christmas-with-a-view/",
+   "why": "Christmas with a View: UPtv TV movie premiere (not a Netflix Original; Netflix acquired streaming rights later)"
+  },
+  "252539": {
+   "premiere": {
+    "date": "1973-12-14",
+    "how": "tv",
+    "where": "CBS"
+   },
+   "source": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street_(1973_film)",
+   "why": "Miracle on 34th Street (1973): CBS TV movie premiered Dec 14, 1973"
+  },
+  "150670": {
+   "premiere": {
+    "date": "2012-12-09",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://en.wikipedia.org/wiki/Catherine_Hicks",
+   "why": "A Christmas Wedding Date: ION Television original holiday movie premiered Dec 9, 2012"
+  },
+  "249043": {
+   "premiere": {
+    "date": "2013-12-08",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Ion_Television",
+   "why": "A Snow Globe Christmas: ION Television original holiday movie premiered Dec 8, 2013"
+  },
+  "245792": {
+   "premiere": {
+    "date": "2013-11-30",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Ion_Television",
+   "why": "Holiday Road Trip: ION Television original holiday movie premiered Nov 30, 2013"
+  },
+  "426808": {
+   "premiere": {
+    "date": "2016-12-17",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Ion_Television",
+   "why": "A Firehouse Christmas: ION Television original holiday movie premiered Dec 17, 2016"
+  },
+  "488067": {
+   "premiere": {
+    "date": "2017-12-17",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Ion_Television",
+   "why": "A Christmas Cruise: ION Television original holiday movie premiered Dec 17, 2017"
+  },
+  "488925": {
+   "premiere": {
+    "date": "2017-12-10",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Ion_Television",
+   "why": "A Christmas Solo: ION Television original holiday movie premiered Dec 10, 2017"
+  },
+  "654766": {
+   "premiere": {
+    "date": "2019-12-08",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://www.globenewswire.com/news-release/2019/10/28/1936153/0/en/ion-television-is-your-home-for-the-holidays-with-six-all-new-movie-premieres.html",
+   "why": "A Christmas Princess: ION Television 2019 original holiday movie premiered Dec 8, 2019"
+  },
+  "748898": {
+   "premiere": {
+    "date": "2020-12-06",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://www.globenewswire.com/news-release/2020/09/14/2092921/0/en/ion-television-is-your-home-for-the-holidays-with-four-all-new-movie-premieres.html",
+   "why": "A Christmas Exchange: ION Television 2020 original holiday movie premiered Dec 6, 2020"
+  },
+  "748897": {
+   "premiere": {
+    "date": "2020-11-29",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://www.globenewswire.com/news-release/2020/09/14/2092921/0/en/ion-television-is-your-home-for-the-holidays-with-four-all-new-movie-premieres.html",
+   "why": "The Christmas Sitters: ION Television 2020 original holiday movie premiered Nov 29, 2020"
+  },
+  "428119": {
+   "premiere": {
+    "date": "2016-11-27",
+    "how": "tv",
+    "where": "UPtv"
+   },
+   "source": "https://www.tvinsider.com/show/the-rooftop-christmas-tree/",
+   "why": "The Rooftop Christmas Tree: UPtv original holiday movie premiered Nov 27, 2016"
+  },
+  "854146": {
+   "premiere": {
+    "date": "2021-11-14",
+    "how": "tv",
+    "where": "UPtv"
+   },
+   "source": "https://www.tvinsider.com/show/the-picture-of-christmas/",
+   "why": "The Picture of Christmas: UPtv original holiday movie premiered Nov 14, 2021"
+  },
+  "1161980": {
+   "premiere": {
+    "date": "2024-11-10",
+    "how": "tv",
+    "where": "UPtv"
+   },
+   "source": "https://press.upentertainment.com/uptvs-most-uplifting-christmas-ever-returns-november-1/",
+   "why": "A Very English Christmas: UPtv 2024 holiday lineup premiere on Nov 10, 2024"
+  },
+  "1157181": {
+   "premiere": {
+    "date": "2024-11-17",
+    "how": "tv",
+    "where": "UPtv"
+   },
+   "source": "https://press.upentertainment.com/uptvs-most-uplifting-christmas-ever-returns-november-1/",
+   "why": "The Case of the Christmas Diamond: UPtv 2024 holiday lineup premiere on Nov 17, 2024"
+  },
+  "1838810": {
+   "premiere": {
+    "date": "2025-11-01",
+    "how": "tv",
+    "where": "UPtv"
+   },
+   "certification": "TV-PG",
+   "source": "https://my.upfaithandfamily.com/a-snowflake-christmas",
+   "why": "A Snowflake Christmas: UPtv / UP Faith & Family original holiday movie rated TV-PG"
+  },
+  "1807995": {
+   "premiere": {
+    "date": "2026-11-13",
+    "how": "streaming",
+    "where": "Hulu"
+   },
+   "source": "https://press.hulu.com/schedule/november-2026/",
+   "why": "A Royal Christmas Proposal: Hulu streaming premiere listed on Hulu's Nov 2026 press schedule"
+  },
+  "847463": {
+   "premiere": {
+    "date": "2021-06-18",
+    "how": "streaming",
+    "where": "Tubi"
+   },
+   "source": "https://www.fox5ny.com/news/tubi-originals-holiday-most-wanted-santa-the-secrets-of-christmas-revealed",
+   "why": "Most Wanted Santa: Tubi Original holiday film premiered on Tubi in 2021"
+  },
+  "82375": {
+   "premiere": {
+    "date": "1997-12-01",
+    "how": "tv",
+    "where": "The Family Channel"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_List",
+   "why": "The Christmas List (1997): premiered on The Family Channel on Dec 1, 1997"
+  },
+  "631705": {
+   "premiere": {
+    "date": "2019-12-01",
+    "how": "tv",
+    "where": "BYUtv"
+   },
+   "source": "https://en.wikipedia.org/wiki/Christmas_Jars",
+   "why": "Christmas Jars: BYUtv original TV film premiered Dec 1, 2019 (after Fathom screening)"
+  },
+  "770323": {
+   "premiere": {
+    "date": "2020-12-06",
+    "how": "tv",
+    "where": "Bounce TV"
+   },
+   "source": "https://www.tvinsider.com/show/marry-me-this-christmas/",
+   "why": "Marry Me This Christmas: Bounce TV original holiday romance"
+  },
+  "1029231": {
+   "premiere": {
+    "date": "2022-12-16",
+    "how": "streaming",
+    "where": "Tello Films"
+   },
+   "source": "https://www.tellofilms.com/products/merry-gay-movie",
+   "why": "Merry & Gay: Tello Films original streaming holiday romance"
+  },
+  "1035919": {
+   "premiere": {
+    "date": "2022-12-04",
+    "how": "tv",
+    "where": "TV One"
+   },
+   "source": "https://www.thechurchsagharbor.org/event-calendar/sixth-annual-celebrating-creatives-of-color",
+   "why": "We Are Family (2022): TV One original holiday movie"
+  },
+  "31066": {
+   "premiere": {
+    "date": "2002-12-01",
+    "how": "tv",
+    "where": "TBS"
+   },
+   "source": "https://www.tvinsider.com/people/aleks-paunovic/",
+   "why": "Christmas Rush (2002): TBS original TV action movie; fixes garbage TMDB premiere.where ('TV-14-LV')"
+  },
+  "13760": {
+   "premiere": {
+    "date": "1977-12-16",
+    "how": "tv",
+    "where": "CBS"
+   },
+   "source": "https://www.paleycenter.org/collection/item?item=T%3A09233",
+   "why": "The Nutcracker (1977 Baryshnikov): CBS television special aired Dec 16, 1977; fixes garbage TMDB premiere.where ('Source: IMDb')"
+  },
+  "144758": {
+   "premiere": {
+    "date": "2004-12-14",
+    "how": "tv",
+    "where": "A&E"
+   },
+   "source": "https://en.wikipedia.org/wiki/Karroll%27s_Christmas",
+   "why": "Karroll's Christmas: A&E original TV movie premiered Dec 14, 2004; TMDB wrongly listed FOX"
+  },
+  "239346": {
+   "premiere": {
+    "date": "2013-12-11",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "source": "https://en.wikipedia.org/wiki/Kelly_Clarkson%27s_Cautionary_Christmas_Music_Tale",
+   "why": "Kelly Clarkson's Cautionary Christmas Music Tale: NBC television special aired Dec 11, 2013"
+  },
+  "18846": {
+   "premiere": {
+    "date": "1968-12-19",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Little_Drummer_Boy_(TV_special)",
+   "why": "The Little Drummer Boy (1968): Rankin/Bass special premiered on NBC Dec 19, 1968; fixes truncated TMDB note"
+  },
+  "59191": {
+   "premiere": {
+    "date": "2003-11-22",
+    "how": "tv",
+    "where": "ABC"
+   },
+   "source": "https://en.wikipedia.org/wiki/Eloise_at_Christmastime",
+   "why": "Eloise at Christmastime: premiered on ABC's The Wonderful World of Disney on Nov 22, 2003; fixes truncated TMDB note"
+  },
+  "25472": {
+   "premiere": {
+    "date": "2009-11-17",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "release": "tv",
+   "source": "https://en.wikipedia.org/wiki/Merry_Madagascar",
+   "why": "Merry Madagascar: DreamWorks animated TV special premiered on NBC Nov 17, 2009"
+  },
+  "88096": {
+   "premiere": {
+    "date": "2011-12-05",
+    "how": "tv",
+    "where": "ABC"
+   },
+   "release": "tv",
+   "source": "https://en.wikipedia.org/wiki/Prep_%26_Landing:_Naughty_vs._Nice",
+   "why": "Prep & Landing: Naughty vs. Nice: Walt Disney Animation Studios TV special premiered on ABC Dec 5, 2011"
+  },
+  "1097870": {
+   "premiere": {
+    "date": "2024-11-25",
+    "how": "streaming",
+    "where": "Paramount+"
+   },
+   "source": "https://en.wikipedia.org/wiki/Dear_Santa_(2024_film)",
+   "why": "Dear Santa (2024): Paramount+ streaming original premiered Nov 25, 2024"
   }
  },
  "aliases": {

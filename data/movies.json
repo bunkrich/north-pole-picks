@@ -185,12 +185,12 @@
    "Romance"
   ],
   "vibes": [
+   "cozy",
+   "date-night",
    "drama",
-   "horror",
    "magic",
    "romance",
    "small-town",
-   "spooky",
    "theatrical"
   ],
   "keywords": [
@@ -409,7 +409,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "date-night",
    "drama",
    "romance",
@@ -565,7 +564,6 @@
   "vibes": [
    "classic",
    "comedy",
-   "cozy",
    "date-night",
    "drama",
    "romance",
@@ -2134,6 +2132,8 @@
   "vibes": [
    "adventure",
    "cozy",
+   "family",
+   "kids",
    "magic",
    "theatrical"
   ],
@@ -2693,7 +2693,6 @@
    "Romance"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "grown-ups",
    "international",
@@ -4901,6 +4900,7 @@
    "comedy",
    "grown-ups",
    "international",
+   "lgbtq",
    "musical",
    "mystery",
    "snowed-in",
@@ -5939,7 +5939,6 @@
    "comedy",
    "crime",
    "international",
-   "santa",
    "sequel",
    "theatrical"
   ],
@@ -6991,6 +6990,7 @@
    "cozy",
    "drama",
    "family",
+   "kids",
    "santa",
    "theatrical"
   ],
@@ -8527,7 +8527,8 @@
    "comedy",
    "date-night",
    "drama",
-   "romance"
+   "romance",
+   "swap"
   ],
   "keywords": [
    "christmas",
@@ -9049,6 +9050,7 @@
    "comedy",
    "drama",
    "international",
+   "tearjerker",
    "theatrical"
   ],
   "keywords": [
@@ -9541,11 +9543,11 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "date-night",
    "drama",
    "lgbtq",
    "romance",
+   "tearjerker",
    "theatrical"
   ],
   "keywords": [
@@ -9952,9 +9954,7 @@
   ],
   "vibes": [
    "comedy",
-   "date-night",
    "international",
-   "romance",
    "theatrical",
    "western"
   ],
@@ -10585,6 +10585,7 @@
    "date-night",
    "drama",
    "romance",
+   "tearjerker",
    "theatrical"
   ],
   "keywords": [
@@ -11214,9 +11215,9 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "crime",
    "family",
+   "kids",
    "sequel",
    "theatrical"
   ],
@@ -11928,7 +11929,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "date-night",
    "romance",
    "small-town",
@@ -12863,7 +12863,6 @@
    "family",
    "kids",
    "magic",
-   "romance",
    "santa",
    "theatrical"
   ],
@@ -13496,7 +13495,6 @@
    "crime",
    "drama",
    "grown-ups",
-   "santa",
    "theatrical"
   ],
   "keywords": [
@@ -14159,7 +14157,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "drama",
    "international",
    "lgbtq",
@@ -14679,7 +14676,6 @@
    "History"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "history",
    "international",
@@ -15094,6 +15090,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "comedy",
    "magic",
    "santa"
   ],
@@ -15703,6 +15700,7 @@
    "comedy",
    "crime",
    "family",
+   "kids",
    "sequel"
   ],
   "keywords": [
@@ -15841,7 +15839,7 @@
   "release_date": "2005-10-25",
   "premiere": {
    "date": "2005-12-20",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 85,
@@ -15860,8 +15858,7 @@
    "horror",
    "magic",
    "santa",
-   "spooky",
-   "theatrical"
+   "spooky"
   ],
   "keywords": [
    "angel",
@@ -15933,7 +15930,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 34,
@@ -16067,7 +16064,11 @@
   "lang": "en",
   "year": 1951,
   "release_date": "1951-11-30",
-  "premiere": null,
+  "premiere": {
+   "date": "1951-11-28",
+   "how": "theaters",
+   "where": null
+  },
   "runtime": 86,
   "certification": "NR",
   "advisories": [],
@@ -16081,7 +16082,8 @@
    "carol",
    "classic",
    "drama",
-   "magic"
+   "magic",
+   "theatrical"
   ],
   "keywords": [
    "based on novel or book",
@@ -16179,7 +16181,7 @@
    "usa-today",
    "vulture"
   ],
-  "release": null,
+  "release": "theatrical",
   "secretly": false,
   "score": {
    "picks": 58,
@@ -16226,7 +16228,6 @@
    "cozy",
    "drama",
    "family",
-   "kids",
    "magic"
   ],
   "keywords": [
@@ -16450,6 +16451,7 @@
   "vibes": [
    "animated",
    "comedy",
+   "dogs",
    "family",
    "kids",
    "short"
@@ -16543,10 +16545,10 @@
   ],
   "vibes": [
    "comedy",
-   "concert",
    "cozy",
    "family",
    "kids",
+   "musical",
    "snowed-in"
   ],
   "keywords": [
@@ -16760,6 +16762,7 @@
    "family",
    "kids",
    "magic",
+   "musical",
    "romance",
    "sequel"
   ],
@@ -17030,8 +17033,7 @@
    "comedy",
    "family",
    "romance",
-   "snowed-in",
-   "swap"
+   "snowed-in"
   ],
   "keywords": [
    "apache",
@@ -17274,7 +17276,7 @@
   "year": 1954,
   "release_date": "1954-11-15",
   "premiere": {
-   "date": "2024-12-19",
+   "date": "1954-10-14",
    "how": "theaters",
    "where": null
   },
@@ -19099,6 +19101,7 @@
    "comedy",
    "drama",
    "international",
+   "lgbtq",
    "theatrical"
   ],
   "keywords": [
@@ -19328,8 +19331,7 @@
    "magic",
    "musical",
    "santa",
-   "stop-motion",
-   "wedding"
+   "stop-motion"
   ],
   "keywords": [
    "banned",
@@ -19958,7 +19960,7 @@
   "release_date": "2008-10-15",
   "premiere": {
    "date": "2008-11-11",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 96,
@@ -19974,8 +19976,7 @@
   "vibes": [
    "drama",
    "family",
-   "romance",
-   "theatrical"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -20072,7 +20073,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -20438,6 +20439,7 @@
    "classic",
    "comedy",
    "date-night",
+   "fake-dating",
    "romance",
    "theatrical"
   ],
@@ -21424,11 +21426,8 @@
    "Drama"
   ],
   "vibes": [
-   "cozy",
    "drama",
    "family",
-   "kids",
-   "santa",
    "small-town"
   ],
   "keywords": [
@@ -21501,7 +21500,7 @@
    "animated",
    "family",
    "kids",
-   "musical",
+   "magic",
    "theatrical"
   ],
   "keywords": [
@@ -21575,7 +21574,7 @@
   "premiere": {
    "date": "1977-12-16",
    "how": "tv",
-   "where": "Source: IMDb"
+   "where": "CBS"
   },
   "runtime": 78,
   "certification": null,
@@ -22067,6 +22066,7 @@
    "comedy",
    "family",
    "kids",
+   "magic",
    "santa",
    "sequel",
    "theatrical"
@@ -22741,8 +22741,8 @@
   ],
   "vibes": [
    "comedy",
+   "grown-ups",
    "international",
-   "santa",
    "theatrical"
   ],
   "keywords": [
@@ -22981,7 +22981,7 @@
    "animated",
    "family",
    "kids",
-   "musical"
+   "magic"
   ],
   "keywords": [
    "3d animation",
@@ -23133,7 +23133,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "faith"
   ],
   "keywords": [
    "christmas"
@@ -24020,11 +24021,11 @@
    "Horror"
   ],
   "vibes": [
+   "crime",
    "drama",
    "grown-ups",
-   "horror",
-   "spooky",
-   "theatrical"
+   "theatrical",
+   "thriller"
   ],
   "keywords": [
    "abused wife",
@@ -25672,7 +25673,6 @@
    "comedy",
    "family",
    "kids",
-   "santa",
    "theatrical"
   ],
   "keywords": [
@@ -25954,6 +25954,7 @@
   ],
   "vibes": [
    "drama",
+   "fake-dating",
    "international"
   ],
   "keywords": [
@@ -26027,7 +26028,6 @@
    "comedy",
    "cozy",
    "drama",
-   "tearjerker",
    "theatrical"
   ],
   "keywords": [
@@ -26245,9 +26245,9 @@
   "year": 2002,
   "release_date": "2002-12-24",
   "premiere": {
-   "date": "2002-12-14",
+   "date": "2002-12-11",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 100,
   "certification": "PG",
@@ -26260,6 +26260,7 @@
   ],
   "vibes": [
    "drama",
+   "hallmark",
    "history",
    "true-story"
   ],
@@ -26720,6 +26721,7 @@
   "vibes": [
    "comedy",
    "family",
+   "kids",
    "snowed-in",
    "theatrical",
    "true-story"
@@ -27035,7 +27037,7 @@
   "premiere": {
    "date": "1968-12-19",
    "how": "tv",
-   "where": "1st US broadcast was on NBC. Eventual (y"
+   "where": "NBC"
   },
   "runtime": 25,
   "certification": "NR",
@@ -27561,8 +27563,12 @@
   ],
   "vibes": [
    "classic",
+   "comedy",
+   "date-night",
    "drama",
+   "faith",
    "magic",
+   "romance",
    "theatrical"
   ],
   "keywords": [
@@ -28677,18 +28683,18 @@
   "featured": true
  },
  {
-  "id": "santa-vs-the-snowman-2002",
+  "id": "santa-vs-the-snowman-1997",
   "tmdb_id": 21865,
   "imdb_id": "tt0135640",
   "title": "Santa vs. the Snowman",
   "original_title": "Santa vs. the Snowman",
   "lang": "en",
-  "year": 2002,
+  "year": 1997,
   "release_date": "2002-11-01",
   "premiere": {
    "date": "1997-12-13",
    "how": "tv",
-   "where": "TV Premiere"
+   "where": "ABC"
   },
   "runtime": 32,
   "certification": null,
@@ -29396,9 +29402,9 @@
   "vibes": [
    "comedy",
    "crime",
-   "date-night",
    "romance",
    "small-town",
+   "snowed-in",
    "theatrical"
   ],
   "keywords": [
@@ -30558,7 +30564,8 @@
    "animated",
    "comedy",
    "family",
-   "kids"
+   "kids",
+   "magic"
   ],
   "keywords": [
    "animals",
@@ -30656,7 +30663,7 @@
   "release_date": "2009-10-22",
   "premiere": {
    "date": "2009-11-24",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 88,
@@ -30676,8 +30683,7 @@
    "kids",
    "magic",
    "santa",
-   "sequel",
-   "theatrical"
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -30770,7 +30776,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 32,
@@ -31515,9 +31521,9 @@
   "year": 2009,
   "release_date": "2009-11-16",
   "premiere": {
-   "date": "2009-11-16",
-   "how": "theaters",
-   "where": null
+   "date": "2009-11-17",
+   "how": "tv",
+   "where": "NBC"
   },
   "runtime": 30,
   "certification": "PG",
@@ -31579,7 +31585,7 @@
   "broadcaster": [
    "NBC"
   ],
-  "release": null,
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 39,
@@ -32104,7 +32110,6 @@
    "cozy",
    "drama",
    "family",
-   "kids",
    "magic",
    "theatrical"
   ],
@@ -33154,6 +33159,7 @@
   "vibes": [
    "comedy",
    "family",
+   "kids",
    "santa",
    "theatrical"
   ],
@@ -33942,7 +33948,6 @@
    "family",
    "kids",
    "musical",
-   "santa",
    "sequel",
    "short"
   ],
@@ -34344,6 +34349,7 @@
   ],
   "vibes": [
    "animated",
+   "comedy",
    "family",
    "kids",
    "magic",
@@ -34575,7 +34581,7 @@
    "where": "Hallmark Channel"
   },
   "runtime": 100,
-  "certification": "PG-13",
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "The Boyajian family learned of 18-year-old John's death in the Persian Gulf War on Christmas Eve eleven years earlier and have not celebrated Christmas since. They have been so consumed by his death that they have forgotten the joys of the holidays, until a mysterious visitor enters their lives and rekindles the spirit of the season.",
   "tagline": "They were a family shattered by the past and struggling with the future. One visitor will change them forever.",
@@ -34584,7 +34590,6 @@
    "TV Movie"
   ],
   "vibes": [
-   "cozy",
    "drama",
    "hallmark",
    "tearjerker"
@@ -34804,8 +34809,7 @@
    "family",
    "kids",
    "magic",
-   "musical",
-   "snowed-in"
+   "musical"
   ],
   "keywords": [
    "christmas",
@@ -35133,7 +35137,6 @@
   "vibes": [
    "comedy",
    "family",
-   "kids",
    "magic",
    "time-loop"
   ],
@@ -36180,7 +36183,7 @@
   "release_date": "1997-11-18",
   "premiere": {
    "date": "1997-11-18",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 86,
@@ -36199,8 +36202,7 @@
    "horror",
    "magic",
    "small-town",
-   "spooky",
-   "theatrical"
+   "spooky"
   ],
   "keywords": [
    "christmas",
@@ -36362,7 +36364,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 28,
@@ -36722,7 +36724,6 @@
   ],
   "vibes": [
    "comedy",
-   "faith",
    "musical",
    "short"
   ],
@@ -38029,7 +38030,6 @@
    "animated",
    "family",
    "kids",
-   "santa",
    "stop-motion"
   ],
   "keywords": [
@@ -38120,8 +38120,7 @@
    "carol",
    "drama",
    "magic",
-   "musical",
-   "spooky"
+   "musical"
   ],
   "keywords": [
    "based on novel or book",
@@ -39256,8 +39255,7 @@
   ],
   "vibes": [
    "comedy",
-   "international",
-   "santa"
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -39533,6 +39531,7 @@
    "kids",
    "magic",
    "musical",
+   "santa",
    "stop-motion"
   ],
   "keywords": [
@@ -39673,7 +39672,7 @@
    "where": null
   },
   "runtime": 106,
-  "certification": "R",
+  "certification": "PG",
   "advisories": [],
   "overview": "Radio host Alan 'Dickie' Bird witnesses how an icecream van is attacked and destroyed by angry competitors. This leads him into the struggle between two Italian families over the icecream market of Glasgow.",
   "tagline": "A serious comedy",
@@ -39682,7 +39681,6 @@
   ],
   "vibes": [
    "comedy",
-   "grown-ups",
    "theatrical"
   ],
   "keywords": [
@@ -39773,8 +39771,7 @@
    "date-night",
    "drama",
    "lifetime",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -40204,7 +40201,7 @@
   "premiere": {
    "date": "2002-12-01",
    "how": "tv",
-   "where": "TV-14-LV"
+   "where": "TBS"
   },
   "runtime": 100,
   "certification": "R",
@@ -40423,8 +40420,7 @@
    "dogs",
    "drama",
    "family",
-   "hallmark",
-   "kids"
+   "hallmark"
   ],
   "keywords": [
    "christmas",
@@ -42169,6 +42165,7 @@
    "family",
    "kids",
    "musical",
+   "santa",
    "theatrical"
   ],
   "keywords": [
@@ -42798,8 +42795,7 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -42951,8 +42947,7 @@
   ],
   "vibes": [
    "concert",
-   "magic",
-   "musical"
+   "magic"
   ],
   "keywords": [
    "caretaker",
@@ -43491,8 +43486,8 @@
   "release_date": "1996-12-09",
   "premiere": {
    "date": "1996-12-09",
-   "how": "theaters",
-   "where": null
+   "how": "tv",
+   "where": "Lifetime"
   },
   "runtime": 90,
   "certification": null,
@@ -43505,6 +43500,7 @@
   ],
   "vibes": [
    "drama",
+   "lifetime",
    "santa"
   ],
   "keywords": [
@@ -44756,7 +44752,6 @@
    "TV Movie"
   ],
   "vibes": [
-   "carol",
    "drama",
    "lifetime"
   ],
@@ -44886,7 +44881,7 @@
    "where": null
   },
   "runtime": 99,
-  "certification": null,
+  "certification": "R",
   "advisories": [],
   "overview": "Out of work actor Joe volunteers to help try and save his sister's local church for the community by putting on a Christmas production of Hamlet, somewhat against the advice of his agent Margaretta. As the cast he assembles are still available even at Christmas and are prepared to do it on a 'profit sharing' basis (that is, they may not get paid anything) he cannot expect - and does not get - the cream of the cream. But although they all bring their own problems and foibles along, something bigger starts to emerge in the perhaps aptly named village of Hope.",
   "tagline": "The drama. The passion. The intrigue... And the rehearsals haven't even started.",
@@ -44895,6 +44890,7 @@
   ],
   "vibes": [
    "comedy",
+   "grown-ups",
    "lgbtq",
    "theatrical"
   ],
@@ -46033,6 +46029,7 @@
   ],
   "vibes": [
    "drama",
+   "tearjerker",
    "theatrical"
   ],
   "keywords": [
@@ -46348,9 +46345,7 @@
   ],
   "vibes": [
    "comedy",
-   "date-night",
    "magic",
-   "romance",
    "santa"
   ],
   "keywords": [
@@ -47098,7 +47093,7 @@
   "premiere": {
    "date": "2008-12-21",
    "how": "tv",
-   "where": null
+   "where": "Lifetime"
   },
   "runtime": 88,
   "certification": "PG",
@@ -47114,6 +47109,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "lifetime",
    "romance",
    "small-town"
   ],
@@ -48021,9 +48017,9 @@
   "year": 2001,
   "release_date": "2001-10-30",
   "premiere": {
-   "date": "2024-10-01",
-   "how": "streaming",
-   "where": "Distributor: Classic film"
+   "date": "2001-10-30",
+   "how": "video",
+   "where": null
   },
   "runtime": 74,
   "certification": "NR",
@@ -48039,7 +48035,8 @@
    "family",
    "kids",
    "musical",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "3d animation",
@@ -48071,7 +48068,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": null,
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -48270,6 +48267,7 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "family",
    "kids",
    "santa",
@@ -48547,8 +48545,7 @@
   "vibes": [
    "comedy",
    "concert",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "anthropomorphic puppets",
@@ -48859,8 +48856,7 @@
    "family",
    "kids",
    "magic",
-   "short",
-   "spooky"
+   "short"
   ],
   "keywords": [
    "based on novel or book",
@@ -50927,7 +50923,7 @@
   "release_date": "2010-10-12",
   "premiere": {
    "date": "2010-11-23",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 89,
@@ -50946,8 +50942,7 @@
    "family",
    "kids",
    "magic",
-   "santa",
-   "theatrical"
+   "santa"
   ],
   "keywords": [
    "christmas",
@@ -51034,7 +51029,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 36,
@@ -51403,6 +51398,7 @@
   ],
   "vibes": [
    "animated",
+   "faith",
    "family",
    "kids",
    "magic"
@@ -52642,7 +52638,8 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "grown-ups"
   ],
   "keywords": [
    "canuxploitation",
@@ -53409,8 +53406,7 @@
    "date-night",
    "dogs",
    "drama",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -54117,7 +54113,6 @@
   "vibes": [
    "comedy",
    "family",
-   "kids",
    "lifetime"
   ],
   "keywords": [
@@ -55645,7 +55640,8 @@
    "comedy",
    "family",
    "kids",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -55766,8 +55762,7 @@
    "Drama"
   ],
   "vibes": [
-   "drama",
-   "tearjerker"
+   "drama"
   ],
   "keywords": [
    "catholicism",
@@ -56036,7 +56031,6 @@
   "vibes": [
    "classic",
    "comedy",
-   "cozy",
    "international",
    "small-town"
   ],
@@ -56198,8 +56192,7 @@
    "Family"
   ],
   "vibes": [
-   "comedy",
-   "family"
+   "comedy"
   ],
   "keywords": [
    "barbecue (bbq)",
@@ -56525,7 +56518,8 @@
    "drama",
    "family",
    "lifetime",
-   "sequel"
+   "sequel",
+   "tearjerker"
   ],
   "keywords": [
    "christmas",
@@ -57983,18 +57977,18 @@
   "featured": true
  },
  {
-  "id": "the-dog-who-saved-christmas-vacation-2013",
+  "id": "the-dog-who-saved-christmas-vacation-2010",
   "tmdb_id": 52268,
   "imdb_id": "tt1691012",
   "title": "The Dog Who Saved Christmas Vacation",
   "original_title": "The Dog Who Saved Christmas Vacation",
   "lang": "en",
-  "year": 2013,
-  "release_date": "2013-10-11",
+  "year": 2010,
+  "release_date": "2010-11-28",
   "premiere": {
-   "date": "2010-12-07",
+   "date": "2010-11-28",
    "how": "tv",
-   "where": null
+   "where": "ABC Family"
   },
   "runtime": 89,
   "certification": "PG",
@@ -58141,7 +58135,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "drama",
    "international",
    "small-town"
@@ -58805,7 +58798,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "family"
+   "family",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -59111,7 +59105,9 @@
   "vibes": [
    "comedy",
    "cozy",
-   "lifetime"
+   "date-night",
+   "lifetime",
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -59705,7 +59701,6 @@
    "Romance"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "international",
    "romance",
@@ -60606,7 +60601,7 @@
   "release_date": "1996-12-10",
   "premiere": null,
   "runtime": 96,
-  "certification": null,
+  "certification": "R",
   "advisories": [],
   "overview": "It's the day before Christmas, the day before John's 21st birthday. He's a prostitute on Santa Monica Blvd in L.A., and he wants to spend that night and the next day at the posh Park Plaza Hotel. Meanwhile, Donner, a lad new to the streets, wants John to leave the city with him. John spends the day trying to figure out how to deal with Donner's friendship.",
   "tagline": "This ain't no 90210",
@@ -60615,12 +60610,10 @@
    "Romance"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "grown-ups",
    "lgbtq",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -61148,7 +61141,8 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "true-story"
   ],
   "keywords": [
    "choir",
@@ -61615,7 +61609,7 @@
   "premiere": {
    "date": "2003-11-22",
    "how": "tv",
-   "where": "premiered on a Saturday night Wonderful "
+   "where": "ABC"
   },
   "runtime": 87,
   "certification": "G",
@@ -61714,7 +61708,7 @@
    "classic",
    "family",
    "kids",
-   "musical",
+   "sequel",
    "short"
   ],
   "keywords": [
@@ -61872,7 +61866,6 @@
    "comedy",
    "drama",
    "family",
-   "kids",
    "magic",
    "time-loop"
   ],
@@ -62298,7 +62291,7 @@
   "broadcaster": [
    "BBC One"
   ],
-  "release": null,
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -62336,6 +62329,7 @@
   ],
   "vibes": [
    "family",
+   "kids",
    "magic",
    "musical"
   ],
@@ -62954,7 +62948,7 @@
   "broadcaster": [
    "Yle TV2"
   ],
-  "release": null,
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 31,
@@ -62994,7 +62988,6 @@
    "family",
    "kids",
    "magic",
-   "santa",
    "time-loop"
   ],
   "keywords": [
@@ -63346,7 +63339,8 @@
   ],
   "vibes": [
    "classic",
-   "drama"
+   "drama",
+   "true-story"
   ],
   "keywords": [
    "based on short story",
@@ -63408,7 +63402,8 @@
   ],
   "vibes": [
    "comedy",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -63684,7 +63679,6 @@
    "History"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "faith",
    "history",
@@ -64433,10 +64427,10 @@
   "premiere": {
    "date": "2004-12-06",
    "how": "tv",
-   "where": "Hallmark"
+   "where": "Lifetime"
   },
   "runtime": 96,
-  "certification": null,
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "A wealthy and successful career woman gets a second chance in life when a magical wish transports her back in time eight years to when she walked away from her fiance to lead a business life in New York.",
   "tagline": null,
@@ -64446,9 +64440,8 @@
    "Fantasy"
   ],
   "vibes": [
-   "cozy",
    "drama",
-   "hallmark",
+   "lifetime",
    "magic",
    "time-loop"
   ],
@@ -64710,6 +64703,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "fake-dating",
    "magic",
    "romance"
   ],
@@ -64912,6 +64906,7 @@
   ],
   "vibes": [
    "comedy",
+   "fake-dating",
    "family",
    "romance"
   ],
@@ -66238,7 +66233,6 @@
    "cozy",
    "family",
    "hallmark",
-   "kids",
    "magic"
   ],
   "keywords": [
@@ -66439,7 +66433,7 @@
   "release_date": "1998-10-21",
   "premiere": {
    "date": "1998-11-10",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 84,
@@ -66457,7 +66451,7 @@
    "family",
    "kids",
    "magic",
-   "theatrical"
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -66513,7 +66507,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 27,
@@ -67742,7 +67736,6 @@
   ],
   "vibes": [
    "comedy",
-   "date-night",
    "family",
    "romance",
    "santa"
@@ -67907,7 +67900,7 @@
   "release_date": "2011-11-03",
   "premiere": {
    "date": "2011-11-08",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 74,
@@ -67923,8 +67916,8 @@
    "animated",
    "family",
    "kids",
-   "snowed-in",
-   "theatrical"
+   "musical",
+   "snowed-in"
   ],
   "keywords": [
    "3d animation",
@@ -68011,7 +68004,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 40,
@@ -68115,12 +68108,12 @@
   "year": 2006,
   "release_date": "2006-12-04",
   "premiere": {
-   "date": "2006-12-04",
+   "date": "2006-12-11",
    "how": "tv",
-   "where": null
+   "where": "Lifetime"
   },
   "runtime": 89,
-  "certification": null,
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "At Christmas, the tables turn on on a selfless single mom when a local radio station takes over her love life thanks to an innocent call from her young son.",
   "tagline": null,
@@ -68132,6 +68125,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "lifetime",
    "romance"
   ],
   "keywords": [
@@ -68249,8 +68243,7 @@
    "cozy",
    "drama",
    "family",
-   "hallmark",
-   "kids"
+   "hallmark"
   ],
   "keywords": [
    "christmas"
@@ -68476,7 +68469,6 @@
    "drama",
    "family",
    "hallmark",
-   "kids",
    "magic"
   ],
   "keywords": [
@@ -68571,7 +68563,7 @@
   "release_date": "2011-10-04",
   "premiere": {
    "date": "2011-11-08",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 90,
@@ -68587,13 +68579,13 @@
   "vibes": [
    "comedy",
    "cozy",
+   "dogs",
    "family",
    "kids",
    "magic",
    "santa",
    "sequel",
-   "small-town",
-   "theatrical"
+   "small-town"
   ],
   "keywords": [
    "christmas",
@@ -68675,7 +68667,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 32,
@@ -69001,6 +68993,7 @@
   ],
   "vibes": [
    "animated",
+   "comedy",
    "family",
    "kids",
    "santa",
@@ -69170,7 +69163,9 @@
    "comedy",
    "family",
    "international",
-   "romance"
+   "romance",
+   "sequel",
+   "wedding"
   ],
   "keywords": [
    "christmas"
@@ -69914,8 +69909,8 @@
   "release_date": "2011-10-11",
   "premiere": {
    "date": "2011-10-11",
-   "how": "tv",
-   "where": "Hallmark"
+   "how": "video",
+   "where": null
   },
   "runtime": 86,
   "certification": "G",
@@ -69930,10 +69925,8 @@
    "Fantasy"
   ],
   "vibes": [
-   "cozy",
    "drama",
    "family",
-   "hallmark",
    "magic",
    "romance"
   ],
@@ -70035,7 +70028,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 29,
@@ -70446,7 +70439,8 @@
    "animated",
    "kids",
    "musical",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -70755,8 +70749,8 @@
   "release_date": "2011-11-25",
   "premiere": {
    "date": "2011-11-25",
-   "how": "theaters",
-   "where": null
+   "how": "tv",
+   "where": "Hallmark Channel"
   },
   "runtime": 22,
   "certification": null,
@@ -70772,8 +70766,10 @@
    "cozy",
    "dogs",
    "family",
+   "hallmark",
    "kids",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "child pet relationship",
@@ -70832,7 +70828,7 @@
    ]
   },
   "broadcaster": [],
-  "release": null,
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -70945,7 +70941,8 @@
   "vibes": [
    "comedy",
    "lifetime",
-   "magic"
+   "magic",
+   "swap"
   ],
   "keywords": [
    "christmas",
@@ -71279,8 +71276,7 @@
    "comedy",
    "cozy",
    "family",
-   "hallmark",
-   "kids"
+   "hallmark"
   ],
   "keywords": [
    "christmas",
@@ -71522,7 +71518,11 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "family",
+   "kids",
+   "magic",
+   "tearjerker"
   ],
   "keywords": [
    "christmas",
@@ -71967,9 +71967,9 @@
   "year": 2000,
   "release_date": "2000-12-12",
   "premiere": {
-   "date": "2000-12-12",
+   "date": "2000-12-17",
    "how": "tv",
-   "where": "Hallmark Channel"
+   "where": "CBS"
   },
   "runtime": 100,
   "certification": "G",
@@ -71983,10 +71983,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "cozy",
    "drama",
    "family",
-   "hallmark",
    "kids",
    "magic"
   ],
@@ -72030,15 +72028,19 @@
   "featured": true
  },
  {
-  "id": "desperately-seeking-santa-2012",
+  "id": "desperately-seeking-santa-2011",
   "tmdb_id": 81330,
   "imdb_id": "tt1967688",
   "title": "Desperately Seeking Santa",
   "original_title": "Desperately Seeking Santa",
   "lang": "en",
-  "year": 2012,
+  "year": 2011,
   "release_date": "2012-11-07",
-  "premiere": null,
+  "premiere": {
+   "date": "2011-11-27",
+   "how": "tv",
+   "where": "ABC Family"
+  },
   "runtime": 87,
   "certification": "PG-13",
   "advisories": [],
@@ -72489,8 +72491,8 @@
   "release_date": "2011-12-10",
   "premiere": {
    "date": "2011-12-10",
-   "how": "theaters",
-   "where": null
+   "how": "tv",
+   "where": "Hallmark Channel"
   },
   "runtime": 83,
   "certification": "PG",
@@ -72508,6 +72510,7 @@
    "comedy",
    "cozy",
    "family",
+   "hallmark",
    "magic",
    "romance",
    "santa"
@@ -72669,7 +72672,6 @@
    "cozy",
    "family",
    "hallmark",
-   "kids",
    "magic"
   ],
   "keywords": [
@@ -73606,9 +73608,7 @@
   "vibes": [
    "carol",
    "comedy",
-   "cozy",
    "drama",
-   "family",
    "magic"
   ],
   "keywords": [
@@ -73665,7 +73665,7 @@
   "premiere": {
    "date": "1997-12-01",
    "how": "tv",
-   "where": null
+   "where": "The Family Channel"
   },
   "runtime": 86,
   "certification": "PG",
@@ -73680,8 +73680,7 @@
   "vibes": [
    "comedy",
    "date-night",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -73878,7 +73877,6 @@
    "cozy",
    "family",
    "romance",
-   "santa",
    "small-town"
   ],
   "keywords": [
@@ -73932,8 +73930,8 @@
   "release_date": "1997-12-08",
   "premiere": {
    "date": "1997-12-08",
-   "how": "theaters",
-   "where": null
+   "how": "tv",
+   "where": "Lifetime"
   },
   "runtime": 89,
   "certification": "PG",
@@ -73947,6 +73945,7 @@
   ],
   "vibes": [
    "family",
+   "lifetime",
    "romance"
   ],
   "keywords": [
@@ -74238,7 +74237,6 @@
    "cozy",
    "family",
    "hallmark",
-   "kids",
    "magic",
    "santa"
   ],
@@ -75588,7 +75586,8 @@
    "date-night",
    "lgbtq",
    "magic",
-   "romance"
+   "romance",
+   "swap"
   ],
   "keywords": [
    "christmas",
@@ -75828,6 +75827,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "carol",
    "classic",
    "drama",
    "magic"
@@ -76291,8 +76291,8 @@
   "release_date": "2011-12-05",
   "premiere": {
    "date": "2011-12-05",
-   "how": "theaters",
-   "where": null
+   "how": "tv",
+   "where": "ABC"
   },
   "runtime": 22,
   "certification": "G",
@@ -76349,7 +76349,7 @@
   "broadcaster": [
    "American Broadcasting Company"
   ],
-  "release": null,
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 32,
@@ -76539,7 +76539,7 @@
   "release_date": "2011-11-15",
   "premiere": {
    "date": "2011-11-15",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 22,
@@ -76597,7 +76597,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": null,
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 44,
@@ -77713,7 +77713,6 @@
    "family",
    "kids",
    "magic",
-   "santa",
    "spooky"
   ],
   "keywords": [
@@ -77843,8 +77842,7 @@
   "vibes": [
    "drama",
    "family",
-   "kids",
-   "santa"
+   "kids"
   ],
   "keywords": [
    "christmas",
@@ -78548,8 +78546,7 @@
    "drama",
    "family",
    "kids",
-   "santa",
-   "snowed-in"
+   "santa"
   ],
   "keywords": [
    "christmas",
@@ -79989,9 +79986,7 @@
   ],
   "vibes": [
    "concert",
-   "family",
-   "kids",
-   "santa"
+   "family"
   ],
   "keywords": [
    "ballet",
@@ -80439,7 +80434,6 @@
   ],
   "vibes": [
    "cozy",
-   "date-night",
    "family",
    "hallmark",
    "romance",
@@ -81116,8 +81110,8 @@
   "year": 2012,
   "release_date": "2012-09-06",
   "premiere": {
-   "date": "2012-09-06",
-   "how": "theaters",
+   "date": "2012-10-30",
+   "how": "video",
    "where": null
   },
   "runtime": 85,
@@ -81236,7 +81230,7 @@
    ]
   },
   "broadcaster": [],
-  "release": null,
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 29,
@@ -81435,7 +81429,7 @@
   ],
   "vibes": [
    "drama",
-   "family"
+   "theatrical"
   ],
   "keywords": [
    "christmas",
@@ -81560,7 +81554,7 @@
    ]
   },
   "broadcaster": [],
-  "release": null,
+  "release": "theatrical",
   "secretly": false,
   "score": {
    "picks": 37,
@@ -81857,6 +81851,7 @@
    "comedy",
    "crime",
    "family",
+   "kids",
    "sequel"
   ],
   "keywords": [
@@ -82124,7 +82119,8 @@
    "comedy",
    "dogs",
    "family",
-   "musical"
+   "musical",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -82515,7 +82511,7 @@
    "where": "ION"
   },
   "runtime": 89,
-  "certification": "PG-13",
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "Rod and Katherine Wright are enjoying their retirement in Florida – or so they’re telling each other. Actually, Rod’s been bored with nothing to do, and Katherine misses her kids back home, especially with Christmas right around the corner. At least they’ve made friends with their new neighbor Lisa, who’s a golden retriever fan like them – Rod and Katherine’s dog Jake has three new puppy playmates, Mario, Luigi and Pasquale. But when Jake and the puppies take off during a walk with Lisa and interrupt a wedding proposal, Lisa is mortified to discover the proposer is none other than her lifelong-friend-turned-boyfriend-turned-ex, David. Everyone can see that David and Lisa are meant to be together. Everyone, that is, except for David and Lisa. Now, with David’s wedding approaching, they must decide whether to leave their love in the past, or to give it another chance. With a little help from Rod and Katherine and four lovable pups, it’s sure to be a Christmas to remember.",
   "tagline": "More Puppy Love",
@@ -83092,6 +83088,7 @@
    "grown-ups",
    "horror",
    "santa",
+   "small-town",
    "spooky",
    "theatrical"
   ],
@@ -84159,7 +84156,6 @@
    "cozy",
    "family",
    "hallmark",
-   "kids",
    "santa"
   ],
   "keywords": [
@@ -84614,7 +84610,8 @@
   "vibes": [
    "comedy",
    "family",
-   "hanukkah"
+   "hanukkah",
+   "swap"
   ],
   "keywords": [
    "christmas",
@@ -84736,7 +84733,7 @@
   "release_date": "2012-11-20",
   "premiere": {
    "date": "2012-11-20",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 88,
@@ -84756,8 +84753,7 @@
    "kids",
    "magic",
    "santa",
-   "sequel",
-   "theatrical"
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -84847,7 +84843,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 31,
@@ -85122,6 +85118,7 @@
   "vibes": [
    "comedy",
    "family",
+   "kids",
    "santa"
   ],
   "keywords": [
@@ -85448,7 +85445,6 @@
    "TV Movie"
   ],
   "vibes": [
-   "cozy",
    "drama",
    "small-town"
   ],
@@ -85809,7 +85805,7 @@
    "where": "Hallmark"
   },
   "runtime": 86,
-  "certification": "PG-13",
+  "certification": "TV-G",
   "advisories": [],
   "overview": "Tis the season for making dreams true. If everything goes according to plan for one young boy, he just may be sharing this Christmas with a new dad. Ever since her husband died, Sarah Armstrong has divided her time between working at a community center and caring for her nine-year-old son, Jesse. When Jesse wins the All I Want for Christmas contest sponsored by a toy company, his wish comes as no surprise to find a new dad. Just in time for the holidays, All I Want for Christmas is a surprise romantic treat for anyone who believes in the magic of love, friendship, and family.",
   "tagline": null,
@@ -85897,7 +85893,7 @@
    "where": "Hallmark Channel"
   },
   "runtime": 86,
-  "certification": "PG-13",
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "Set in the 1960s, Christmas in Canaan is a drama about a black family and a white family that learn to love each other out of their Christian beliefs.",
   "tagline": null,
@@ -85982,7 +85978,7 @@
   "premiere": {
    "date": "2010-12-04",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 88,
   "certification": "G",
@@ -85994,7 +85990,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance",
    "santa"
   ],
@@ -86477,7 +86475,7 @@
   "premiere": {
    "date": "2004-12-14",
    "how": "tv",
-   "where": "FOX"
+   "where": "A&E"
   },
   "runtime": 87,
   "certification": null,
@@ -86492,6 +86490,7 @@
   ],
   "vibes": [
    "carol",
+   "comedy",
    "date-night",
    "drama",
    "magic",
@@ -86568,7 +86567,6 @@
    "drama",
    "hallmark",
    "romance",
-   "royal",
    "santa"
   ],
   "keywords": [
@@ -86754,7 +86752,9 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "faith",
+   "family",
+   "snowed-in"
   ],
   "keywords": [
    "christmas",
@@ -86837,6 +86837,7 @@
    "Family"
   ],
   "vibes": [
+   "dogs",
    "family",
    "kids"
   ],
@@ -86896,7 +86897,9 @@
    "TV Movie"
   ],
   "vibes": [
-   "family"
+   "drama",
+   "family",
+   "western"
   ],
   "keywords": [
    "christmas",
@@ -87519,7 +87522,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "fake-dating"
   ],
   "keywords": [
    "christmas",
@@ -88063,6 +88067,7 @@
    "date-night",
    "fake-dating",
    "hallmark",
+   "hanukkah",
    "romance"
   ],
   "keywords": [
@@ -88348,8 +88353,10 @@
   "vibes": [
    "black-leads",
    "comedy",
+   "drama",
    "grown-ups",
    "sequel",
+   "tearjerker",
    "theatrical"
   ],
   "keywords": [
@@ -88707,8 +88714,10 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "date-night",
    "drama",
+   "hallmark",
    "romance",
    "small-town"
   ],
@@ -89238,7 +89247,8 @@
    "family",
    "kids",
    "santa",
-   "short"
+   "short",
+   "true-story"
   ],
   "keywords": [
    "christmas"
@@ -89485,7 +89495,9 @@
   "vibes": [
    "comedy",
    "dogs",
-   "family"
+   "family",
+   "kids",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -89635,6 +89647,7 @@
   "vibes": [
    "comedy",
    "family",
+   "kids",
    "musical",
    "short"
   ],
@@ -90032,9 +90045,7 @@
   "vibes": [
    "carol",
    "drama",
-   "magic",
-   "santa",
-   "tearjerker"
+   "magic"
   ],
   "keywords": [
    "christmas",
@@ -90281,8 +90292,10 @@
   "vibes": [
    "cozy",
    "drama",
+   "faith",
    "family",
-   "hallmark"
+   "hallmark",
+   "tearjerker"
   ],
   "keywords": [
    "christmas",
@@ -90392,7 +90405,6 @@
    "cozy",
    "family",
    "hallmark",
-   "kids",
    "magic",
    "santa"
   ],
@@ -90492,8 +90504,7 @@
    "family",
    "international",
    "kids",
-   "magic",
-   "tearjerker"
+   "magic"
   ],
   "keywords": [
    "christmas",
@@ -90591,7 +90602,7 @@
    "where": null
   },
   "runtime": 88,
-  "certification": "PG-13",
+  "certification": "TV-14",
   "advisories": [],
   "overview": "'Tis the Season for Evelyn Wright...literally, she is a party planner in NYC.  At the last minute Eve finds out that one of her agency's top clients is throwing a HUGE Christmas event, in LA, on Christmas Eve!  Eve must decide whether to take on the event or risk her career to go on a romantic vacation with her boyfriend Darren.  Unbeknownst to Eve, her future all depends on whether or not she makes a plane.  We see it both ways, in parallel.",
   "tagline": null,
@@ -90775,7 +90786,7 @@
    "where": null
   },
   "runtime": 86,
-  "certification": "R",
+  "certification": "TV-14",
   "advisories": [],
   "overview": "Just in time for the joyous holiday season, this film connects the ancient Mayan prophecy of worldwide destruction at the end of 2012, and the iconic holiday song, The 12 Days of Christmas. But there is hope: a father learns that his daughter is really the \"Chosen One\" who, alone, can stop further catastrophe - if he can stave off the lunatic townspeople blaming her for the community's destruction.",
   "tagline": null,
@@ -90786,7 +90797,6 @@
   ],
   "vibes": [
    "action",
-   "grown-ups",
    "scifi"
   ],
   "keywords": [
@@ -90997,7 +91007,7 @@
    "family",
    "hallmark",
    "romance",
-   "wedding"
+   "small-town"
   ],
   "keywords": [
    "christmas",
@@ -91136,11 +91146,11 @@
   "release_date": "2012-11-25",
   "premiere": {
    "date": "2012-11-25",
-   "how": "theaters",
-   "where": null
+   "how": "tv",
+   "where": "Lifetime"
   },
   "runtime": 91,
-  "certification": "G",
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "Family friends Sam and Kat spend every Christmas Eve at the Children's Table. They grow up together, sharing the highs and lows of young adulthood. And at thirty, Sam realizes that Kat is the one... but he's afraid that the past will get in the way.",
   "tagline": null,
@@ -91153,6 +91163,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "lifetime",
    "romance"
   ],
   "keywords": [
@@ -91981,7 +91992,11 @@
   "lang": "en",
   "year": 2012,
   "release_date": "2012-12-08",
-  "premiere": null,
+  "premiere": {
+   "date": "2012-12-15",
+   "how": "tv",
+   "where": "Lifetime"
+  },
   "runtime": 83,
   "certification": null,
   "advisories": [],
@@ -91994,6 +92009,7 @@
   ],
   "vibes": [
    "comedy",
+   "lifetime",
    "magic",
    "santa"
   ],
@@ -92336,9 +92352,9 @@
   "year": 2012,
   "release_date": "2012-12-02",
   "premiere": {
-   "date": "2012-12-02",
+   "date": "2012-12-09",
    "how": "tv",
-   "where": null
+   "where": "ION Television"
   },
   "runtime": 82,
   "certification": null,
@@ -92769,10 +92785,10 @@
    "Fantasy"
   ],
   "vibes": [
+   "carol",
    "cozy",
    "family",
    "hallmark",
-   "kids",
    "magic"
   ],
   "keywords": [
@@ -93456,7 +93472,7 @@
   "broadcaster": [
    "Norwegian Broadcasting Corporation"
   ],
-  "release": null,
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -94037,7 +94053,6 @@
    "Romance"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "international",
    "romance",
@@ -94112,7 +94127,7 @@
   "release_date": "2010-12-11",
   "premiere": null,
   "runtime": 120,
-  "certification": null,
+  "certification": "TV-14",
   "advisories": [],
   "overview": "Resort manager Claire prepares for a holiday family reunion, but when her grandfather makes a startling announcement and then dies unexpectedly, Claire must solve a devilishly clever puzzle in order to earn her inheritance and expose a murderer.",
   "tagline": null,
@@ -94123,7 +94138,8 @@
   "vibes": [
    "crime",
    "drama",
-   "mystery"
+   "mystery",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -96297,13 +96313,13 @@
   "featured": false
  },
  {
-  "id": "silent-night-2013",
+  "id": "silent-night-2012-178221",
   "tmdb_id": 178221,
   "imdb_id": "tt2562132",
   "title": "Silent Night",
   "original_title": "Silent Night",
   "lang": "en",
-  "year": 2013,
+  "year": 2012,
   "release_date": "2013-11-28",
   "premiere": {
    "date": "2012-11-22",
@@ -96311,7 +96327,7 @@
    "where": "BYUtv"
   },
   "runtime": 95,
-  "certification": null,
+  "certification": "TV-G",
   "advisories": [],
   "overview": "In 1818, when Joseph Mohr is assigned to be the new assistant priest in Oberndorf, a small Austrian town near Salzburg, the young man is full of ideas and ideals. His passion to bring the church closer to the common people sets him on a collision course with his new superior, Father Nostler. When Mohr organizes a church choir that includes outcasts from the local tavern and performs in German instead of Latin, Nostler threatens him with disciplinary action. Their relationship further deteriorates when Maria a regular tavern patron, surprisingly joins the performance of the all-male church choir. As Mohr's initial successes start to crumble and his efforts backfire on him, he loses all hope and faces a trial of faith. The night before Christmas, Mohr has to decide if he will accept defeat and leave Oberndorf or embrace the true significance of the Holy Night.",
   "tagline": "The powerful true story behind the most popular Christmas carol of all time",
@@ -96322,9 +96338,9 @@
    "TV Movie"
   ],
   "vibes": [
-   "carol",
    "drama",
-   "family"
+   "family",
+   "true-story"
   ],
   "keywords": [
    "carol",
@@ -96434,7 +96450,8 @@
    "faith",
    "family",
    "kids",
-   "short"
+   "short",
+   "time-loop"
   ],
   "keywords": [
    "joseph of nazareth",
@@ -96832,7 +96849,8 @@
    "family",
    "kids",
    "magic",
-   "santa"
+   "santa",
+   "true-story"
   ],
   "keywords": [
    "christmas",
@@ -97302,8 +97320,7 @@
   ],
   "vibes": [
    "comedy",
-   "drama",
-   "tearjerker"
+   "drama"
   ],
   "keywords": [
    "christmas",
@@ -97761,6 +97778,7 @@
    "drama",
    "family",
    "magic",
+   "sequel",
    "small-town"
   ],
   "keywords": [
@@ -98594,7 +98612,8 @@
    "family",
    "kids",
    "magic",
-   "santa"
+   "santa",
+   "swap"
   ],
   "keywords": [
    "santa claus"
@@ -99644,8 +99663,7 @@
   ],
   "vibes": [
    "comedy",
-   "grown-ups",
-   "santa"
+   "grown-ups"
   ],
   "keywords": [
    "christmas"
@@ -99841,8 +99859,7 @@
    "TV Movie"
   ],
   "vibes": [
-   "concert",
-   "musical"
+   "concert"
   ],
   "keywords": [
    "christmas music"
@@ -100091,8 +100108,7 @@
    "cozy",
    "drama",
    "family",
-   "hallmark",
-   "kids"
+   "hallmark"
   ],
   "keywords": [
    "christmas"
@@ -100568,7 +100584,6 @@
   ],
   "vibes": [
    "comedy",
-   "date-night",
    "drama",
    "romance"
   ],
@@ -101659,8 +101674,7 @@
    "fake-dating",
    "family",
    "hallmark",
-   "romance",
-   "wedding"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -102146,7 +102160,8 @@
   ],
   "vibes": [
    "family",
-   "lifetime"
+   "lifetime",
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -102461,7 +102476,7 @@
   "release_date": "2013-11-05",
   "premiere": {
    "date": "2013-11-05",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 83,
@@ -102481,7 +102496,6 @@
    "kids",
    "musical",
    "santa",
-   "theatrical",
    "time-loop"
   ],
   "keywords": [
@@ -102619,7 +102633,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 26,
@@ -103342,7 +103356,8 @@
   "vibes": [
    "comedy",
    "drama",
-   "family"
+   "family",
+   "tearjerker"
   ],
   "keywords": [
    "car crash",
@@ -103394,7 +103409,7 @@
   "premiere": {
    "date": "2013-12-11",
    "how": "tv",
-   "where": null
+   "where": "NBC"
   },
   "runtime": 40,
   "certification": "PG-13",
@@ -103407,9 +103422,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "carol",
    "concert",
-   "family",
-   "musical"
+   "family"
   ],
   "keywords": [
    "christmas"
@@ -103480,9 +103495,9 @@
   "vibes": [
    "comedy",
    "family",
-   "kids",
    "lifetime",
-   "magic"
+   "magic",
+   "time-loop"
   ],
   "keywords": [
    "christmas",
@@ -104095,7 +104110,6 @@
    "date-night",
    "lifetime",
    "romance",
-   "santa",
    "time-loop"
   ],
   "keywords": [
@@ -105554,7 +105568,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "short"
   ],
   "keywords": [
@@ -105608,8 +105621,8 @@
   "year": 2013,
   "release_date": "2013-10-04",
   "premiere": {
-   "date": "2013-10-14",
-   "how": "theaters",
+   "date": "2013-10-15",
+   "how": "video",
    "where": null
   },
   "runtime": 82,
@@ -105625,8 +105638,7 @@
    "comedy",
    "dogs",
    "family",
-   "kids",
-   "theatrical"
+   "kids"
   ],
   "keywords": [
    "christmas",
@@ -105753,7 +105765,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 28,
@@ -105870,13 +105882,13 @@
   "featured": true
  },
  {
-  "id": "a-star-for-christmas-2013",
+  "id": "a-star-for-christmas-2012",
   "tmdb_id": 241999,
   "imdb_id": "tt2566858",
   "title": "A Star for Christmas",
   "original_title": "A Star for Christmas",
   "lang": "en",
-  "year": 2013,
+  "year": 2012,
   "release_date": "2013-12-09",
   "premiere": {
    "date": "2012-12-02",
@@ -106115,13 +106127,13 @@
   "featured": false
  },
  {
-  "id": "holidaze-2014",
+  "id": "holidaze-2013",
   "tmdb_id": 242555,
   "imdb_id": "tt2622122",
   "title": "Holidaze",
   "original_title": "Holidaze",
   "lang": "en",
-  "year": 2014,
+  "year": 2013,
   "release_date": "2014-10-22",
   "premiere": {
    "date": "2013-11-28",
@@ -106506,6 +106518,7 @@
   ],
   "vibes": [
    "comedy",
+   "fake-dating",
    "lgbtq",
    "wedding"
   ],
@@ -107472,9 +107485,9 @@
   "year": 2013,
   "release_date": "2013-12-08",
   "premiere": {
-   "date": "2013-12-08",
-   "how": "theaters",
-   "where": null
+   "date": "2013-11-30",
+   "how": "tv",
+   "where": "ION Television"
   },
   "runtime": 90,
   "certification": null,
@@ -107918,7 +107931,6 @@
    "carol",
    "drama",
    "family",
-   "kids",
    "magic"
   ],
   "keywords": [
@@ -108129,12 +108141,12 @@
   "year": 2013,
   "release_date": "2013-08-17",
   "premiere": {
-   "date": "2013-08-17",
-   "how": "theaters",
+   "date": "2013-11-01",
+   "how": "video",
    "where": null
   },
   "runtime": 83,
-  "certification": "NC-17",
+  "certification": "NR",
   "advisories": [],
   "overview": "Jeremy, a local police officer leads a life of a confusing past, spending his current time searching for his kidnapper as a child. After other children begin missing, Jeremy pieces together the truth and realizes that his childhood kidnapper could be a creature of ancient yuletide lore, Krampus, who is the brother of St. Nick, and punisher of children who perform acts of unspeakable evil without repercussion. Can Jeremy kill Krampus and prevent more missing children?",
   "tagline": "Are you on the naughty list?",
@@ -108148,8 +108160,7 @@
    "grown-ups",
    "horror",
    "santa",
-   "spooky",
-   "theatrical"
+   "spooky"
   ],
   "keywords": [
    "christmas",
@@ -108192,7 +108203,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 25,
@@ -108469,8 +108480,8 @@
   "vibes": [
    "comedy",
    "family",
-   "kids",
    "magic",
+   "romance",
    "santa"
   ],
   "keywords": [
@@ -108631,9 +108642,9 @@
   "year": 2013,
   "release_date": "2013-12-01",
   "premiere": {
-   "date": "2013-12-01",
-   "how": "theaters",
-   "where": null
+   "date": "2013-12-08",
+   "how": "tv",
+   "where": "ION Television"
   },
   "runtime": 88,
   "certification": null,
@@ -108824,7 +108835,6 @@
    "cozy",
    "date-night",
    "romance",
-   "santa",
    "small-town"
   ],
   "keywords": [
@@ -109196,7 +109206,8 @@
    "family",
    "hallmark",
    "kids",
-   "santa"
+   "santa",
+   "swap"
   ],
   "keywords": [
    "christmas",
@@ -109423,7 +109434,8 @@
    "date-night",
    "drama",
    "lifetime",
-   "romance"
+   "romance",
+   "santa"
   ],
   "keywords": [
    "christmas",
@@ -109984,7 +109996,7 @@
   "premiere": {
    "date": "1973-12-14",
    "how": "tv",
-   "where": "FOX"
+   "where": "CBS"
   },
   "runtime": 100,
   "certification": null,
@@ -110427,6 +110439,7 @@
   "vibes": [
    "family",
    "hanukkah",
+   "kids",
    "santa"
   ],
   "keywords": [
@@ -111632,7 +111645,8 @@
   ],
   "vibes": [
    "drama",
-   "tearjerker"
+   "tearjerker",
+   "true-story"
   ],
   "keywords": [
    "christmas"
@@ -112849,10 +112863,10 @@
    "Drama"
   ],
   "vibes": [
-   "cozy",
    "drama",
    "faith",
-   "small-town"
+   "small-town",
+   "tearjerker"
   ],
   "keywords": [
    "christianity",
@@ -113641,7 +113655,6 @@
   ],
   "vibes": [
    "classic",
-   "cozy",
    "drama",
    "history",
    "international"
@@ -113894,7 +113907,8 @@
   ],
   "vibes": [
    "drama",
-   "scifi"
+   "scifi",
+   "time-loop"
   ],
   "keywords": [
    "alien",
@@ -114099,7 +114113,6 @@
    "Romance"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "romance",
    "theatrical"
@@ -114639,7 +114652,8 @@
    "family",
    "international",
    "kids",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -114715,7 +114729,6 @@
    "comedy",
    "horror",
    "magic",
-   "santa",
    "snowed-in",
    "spooky",
    "theatrical"
@@ -115345,7 +115358,8 @@
   ],
   "vibes": [
    "drama",
-   "faith"
+   "faith",
+   "tearjerker"
   ],
   "keywords": [
    "christian film",
@@ -115977,7 +115991,6 @@
    "comedy",
    "grown-ups",
    "hanukkah",
-   "magic",
    "theatrical"
   ],
   "keywords": [
@@ -117906,8 +117919,7 @@
    "cozy",
    "drama",
    "family",
-   "hallmark",
-   "kids"
+   "hallmark"
   ],
   "keywords": [
    "angel",
@@ -118614,8 +118626,7 @@
    "cozy",
    "drama",
    "family",
-   "hallmark",
-   "kids"
+   "hallmark"
   ],
   "keywords": [
    "christmas",
@@ -119713,7 +119724,9 @@
    "animated",
    "family",
    "kids",
+   "musical",
    "santa",
+   "sequel",
    "stop-motion"
   ],
   "keywords": [
@@ -120367,7 +120380,8 @@
   "vibes": [
    "carol",
    "comedy",
-   "family"
+   "family",
+   "kids"
   ],
   "keywords": [
    "christmas",
@@ -120905,9 +120919,9 @@
   ],
   "vibes": [
    "comedy",
-   "concert",
    "cozy",
    "family",
+   "kids",
    "santa"
   ],
   "keywords": [
@@ -122903,7 +122917,6 @@
    "classic",
    "drama",
    "family",
-   "kids",
    "short",
    "theatrical"
   ],
@@ -123371,7 +123384,9 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "faith",
+   "family",
+   "true-story"
   ],
   "keywords": [
    "christmas",
@@ -123469,8 +123484,7 @@
    "adventure",
    "family",
    "kids",
-   "magic",
-   "tearjerker"
+   "magic"
   ],
   "keywords": [
    "christmas",
@@ -125537,7 +125551,9 @@
    "TV Movie"
   ],
   "vibes": [
-   "family"
+   "family",
+   "kids",
+   "magic"
   ],
   "keywords": [
    "christmas",
@@ -126702,8 +126718,7 @@
   ],
   "vibes": [
    "concert",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "christmas",
@@ -127346,8 +127361,7 @@
   ],
   "vibes": [
    "concert",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "christmas concert",
@@ -127427,7 +127441,6 @@
   ],
   "vibes": [
    "animated",
-   "concert",
    "family",
    "kids",
    "santa"
@@ -127536,8 +127549,7 @@
   ],
   "vibes": [
    "concert",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "christmas concert",
@@ -128540,6 +128552,7 @@
    "date-night",
    "drama",
    "romance",
+   "tearjerker",
    "theatrical"
   ],
   "keywords": [
@@ -128721,11 +128734,12 @@
   ],
   "vibes": [
    "action",
-   "carol",
-   "date-night",
+   "family",
+   "history",
    "magic",
    "romance",
-   "royal"
+   "royal",
+   "true-story"
   ],
   "keywords": [
    "christmas special",
@@ -129388,7 +129402,8 @@
   "vibes": [
    "comedy",
    "dogs",
-   "family"
+   "family",
+   "kids"
   ],
   "keywords": [
    "christmas",
@@ -130187,7 +130202,6 @@
    "cozy",
    "family",
    "hallmark",
-   "kids",
    "magic",
    "santa"
   ],
@@ -131315,6 +131329,7 @@
   ],
   "vibes": [
    "crime",
+   "sequel",
    "thriller"
   ],
   "keywords": [
@@ -131775,7 +131790,7 @@
   "release_date": "2015-11-17",
   "premiere": {
    "date": "2015-11-17",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 91,
@@ -131790,8 +131805,7 @@
   "vibes": [
    "comedy",
    "family",
-   "santa",
-   "theatrical"
+   "santa"
   ],
   "keywords": [
    "christmas"
@@ -131871,7 +131885,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 29,
@@ -131993,8 +132007,7 @@
    "international",
    "kids",
    "magic",
-   "santa",
-   "snowed-in"
+   "santa"
   ],
   "keywords": [
    "bakery",
@@ -132103,10 +132116,10 @@
    "adventure",
    "animated",
    "comedy",
+   "faith",
    "family",
    "kids",
    "magic",
-   "musical",
    "theatrical"
   ],
   "keywords": [
@@ -132260,7 +132273,6 @@
   ],
   "vibes": [
    "drama",
-   "international",
    "magic"
   ],
   "keywords": [
@@ -134034,7 +134046,7 @@
   "premiere": {
    "date": "2015-11-08",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": "G",
@@ -134047,8 +134059,10 @@
    "Drama"
   ],
   "vibes": [
+   "cozy",
    "date-night",
    "drama",
+   "hallmark",
    "romance",
    "santa"
   ],
@@ -134416,11 +134430,11 @@
    "Drama"
   ],
   "vibes": [
-   "carol",
    "cozy",
+   "date-night",
    "drama",
    "hallmark",
-   "swap"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -135365,7 +135379,7 @@
   "release_date": "2015-11-03",
   "premiere": {
    "date": "2015-11-03",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 90,
@@ -135383,8 +135397,7 @@
    "family",
    "kids",
    "magic",
-   "swap",
-   "theatrical"
+   "swap"
   ],
   "keywords": [
    "body swap",
@@ -135546,7 +135559,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 29,
@@ -136495,7 +136508,6 @@
    "date-night",
    "hallmark",
    "romance",
-   "santa",
    "small-town"
   ],
   "keywords": [
@@ -136980,7 +136992,7 @@
    "family",
    "lifetime",
    "romance",
-   "santa"
+   "true-story"
   ],
   "keywords": [
    "christmas"
@@ -137390,7 +137402,6 @@
   "vibes": [
    "comedy",
    "family",
-   "kids",
    "lifetime",
    "magic",
    "santa"
@@ -137470,7 +137481,7 @@
    "where": "Lifetime"
   },
   "runtime": 90,
-  "certification": "PG-13",
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "When business executive Amelia returns home to help a family-run ornament company, the employees see her as their savior who is coming in to rescue the company. They are heart-broken and shocked to learn that her plan to get the company on track involves massive layoffs. As Amelia prepares for the holiday ‘trimmings’, she finds herself rekindling an old romance with her high school boyfriend Jesse, who is also the company’s owner. She also soon begins to see the charm of the local business – but will she be able to save it in time?",
   "tagline": null,
@@ -137592,7 +137603,7 @@
    "where": "Lifetime"
   },
   "runtime": 91,
-  "certification": "PG-13",
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "A woman falls in love with a man who is somewhat unavailable.",
   "tagline": "This holiday could be the start of a new beginning.",
@@ -138032,6 +138043,7 @@
   "vibes": [
    "cozy",
    "drama",
+   "faith",
    "family",
    "small-town"
   ],
@@ -139319,11 +139331,9 @@
    "Romance"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "history",
-   "romance",
-   "true-story"
+   "romance"
   ],
   "keywords": [
    "battle of the bulge",
@@ -139796,7 +139806,8 @@
   ],
   "vibes": [
    "cozy",
-   "family"
+   "family",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -140499,7 +140510,6 @@
   ],
   "vibes": [
    "concert",
-   "documentary",
    "family"
   ],
   "keywords": [
@@ -140775,7 +140785,7 @@
   "broadcaster": [
    "BBC Two"
   ],
-  "release": null,
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -141425,8 +141435,8 @@
   "year": 2015,
   "release_date": "2015-10-31",
   "premiere": {
-   "date": "2015-10-31",
-   "how": "theaters",
+   "date": "2015-12-01",
+   "how": "video",
    "where": null
   },
   "runtime": 80,
@@ -141441,8 +141451,7 @@
    "grown-ups",
    "horror",
    "santa",
-   "spooky",
-   "theatrical"
+   "spooky"
   ],
   "keywords": [
    "chase",
@@ -141571,7 +141580,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 28,
@@ -141910,9 +141919,7 @@
    "Documentary"
   ],
   "vibes": [
-   "carol",
-   "documentary",
-   "santa"
+   "documentary"
   ],
   "keywords": [
    "based on true story",
@@ -142426,7 +142433,6 @@
   ],
   "vibes": [
    "animated",
-   "dogs",
    "family",
    "kids",
    "santa",
@@ -142769,8 +142775,7 @@
   "vibes": [
    "documentary",
    "international",
-   "short",
-   "true-story"
+   "short"
   ],
   "keywords": [
    "bullfighting",
@@ -143242,7 +143247,6 @@
    "TV Movie"
   ],
   "vibes": [
-   "carol",
    "cozy",
    "documentary"
   ],
@@ -144295,6 +144299,7 @@
    "Science Fiction"
   ],
   "vibes": [
+   "dogs",
    "mystery",
    "scifi"
   ],
@@ -144434,9 +144439,10 @@
    "cozy",
    "family",
    "hallmark",
-   "kids",
    "magic",
+   "romance",
    "santa",
+   "sequel",
    "wedding"
   ],
   "keywords": [
@@ -146461,7 +146467,6 @@
   ],
   "vibes": [
    "animated",
-   "concert",
    "family",
    "kids",
    "santa"
@@ -147123,13 +147128,13 @@
   "featured": true
  },
  {
-  "id": "j-t-1971",
+  "id": "j-t-1969",
   "tmdb_id": 416011,
   "imdb_id": "tt0158681",
   "title": "J.T.",
   "original_title": "J.T.",
   "lang": "en",
-  "year": 1971,
+  "year": 1969,
   "release_date": "1971-12-24",
   "premiere": {
    "date": "1969-12-13",
@@ -147549,6 +147554,8 @@
    "comedy",
    "family",
    "international",
+   "kids",
+   "magic",
    "sequel"
   ],
   "keywords": [
@@ -147613,7 +147620,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "sequel",
    "theatrical"
   ],
@@ -148607,8 +148613,7 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -149134,8 +149139,7 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "2016 luca",
@@ -149444,8 +149448,7 @@
    "cozy",
    "drama",
    "family",
-   "hallmark",
-   "kids"
+   "hallmark"
   ],
   "keywords": [
    "christmas",
@@ -149739,8 +149742,8 @@
    "drama",
    "family",
    "hallmark",
-   "kids",
-   "tearjerker"
+   "tearjerker",
+   "time-loop"
   ],
   "keywords": [
    "car accident",
@@ -151457,6 +151460,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids",
    "sequel",
@@ -152653,8 +152657,8 @@
   "year": 2016,
   "release_date": "2016-05-14",
   "premiere": {
-   "date": "2016-05-14",
-   "how": "theaters",
+   "date": "2016-11-15",
+   "how": "video",
    "where": null
   },
   "runtime": 75,
@@ -152672,8 +152676,7 @@
    "date-night",
    "drama",
    "lgbtq",
-   "romance",
-   "theatrical"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -152754,7 +152757,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -152793,8 +152796,7 @@
   "vibes": [
    "documentary",
    "drama",
-   "family",
-   "santa"
+   "family"
   ],
   "keywords": [
    "christmas",
@@ -153247,9 +153249,9 @@
   "year": 2016,
   "release_date": "2016-12-04",
   "premiere": {
-   "date": "2016-12-04",
-   "how": "theaters",
-   "where": null
+   "date": "2016-12-17",
+   "how": "tv",
+   "where": "ION Television"
   },
   "runtime": 93,
   "certification": "G",
@@ -153603,9 +153605,9 @@
    "TV Movie"
   ],
   "vibes": [
-   "carol",
    "comedy",
    "family",
+   "kids",
    "time-loop"
   ],
   "keywords": [
@@ -153955,8 +153957,7 @@
   "vibes": [
    "animated",
    "cozy",
-   "kids",
-   "santa"
+   "kids"
   ],
   "keywords": [
    "christmas"
@@ -154094,7 +154095,8 @@
    "faith",
    "family",
    "kids",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "bible",
@@ -154550,8 +154552,8 @@
   "release_date": "2016-11-27",
   "premiere": {
    "date": "2016-11-27",
-   "how": "theaters",
-   "where": null
+   "how": "tv",
+   "where": "UPtv"
   },
   "runtime": 85,
   "certification": "G",
@@ -155041,10 +155043,8 @@
   ],
   "vibes": [
    "cozy",
-   "date-night",
    "drama",
    "hallmark",
-   "romance",
    "western"
   ],
   "keywords": [
@@ -155693,13 +155693,13 @@
   "featured": true
  },
  {
-  "id": "mickey-mouse-clubhouse-mickey-saves-santa-2013",
+  "id": "mickey-mouse-clubhouse-mickey-saves-santa-2006",
   "tmdb_id": 429275,
   "imdb_id": null,
   "title": "Mickey Mouse Clubhouse - Mickey Saves Santa",
   "original_title": "Mickey Mouse Clubhouse - Mickey Saves Santa",
   "lang": "en",
-  "year": 2013,
+  "year": 2006,
   "release_date": "2013-01-11",
   "premiere": {
    "date": "2006-11-14",
@@ -156455,7 +156455,6 @@
   "vibes": [
    "comedy",
    "family",
-   "kids",
    "santa",
    "short"
   ],
@@ -156711,7 +156710,6 @@
    "Documentary"
   ],
   "vibes": [
-   "carol",
    "documentary"
   ],
   "keywords": [
@@ -157130,7 +157128,7 @@
   ],
   "vibes": [
    "comedy",
-   "documentary"
+   "concert"
   ],
   "keywords": [
    "christmas"
@@ -157620,7 +157618,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -157760,7 +157759,6 @@
   ],
   "vibes": [
    "comedy",
-   "santa",
    "short"
   ],
   "keywords": [
@@ -157900,7 +157898,8 @@
   "vibes": [
    "carol",
    "comedy",
-   "family"
+   "family",
+   "kids"
   ],
   "keywords": [
    "christmas",
@@ -158374,7 +158373,7 @@
   "broadcaster": [
    "BBC Two"
   ],
-  "release": null,
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 32,
@@ -158844,7 +158843,6 @@
   "vibes": [
    "classic",
    "comedy",
-   "santa",
    "short",
    "theatrical"
   ],
@@ -159272,12 +159270,12 @@
   "year": 2018,
   "release_date": "2018-03-03",
   "premiere": {
-   "date": "2018-12-18",
-   "how": "theaters",
+   "date": "2018-12-04",
+   "how": "video",
    "where": null
   },
   "runtime": 89,
-  "certification": null,
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "An unknown assailant spikes a family's Christmas punch with a military-grade drug, leaving them fighting to survive the night.",
   "tagline": "Slay bells ring",
@@ -159289,9 +159287,7 @@
   "vibes": [
    "grown-ups",
    "horror",
-   "santa",
-   "spooky",
-   "theatrical"
+   "spooky"
   ],
   "keywords": [
    "alcoholism",
@@ -159445,7 +159441,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 29,
@@ -161306,8 +161302,7 @@
   "vibes": [
    "documentary",
    "family",
-   "international",
-   "kids"
+   "international"
   ],
   "keywords": [
    "arctic",
@@ -161886,7 +161881,7 @@
   ],
   "vibes": [
    "comedy",
-   "fake-dating",
+   "sequel",
    "wedding"
   ],
   "keywords": [
@@ -162618,8 +162613,7 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "advertising",
@@ -162770,7 +162764,9 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "small-town",
+   "snowed-in"
   ],
   "keywords": [
    "christmas",
@@ -162915,7 +162911,6 @@
    "date-night",
    "hallmark",
    "romance",
-   "santa",
    "small-town"
   ],
   "keywords": [
@@ -164033,7 +164028,8 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "snowed-in"
   ],
   "keywords": [
    "christmas"
@@ -164813,6 +164809,7 @@
    "Thriller"
   ],
   "vibes": [
+   "crime",
    "drama",
    "santa",
    "thriller"
@@ -165466,8 +165463,7 @@
    "adventure",
    "documentary",
    "family",
-   "international",
-   "kids"
+   "international"
   ],
   "keywords": [
    "animal behaviour",
@@ -165977,7 +165973,6 @@
    "drama",
    "hallmark",
    "romance",
-   "santa",
    "sequel"
   ],
   "keywords": [
@@ -167421,7 +167416,7 @@
    "telegraph",
    "variety"
   ],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 59,
@@ -168450,7 +168445,7 @@
    "Music"
   ],
   "vibes": [
-   "concert",
+   "documentary",
    "hanukkah"
   ],
   "keywords": [
@@ -168584,7 +168579,7 @@
    "where": "Netflix"
   },
   "runtime": 89,
-  "certification": null,
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "A young man seeking a father he has never met, through no fault of his own, ends up barricaded in a liquor store with five other people on Christmas Eve in the fictitious town of El Camino, NV.",
   "tagline": "Bullets, beer, holiday cheer.",
@@ -168597,6 +168592,7 @@
    "comedy",
    "crime",
    "drama",
+   "grown-ups",
    "netflix-original"
   ],
   "keywords": [
@@ -168679,7 +168675,6 @@
    "Music"
   ],
   "vibes": [
-   "concert",
    "family",
    "musical"
   ],
@@ -168789,7 +168784,8 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "family",
+   "swap"
   ],
   "keywords": [
    "christmas",
@@ -170690,7 +170686,11 @@
   "lang": "en",
   "year": 2017,
   "release_date": "2017-12-10",
-  "premiere": null,
+  "premiere": {
+   "date": "2017-12-17",
+   "how": "tv",
+   "where": "ION Television"
+  },
   "runtime": 85,
   "certification": null,
   "advisories": [],
@@ -171152,8 +171152,7 @@
    "TV Movie"
   ],
   "vibes": [
-   "drama",
-   "santa"
+   "drama"
   ],
   "keywords": [
    "christmas",
@@ -171438,9 +171437,9 @@
   "year": 2017,
   "release_date": "2017-12-16",
   "premiere": {
-   "date": "2017-12-16",
+   "date": "2017-12-10",
    "how": "tv",
-   "where": null
+   "where": "ION Television"
   },
   "runtime": 90,
   "certification": null,
@@ -171861,7 +171860,6 @@
    "date-night",
    "lifetime",
    "romance",
-   "santa",
    "wedding"
   ],
   "keywords": [
@@ -171957,7 +171955,7 @@
   "release_date": "2017-11-26",
   "premiere": {
    "date": "2017-12-12",
-   "how": "theaters",
+   "how": "video",
    "where": null
   },
   "runtime": 97,
@@ -171973,8 +171971,7 @@
    "horror",
    "santa",
    "small-town",
-   "spooky",
-   "theatrical"
+   "spooky"
   ],
   "keywords": [
    "christmas",
@@ -172118,7 +172115,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 29,
@@ -173510,7 +173507,8 @@
    "comedy",
    "crime",
    "dogs",
-   "family"
+   "family",
+   "kids"
   ],
   "keywords": [
    "burglar",
@@ -174040,7 +174038,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "true-story"
   ],
   "keywords": [
    "christmas"
@@ -174440,7 +174439,8 @@
   "vibes": [
    "animated",
    "kids",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "billy budd",
@@ -174511,7 +174511,8 @@
    "carol",
    "drama",
    "kids",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "christmas"
@@ -174576,7 +174577,7 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "documentary"
   ],
   "keywords": [
    "christmas"
@@ -175185,7 +175186,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "family"
+   "family",
+   "tearjerker"
   ],
   "keywords": [
    "christmas"
@@ -175620,7 +175622,6 @@
   "vibes": [
    "concert",
    "family",
-   "kids",
    "magic"
   ],
   "keywords": [
@@ -176387,7 +176388,6 @@
   ],
   "vibes": [
    "comedy",
-   "date-night",
    "drama",
    "lgbtq",
    "romance",
@@ -176675,11 +176675,11 @@
    "War"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "history",
    "international",
-   "romance"
+   "romance",
+   "tearjerker"
   ],
   "keywords": [
    "christmas",
@@ -176786,13 +176786,13 @@
   "featured": true
  },
  {
-  "id": "solstice-2018",
+  "id": "solstice-1994",
   "tmdb_id": 510030,
   "imdb_id": "tt0134108",
   "title": "Solstice",
   "original_title": "Solstice",
   "lang": "en",
-  "year": 2018,
+  "year": 1994,
   "release_date": "2018-12-18",
   "premiere": {
    "date": "1994-12-12",
@@ -178392,7 +178392,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 47,
@@ -178596,7 +178596,7 @@
   "premiere": {
    "date": "2019-11-01",
    "how": "streaming",
-   "where": null
+   "where": "Netflix"
   },
   "runtime": 85,
   "certification": null,
@@ -178610,6 +178610,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "netflix-original",
    "romance"
   ],
   "keywords": [
@@ -179127,8 +179128,7 @@
    "cozy",
    "family",
    "hallmark",
-   "romance",
-   "tearjerker"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -179290,7 +179290,8 @@
    "drama",
    "hallmark",
    "magic",
-   "romance"
+   "romance",
+   "time-loop"
   ],
   "keywords": [
    "christmas",
@@ -179827,8 +179828,7 @@
   ],
   "vibes": [
    "concert",
-   "family",
-   "musical"
+   "family"
   ],
   "keywords": [
    "christmas",
@@ -179896,7 +179896,6 @@
    "classic",
    "concert",
    "family",
-   "kids",
    "short"
   ],
   "keywords": [
@@ -180362,8 +180361,7 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy",
-   "cozy"
+   "comedy"
   ],
   "keywords": [
    "bakery science",
@@ -180619,7 +180617,6 @@
    "Documentary"
   ],
   "vibes": [
-   "cozy",
    "documentary"
   ],
   "keywords": [
@@ -180780,7 +180777,6 @@
   "vibes": [
    "concert",
    "family",
-   "kids",
    "santa"
   ],
   "keywords": [
@@ -180943,7 +180939,7 @@
    "drama",
    "lgbtq",
    "romance",
-   "santa",
+   "tearjerker",
    "theatrical"
   ],
   "keywords": [
@@ -181262,7 +181258,6 @@
    "drama",
    "hallmark",
    "romance",
-   "santa",
    "wedding"
   ],
   "keywords": [
@@ -184161,7 +184156,10 @@
   ],
   "vibes": [
    "comedy",
+   "date-night",
    "drama",
+   "magic",
+   "romance",
    "santa"
   ],
   "keywords": [
@@ -184422,9 +184420,9 @@
   "year": 2018,
   "release_date": "2018-11-01",
   "premiere": {
-   "date": "2018-11-01",
-   "how": "streaming",
-   "where": "Netflix"
+   "date": "2018-11-18",
+   "how": "tv",
+   "where": "UPtv"
   },
   "runtime": 90,
   "certification": null,
@@ -184438,7 +184436,6 @@
   ],
   "vibes": [
    "family",
-   "netflix-original",
    "romance"
   ],
   "keywords": [
@@ -185450,6 +185447,7 @@
    "cozy",
    "date-night",
    "drama",
+   "fake-dating",
    "lifetime",
    "romance"
   ],
@@ -186149,6 +186147,7 @@
   ],
   "vibes": [
    "cozy",
+   "dogs",
    "drama",
    "family",
    "hallmark"
@@ -186304,7 +186303,8 @@
    "drama",
    "hallmark",
    "romance",
-   "tearjerker"
+   "tearjerker",
+   "true-story"
   ],
   "keywords": [
    "christmas",
@@ -186637,7 +186637,6 @@
   ],
   "vibes": [
    "comedy",
-   "date-night",
    "drama",
    "family",
    "lifetime",
@@ -186963,13 +186962,13 @@
   "featured": true
  },
  {
-  "id": "lina-from-lima-2022",
+  "id": "lina-from-lima-2020",
   "tmdb_id": 552365,
   "imdb_id": "tt10374236",
   "title": "Lina from Lima",
   "original_title": "Lina de Lima",
   "lang": "es",
-  "year": 2022,
+  "year": 2020,
   "release_date": "2022-03-24",
   "premiere": {
    "date": "2020-10-03",
@@ -187562,6 +187561,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "carol",
    "drama",
    "lifetime",
    "magic"
@@ -187804,8 +187804,7 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance",
-   "tearjerker"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -188256,6 +188255,7 @@
    "black-leads",
    "comedy",
    "family",
+   "magic",
    "netflix-original",
    "romance"
   ],
@@ -188350,7 +188350,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -188952,6 +188953,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids",
    "santa",
@@ -189542,10 +189544,8 @@
    "Family"
   ],
   "vibes": [
-   "cozy",
    "drama",
    "family",
-   "hallmark",
    "western"
   ],
   "keywords": [
@@ -189656,7 +189656,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "video",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -190296,8 +190296,7 @@
   ],
   "vibes": [
    "concert",
-   "lgbtq",
-   "musical"
+   "lgbtq"
   ],
   "keywords": [
    "christmas",
@@ -190701,13 +190700,13 @@
   "featured": true
  },
  {
-  "id": "christmas-on-the-coast-2018",
+  "id": "christmas-on-the-coast-2017",
   "tmdb_id": 562466,
   "imdb_id": "tt6709502",
   "title": "Christmas on the Coast",
   "original_title": "Christmas on the Coast",
   "lang": "en",
-  "year": 2018,
+  "year": 2017,
   "release_date": "2018-11-25",
   "premiere": {
    "date": "2018-11-25",
@@ -191691,9 +191690,13 @@
   "lang": "it",
   "year": 2018,
   "release_date": "2018-12-07",
-  "premiere": null,
+  "premiere": {
+   "date": "2018-12-07",
+   "how": "streaming",
+   "where": "Netflix"
+  },
   "runtime": 92,
-  "certification": null,
+  "certification": "TV-14",
   "advisories": [],
   "overview": "When the Italian Premier and his companion find a dead body in his hotel suite, while on a trip to Hungary, they find themselves embroiled in a series of comedic situations as they try to avoid a scandal.",
   "tagline": null,
@@ -191702,7 +191705,8 @@
   ],
   "vibes": [
    "comedy",
-   "international"
+   "international",
+   "netflix-original"
   ],
   "keywords": [
    "christmas"
@@ -191743,7 +191747,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": null,
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 28,
@@ -192042,7 +192046,8 @@
    "family",
    "international",
    "kids",
-   "magic"
+   "magic",
+   "santa"
   ],
   "keywords": [
    "christmas"
@@ -192108,8 +192113,7 @@
   "vibes": [
    "comedy",
    "concert",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "christmas",
@@ -192563,8 +192567,7 @@
   "vibes": [
    "comedy",
    "date-night",
-   "romance",
-   "royal"
+   "romance"
   ],
   "keywords": [
    "amnesia",
@@ -193147,6 +193150,7 @@
    "Comedy"
   ],
   "vibes": [
+   "carol",
    "comedy",
    "date-night",
    "romance"
@@ -193299,6 +193303,7 @@
   ],
   "vibes": [
    "family",
+   "kids",
    "snowed-in"
   ],
   "keywords": [
@@ -193672,7 +193677,9 @@
   ],
   "vibes": [
    "animated",
+   "cozy",
    "family",
+   "hallmark",
    "kids",
    "short"
   ],
@@ -193791,7 +193798,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -193812,7 +193819,11 @@
   "lang": "en",
   "year": 2018,
   "release_date": "2018-12-07",
-  "premiere": null,
+  "premiere": {
+   "date": "2018-12-07",
+   "how": "streaming",
+   "where": "Netflix"
+  },
   "runtime": 27,
   "certification": null,
   "advisories": [],
@@ -193830,6 +193841,7 @@
    "family",
    "kids",
    "magic",
+   "netflix-original",
    "short"
   ],
   "keywords": [
@@ -193872,7 +193884,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": null,
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -194119,6 +194131,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "fake-dating",
    "family",
    "international",
    "romance"
@@ -195436,7 +195449,6 @@
   ],
   "vibes": [
    "comedy",
-   "concert",
    "scifi",
    "short",
    "time-loop"
@@ -195675,8 +195687,7 @@
   ],
   "vibes": [
    "carol",
-   "concert",
-   "musical"
+   "concert"
   ],
   "keywords": [
    "christmas"
@@ -195841,7 +195852,6 @@
    "Documentary"
   ],
   "vibes": [
-   "carol",
    "documentary",
    "international"
   ],
@@ -195932,7 +195942,6 @@
   "vibes": [
    "comedy",
    "family",
-   "kids",
    "santa",
    "short"
   ],
@@ -196987,10 +196996,8 @@
    "Fantasy"
   ],
   "vibes": [
-   "animated",
    "carol",
    "drama",
-   "kids",
    "magic"
   ],
   "keywords": [
@@ -198406,7 +198413,8 @@
    "family",
    "netflix-original",
    "romance",
-   "royal"
+   "royal",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -198449,7 +198457,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 41,
@@ -199445,10 +199453,8 @@
   "vibes": [
    "comedy",
    "date-night",
-   "magic",
    "musical",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -199875,6 +199881,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "magic",
    "netflix-original",
    "romance",
    "time-loop"
@@ -200030,7 +200037,8 @@
    "comedy",
    "faith",
    "international",
-   "magic"
+   "magic",
+   "time-loop"
   ],
   "keywords": [
    "christianity",
@@ -200096,7 +200104,8 @@
   ],
   "vibes": [
    "comedy",
-   "international"
+   "international",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -200494,6 +200503,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "fake-dating",
    "grown-ups",
    "netflix-original",
    "romance"
@@ -200700,7 +200710,8 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "documentary",
+   "faith"
   ],
   "keywords": [
    "christian music",
@@ -200946,7 +200957,7 @@
   "premiere": {
    "date": "1958-12-14",
    "how": "tv",
-   "where": null
+   "where": "NBC"
   },
   "runtime": 110,
   "certification": null,
@@ -200959,7 +200970,8 @@
   "vibes": [
    "classic",
    "cozy",
-   "drama"
+   "drama",
+   "hallmark"
   ],
   "keywords": [
    "christmas",
@@ -203519,8 +203531,7 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "afghanistan",
@@ -203661,6 +203672,7 @@
   ],
   "vibes": [
    "animated",
+   "carol",
    "horror",
    "magic",
    "spooky"
@@ -204276,8 +204288,7 @@
    "cozy",
    "date-night",
    "lifetime",
-   "romance",
-   "royal"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -205876,7 +205887,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -206905,8 +206917,7 @@
   ],
   "vibes": [
    "comedy",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "christmas",
@@ -209170,9 +209181,9 @@
   "year": 2019,
   "release_date": "2019-11-04",
   "premiere": {
-   "date": "2019-11-04",
-   "how": "theaters",
-   "where": null
+   "date": "2019-12-01",
+   "how": "tv",
+   "where": "BYUtv"
   },
   "runtime": 90,
   "certification": null,
@@ -211462,7 +211473,11 @@
   "lang": "ja",
   "year": 2018,
   "release_date": "2018-12-20",
-  "premiere": null,
+  "premiere": {
+   "date": "2018-12-20",
+   "how": "streaming",
+   "where": "Netflix"
+  },
   "runtime": 22,
   "certification": null,
   "advisories": [],
@@ -211476,7 +211491,7 @@
    "animated",
    "comedy",
    "international",
-   "romance",
+   "netflix-original",
    "short"
   ],
   "keywords": [
@@ -211529,7 +211544,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": null,
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 31,
@@ -212681,7 +212696,7 @@
   "lists": [
    "rotten-tomatoes"
   ],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 52,
@@ -213378,7 +213393,10 @@
    "TV Movie"
   ],
   "vibes": [
-   "magic"
+   "comedy",
+   "date-night",
+   "magic",
+   "romance"
   ],
   "keywords": [
    "afterlife",
@@ -213601,8 +213619,7 @@
   ],
   "vibes": [
    "concert",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "1950s",
@@ -214285,7 +214302,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -214436,6 +214453,7 @@
   ],
   "vibes": [
    "animated",
+   "dogs",
    "family",
    "kids",
    "magic",
@@ -215160,7 +215178,7 @@
    "where": "Hulu"
   },
   "runtime": 77,
-  "certification": "NR",
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "A mid-level corporate employee finds out he’s not getting the Christmas bonus he was expecting, but his boss invites him to earn a promotion by beating his professional rival in a violent competition.",
   "tagline": null,
@@ -215171,6 +215189,7 @@
   ],
   "vibes": [
    "comedy",
+   "grown-ups",
    "spooky",
    "thriller"
   ],
@@ -215210,7 +215229,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 31,
@@ -215453,7 +215472,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 31,
@@ -215878,7 +215897,8 @@
   ],
   "vibes": [
    "comedy",
-   "santa"
+   "date-night",
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -216190,7 +216210,7 @@
   "premiere": {
    "date": "2019-12-08",
    "how": "tv",
-   "where": null
+   "where": "ION Television"
   },
   "runtime": 90,
   "certification": null,
@@ -216339,7 +216359,9 @@
   "vibes": [
    "comedy",
    "cozy",
+   "crime",
    "family",
+   "kids",
    "sequel"
   ],
   "keywords": [
@@ -216430,7 +216452,6 @@
    "History"
   ],
   "vibes": [
-   "carol",
    "documentary",
    "history"
   ],
@@ -216893,6 +216914,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "fake-dating",
    "romance"
   ],
   "keywords": [
@@ -217172,8 +217194,7 @@
   "vibes": [
    "date-night",
    "magic",
-   "romance",
-   "royal"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -217428,7 +217449,7 @@
    "where": "FX"
   },
   "runtime": 173,
-  "certification": "R",
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "London, 1843. Ebenezer Scrooge, a bitter old man, despises the Christmas holiday. Over the course of Christmas Eve night he is visited by three ghosts to show him his past, present and future.",
   "tagline": "A Holiday classic reimagined.",
@@ -218856,7 +218877,8 @@
    "animated",
    "comedy",
    "family",
-   "kids"
+   "kids",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -219300,7 +219322,6 @@
   "vibes": [
    "classic",
    "drama",
-   "faith",
    "family",
    "musical"
   ],
@@ -219367,7 +219388,6 @@
    "Romance"
   ],
   "vibes": [
-   "cozy",
    "date-night",
    "drama",
    "romance"
@@ -219514,7 +219534,7 @@
   "premiere": {
    "date": "1951-12-24",
    "how": "tv",
-   "where": "Original production. Subsequent live pro"
+   "where": "NBC"
   },
   "runtime": 55,
   "certification": "NR",
@@ -219529,9 +219549,11 @@
   ],
   "vibes": [
    "classic",
+   "cozy",
    "drama",
    "faith",
-   "family"
+   "family",
+   "hallmark"
   ],
   "keywords": [
    "christianity",
@@ -219806,7 +219828,8 @@
    "drama",
    "family",
    "sequel",
-   "theatrical"
+   "theatrical",
+   "true-story"
   ],
   "keywords": [
    "busker",
@@ -222333,10 +222356,8 @@
    "Thriller"
   ],
   "vibes": [
-   "grown-ups",
-   "horror",
    "international",
-   "spooky"
+   "thriller"
   ],
   "keywords": [
    "based on novel or book",
@@ -222416,8 +222437,7 @@
   "vibes": [
    "comedy",
    "international",
-   "scifi",
-   "time-loop"
+   "scifi"
   ],
   "keywords": [
    "black hole",
@@ -225120,7 +225140,7 @@
   "lists": [
    "purewow"
   ],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 46,
@@ -225867,11 +225887,11 @@
   "release_date": "2020-10-30",
   "premiere": {
    "date": "2020-10-30",
-   "how": "streaming",
-   "where": null
+   "how": "tv",
+   "where": "Lifetime"
   },
   "runtime": 80,
-  "certification": null,
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "Mandy, the owner of a craft and hobby store, discovers an old copy of “A Christmas Carol” among donations for a book drive. In the book is a letter to Santa from 70 years ago along with a valuable coin. Mandy sets out to find the owner of the book, letter and coin with the help of Jonah, a contractor who first came upon and donated the book. Along the way, they find clues that lead them closer to the author, and to each other, but can Mandy return everything to the book owner in time for Christmas and make her own Christmas wish come true?",
   "tagline": null,
@@ -225880,10 +225900,9 @@
    "TV Movie"
   ],
   "vibes": [
-   "carol",
    "date-night",
-   "romance",
-   "santa"
+   "lifetime",
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -225981,7 +226000,6 @@
    "date-night",
    "lifetime",
    "romance",
-   "santa",
    "small-town"
   ],
   "keywords": [
@@ -226095,8 +226113,7 @@
   "vibes": [
    "date-night",
    "lifetime",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -227598,8 +227615,7 @@
    "date-night",
    "drama",
    "lifetime",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -227841,8 +227857,7 @@
    "drama",
    "lgbtq",
    "lifetime",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -227947,11 +227962,11 @@
   "release_date": "2020-12-18",
   "premiere": {
    "date": "2020-12-18",
-   "how": "streaming",
-   "where": "Hallmark Movie"
+   "how": "tv",
+   "where": "Lifetime"
   },
   "runtime": 80,
-  "certification": "G",
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "Josie Jennings a celebrated, romantic, 35-year old chef in the city heads home to spend the holidays at the quaint, magical bed and breakfast where she grew up, and where her mother Shannon has just opened a new restaurant. Famous food critic Tanner Rhodes, who has given Josie harsh reviews in the past, comes to town to review the new restaurant and Josie’s Christmas Cuisine. As the holidays unfold, Josie and Tanner get to know each other better, and a romance soon begins to blossom but will Tanner find a way to right his wrongs, write a rave review for the bistro’s delicious cuisine, and win Josie’s heart by Christmas Eve?",
   "tagline": null,
@@ -227964,7 +227979,7 @@
    "comedy",
    "cozy",
    "date-night",
-   "hallmark",
+   "lifetime",
    "romance"
   ],
   "keywords": [
@@ -228599,7 +228614,8 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance"
+   "romance",
+   "time-loop"
   ],
   "keywords": [
    "christmas",
@@ -231064,7 +231080,6 @@
    "family",
    "hallmark",
    "romance",
-   "santa",
    "small-town"
   ],
   "keywords": [
@@ -231292,7 +231307,7 @@
    "readers-digest",
    "today"
   ],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 40,
@@ -231767,9 +231782,9 @@
   "year": 2020,
   "release_date": "2020-11-30",
   "premiere": {
-   "date": "2020-11-30",
-   "how": "streaming",
-   "where": "Ion Television"
+   "date": "2020-11-29",
+   "how": "tv",
+   "where": "ION Television"
   },
   "runtime": 80,
   "certification": "NR",
@@ -231904,9 +231919,9 @@
   "year": 2020,
   "release_date": "2020-12-02",
   "premiere": {
-   "date": "2020-12-02",
-   "how": "streaming",
-   "where": null
+   "date": "2020-12-06",
+   "how": "tv",
+   "where": "ION Television"
   },
   "runtime": 86,
   "certification": "G",
@@ -232143,7 +232158,6 @@
   "vibes": [
    "comedy",
    "date-night",
-   "dogs",
    "romance"
   ],
   "keywords": [
@@ -232449,7 +232463,6 @@
    "Drama"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "international",
    "romance",
@@ -232519,13 +232532,13 @@
   "featured": false
  },
  {
-  "id": "toys-of-terror-2021",
+  "id": "toys-of-terror-2020",
   "tmdb_id": 753926,
   "imdb_id": "tt13316062",
   "title": "Toys of Terror",
   "original_title": "Toys of Terror",
   "lang": "en",
-  "year": 2021,
+  "year": 2020,
   "release_date": "2021-12-02",
   "premiere": {
    "date": "2020-10-18",
@@ -232845,7 +232858,11 @@
   "lang": "pt",
   "year": 2020,
   "release_date": "2020-12-03",
-  "premiere": null,
+  "premiere": {
+   "date": "2020-12-03",
+   "how": "streaming",
+   "where": "Netflix"
+  },
   "runtime": 101,
   "certification": null,
   "advisories": [],
@@ -232862,9 +232879,11 @@
    "drama",
    "family",
    "international",
-   "kids",
    "latino-leads",
-   "magic"
+   "magic",
+   "netflix-original",
+   "tearjerker",
+   "time-loop"
   ],
   "keywords": [
    "christmas",
@@ -232905,7 +232924,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": null,
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 44,
@@ -233304,7 +233323,6 @@
   "vibes": [
    "drama",
    "family",
-   "kids",
    "magic"
   ],
   "keywords": [
@@ -233746,7 +233764,8 @@
    "cozy",
    "date-night",
    "netflix-original",
-   "romance"
+   "romance",
+   "royal"
   ],
   "keywords": [
    "castle",
@@ -233838,6 +233857,7 @@
   ],
   "vibes": [
    "comedy",
+   "faith",
    "family",
    "romance"
   ],
@@ -234055,7 +234075,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "drama",
    "small-town"
   ],
@@ -234280,7 +234299,8 @@
    "cozy",
    "date-night",
    "drama",
-   "romance"
+   "romance",
+   "snowed-in"
   ],
   "keywords": [
    "christmas",
@@ -234641,8 +234661,7 @@
   "vibes": [
    "comedy",
    "family",
-   "netflix-original",
-   "santa"
+   "netflix-original"
   ],
   "keywords": [
    "christmas"
@@ -234964,8 +234983,7 @@
    "black-leads",
    "comedy",
    "drama",
-   "family",
-   "musical"
+   "family"
   ],
   "keywords": [
    "christmas",
@@ -235214,7 +235232,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 31,
@@ -235435,9 +235453,9 @@
   "year": 2020,
   "release_date": "2020-11-13",
   "premiere": {
-   "date": "2020-11-13",
-   "how": "theaters",
-   "where": null
+   "date": "2020-12-04",
+   "how": "tv",
+   "where": "Lifetime"
   },
   "runtime": 90,
   "certification": "G",
@@ -235452,6 +235470,7 @@
   "vibes": [
    "date-night",
    "drama",
+   "lifetime",
    "romance"
   ],
   "keywords": [
@@ -235637,7 +235656,7 @@
    "where": "Netflix"
   },
   "runtime": 105,
-  "certification": null,
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "A man foils an attempted murder, then flees the crew of would-be killers along with their intended target as a woman he's just met tries to find him.",
   "tagline": null,
@@ -235649,6 +235668,7 @@
   "vibes": [
    "comedy",
    "crime",
+   "grown-ups",
    "international",
    "netflix-original",
    "small-town",
@@ -236242,7 +236262,6 @@
    "animated",
    "comedy",
    "drama",
-   "faith",
    "family",
    "kids",
    "short"
@@ -236319,7 +236338,8 @@
    "comedy",
    "cozy",
    "date-night",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "brothers",
@@ -236389,7 +236409,8 @@
   ],
   "vibes": [
    "comedy",
-   "concert"
+   "concert",
+   "lgbtq"
   ],
   "keywords": [
    "christmas",
@@ -236573,7 +236594,8 @@
    "international",
    "kids",
    "magic",
-   "netflix-original"
+   "netflix-original",
+   "santa"
   ],
   "keywords": [
    "christmas"
@@ -237845,7 +237867,7 @@
   "premiere": {
    "date": "2020-12-06",
    "how": "tv",
-   "where": null
+   "where": "Bounce TV"
   },
   "runtime": 89,
   "certification": null,
@@ -239057,7 +239079,8 @@
    "comedy",
    "drama",
    "international",
-   "magic"
+   "magic",
+   "swap"
   ],
   "keywords": [
    "christmas",
@@ -239177,9 +239200,13 @@
   "lang": "es",
   "year": 2020,
   "release_date": "2020-12-17",
-  "premiere": null,
+  "premiere": {
+   "date": "2020-12-17",
+   "how": "streaming",
+   "where": "Netflix"
+  },
   "runtime": 83,
-  "certification": null,
+  "certification": "TV-14",
   "advisories": [],
   "overview": "",
   "tagline": null,
@@ -239190,7 +239217,8 @@
   "vibes": [
    "comedy",
    "international",
-   "latino-leads"
+   "latino-leads",
+   "netflix-original"
   ],
   "keywords": [
    "christmas",
@@ -239230,7 +239258,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -240550,7 +240578,7 @@
   "premiere": {
    "date": "1977-12-16",
    "how": "tv",
-   "where": null
+   "where": "NBC"
   },
   "runtime": 60,
   "certification": null,
@@ -240566,8 +240594,8 @@
    "cozy",
    "drama",
    "family",
+   "hallmark",
    "hanukkah",
-   "kids",
    "small-town"
   ],
   "keywords": [
@@ -240766,6 +240794,7 @@
    "horror",
    "magic",
    "scifi",
+   "sequel",
    "spooky",
    "time-loop"
   ],
@@ -241135,7 +241164,6 @@
   ],
   "vibes": [
    "concert",
-   "documentary",
    "family"
   ],
   "keywords": [
@@ -242297,8 +242325,7 @@
    "adventure",
    "animated",
    "family",
-   "kids",
-   "santa"
+   "kids"
   ],
   "keywords": [
    "christmas",
@@ -242816,7 +242843,6 @@
   "vibes": [
    "grown-ups",
    "horror",
-   "romance",
    "santa",
    "spooky",
    "theatrical"
@@ -244523,7 +244549,8 @@
    "family",
    "kids",
    "magic",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "santa claus"
@@ -244936,8 +244963,7 @@
    "Music"
   ],
   "vibes": [
-   "concert",
-   "santa"
+   "concert"
   ],
   "keywords": [
    "christmas"
@@ -245117,21 +245143,21 @@
   "featured": true
  },
  {
-  "id": "nutcracker-on-ice",
+  "id": "nutcracker-on-ice-1995",
   "tmdb_id": 834001,
   "imdb_id": "tt0243458",
   "title": "Nutcracker on Ice",
   "original_title": "Nutcracker on Ice",
   "lang": "en",
-  "year": null,
+  "year": 1995,
   "release_date": null,
   "premiere": {
    "date": "1995-12-01",
-   "how": "theaters",
+   "how": "tv",
    "where": null
   },
   "runtime": 43,
-  "certification": null,
+  "certification": "TV-G",
   "advisories": [],
   "overview": "Olympic gold medalist Peggy Fleming and six-time U.S. national champion Todd Eldredge star in this performance of the Tchaikovsky Christmas classic.",
   "tagline": null,
@@ -245143,9 +245169,7 @@
   "vibes": [
    "concert",
    "family",
-   "kids",
-   "magic",
-   "theatrical"
+   "magic"
   ],
   "keywords": [
    "ballet",
@@ -245206,7 +245230,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -246239,7 +246263,6 @@
    "action",
    "adventure",
    "comedy",
-   "crime",
    "magic",
    "santa",
    "theatrical"
@@ -246469,7 +246492,7 @@
   "premiere": {
    "date": "2021-06-18",
    "how": "streaming",
-   "where": null
+   "where": "Tubi"
   },
   "runtime": 86,
   "certification": "PG",
@@ -246592,7 +246615,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -247003,7 +247026,8 @@
   "vibes": [
    "drama",
    "history",
-   "international"
+   "international",
+   "tearjerker"
   ],
   "keywords": [
    "christmas",
@@ -247373,9 +247397,9 @@
   "year": 2021,
   "release_date": "2021-11-08",
   "premiere": {
-   "date": "2021-11-08",
+   "date": "2021-11-14",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": 85,
   "certification": "PG",
@@ -247600,8 +247624,7 @@
   "vibes": [
    "adventure",
    "comedy",
-   "drama",
-   "santa"
+   "drama"
   ],
   "keywords": [
    "christmas",
@@ -248847,7 +248870,9 @@
   "vibes": [
    "comedy",
    "drama",
-   "musical"
+   "magic",
+   "musical",
+   "tearjerker"
   ],
   "keywords": [
    "christmas",
@@ -250035,6 +250060,7 @@
    "Drama"
   ],
   "vibes": [
+   "carol",
    "comedy",
    "cozy",
    "date-night",
@@ -252546,8 +252572,7 @@
    "crime",
    "date-night",
    "hallmark",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -253421,6 +253446,7 @@
    "date-night",
    "drama",
    "hallmark",
+   "magic",
    "romance"
   ],
   "keywords": [
@@ -253973,8 +253999,8 @@
    "dogs",
    "drama",
    "hallmark",
-   "magic",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "based on novel or book",
@@ -254348,7 +254374,8 @@
    "drama",
    "hallmark",
    "magic",
-   "romance"
+   "romance",
+   "time-loop"
   ],
   "keywords": [
    "christmas",
@@ -254717,8 +254744,7 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance",
-   "tearjerker"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -257164,7 +257190,8 @@
    "date-night",
    "drama",
    "lifetime",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -257993,6 +258020,7 @@
    "kids",
    "magic",
    "netflix-original",
+   "santa",
    "sequel"
   ],
   "keywords": [
@@ -258074,6 +258102,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "fake-dating",
    "lifetime",
    "romance",
    "wedding"
@@ -258198,7 +258227,7 @@
    "family",
    "latino-leads",
    "lifetime",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -258474,7 +258503,8 @@
    "comedy",
    "drama",
    "family",
-   "lifetime"
+   "lifetime",
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -258586,7 +258616,6 @@
    "family",
    "gaf",
    "romance",
-   "santa",
    "small-town"
   ],
   "keywords": [
@@ -258936,7 +258965,8 @@
    "date-night",
    "drama",
    "netflix-original",
-   "romance"
+   "romance",
+   "sequel"
   ],
   "keywords": [
    "christmas"
@@ -260427,7 +260457,6 @@
    "Drama"
   ],
   "vibes": [
-   "carol",
    "comedy",
    "date-night",
    "drama",
@@ -261710,7 +261739,7 @@
    "where": "Apple TV+"
   },
   "runtime": 91,
-  "certification": "R",
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "In this true-life twist on a holiday fable, Jeremy Morris brings a whole new meaning to Christmas spirit when his extravagant seasonal display sparks a dispute with his neighbors that lands them all in court.",
   "tagline": "A true tale more tangled than your Christmas lights.",
@@ -261797,7 +261826,6 @@
    "Romance"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "international",
    "romance",
@@ -262972,7 +263000,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "drama",
    "lgbtq",
    "small-town"
@@ -263336,8 +263363,7 @@
   "vibes": [
    "date-night",
    "drama",
-   "romance",
-   "royal"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -263462,7 +263488,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -263501,8 +263527,7 @@
   ],
   "vibes": [
    "comedy",
-   "concert",
-   "santa"
+   "concert"
   ],
   "keywords": [
    "christmas party",
@@ -263630,7 +263655,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "small-town"
   ],
   "keywords": [
@@ -263749,6 +263773,7 @@
    "kids",
    "magic",
    "musical",
+   "sequel",
    "short"
   ],
   "keywords": [
@@ -264868,6 +264893,7 @@
    "Romance"
   ],
   "vibes": [
+   "carol",
    "date-night",
    "magic",
    "romance"
@@ -266291,7 +266317,8 @@
   ],
   "vibes": [
    "classic",
-   "drama"
+   "drama",
+   "faith"
   ],
   "keywords": [
    "christmas",
@@ -266962,7 +266989,7 @@
   "vibes": [
    "animated",
    "comedy",
-   "concert",
+   "dogs",
    "family",
    "kids",
    "short"
@@ -267139,7 +267166,7 @@
    "Documentary"
   ],
   "vibes": [
-   "concert",
+   "documentary",
    "family"
   ],
   "keywords": [
@@ -267251,8 +267278,8 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
-   "international"
+   "international",
+   "lgbtq"
   ],
   "keywords": [
    "christmas spirit"
@@ -270198,8 +270225,7 @@
    "family",
    "kids",
    "magic",
-   "santa",
-   "tearjerker"
+   "santa"
   ],
   "keywords": [
    "christmas",
@@ -270260,7 +270286,8 @@
   "vibes": [
    "animated",
    "family",
-   "kids"
+   "kids",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -270548,7 +270575,8 @@
    "family",
    "international",
    "kids",
-   "magic"
+   "magic",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -273848,9 +273876,13 @@
   "lang": "en",
   "year": 2022,
   "release_date": "2022-11-15",
-  "premiere": null,
+  "premiere": {
+   "date": "2022-11-20",
+   "how": "tv",
+   "where": "Lifetime"
+  },
   "runtime": 85,
-  "certification": null,
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "When sisters Cara and Amy make a pact to find their soulmates by next Christmas, they’re not expecting to be so successful! One year later, Amy’s winter wedding approaches and Cara finally finds her own perfect man, inviting him as her plus one. But after immediately losing his number, all hope is lost. Will she find him in time to make her Christmas wish come true? Or does love have other plans for Cara?",
   "tagline": null,
@@ -273863,6 +273895,7 @@
   "vibes": [
    "comedy",
    "family",
+   "lifetime",
    "romance",
    "wedding"
   ],
@@ -274240,7 +274273,6 @@
    "cozy",
    "date-night",
    "hallmark",
-   "magic",
    "romance",
    "wedding"
   ],
@@ -274517,6 +274549,7 @@
    "Fantasy"
   ],
   "vibes": [
+   "carol",
    "comedy",
    "magic"
   ],
@@ -274885,7 +274918,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -274929,6 +274962,7 @@
    "kids",
    "magic",
    "musical",
+   "netflix-original",
    "theatrical"
   ],
   "keywords": [
@@ -275101,7 +275135,8 @@
   "vibes": [
    "comedy",
    "date-night",
-   "romance"
+   "romance",
+   "swap"
   ],
   "keywords": [
    "christmas",
@@ -275190,8 +275225,7 @@
    "comedy",
    "date-night",
    "lifetime",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -276710,9 +276744,7 @@
    "TV Movie"
   ],
   "vibes": [
-   "date-night",
    "family",
-   "kids",
    "romance"
   ],
   "keywords": [
@@ -276780,7 +276812,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -276922,7 +276954,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -276962,8 +276994,8 @@
    "cozy",
    "drama",
    "family",
-   "kids",
-   "romance"
+   "romance",
+   "small-town"
   ],
   "keywords": [
    "christmas"
@@ -277062,7 +277094,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -277204,7 +277236,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -277217,13 +277249,13 @@
   "featured": true
  },
  {
-  "id": "santastein-2024",
+  "id": "santastein-2023",
   "tmdb_id": 1015539,
   "imdb_id": "tt11814322",
   "title": "Santastein",
   "original_title": "Santastein",
   "lang": "en",
-  "year": 2024,
+  "year": 2023,
   "release_date": "2024-11-25",
   "premiere": {
    "date": "2023-12-19",
@@ -277231,7 +277263,7 @@
    "where": null
   },
   "runtime": 88,
-  "certification": "NR",
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "When Max Causey was six, he accidentally killed Santa. 12 years later, Max rectifies his mistake by resurrecting him, but soon realizes the creature he created is a bloodthirsty killer and it's headed right to his friend's Christmas party.",
   "tagline": "Jolly Folly Holiday Rampage",
@@ -277560,7 +277592,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -277914,7 +277946,8 @@
    "animated",
    "comedy",
    "family",
-   "kids"
+   "kids",
+   "magic"
   ],
   "keywords": [
    "cat and mouse",
@@ -278385,7 +278418,6 @@
    "comedy",
    "grown-ups",
    "horror",
-   "romance",
    "spooky"
   ],
   "keywords": [
@@ -278532,6 +278564,7 @@
    "black-leads",
    "comedy",
    "date-night",
+   "faith",
    "lifetime",
    "romance",
    "snowed-in"
@@ -279107,7 +279140,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -279143,7 +279176,7 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "documentary"
   ],
   "keywords": [
    "christmas"
@@ -279210,8 +279243,7 @@
   "vibes": [
    "comedy",
    "concert",
-   "family",
-   "musical"
+   "family"
   ],
   "keywords": [
    "christmas"
@@ -279281,8 +279313,7 @@
    "cozy",
    "drama",
    "family",
-   "gaf",
-   "kids"
+   "gaf"
   ],
   "keywords": [
    "christmas"
@@ -279697,7 +279728,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 31,
@@ -279893,7 +279924,8 @@
   ],
   "vibes": [
    "comedy",
-   "grown-ups"
+   "grown-ups",
+   "sequel"
   ],
   "keywords": [
    "christmas",
@@ -281820,6 +281852,7 @@
    "cozy",
    "date-night",
    "drama",
+   "fake-dating",
    "hallmark",
    "romance"
   ],
@@ -282621,7 +282654,6 @@
    "Romance"
   ],
   "vibes": [
-   "carol",
    "comedy",
    "cozy",
    "date-night",
@@ -283234,7 +283266,11 @@
   "lang": "en",
   "year": 2022,
   "release_date": "2022-11-19",
-  "premiere": null,
+  "premiere": {
+   "date": "2022-11-19",
+   "how": "tv",
+   "where": "Hallmark Channel"
+  },
   "runtime": 84,
   "certification": "G",
   "advisories": [],
@@ -283562,6 +283598,7 @@
    "cozy",
    "date-night",
    "drama",
+   "fake-dating",
    "hallmark",
    "romance"
   ],
@@ -284030,8 +284067,7 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "based on novel or book",
@@ -284340,7 +284376,8 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "tearjerker"
   ],
   "keywords": [
    "christmas",
@@ -284495,6 +284532,7 @@
    "cozy",
    "date-night",
    "drama",
+   "fake-dating",
    "hallmark",
    "romance"
   ],
@@ -285980,7 +286018,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 31,
@@ -286161,7 +286199,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 32,
@@ -286183,9 +286221,9 @@
   "year": 2022,
   "release_date": "2022-11-21",
   "premiere": {
-   "date": "2022-12-01",
-   "how": "tv",
-   "where": null
+   "date": "2022-12-16",
+   "how": "streaming",
+   "where": "Tello Films"
   },
   "runtime": 90,
   "certification": null,
@@ -286286,7 +286324,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -286883,7 +286921,7 @@
    "where": "Lifetime"
   },
   "runtime": 85,
-  "certification": "G",
+  "certification": "TV-14",
   "advisories": [],
   "overview": "Former Broadway star, Billy Holiday, meets Rae, the charismatic owner of a local dance studio. Billy volunteers to help Rae with a dance recital fundraiser, their collaboration clicks and romantic sparks start flying.",
   "tagline": null,
@@ -286894,10 +286932,10 @@
    "Romance"
   ],
   "vibes": [
-   "black-leads",
    "comedy",
    "date-night",
    "drama",
+   "latino-leads",
    "lifetime",
    "romance"
   ],
@@ -287646,6 +287684,7 @@
    "comedy",
    "date-night",
    "drama",
+   "mystery",
    "romance"
   ],
   "keywords": [
@@ -287784,8 +287823,7 @@
    "comedy",
    "date-night",
    "drama",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -287924,7 +287962,6 @@
    "crime",
    "date-night",
    "romance",
-   "royal",
    "swap"
   ],
   "keywords": [
@@ -288060,7 +288097,6 @@
    "concert",
    "family",
    "international",
-   "kids",
    "latino-leads",
    "magic"
   ],
@@ -288252,7 +288288,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -288652,7 +288688,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -288857,6 +288893,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "fake-dating",
    "romance"
   ],
   "keywords": [
@@ -289208,6 +289245,7 @@
    "cozy",
    "date-night",
    "drama",
+   "fake-dating",
    "gaf",
    "romance",
    "royal"
@@ -289334,13 +289372,13 @@
   "featured": true
  },
  {
-  "id": "a-belgian-chocolate-christmas-2022",
+  "id": "a-belgian-chocolate-christmas-2023",
   "tmdb_id": 1032588,
   "imdb_id": "tt22500038",
   "title": "A Belgian Chocolate Christmas",
   "original_title": "A Belgian Chocolate Christmas",
   "lang": "en",
-  "year": 2022,
+  "year": 2023,
   "release_date": "2022-12-11",
   "premiere": {
    "date": "2023-07-08",
@@ -289364,7 +289402,8 @@
    "date-night",
    "drama",
    "gaf",
-   "romance"
+   "romance",
+   "swap"
   ],
   "keywords": [
    "christmas"
@@ -290244,7 +290283,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -290813,7 +290852,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -291083,7 +291122,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -291626,11 +291665,12 @@
    "Music"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "faith",
+   "family",
    "musical",
-   "romance"
+   "romance",
+   "time-loop"
   ],
   "keywords": [
    "bethlehem",
@@ -292057,7 +292097,7 @@
   "premiere": {
    "date": "2022-12-04",
    "how": "tv",
-   "where": null
+   "where": "TV One"
   },
   "runtime": 90,
   "certification": null,
@@ -292249,7 +292289,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -292358,7 +292398,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -292746,7 +292786,8 @@
   ],
   "vibes": [
    "drama",
-   "magic"
+   "magic",
+   "tearjerker"
   ],
   "keywords": [
    "christmas"
@@ -292945,7 +292986,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -293209,7 +293250,8 @@
    "family",
    "kids",
    "santa",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "christian tradition",
@@ -293314,6 +293356,7 @@
    "comedy",
    "date-night",
    "drama",
+   "fake-dating",
    "lgbtq",
    "romance"
   ],
@@ -293580,8 +293623,8 @@
   ],
   "vibes": [
    "drama",
+   "faith",
    "history",
-   "magic",
    "tearjerker",
    "theatrical",
    "true-story"
@@ -293742,6 +293785,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "fake-dating",
    "grown-ups",
    "international",
    "latino-leads",
@@ -293904,9 +293948,8 @@
    "Documentary"
   ],
   "vibes": [
-   "documentary",
-   "family",
-   "kids"
+   "concert",
+   "family"
   ],
   "keywords": [
    "christmas",
@@ -294950,7 +294993,10 @@
    "cozy",
    "family",
    "international",
+   "kids",
+   "magic",
    "santa",
+   "sequel",
    "time-loop"
   ],
   "keywords": [
@@ -295013,7 +295059,7 @@
    "Music"
   ],
   "vibes": [
-   "concert",
+   "documentary",
    "international"
   ],
   "keywords": [
@@ -295147,7 +295193,7 @@
    "where": "Netflix"
   },
   "runtime": 53,
-  "certification": "R",
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "A holiday-hating detective is forced to solve a murder — and save Christmas — with help from famous trainees who must improv their way through the case.",
   "tagline": null,
@@ -295208,7 +295254,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -295294,7 +295340,7 @@
    "where": "Comedy Central"
   },
   "runtime": 79,
-  "certification": null,
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "It’s Holiday Season in Reno, and Lieutenant Dangle wishes he’d never been born. With the help of a roller skating “Angel,” he learns how much better the lives of the other deputies would be if he never existed. Will he decide to live on anyway? There’s still Christmas criminals to catch!",
   "tagline": "An arresting new holiday movie.",
@@ -295307,6 +295353,7 @@
   "vibes": [
    "comedy",
    "crime",
+   "grown-ups",
    "magic"
   ],
   "keywords": [
@@ -295520,7 +295567,8 @@
    "family",
    "kids",
    "santa",
-   "short"
+   "short",
+   "stop-motion"
   ],
   "keywords": [
    "christmas",
@@ -295827,7 +295875,7 @@
    "where": "Netflix"
   },
   "runtime": 99,
-  "certification": "PG-13",
+  "certification": "TV-MA",
   "advisories": [],
   "overview": "A curse is placed on grinchy Chuy, who wakes up to find he's lived a full year, but is doomed to remember only Christmas Day. Every year. From now on.",
   "tagline": null,
@@ -295837,10 +295885,11 @@
   ],
   "vibes": [
    "comedy",
-   "family",
+   "grown-ups",
    "international",
    "latino-leads",
-   "netflix-original"
+   "netflix-original",
+   "time-loop"
   ],
   "keywords": [
    "christmas",
@@ -296836,8 +296885,7 @@
    "History"
   ],
   "vibes": [
-   "documentary",
-   "santa"
+   "documentary"
   ],
   "keywords": [
    "candy factory",
@@ -297343,7 +297391,6 @@
   "vibes": [
    "concert",
    "family",
-   "kids",
    "short"
   ],
   "keywords": [
@@ -297404,7 +297451,8 @@
    "family",
    "international",
    "kids",
-   "latino-leads"
+   "latino-leads",
+   "santa"
   ],
   "keywords": [
    "adventure",
@@ -297465,6 +297513,7 @@
   "vibes": [
    "comedy",
    "family",
+   "kids",
    "short"
   ],
   "keywords": [
@@ -297578,8 +297627,7 @@
    "Family"
   ],
   "vibes": [
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "christmas special"
@@ -298483,8 +298531,7 @@
    "Music"
   ],
   "vibes": [
-   "concert",
-   "santa"
+   "concert"
   ],
   "keywords": [
    "christmas",
@@ -298989,7 +299036,8 @@
   "vibes": [
    "drama",
    "international",
-   "short"
+   "short",
+   "tearjerker"
   ],
   "keywords": [
    "christmas",
@@ -301624,7 +301672,7 @@
   "premiere": {
    "date": "2024-11-25",
    "how": "streaming",
-   "where": null
+   "where": "Paramount+"
   },
   "runtime": 108,
   "certification": "PG-13",
@@ -302548,9 +302596,9 @@
   "year": 2023,
   "release_date": "2023-11-07",
   "premiere": {
-   "date": "2023-11-07",
+   "date": "2023-12-16",
    "how": "tv",
-   "where": null
+   "where": "Great American Family"
   },
   "runtime": 86,
   "certification": "NR",
@@ -302564,7 +302612,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "gaf",
    "romance"
   ],
   "keywords": [
@@ -303247,6 +303297,7 @@
    "grown-ups",
    "horror",
    "international",
+   "sequel",
    "spooky"
   ],
   "keywords": [
@@ -303544,7 +303595,6 @@
    "comedy",
    "family",
    "kids",
-   "santa",
    "sequel",
    "snowed-in"
   ],
@@ -303958,7 +304008,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 29,
@@ -304175,7 +304225,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -304539,7 +304589,7 @@
   "premiere": {
    "date": "2025-11-16",
    "how": "tv",
-   "where": null
+   "where": "Great American Family"
   },
   "runtime": 90,
   "certification": null,
@@ -304555,6 +304605,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "gaf",
    "romance",
    "small-town"
   ],
@@ -305042,7 +305093,11 @@
   "lang": "en",
   "year": 2023,
   "release_date": "2023-11-01",
-  "premiere": null,
+  "premiere": {
+   "date": "2024-11-24",
+   "how": "tv",
+   "where": "Great American Family"
+  },
   "runtime": 90,
   "certification": null,
   "advisories": [],
@@ -305055,7 +305110,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "gaf",
    "romance",
    "wedding"
   ],
@@ -305177,7 +305234,6 @@
    "concert",
    "family",
    "international",
-   "kids",
    "magic",
    "short"
   ],
@@ -305582,6 +305638,7 @@
    "Romance"
   ],
   "vibes": [
+   "carol",
    "comedy",
    "date-night",
    "drama",
@@ -305828,8 +305885,7 @@
    "date-night",
    "hallmark",
    "romance",
-   "royal",
-   "sequel"
+   "royal"
   ],
   "keywords": [
    "christmas",
@@ -305963,13 +306019,13 @@
   "featured": true
  },
  {
-  "id": "a-world-record-christmas-2025",
+  "id": "a-world-record-christmas-2023",
   "tmdb_id": 1132388,
   "imdb_id": "tt27698813",
   "title": "A World Record Christmas",
   "original_title": "A World Record Christmas",
   "lang": "en",
-  "year": 2025,
+  "year": 2023,
   "release_date": "2025-12-04",
   "premiere": {
    "date": "2023-11-09",
@@ -305977,7 +306033,7 @@
    "where": "Hallmark Movies Now"
   },
   "runtime": 84,
-  "certification": "G",
+  "certification": "TV-G",
   "advisories": [],
   "overview": "Marissa and Eric encourage their young son with autism, who is determined to set a Guinness World Record — and has the chance to do so on Christmas Eve.",
   "tagline": "Changing the world one block at a time",
@@ -305993,7 +306049,8 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "true-story"
   ],
   "keywords": [
    "autism",
@@ -307358,7 +307415,6 @@
    "Romance"
   ],
   "vibes": [
-   "carol",
    "comedy",
    "date-night",
    "romance"
@@ -307493,7 +307549,11 @@
   "lang": "en",
   "year": 2023,
   "release_date": "2023-12-13",
-  "premiere": null,
+  "premiere": {
+   "date": "2024-12-21",
+   "how": "tv",
+   "where": "Great American Family"
+  },
   "runtime": 90,
   "certification": null,
   "advisories": [],
@@ -307507,7 +307567,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "family",
+   "gaf",
    "romance"
   ],
   "keywords": [
@@ -309734,6 +309796,7 @@
   "vibes": [
    "comedy",
    "family",
+   "kids",
    "scifi"
   ],
   "keywords": [
@@ -309795,7 +309858,7 @@
   "premiere": {
    "date": "2024-10-19",
    "how": "tv",
-   "where": null
+   "where": "Great American Family"
   },
   "runtime": 90,
   "certification": "NR",
@@ -309810,8 +309873,10 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
    "drama",
+   "gaf",
    "romance"
   ],
   "keywords": [
@@ -310311,6 +310376,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "fake-dating",
    "lifetime",
    "romance"
   ],
@@ -310454,7 +310520,9 @@
   "vibes": [
    "comedy",
    "date-night",
-   "romance"
+   "magic",
+   "romance",
+   "small-town"
   ],
   "keywords": [
    "admiring",
@@ -310788,7 +310856,11 @@
   "lang": "en",
   "year": 2023,
   "release_date": "2023-12-21",
-  "premiere": null,
+  "premiere": {
+   "date": "2024-11-17",
+   "how": "tv",
+   "where": "UPtv"
+  },
   "runtime": 90,
   "certification": null,
   "advisories": [],
@@ -311032,7 +311104,11 @@
   "lang": "en",
   "year": 2023,
   "release_date": "2023-10-17",
-  "premiere": null,
+  "premiere": {
+   "date": "2024-11-10",
+   "how": "tv",
+   "where": "UPtv"
+  },
   "runtime": 90,
   "certification": null,
   "advisories": [],
@@ -312577,7 +312653,6 @@
    "date-night",
    "drama",
    "romance",
-   "santa",
    "small-town"
   ],
   "keywords": [
@@ -312873,7 +312948,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "tearjerker"
   ],
   "keywords": [
    "christmas",
@@ -313202,8 +313278,7 @@
   "vibes": [
    "comedy",
    "cozy",
-   "family",
-   "santa"
+   "family"
   ],
   "keywords": [
    "blue collar",
@@ -314294,7 +314369,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -314636,7 +314711,8 @@
    "date-night",
    "drama",
    "hallmark",
-   "romance"
+   "romance",
+   "tearjerker"
   ],
   "keywords": [
    "candid",
@@ -316030,6 +316106,7 @@
   ],
   "vibes": [
    "cozy",
+   "fake-dating",
    "family",
    "hallmark",
    "lgbtq",
@@ -316962,8 +317039,7 @@
    "drama",
    "hallmark",
    "romance",
-   "small-town",
-   "tearjerker"
+   "small-town"
   ],
   "keywords": [
    "bergen",
@@ -319500,8 +319576,7 @@
    "family",
    "kids",
    "magic",
-   "santa",
-   "time-loop"
+   "santa"
   ],
   "keywords": [
    "christmas",
@@ -319940,7 +320015,6 @@
    "Romance"
   ],
   "vibes": [
-   "black-leads",
    "comedy",
    "cozy",
    "drama",
@@ -321447,7 +321521,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -321484,7 +321558,9 @@
   ],
   "vibes": [
    "drama",
-   "faith"
+   "faith",
+   "sequel",
+   "theatrical"
   ],
   "keywords": [
    "christian faith",
@@ -321528,7 +321604,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": null,
+  "release": "theatrical",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -321697,7 +321773,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 33,
@@ -323269,7 +323345,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -323374,7 +323450,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -323753,7 +323829,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "family",
    "kids",
    "magic"
@@ -324207,7 +324282,8 @@
    "drama",
    "family",
    "romance",
-   "santa"
+   "santa",
+   "tearjerker"
   ],
   "keywords": [
    "based on true story",
@@ -325397,7 +325473,7 @@
   "broadcaster": [
    "TV 2 Direkte"
   ],
-  "release": null,
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -325895,7 +325971,6 @@
    "cozy",
    "faith",
    "family",
-   "romance",
    "time-loop"
   ],
   "keywords": [
@@ -326393,10 +326468,9 @@
   ],
   "vibes": [
    "comedy",
-   "grown-ups",
-   "horror",
-   "santa",
-   "spooky"
+   "crime",
+   "mystery",
+   "santa"
   ],
   "keywords": [
    "christmas",
@@ -326459,7 +326533,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "small-town"
   ],
   "keywords": [
@@ -327897,8 +327970,7 @@
    "Music"
   ],
   "vibes": [
-   "concert",
-   "musical"
+   "concert"
   ],
   "keywords": [
    "christmas",
@@ -328310,8 +328382,7 @@
   ],
   "vibes": [
    "drama",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "american sign language (asl)",
@@ -328453,7 +328524,6 @@
    "Drama"
   ],
   "vibes": [
-   "date-night",
    "dogs",
    "drama",
    "international",
@@ -328761,7 +328831,8 @@
    "date-night",
    "international",
    "romance",
-   "santa"
+   "santa",
+   "sequel"
   ],
   "keywords": [
    "accidental love",
@@ -329540,7 +329611,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "crime"
   ],
   "keywords": [
@@ -330379,7 +330449,6 @@
    "cozy",
    "drama",
    "hallmark",
-   "musical",
    "sequel"
   ],
   "keywords": [
@@ -330680,7 +330749,7 @@
   "vibes": [
    "comedy",
    "international",
-   "santa"
+   "lgbtq"
   ],
   "keywords": [
    "cancel culture",
@@ -331856,7 +331925,6 @@
   "vibes": [
    "adventure",
    "animated",
-   "carol",
    "family",
    "kids",
    "magic",
@@ -332150,7 +332218,6 @@
   "vibes": [
    "comedy",
    "family",
-   "kids",
    "short"
   ],
   "keywords": [
@@ -332306,7 +332373,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "santa"
   ],
   "keywords": [
@@ -332671,6 +332737,7 @@
    "Thriller"
   ],
   "vibes": [
+   "carol",
    "crime",
    "magic",
    "mystery",
@@ -333753,11 +333820,9 @@
    "Family"
   ],
   "vibes": [
-   "cozy",
    "documentary",
    "family",
-   "history",
-   "kids"
+   "history"
   ],
   "keywords": [
    "american history",
@@ -333836,7 +333901,8 @@
   ],
   "vibes": [
    "history",
-   "international"
+   "international",
+   "true-story"
   ],
   "keywords": [
    "christmas",
@@ -333903,7 +333969,7 @@
    "where": "Netflix"
   },
   "runtime": 50,
-  "certification": "PG-13",
+  "certification": "TV-14",
   "advisories": [],
   "overview": "Pop icon Sabrina Carpenter jingles all the bells in her first-ever variety music special full of holiday hits, unexpected duets and comedic cameos.",
   "tagline": null,
@@ -334353,7 +334419,6 @@
    "Romance"
   ],
   "vibes": [
-   "carol",
    "cozy",
    "date-night",
    "hallmark",
@@ -334482,8 +334547,7 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance",
-   "royal"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -334854,6 +334918,7 @@
    "cozy",
    "date-night",
    "drama",
+   "fake-dating",
    "hallmark",
    "romance"
   ],
@@ -335161,9 +335226,9 @@
    "cozy",
    "date-night",
    "drama",
+   "fake-dating",
    "hallmark",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas",
@@ -335768,8 +335833,7 @@
    "cozy",
    "date-night",
    "hallmark",
-   "romance",
-   "santa"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -337452,8 +337516,7 @@
    "History"
   ],
   "vibes": [
-   "faith",
-   "musical"
+   "faith"
   ],
   "keywords": [
    "crucifixion",
@@ -337504,7 +337567,7 @@
   "premiere": {
    "date": "2024-12-21",
    "how": "tv",
-   "where": "Hallmark"
+   "where": null
   },
   "runtime": 94,
   "certification": null,
@@ -337518,9 +337581,7 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "date-night",
-   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -338021,8 +338082,8 @@
   "release_date": "1956-12-23",
   "premiere": {
    "date": "1956-12-23",
-   "how": "theaters",
-   "where": null
+   "how": "tv",
+   "where": "CBS"
   },
   "runtime": 30,
   "certification": null,
@@ -338035,8 +338096,7 @@
   "vibes": [
    "classic",
    "drama",
-   "short",
-   "theatrical"
+   "short"
   ],
   "keywords": [
    "christmas"
@@ -338081,7 +338141,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": null,
@@ -338394,7 +338454,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "tearjerker"
   ],
   "keywords": [
    "christmas"
@@ -338876,7 +338937,7 @@
   "broadcaster": [
    "Hulu"
   ],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -340528,8 +340589,8 @@
   "release_date": "2024-12-01",
   "premiere": {
    "date": "2024-12-14",
-   "how": "tv",
-   "where": "Hallmark"
+   "how": "streaming",
+   "where": null
   },
   "runtime": 90,
   "certification": null,
@@ -340543,9 +340604,7 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "date-night",
-   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -340663,7 +340722,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -341279,6 +341338,7 @@
   "vibes": [
    "grown-ups",
    "horror",
+   "santa",
    "spooky"
   ],
   "keywords": [
@@ -341633,7 +341693,7 @@
    "Music"
   ],
   "vibes": [
-   "concert",
+   "documentary",
    "international"
   ],
   "keywords": [
@@ -341740,9 +341800,9 @@
   "year": 2024,
   "release_date": "2024-12-14",
   "premiere": {
-   "date": "2024-12-15",
-   "how": "streaming",
-   "where": "Netflix"
+   "date": "2024-12-14",
+   "how": "tv",
+   "where": "BBC Two"
   },
   "runtime": 60,
   "certification": "PG-13",
@@ -341754,9 +341814,7 @@
    "Music"
   ],
   "vibes": [
-   "concert",
-   "documentary",
-   "netflix-original"
+   "documentary"
   ],
   "keywords": [
    "christmas music"
@@ -341842,7 +341900,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "streaming",
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -341932,7 +341990,6 @@
   ],
   "vibes": [
    "comedy",
-   "date-night",
    "romance",
    "short"
   ],
@@ -342071,8 +342128,6 @@
   "vibes": [
    "animated",
    "comedy",
-   "cozy",
-   "kids",
    "santa"
   ],
   "keywords": [
@@ -342631,8 +342686,7 @@
   "vibes": [
    "comedy",
    "concert",
-   "cozy",
-   "small-town"
+   "cozy"
   ],
   "keywords": [
    "carpool",
@@ -343293,8 +343347,7 @@
   ],
   "vibes": [
    "concert",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "christmas",
@@ -343611,8 +343664,7 @@
   ],
   "vibes": [
    "cozy",
-   "documentary",
-   "santa"
+   "documentary"
   ],
   "keywords": [
    "christmas",
@@ -343900,7 +343952,6 @@
   "vibes": [
    "drama",
    "family",
-   "santa",
    "short"
   ],
   "keywords": [
@@ -344640,7 +344691,6 @@
    "Western"
   ],
   "vibes": [
-   "santa",
    "theatrical",
    "western"
   ],
@@ -345014,7 +345064,6 @@
   ],
   "vibes": [
    "comedy",
-   "cozy",
    "drama"
   ],
   "keywords": [
@@ -345636,6 +345685,7 @@
    "date-night",
    "drama",
    "international",
+   "lgbtq",
    "romance"
   ],
   "keywords": [
@@ -345801,6 +345851,7 @@
   "vibes": [
    "action",
    "comedy",
+   "crime",
    "theatrical"
   ],
   "keywords": [
@@ -345938,8 +345989,7 @@
    "classic",
    "comedy",
    "concert",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [
    "christmas special",
@@ -346212,7 +346262,6 @@
   ],
   "vibes": [
    "comedy",
-   "date-night",
    "grown-ups",
    "romance",
    "santa"
@@ -347096,7 +347145,6 @@
    "Documentary"
   ],
   "vibes": [
-   "carol",
    "documentary"
   ],
   "keywords": [
@@ -347144,9 +347192,9 @@
   "year": 2025,
   "release_date": "2025-10-09",
   "premiere": {
-   "date": "2025-10-09",
-   "how": "streaming",
-   "where": null
+   "date": "2025-10-11",
+   "how": "tv",
+   "where": "Great American Family"
   },
   "runtime": 85,
   "certification": null,
@@ -347159,6 +347207,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "gaf",
    "romance",
    "small-town"
   ],
@@ -347248,7 +347297,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "streaming",
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -347544,7 +347593,6 @@
   ],
   "vibes": [
    "comedy",
-   "date-night",
    "international",
    "romance",
    "short"
@@ -347601,7 +347649,6 @@
   "vibes": [
    "carol",
    "cozy",
-   "musical",
    "small-town"
   ],
   "keywords": [],
@@ -351618,7 +351665,7 @@
   "premiere": {
    "date": "2025-10-18",
    "how": "tv",
-   "where": "Pure Flix"
+   "where": "Great American Family"
   },
   "runtime": 84,
   "certification": null,
@@ -351633,9 +351680,11 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
    "drama",
    "faith",
+   "gaf",
    "romance"
   ],
   "keywords": [
@@ -352596,6 +352645,7 @@
   ],
   "vibes": [
    "comedy",
+   "grown-ups",
    "horror",
    "spooky"
   ],
@@ -353255,6 +353305,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "dogs",
    "hallmark",
    "romance"
   ],
@@ -353820,7 +353871,6 @@
    "cozy",
    "family",
    "hallmark",
-   "kids",
    "lgbtq"
   ],
   "keywords": [
@@ -354067,13 +354117,13 @@
   "featured": false
  },
  {
-  "id": "melt-my-heart-this-christmas-2026",
+  "id": "melt-my-heart-this-christmas-2025",
   "tmdb_id": 1547917,
   "imdb_id": "tt37333639",
   "title": "Melt My Heart This Christmas",
   "original_title": "Melt My Heart This Christmas",
   "lang": "en",
-  "year": 2026,
+  "year": 2025,
   "release_date": "2026-12-10",
   "premiere": {
    "date": "2025-11-23",
@@ -354081,7 +354131,7 @@
    "where": "Hallmark"
   },
   "runtime": 84,
-  "certification": null,
+  "certification": "TV-G",
   "advisories": [],
   "overview": "Holly, a passionate glassblower, has big dreams of showcasing her art at the local fair, but keeps getting rejected. So, she jumps at the opportunity to help a legendary glassblower while also helping Jack, the man who oversees the entries. Things get complicated when Holly starts secretly displaying her own art under a pseudonym — and it becomes a hit — but she also starts getting closer to Jack.",
   "tagline": null,
@@ -354991,6 +355041,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "fake-dating",
    "hallmark",
    "romance"
   ],
@@ -355102,6 +355153,7 @@
    "cozy",
    "date-night",
    "hallmark",
+   "lgbtq",
    "romance"
   ],
   "keywords": [
@@ -356916,8 +356968,7 @@
   ],
   "vibes": [
    "comedy",
-   "drama",
-   "santa"
+   "drama"
   ],
   "keywords": [
    "based on novel or book",
@@ -356982,6 +357033,7 @@
   "vibes": [
    "cozy",
    "drama",
+   "faith",
    "family",
    "netflix-original"
   ],
@@ -357056,9 +357108,9 @@
   "year": 2025,
   "release_date": "2025-12-25",
   "premiere": {
-   "date": "2026-07-12",
-   "how": "streaming",
-   "where": "Netflix"
+   "date": "2025-12-25",
+   "how": "theaters",
+   "where": null
   },
   "runtime": 115,
   "certification": null,
@@ -357073,7 +357125,7 @@
    "drama",
    "family",
    "international",
-   "netflix-original"
+   "theatrical"
   ],
   "keywords": [
    "christmas",
@@ -357112,7 +357164,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "streaming",
+  "release": "theatrical",
   "secretly": false,
   "score": {
    "picks": null,
@@ -357222,8 +357274,7 @@
    "adventure",
    "documentary",
    "family",
-   "international",
-   "kids"
+   "international"
   ],
   "keywords": [
    "christmas",
@@ -358260,7 +358311,7 @@
    "Music"
   ],
   "vibes": [
-   "concert"
+   "documentary"
   ],
   "keywords": [
    "christmas",
@@ -358756,7 +358807,6 @@
    "carol",
    "family",
    "international",
-   "kids",
    "magic"
   ],
   "keywords": [
@@ -358829,7 +358879,6 @@
    "drama",
    "lifetime",
    "romance",
-   "tearjerker",
    "western"
   ],
   "keywords": [
@@ -360556,7 +360605,6 @@
    "cozy",
    "date-night",
    "romance",
-   "santa",
    "small-town"
   ],
   "keywords": [],
@@ -360771,7 +360819,6 @@
   "vibes": [
    "action",
    "comedy",
-   "date-night",
    "drama",
    "grown-ups",
    "romance"
@@ -361627,9 +361674,13 @@
   "lang": "en",
   "year": 2025,
   "release_date": "2025-12-10",
-  "premiere": null,
+  "premiere": {
+   "date": "2025-11-28",
+   "how": "tv",
+   "where": "Lifetime"
+  },
   "runtime": 83,
-  "certification": null,
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "When firefighter Dani Reed rescues a family just before Christmas, she reignites her late mother's \"Holiday Heroes\" fundraiser to help the community. With her ambitious sister Jackie, charming photographer Sasha, and supportive dad by her side, Dani finds love, purpose, and the courage to step into true leadership.",
   "tagline": null,
@@ -361640,6 +361691,7 @@
    "cozy",
    "date-night",
    "lgbtq",
+   "lifetime",
    "romance",
    "small-town"
   ],
@@ -362533,7 +362585,6 @@
    "Drama"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "romance",
    "short"
@@ -362674,6 +362725,7 @@
   ],
   "vibes": [
    "family",
+   "kids",
    "netflix-original",
    "short"
   ],
@@ -362721,7 +362773,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -362756,7 +362808,6 @@
   "vibes": [
    "comedy",
    "cozy",
-   "date-night",
    "drama",
    "romance",
    "short",
@@ -363333,10 +363384,12 @@
    "Comedy"
   ],
   "vibes": [
+   "carol",
    "comedy",
    "cozy",
    "international",
-   "latino-leads"
+   "latino-leads",
+   "sequel"
   ],
   "keywords": [
    "based on novel or book",
@@ -363414,7 +363467,6 @@
   "vibes": [
    "animated",
    "comedy",
-   "cozy",
    "kids",
    "magic"
   ],
@@ -365591,9 +365643,9 @@
   "vibes": [
    "carol",
    "comedy",
+   "cozy",
    "drama",
-   "family",
-   "thriller"
+   "family"
   ],
   "keywords": [
    "a christmas carol",
@@ -365771,7 +365823,7 @@
    "Documentary"
   ],
   "vibes": [
-   "concert",
+   "documentary",
    "drama",
    "international",
    "short"
@@ -368473,7 +368525,6 @@
    "TV Movie"
   ],
   "vibes": [
-   "carol",
    "documentary",
    "family"
   ],
@@ -368578,7 +368629,7 @@
    "Documentary"
   ],
   "vibes": [
-   "concert"
+   "documentary"
   ],
   "keywords": [],
   "poster": "/ohPyx52dviWVfCn19evIQKghFuz.jpg",
@@ -368647,7 +368698,6 @@
   ],
   "vibes": [
    "concert",
-   "documentary",
    "family"
   ],
   "keywords": [
@@ -368705,9 +368755,7 @@
    "Drama"
   ],
   "vibes": [
-   "date-night",
    "drama",
-   "romance",
    "theatrical"
   ],
   "keywords": [
@@ -368842,8 +368890,7 @@
   ],
   "vibes": [
    "documentary",
-   "international",
-   "santa"
+   "international"
   ],
   "keywords": [
    "animals",
@@ -369308,7 +369355,6 @@
   ],
   "vibes": [
    "comedy",
-   "santa",
    "short"
   ],
   "keywords": [
@@ -369668,7 +369714,6 @@
   ],
   "vibes": [
    "comedy",
-   "date-night",
    "romance",
    "short"
   ],
@@ -370473,7 +370518,6 @@
    "Romance"
   ],
   "vibes": [
-   "date-night",
    "drama",
    "international",
    "latino-leads",
@@ -370635,7 +370679,6 @@
    "comedy",
    "international",
    "kids",
-   "santa",
    "scifi"
   ],
   "keywords": [],
@@ -370689,8 +370732,7 @@
   ],
   "vibes": [
    "documentary",
-   "international",
-   "santa"
+   "international"
   ],
   "keywords": [
    "barca",
@@ -370959,7 +371001,8 @@
    "cozy",
    "date-night",
    "gaf",
-   "romance"
+   "romance",
+   "snowed-in"
   ],
   "keywords": [
    "christmas"
@@ -372088,7 +372131,6 @@
    "Romance"
   ],
   "vibes": [
-   "carol",
    "comedy",
    "date-night",
    "romance"
@@ -372205,7 +372247,6 @@
   "vibes": [
    "documentary",
    "international",
-   "santa",
    "short"
   ],
   "keywords": [],
@@ -372264,7 +372305,8 @@
    "family",
    "international",
    "kids",
-   "magic"
+   "magic",
+   "santa"
   ],
   "keywords": [
    "brazil",
@@ -372608,7 +372650,6 @@
    "Music"
   ],
   "vibes": [
-   "date-night",
    "history",
    "musical",
    "romance",
@@ -373170,7 +373211,8 @@
    "date-night",
    "drama",
    "lgbtq",
-   "romance"
+   "romance",
+   "tearjerker"
   ],
   "keywords": [
    "christmas",
@@ -373689,7 +373731,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 31,
@@ -373786,6 +373828,7 @@
    "animated",
    "black-leads",
    "comedy",
+   "family",
    "kids",
    "santa"
   ],
@@ -373825,7 +373868,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -374671,7 +374714,6 @@
    "Documentary"
   ],
   "vibes": [
-   "date-night",
    "documentary",
    "romance"
   ],
@@ -376504,8 +376546,7 @@
   ],
   "vibes": [
    "documentary",
-   "international",
-   "santa"
+   "international"
   ],
   "keywords": [],
   "poster": "/nszSDVCp0cvzehiaSz8FIrQoxD9.jpg",
@@ -377113,7 +377154,6 @@
   "vibes": [
    "date-night",
    "romance",
-   "royal",
    "wedding"
   ],
   "keywords": [],
@@ -379981,7 +380021,6 @@
   ],
   "vibes": [
    "date-night",
-   "international",
    "romance",
    "snowed-in"
   ],
@@ -381556,7 +381595,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": null,
@@ -382688,7 +382727,6 @@
   ],
   "vibes": [
    "comedy",
-   "concert",
    "family",
    "kids",
    "short"
@@ -383112,6 +383150,7 @@
   ],
   "vibes": [
    "animated",
+   "faith",
    "kids",
    "santa"
   ],
@@ -383290,7 +383329,7 @@
   "premiere": {
    "date": "2026-11-13",
    "how": "streaming",
-   "where": null
+   "where": "Hulu"
   },
   "runtime": 84,
   "certification": null,
@@ -383337,7 +383376,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -383547,7 +383586,7 @@
    "Music"
   ],
   "vibes": [
-   "concert",
+   "documentary",
    "short"
   ],
   "keywords": [
@@ -384114,7 +384153,6 @@
    "grown-ups",
    "horror",
    "international",
-   "santa",
    "spooky"
   ],
   "keywords": [
@@ -384262,6 +384300,7 @@
   "vibes": [
    "grown-ups",
    "horror",
+   "santa",
    "sequel",
    "spooky"
   ],
@@ -384375,9 +384414,7 @@
   ],
   "vibes": [
    "concert",
-   "family",
-   "kids",
-   "santa"
+   "family"
   ],
   "keywords": [
    "christmas",
@@ -385020,8 +385057,7 @@
   "vibes": [
    "adventure",
    "documentary",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [],
   "poster": "/jWtXMmrYjURUrY4zMsYBs6c3NTn.jpg",
@@ -385523,8 +385559,7 @@
   "vibes": [
    "adventure",
    "documentary",
-   "family",
-   "kids"
+   "family"
   ],
   "keywords": [],
   "poster": "/7TaOrM0TDXpt9Jmto7EXhFYYF9U.jpg",
@@ -386704,12 +386739,12 @@
   "year": 2026,
   "release_date": "2026-11-06",
   "premiere": {
-   "date": "2026-11-06",
-   "how": "streaming",
-   "where": null
+   "date": "2025-11-01",
+   "how": "tv",
+   "where": "UPtv"
   },
   "runtime": 81,
-  "certification": null,
+  "certification": "TV-PG",
   "advisories": [],
   "overview": "Sarah, a nurse and single mom, is struggling to buy the home her family loves before Christmas. Her new landlord holds the deed, her kids hold his attention, and this Christmas, everyone stands to lose something they didn't expect to want.",
   "tagline": null,
