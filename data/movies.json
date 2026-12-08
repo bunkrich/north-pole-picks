@@ -344208,7 +344208,7 @@
   "premiere": {
    "date": "2025-11-09",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": 81,
   "certification": null,
@@ -347821,7 +347821,7 @@
   "premiere": {
    "date": "2025-11-02",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": 86,
   "certification": null,
@@ -350909,7 +350909,7 @@
   "premiere": {
    "date": "2025-11-23",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": 87,
   "certification": null,
@@ -352789,7 +352789,7 @@
   "premiere": {
    "date": "2025-11-16",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": 94,
   "certification": null,
@@ -352898,7 +352898,7 @@
   "premiere": {
    "date": "2025-11-30",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": 90,
   "certification": null,
@@ -354692,7 +354692,7 @@
   "premiere": {
    "date": "2025-11-30",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -354704,7 +354704,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -354955,7 +354957,7 @@
   "premiere": {
    "date": "2025-12-14",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -354969,7 +354971,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "hallmark",
    "hanukkah",
    "romance"
   ],
@@ -355465,7 +355469,7 @@
   "premiere": {
    "date": "2025-12-14",
    "how": "tv",
-   "where": null
+   "where": "Great American Family"
   },
   "runtime": 86,
   "certification": null,
@@ -355476,8 +355480,10 @@
    "Romance"
   ],
   "vibes": [
+   "cozy",
    "date-night",
    "dogs",
+   "gaf",
    "romance",
    "royal"
   ],
@@ -371560,9 +371566,9 @@
   "year": 2026,
   "release_date": "2026-10-29",
   "premiere": {
-   "date": "2026-10-29",
-   "how": "theaters",
-   "where": null
+   "date": "2026-10-31",
+   "how": "tv",
+   "where": "Great American Family"
   },
   "runtime": 84,
   "certification": null,
@@ -371576,7 +371582,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "gaf",
    "romance"
   ],
   "keywords": [],
@@ -372623,7 +372631,7 @@
   "premiere": {
    "date": "2026-11-12",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": null,
   "certification": null,
@@ -372827,7 +372835,7 @@
   "premiere": {
    "date": "2026-11-19",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": null,
   "certification": null,
@@ -373075,7 +373083,11 @@
   "lang": "en",
   "year": 2026,
   "release_date": "2026-12-13",
-  "premiere": null,
+  "premiere": {
+   "date": "2026-12-13",
+   "how": "tv",
+   "where": "Great American Family"
+  },
   "runtime": 84,
   "certification": null,
   "advisories": [],
@@ -373090,6 +373102,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "gaf",
    "romance"
   ],
   "keywords": [],
@@ -374648,7 +374661,7 @@
   "premiere": {
    "date": "2026-12-11",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": null,
   "certification": null,
@@ -374664,6 +374677,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "hallmark",
    "romance",
    "small-town"
   ],
@@ -375425,9 +375439,9 @@
   "year": 2026,
   "release_date": "2026-10-22",
   "premiere": {
-   "date": "2026-10-22",
-   "how": "theaters",
-   "where": null
+   "date": "2026-10-24",
+   "how": "tv",
+   "where": "Great American Family"
   },
   "runtime": 84,
   "certification": null,
@@ -375439,8 +375453,10 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "date-night",
    "faith",
+   "gaf",
    "romance"
   ],
   "keywords": [],
@@ -376842,7 +376858,7 @@
   "premiere": {
    "date": "2026-10-18",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -376856,6 +376872,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -377205,7 +377222,7 @@
   "premiere": {
    "date": "2026-12-20",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": null,
   "certification": null,
@@ -377216,7 +377233,9 @@
    "Romance"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance",
    "wedding"
   ],
@@ -377263,7 +377282,7 @@
   "premiere": {
    "date": "2026-12-19",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": null,
   "certification": null,
@@ -377277,8 +377296,10 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
    "dogs",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -377328,7 +377349,7 @@
   "premiere": {
    "date": "2026-12-18",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": null,
   "certification": null,
@@ -377340,7 +377361,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -377390,7 +377413,7 @@
   "premiere": {
    "date": "2026-12-13",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": null,
   "certification": null,
@@ -377402,7 +377425,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [],
@@ -378313,7 +378338,7 @@
   "premiere": {
    "date": "2026-11-15",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 84,
   "certification": null,
@@ -378327,7 +378352,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "hallmark",
    "romance"
   ],
   "keywords": [],
@@ -378604,7 +378631,7 @@
   "premiere": {
    "date": "2026-11-08",
    "how": "tv",
-   "where": null
+   "where": "Hallmark Channel"
   },
   "runtime": 86,
   "certification": null,
@@ -378619,8 +378646,10 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
    "drama",
+   "hallmark",
    "romance"
   ],
   "keywords": [],
@@ -379678,7 +379707,11 @@
   "lang": "en",
   "year": 2026,
   "release_date": "2026-11-14",
-  "premiere": null,
+  "premiere": {
+   "date": "2026-11-14",
+   "how": "tv",
+   "where": "Great American Family"
+  },
   "runtime": 84,
   "certification": null,
   "advisories": [],
@@ -379691,7 +379724,9 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
+   "gaf",
    "romance"
   ],
   "keywords": [],
@@ -379840,7 +379875,7 @@
   "premiere": {
    "date": "2026-11-29",
    "how": "tv",
-   "where": null
+   "where": "Great American Family"
   },
   "runtime": null,
   "certification": null,
@@ -379854,8 +379889,10 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
    "date-night",
    "faith",
+   "gaf",
    "romance",
    "wedding"
   ],
@@ -379916,7 +379953,11 @@
   "lang": "en",
   "year": 2026,
   "release_date": "2026-12-12",
-  "premiere": null,
+  "premiere": {
+   "date": "2026-12-12",
+   "how": "tv",
+   "where": "Great American Family"
+  },
   "runtime": null,
   "certification": null,
   "advisories": [],
@@ -379931,6 +379972,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "gaf",
    "romance",
    "small-town"
   ],
@@ -380154,7 +380196,7 @@
   "premiere": {
    "date": "2026-11-06",
    "how": "tv",
-   "where": null
+   "where": "UPtv"
   },
   "runtime": null,
   "certification": null,
@@ -382962,7 +383004,11 @@
   "lang": "en",
   "year": 2026,
   "release_date": "2026-11-17",
-  "premiere": null,
+  "premiere": {
+   "date": "2026-11-05",
+   "how": "streaming",
+   "where": "The Roku Channel"
+  },
   "runtime": null,
   "certification": null,
   "advisories": [],
@@ -383012,7 +383058,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,

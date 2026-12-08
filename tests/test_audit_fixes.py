@@ -311,6 +311,19 @@ class AuditDecisionsDec7(unittest.TestCase):
         self.assertFalse([m["title"] for m in MOVIES.values() if m["featured"] and not m.get("year")])
 
 
+class NetworkResearchBatch4(unittest.TestCase):
+    """Dec 8 2026, batch 4: 2025-26 TV romances from TVLine's 2026 network schedules and AOL's 2025 list."""
+
+    def test_networks_reach_the_shelves(self):
+        for tid in (1733866, 1773006, 1773265, 1773266, 1773270, 1773275, 1773340, 1773353, 1547922, 1547926):
+            self.assertIn("hallmark", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        for tid in (1664264, 1702318, 1754943, 1776645, 1776670, 1776687, 1549234):
+            self.assertIn("gaf", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        for tid in (1695819, 1698629, 1780067, 1418422, 1474878, 1533838, 1541405, 1541407):
+            self.assertEqual(MOVIES[tid]["premiere"]["where"], "UPtv", MOVIES[tid]["title"])
+        self.assertEqual(MOVIES[1801870]["release"], "streaming")   # Second Chance Holiday: Roku original
+
+
 class NetworkResearchBatch3(unittest.TestCase):
     """Dec 8 2026, batch 3: the last of the 68. Next TV (Lifetime 2007 lineup), Wikipedia, TVLine."""
 
