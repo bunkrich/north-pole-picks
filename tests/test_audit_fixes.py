@@ -364,3 +364,19 @@ class DateRecheck(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 
+
+class NetworkResearchBatch5(unittest.TestCase):
+    """Dec 8 2026, batch 5: the 28 TV romances every earlier pass left without a network. 3 sourced."""
+
+    def test_lifetime_premiere(self):
+        m = MOVIES[1582700]   # Christmas at Mistletoe Hall: TV Guide's 2026 Lifetime calendar
+        self.assertEqual(m["premiere"], {"date": "2026-12-20", "how": "tv", "where": "Lifetime"})
+        self.assertIn("lifetime", m["vibes"])
+
+    def test_home_premieres_not_us_premieres(self):
+        from npp import site
+        # Das Erste (filmportal) and CBC Gem's "Exclusive Canadian Premiere" are not first US releases
+        for tid in (306986, 944936):
+            self.assertIsNone((MOVIES[tid].get("premiere") or {}).get("where"), MOVIES[tid]["title"])
+        self.assertEqual(site.home_premiere_sentence(MOVIES[306986]), "First aired Nov 28, 2014 on Das Erste (Germany).")
+        self.assertEqual(site.home_premiere_sentence(MOVIES[944936]), "First streamed Dec 12, 2022 on CBC Gem (Canada).")
