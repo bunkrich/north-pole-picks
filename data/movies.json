@@ -69209,7 +69209,13 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": true,
+  "home_premiere": {
+   "date": "2000-12-27",
+   "how": "tv",
+   "where": "ORF eins and Das Erste",
+   "country": "Austria and Germany"
+  }
  },
  {
   "id": "robbie-the-reindeer-legend-of-the-lost-tribe-2002",
@@ -94771,7 +94777,13 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": true,
+  "home_premiere": {
+   "date": "2004-12-08",
+   "how": "tv",
+   "where": "ORF",
+   "country": "Austria"
+  }
  },
  {
   "id": "weihnachten-mit-willy-wuff-1994",
@@ -107487,7 +107499,7 @@
   "year": 2013,
   "release_date": "2013-12-08",
   "premiere": {
-   "date": "2013-11-30",
+   "date": "2013-12-08",
    "how": "tv",
    "where": "ION Television"
   },
@@ -108644,7 +108656,7 @@
   "year": 2013,
   "release_date": "2013-12-01",
   "premiere": {
-   "date": "2013-12-08",
+   "date": "2013-12-01",
    "how": "tv",
    "where": "ION Television"
   },
@@ -153252,7 +153264,7 @@
   "year": 2016,
   "release_date": "2016-12-04",
   "premiere": {
-   "date": "2016-12-17",
+   "date": "2016-12-04",
    "how": "tv",
    "where": "ION Television"
   },
@@ -170690,7 +170702,7 @@
   "year": 2017,
   "release_date": "2017-12-10",
   "premiere": {
-   "date": "2017-12-17",
+   "date": "2017-12-10",
    "how": "tv",
    "where": "ION Television"
   },
@@ -171440,7 +171452,7 @@
   "year": 2017,
   "release_date": "2017-12-16",
   "premiere": {
-   "date": "2017-12-10",
+   "date": "2017-12-16",
    "how": "tv",
    "where": "ION Television"
   },
@@ -247402,7 +247414,7 @@
   "year": 2021,
   "release_date": "2021-11-08",
   "premiere": {
-   "date": "2021-11-14",
+   "date": "2022-11-13",
    "how": "tv",
    "where": "UPtv"
   },
@@ -273882,7 +273894,7 @@
   "year": 2022,
   "release_date": "2022-11-15",
   "premiere": {
-   "date": "2022-11-20",
+   "date": "2023-11-18",
    "how": "tv",
    "where": "Lifetime"
   },
@@ -300702,7 +300714,13 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": true,
+  "home_premiere": {
+   "date": "2023-11-14",
+   "how": "tv",
+   "where": "RTS 1",
+   "country": "Switzerland"
+  }
  },
  {
   "id": "sleigh-2021",
@@ -302818,7 +302836,13 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": true,
+  "home_premiere": {
+   "date": "2023-11-13",
+   "how": "tv",
+   "where": "TF1",
+   "country": "France"
+  }
  },
  {
   "id": "the-holiday-exchange-2024",
@@ -310863,7 +310887,7 @@
   "year": 2023,
   "release_date": "2023-12-21",
   "premiere": {
-   "date": "2024-11-17",
+   "date": "2024-12-08",
    "how": "tv",
    "where": "UPtv"
   },
@@ -345733,7 +345757,13 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": true,
+  "home_premiere": {
+   "date": "2025-12-10",
+   "how": "streaming",
+   "where": "ARD Mediathek",
+   "country": "Germany"
+  }
  },
  {
   "id": "my-secret-santa-2025",
@@ -385596,7 +385626,13 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": true,
+  "home_premiere": {
+   "date": "2026-11-13",
+   "how": "streaming",
+   "where": "ZDFmediathek",
+   "country": "Germany"
+  }
  },
  {
   "id": "disney-parks-magical-christmas-day-parade-2026",

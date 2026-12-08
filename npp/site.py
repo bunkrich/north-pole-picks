@@ -773,6 +773,19 @@ def critics_outlets(ratings: dict) -> int:
     return sum(1 for k in ("rt", "metacritic") if (ratings.get(k) or {}).get("value") is not None)
 
 
+def home_premiere_sentence(m: dict) -> str:
+    """'First aired Dec 27, 2000 on ORF eins and Das Erste (Austria and Germany).' for foreign TV movies."""
+    h = m.get("home_premiere") or {}
+    if not h.get("where"):
+        return ""
+    when = ""
+    if h.get("date"):
+        d = date.fromisoformat(h["date"])
+        when = f" {d:%b} {d.day}, {d.year}"
+    verb = "First streamed" if h.get("how") == "streaming" else "First aired"
+    return f"{verb}{when} on {h['where']}" + (f" ({h['country']})" if h.get("country") else "") + "."
+
+
 def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None,
                today: date | None = None, moves: list[dict] | None = None,
                ranks: list[tuple[str, str, int, int]] | None = None, extra: dict | None = None,
@@ -849,13 +862,14 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     <h1>{e(m["title"])}</h1>
     <p class="meta">{e(meta_line(m))}{" · " + e(", ".join(m["genres"][:3])) if m["genres"] else ""}</p>
     {f'<p class="tagline">{e(m["tagline"])}</p>' if m.get("tagline") else ""}
-    {f'<p class="premiere"><a href="/new/">🆕</a> {e(prem)}</p>' if (prem := seasons.premiere_sentence(m, today or seasons.today_us())) else ""}
+    {f'<p class="premiere"><a href="/new/">🆕</a> {e(prem)}</p>' if not m.get("home_premiere") and (prem := seasons.premiere_sentence(m, today or seasons.today_us())) else ""}
   </div>
   <div class="mv-score">{ratebox}</div>
   <div class="mv-body">
     <div class="acts"><a class="btn" href="#watch" data-track="watch-jump" data-movie="{e(m["id"])}">{e(watch_cta(m, today or seasons.today_us()))}</a>{trailer}{'<a class="btn ghost" href="#drinking-game">🍻 Drinking game</a>' if game else ""}</div>
     <p class="overview">{e(m["overview"])}</p>
     {f'<p class="muted">{e(" · ".join(x for x in (("Directed by " + m["director"]) if m.get("director") else "", tags_mod.RELEASE_LABELS.get(m.get("release") or "", "")) if x))}</p>' if m.get("director") or m.get("release") else ""}
+    {f'<p class="muted">{e(home)}</p>' if (home := home_premiere_sentence(m)) else ""}
     {f'<p class="muted">{e(advisory_line(m))}</p>' if m.get("advisories") else ""}
     <div class="tags">{tags}</div>
   </div>

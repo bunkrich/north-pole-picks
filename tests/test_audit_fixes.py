@@ -337,8 +337,28 @@ class NetworkResearchBatch3(unittest.TestCase):
     def test_foreign_tv_movies_stay_off_us_lists(self):
         # Sourced home-broadcaster premieres (ZDF, ARD, TF1...) are NOT stored as "premiere", which means the
         # first US release: storing one would put a German TV movie on the US-only /new/ page.
+        # Their home premieres live in "home_premiere" instead (Dec 8: Brent said yes to a separate field).
+        from npp import seasons, site
         for tid in (79384, 163490, 1082238, 1108902, 1437688, 1824823):
             self.assertIsNone((MOVIES[tid].get("premiere") or {}).get("where"), MOVIES[tid]["title"])
+            self.assertTrue(MOVIES[tid]["home_premiere"]["where"], MOVIES[tid]["title"])
+            if not any((MOVIES[tid].get("providers") or {}).get(k) for k in ("flatrate", "free", "ads", "rent", "buy")) \
+                    and MOVIES[tid].get("lang") != "en":
+                self.assertFalse(seasons.us_relevant(MOVIES[tid]), MOVIES[tid]["title"])
+        self.assertEqual(site.home_premiere_sentence(MOVIES[79384]),
+                         "First aired Dec 27, 2000 on ORF eins and Das Erste (Austria and Germany).")
+        self.assertEqual(site.home_premiere_sentence(MOVIES[1824823]),
+                         "First streamed Nov 13, 2026 on ZDFmediathek (Germany).")
+        self.assertEqual(site.home_premiere_sentence(MOVIES[70809]), "")   # US movies don't get the line
+
+
+class DateRecheck(unittest.TestCase):
+    """Dec 8 2026: 8 premiere dates from #68 re-checked against dated trade press / air-date tables."""
+
+    def test_dates(self):
+        for tid, d in ((249043, "2013-12-01"), (488067, "2017-12-10"), (426808, "2016-12-04"), (488925, "2017-12-16"),
+                       (245792, "2013-12-08"), (1157181, "2024-12-08"), (854146, "2022-11-13"), (993030, "2023-11-18")):
+            self.assertEqual(MOVIES[tid]["premiere"]["date"], d, MOVIES[tid]["title"])
 
 
 if __name__ == "__main__":

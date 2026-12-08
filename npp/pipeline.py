@@ -284,7 +284,7 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     return records, stats
 
 
-FACT_FIELDS = {"year", "release_date", "certification", "premiere", "release", "title"}
+FACT_FIELDS = {"year", "release_date", "certification", "premiere", "release", "title", "home_premiere"}
 
 
 def apply_facts(r: dict, fact: dict) -> None:
@@ -300,7 +300,9 @@ def apply_facts(r: dict, fact: dict) -> None:
         raise ValueError(f"curation facts for {r['tmdb_id']}: unknown field(s) {sorted(unknown)}")
     if not fact.get("source"):
         raise ValueError(f"curation facts for {r['tmdb_id']}: every fix needs a source")
-    for key in ("certification", "release_date", "premiere", "title"):   # "title": the US title; the URL stays
+    # "home_premiere": where a foreign TV movie with no US release first aired at home (ZDF, TF1...). Kept apart
+    # from "premiere" (the first US release) so it never puts a German TV movie on the US-only /new/ page.
+    for key in ("certification", "release_date", "premiere", "title", "home_premiere"):   # "title": the US title; the URL stays
         if key in fact:
             r[key] = fact[key]
     if "year" in fact and fact["year"] != r.get("year"):

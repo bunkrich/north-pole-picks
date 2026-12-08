@@ -289,7 +289,7 @@
   "1600236": "A Mary Berry Christmas (2025): a TV cooking special, not a movie (Brent, Dec 8 2026: remove non-movies)",
   "1851747": "Mary Berry's Christmas Countdown (2026): a TV cooking show, not a movie (Brent, Dec 8 2026: remove non-movies)",
   "1597590": "Kimberley Christmas Network (2025): an amateur school/community broadcast upload, not a movie (Brent, Dec 8 2026: remove non-movies)",
-  "1600371": "SHSB Staff Present\u2026 A Christmas Carroll (2025): a school staff panto video upload, not a movie (Brent, Dec 8 2026: remove non-movies)",
+  "1600371": "SHSB Staff Present… A Christmas Carroll (2025): a school staff panto video upload, not a movie (Brent, Dec 8 2026: remove non-movies)",
   "1601844": "A #ChristmasCarol (2025): an amateur YouTube musical upload with no release, not a movie (Brent, Dec 8 2026: remove non-movies)",
   "1603415": "The Swedish Llama Christmas Special (2025): an amateur party video upload, not a movie (Brent, Dec 8 2026: remove non-movies)",
   "1604850": "Another Merry Deranged Holy Unhinged Christmas Affair (2025): an amateur upload with no release information (Brent, Dec 8 2026: remove non-movies)",
@@ -4009,13 +4009,13 @@
   },
   "993030": {
    "premiere": {
-    "date": "2022-11-20",
+    "date": "2023-11-18",
     "how": "tv",
     "where": "Lifetime"
    },
    "certification": "TV-PG",
-   "source": "https://www.mylifetime.com/movies/christmas-plus-one",
-   "why": "Christmas Plus One: Lifetime original movie rated TV-PG, premiered Nov 20, 2022"
+   "source": "https://variety.com/lists/lifetime-christmas-movie-schedule-2023-holiday-slate/",
+   "why": "Christmas Plus One: Lifetime original movie rated TV-PG, premiered Nov 20, 2022 | Dec 8 2026 re-check: date 2022-11-20 -> 2023-11-18 per Variety's 2023 Lifetime schedule: 'Christmas Plus One Date: Saturday, November 18'; the Lifetime page cited before gives no date"
   },
   "1580225": {
    "premiere": {
@@ -4225,48 +4225,48 @@
   },
   "249043": {
    "premiere": {
+    "date": "2013-12-01",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://www.nexttv.com/news/ion-slates-five-movie-premieres-over-holidays-357588",
+   "why": "A Snow Globe Christmas: ION Television original holiday movie premiered Dec 8, 2013 | Dec 8 2026 re-check: date 2013-12-08 -> 2013-12-01 per Next TV's Nov 2013 ION slate: 'Holiday Road Trip, on Sunday, Dec. 1'"
+  },
+  "245792": {
+   "premiere": {
     "date": "2013-12-08",
     "how": "tv",
     "where": "ION Television"
    },
-   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Ion_Television",
-   "why": "A Snow Globe Christmas: ION Television original holiday movie premiered Dec 8, 2013"
-  },
-  "245792": {
-   "premiere": {
-    "date": "2013-11-30",
-    "how": "tv",
-    "where": "ION Television"
-   },
-   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Ion_Television",
-   "why": "Holiday Road Trip: ION Television original holiday movie premiered Nov 30, 2013"
+   "source": "https://www.nexttv.com/news/ion-slates-five-movie-premieres-over-holidays-357588",
+   "why": "Holiday Road Trip: ION Television original holiday movie premiered Nov 30, 2013 | Dec 8 2026 re-check: date 2013-11-30 -> 2013-12-08 per Next TV's Nov 2013 ION slate: 'Christmas Belle, on Sunday, Dec. 8'"
   },
   "426808": {
    "premiere": {
-    "date": "2016-12-17",
+    "date": "2016-12-04",
     "how": "tv",
     "where": "ION Television"
    },
-   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Ion_Television",
-   "why": "A Firehouse Christmas: ION Television original holiday movie premiered Dec 17, 2016"
+   "source": "https://www.nexttv.com/news/chevy-chase-stars-ion-s-vermont-christmas-vacation-159727",
+   "why": "A Firehouse Christmas: ION Television original holiday movie premiered Dec 17, 2016 | Dec 8 2026 re-check: date 2016-12-17 -> 2016-12-04 per Next TV's 2016 ION slate: 'A Cinderella Christmas airs Dec. 4'"
   },
   "488067": {
-   "premiere": {
-    "date": "2017-12-17",
-    "how": "tv",
-    "where": "ION Television"
-   },
-   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Ion_Television",
-   "why": "A Christmas Cruise: ION Television original holiday movie premiered Dec 17, 2017"
-  },
-  "488925": {
    "premiere": {
     "date": "2017-12-10",
     "how": "tv",
     "where": "ION Television"
    },
-   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Ion_Television",
-   "why": "A Christmas Solo: ION Television original holiday movie premiered Dec 10, 2017"
+   "source": "https://www.nexttv.com/news/tara-reid-stars-ion-christmas-movie-169188",
+   "why": "A Christmas Cruise: ION Television original holiday movie premiered Dec 17, 2017 | Dec 8 2026 re-check: date 2017-12-17 -> 2017-12-10 per Next TV's 2017 ION slate: 'A Royal Christmas Ball airs December 10'"
+  },
+  "488925": {
+   "premiere": {
+    "date": "2017-12-16",
+    "how": "tv",
+    "where": "ION Television"
+   },
+   "source": "https://www.nexttv.com/news/tara-reid-stars-ion-christmas-movie-169188",
+   "why": "A Christmas Solo: ION Television original holiday movie premiered Dec 10, 2017 | Dec 8 2026 re-check: date 2017-12-10 -> 2017-12-16 per Next TV's 2017 ION slate: 'A Christmas Cruise airs December 16' (PopCulture's 2017 schedule agrees)"
   },
   "654766": {
    "premiere": {
@@ -4306,12 +4306,12 @@
   },
   "854146": {
    "premiere": {
-    "date": "2021-11-14",
+    "date": "2022-11-13",
     "how": "tv",
     "where": "UPtv"
    },
-   "source": "https://www.tvinsider.com/show/the-picture-of-christmas/",
-   "why": "The Picture of Christmas: UPtv original holiday movie premiered Nov 14, 2021"
+   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Up_TV",
+   "why": "The Picture of Christmas: UPtv original holiday movie premiered Nov 14, 2021 | Dec 8 2026 re-check: date 2021-11-14 -> 2022-11-13 per Wikipedia's UPtv table, Original airdate November 13, 2022"
   },
   "1161980": {
    "premiere": {
@@ -4324,12 +4324,12 @@
   },
   "1157181": {
    "premiere": {
-    "date": "2024-11-17",
+    "date": "2024-12-08",
     "how": "tv",
     "where": "UPtv"
    },
-   "source": "https://press.upentertainment.com/uptvs-most-uplifting-christmas-ever-returns-november-1/",
-   "why": "The Case of the Christmas Diamond: UPtv 2024 holiday lineup premiere on Nov 17, 2024"
+   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Up_TV",
+   "why": "The Case of the Christmas Diamond: UPtv 2024 holiday lineup premiere on Nov 17, 2024 | Dec 8 2026 re-check: date 2024-11-17 -> 2024-12-08 per Wikipedia's UPtv table, Original airdate December 8, 2024 (Movieguide's 2024 UPtv preview agrees)"
   },
   "1838810": {
    "premiere": {
@@ -4513,6 +4513,66 @@
    },
    "source": "https://en.wikipedia.org/wiki/16th_Youth_in_Film_Awards",
    "why": "Good King Wenceslas: premiered on The Family Channel 1994-11-26 (Dec 8 2026 network research, batch 3); date is TMDB's (the source names the network, not the day); TMDB had no network"
+  },
+  "79384": {
+   "home_premiere": {
+    "date": "2000-12-27",
+    "how": "tv",
+    "where": "ORF eins and Das Erste",
+    "country": "Austria and Germany"
+   },
+   "source": "https://de.wikipedia.org/wiki/O_Palmenbaum",
+   "why": "O Palmenbaum: first aired on ORF eins and Das Erste (Austria and Germany) 2000-12-27; no US release, so this is home_premiere, not premiere (Dec 8 2026 network research, batch 3)"
+  },
+  "1108902": {
+   "home_premiere": {
+    "date": "2023-11-13",
+    "how": "tv",
+    "where": "TF1",
+    "country": "France"
+   },
+   "source": "https://fr.wikipedia.org/wiki/Superpapa_(t%C3%A9l%C3%A9film)",
+   "why": "Superpapa: first aired on TF1 (France) 2023-11-13; no US release, so this is home_premiere, not premiere (Dec 8 2026 network research, batch 3)"
+  },
+  "1824823": {
+   "home_premiere": {
+    "date": "2026-11-13",
+    "how": "streaming",
+    "where": "ZDFmediathek",
+    "country": "Germany"
+   },
+   "source": "https://de.wikipedia.org/wiki/Zwei_an_Weihnachten",
+   "why": "Zwei an Weihnachten: first streamed on ZDFmediathek (Germany) 2026-11-13; no US release, so this is home_premiere, not premiere (Dec 8 2026 network research, batch 3)"
+  },
+  "163490": {
+   "home_premiere": {
+    "date": "2004-12-08",
+    "how": "tv",
+    "where": "ORF",
+    "country": "Austria"
+   },
+   "source": "https://de.wikipedia.org/wiki/Der_Weihnachtshund",
+   "why": "Der Weihnachtshund: first aired on ORF (Austria) 2004-12-08; no US release, so this is home_premiere, not premiere (Dec 8 2026 network research, batch 3)"
+  },
+  "1082238": {
+   "home_premiere": {
+    "date": "2023-11-14",
+    "how": "tv",
+    "where": "RTS 1",
+    "country": "Switzerland"
+   },
+   "source": "https://fr.wikipedia.org/wiki/No%C3%ABl%E2%80%A6_et_plus_si_affinit%C3%A9s",
+   "why": "Noël… et plus si affinités: first aired on RTS 1 (Switzerland) 2023-11-14; no US release, so this is home_premiere, not premiere (Dec 8 2026 network research, batch 3)"
+  },
+  "1437688": {
+   "home_premiere": {
+    "date": "2025-12-10",
+    "how": "streaming",
+    "where": "ARD Mediathek",
+    "country": "Germany"
+   },
+   "source": "https://de.wikipedia.org/wiki/Weihnachts%C3%BCberraschungen",
+   "why": "Weihnachtsüberraschungen: first streamed on ARD Mediathek (Germany) 2025-12-10; no US release, so this is home_premiere, not premiere (Dec 8 2026 network research, batch 3)"
   }
  },
  "aliases": {

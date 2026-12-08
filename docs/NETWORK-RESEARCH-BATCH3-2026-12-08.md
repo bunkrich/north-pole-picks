@@ -71,3 +71,22 @@ New since Dec 7: 37 more published TV romances have no network (mostly 2026 titl
 ## Access
 
 Pages were fetched with curl from a cloud environment with an allow-list of press hosts (WebFetch couldn't resolve hosts). BroadwayWorld, AOL and TV Insider served Cloudflare challenges and were not worked around; The Futon Critic timed out.
+
+## Follow-up (Dec 8, later): Brent said yes to both open questions
+
+**Dates re-checked.** For the 10 disagreements I fetched both sources again. Wikipedia's ION list gives only the year, so the dated Next TV press releases win for the 5 ION films; Wikipedia's UPtv table ("Original airdate") and Variety's dated 2023 Lifetime schedule win where the old source gave no readable date. 8 fixed:
+
+| Movie | Was | Now | Why |
+|---|---|---|---|
+| Holiday Road Trip | 2013-12-08 | 2013-12-01 | Next TV: "Holiday Road Trip, on Sunday, Dec. 1" |
+| Christmas Belle | 2013-11-30 | 2013-12-08 | Next TV: "Christmas Belle, on Sunday, Dec. 8" |
+| A Cinderella Christmas | 2016-12-17 | 2016-12-04 | Next TV: "A Cinderella Christmas airs Dec. 4" |
+| A Royal Christmas Ball | 2017-12-17 | 2017-12-10 | Next TV: "A Royal Christmas Ball airs December 10" |
+| A Christmas Cruise | 2017-12-10 | 2017-12-16 | Next TV: "airs December 16"; PopCulture's schedule agrees |
+| The Picture of Christmas | 2021-11-14 | 2022-11-13 | Wikipedia UPtv table, Original airdate |
+| 12 Dares of Christmas | 2024-11-17 | 2024-12-08 | Wikipedia UPtv table; Movieguide's UPtv preview agrees |
+| Christmas Plus One | 2022-11-20 | 2023-11-18 | Variety 2023 Lifetime schedule; the Lifetime page cited before gives no date |
+
+Kept: Christmas by Candlelight (TV Insider's dated 2024 GAF schedule says Dec 21, over Wikipedia's Nov 24) and Merry & Gay (neither source is readable from here).
+
+**Home premieres.** New curation fact `home_premiere` ({date, how, where, country}) for foreign TV movies with no US release. The movie page shows "First aired Dec 27, 2000 on ORF eins and Das Erste (Austria and Germany)." It is never used as `premiere`, so these movies stay off /new/ (a test checks it), and the 🆕 premiere line is hidden on those pages. The 6 above now carry it.
