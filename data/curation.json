@@ -4512,6 +4512,15 @@
    },
    "source": "https://mediacentre.cbc.ca/announcement/5118/new-to-cbc-gem-in-december-2022",
    "why": "The Christmas Checklist: 'Exclusive Canadian Premiere' on CBC Gem 2022-12-12 per CBC media centre (Dec 8 2026 network research, batch 5); UPtv's 2025-11-29 airing is billed only as a 'cable premiere' and an earlier undated US streaming release (Peacock) is likely, so no US premiere recorded"
+  },
+  "1492138": {
+   "premiere": {
+    "date": "2026-11-27",
+    "how": "streaming",
+    "where": "Peacock"
+   },
+   "source": "https://www.americantv.com/how-to-watch-and-love-knocked-on-peacock.php",
+   "why": "And Love Knocked: premieres on Peacock Fri Nov 27, 2026; TMDB had a streaming date but no platform (flagged by the run-log 'unplaced streaming premiere' guardrail)"
   }
  },
  "aliases": {

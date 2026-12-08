@@ -420,12 +420,20 @@ def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None 
         "with_critics": sum(1 for r in new if {"rt", "metacritic"} & r.get("ratings", {}).keys()),
         **stats,
     }
-    blank_before, blank_after = blank_where(old), blank_where(new)
-    entry["blank_where"] = blank_after          # featured movies with no US where-to-watch at all
+    entry["blank_where"] = blank_where(new)     # featured movies with no US where-to-watch at all
+    # The jump check only compares movies that were in both runs, so a batch of newly added movies
+    # (often too new to be on any service) can't trip it. Dec 7, 2026: 323 additions alone set it off.
+    kept = before.keys() & after.keys()
+    blank_before = blank_where([before[i] for i in kept])
+    blank_after = blank_where([after[i] for i in kept])
+    added_blank = blank_where([after[i] for i in after.keys() - before.keys()])
+    if added_blank:
+        entry["blank_where_added"] = added_blank
     warnings = []
     if old and blank_before and (blank_after - blank_before) / blank_before > BLANK_JUMP:
         warnings.append(f"blank where-to-watch slots jumped from {blank_before} to {blank_after} "
-                        f"(+{(blank_after - blank_before) / blank_before:.0%}); check the TMDB providers fetch")
+                        f"(+{(blank_after - blank_before) / blank_before:.0%}) among movies in both runs; "
+                        "check the TMDB providers fetch")
     unplaced = sorted(r["title"] for r in new if r.get("featured") and seasons.season_of(r) == season_now()
                       and seasons.unplaced_streaming(r))
     if unplaced:

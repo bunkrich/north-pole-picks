@@ -1404,3 +1404,4 @@ date,pr,ai,section,tmdb_id,title,change,detail,reason,source,commit
 2026-12-08,87,Claude,feature,60825,Mr. St. Nick (2002),added,,Mr. St. Nick (2002): Santa's son must take over the North Pole,,
 2026-12-08,87,Claude,feature,746466,The Angel Tree (2020),added,,"The Angel Tree (2020): Hallmark Movies & Mysteries Christmas movie (TMDB premiere: Hallmark, Nov 21 2020), from the Scholastic book",,
 2026-12-08,87,Claude,feature,876444,One December Night (2021),added,,One December Night (2021): Hallmark Christmas movie about a holiday reunion concert,,
+2026-12-08,89,Claude,facts,1492138,And Love Knocked (2026),added,"{""premiere"": {""date"": ""2026-11-27"", ""how"": ""streaming"", ""where"": ""Peacock""}}","And Love Knocked: premieres on Peacock Fri Nov 27, 2026; TMDB had a streaming date but no platform (flagged by the run-log 'unplaced streaming premiere' guardrail)",https://www.americantv.com/how-to-watch-and-love-knocked-on-peacock.php,

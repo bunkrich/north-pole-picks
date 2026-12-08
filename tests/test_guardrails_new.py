@@ -53,6 +53,15 @@ class RunLogWarnings(unittest.TestCase):
         e = pipeline.run_entry(old, new, {})
         self.assertNotIn("warnings", e)
 
+    def test_newly_added_blank_movies_do_not_trip_the_jump_warning(self):
+        old = [movie(i, "2020-12-01", providers={"flatrate": [{"name": "Netflix"}]}) for i in range(20)]
+        old[0]["providers"] = old[1]["providers"] = {}
+        new = [dict(r) for r in old] + [movie(100 + i, "2020-12-01") for i in range(10)]   # 10 new, all blank
+        e = pipeline.run_entry(old, new, {})
+        self.assertEqual(e["blank_where"], 12)
+        self.assertEqual(e["blank_where_added"], 10)
+        self.assertNotIn("warnings", e)
+
     def test_unplaced_streaming_premiere_is_named(self):
         r = movie(1, "2026-12-01", premiere={"date": "2026-12-01", "how": "streaming", "where": None})
         e = pipeline.run_entry([r], [r], {})
