@@ -3,6 +3,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from npp import pipeline
 
@@ -77,3 +78,51 @@ class TrailerFallback(unittest.TestCase):
         self.assertEqual(_trailer({"videos": {"results": [v("tease", "en", "Teaser"), v("full", "en")]}}), "full")
         self.assertEqual(_trailer({"videos": {"results": [v("tease", "ja", "Teaser")]}}), "tease")
         self.assertIsNone(_trailer({"videos": {"results": [v("clip", "en", "Clip")]}}))
+
+
+class HeldBackHits(unittest.TestCase):
+    """Dec 8 2026: title-search hits with nothing behind them (yule logs, amateur uploads) are held off the site."""
+    def bare(self, tid=1, title="The Swedish Llama Christmas Special", **extra):
+        return {"tmdb_id": tid, "title": title, "imdb_id": None, "ratings": {"tmdb": {"value": None, "votes": 0}},
+                "providers": {"link": "x", "flatrate": [], "rent": []}, "broadcaster": [], "studios": [], **extra}
+
+    def test_a_bare_upload_is_not_vouched_for(self):
+        self.assertFalse(pipeline.vouched_for(self.bare(), aired=set(), reviewed=set()))
+
+    def test_any_one_signal_vouches(self):
+        signals = [{"imdb_id": "tt1"}, {"ratings": {"tmdb": {"value": 6, "votes": 3}}},
+                   {"providers": {"free": [{"name": "Tubi"}]}}, {"broadcaster": ["Lifetime"]},
+                   {"studios": ["Hallmark Media"]}]
+        for s in signals:
+            self.assertTrue(pipeline.vouched_for(self.bare(**s), aired=set(), reviewed=set()), s)
+
+    def test_a_tv_schedule_title_or_a_hand_review_vouches(self):
+        r = self.bare(title="Love on the Christmas List")   # Lifetime premiere: no IMDb id or votes yet
+        self.assertTrue(pipeline.vouched_for(r, aired={"love on the christmas list"}, reviewed=set()))
+        self.assertTrue(pipeline.vouched_for(self.bare(tid=5), aired=set(), reviewed={5}))
+
+    def test_aired_titles_reads_matched_and_unmatched_airings(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "airings.json"
+            path.write_text(json.dumps({"airings": [{"title": "Snow Globe Town"}]}))
+            with mock.patch.object(pipeline, "unmatched_airing_titles",
+                                   return_value=["Mending Hearts for Christmas · Lifetime · Dec 12 20:00"]):
+                self.assertEqual(pipeline.aired_titles(path), {"snow globe town", "mending hearts for christmas"})
+
+    def test_held_movies_stay_off_the_site_unless_hand_picked(self):
+        def rec(tid, held):
+            r = {"tmdb_id": tid, "title": f"A Christmas Thing {tid}", "original_title": "", "year": 2026,
+                 "overview": "", "popularity": 1.0, "keywords": [], "vibes": [], "ratings": {}}
+            if held:
+                r["held"] = True
+            return r
+        recs = [rec(1, True), rec(2, True), rec(3, False)]
+        pipeline.finalise(recs, {"require_christmas_mention": True, "feature": {"2": "A Christmas Thing 2"}},
+                          {"lists": []})
+        self.assertEqual([r["featured"] for r in recs], [False, True, True])
+
+    def test_run_log_names_held_hits(self):
+        r = {**self.bare(tid=7), "held": True, "featured": False}
+        e = pipeline.run_entry([], [r], {})
+        self.assertTrue(any("1 new title-search hit(s) held back" in w and "Swedish Llama" in w
+                            for w in e["warnings"]))

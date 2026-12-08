@@ -166,6 +166,15 @@ Two labels, one rule each, on every card (server-rendered and `site/app.js`) and
   (`seasons.unscored`). An older movie can be unscored; it is never called New. Before Dec 8 one "New" tag meant
   both, so 2021 movies with few ratings were tagged New on `/new/2021/`.
 
+**Finding them.** TMDB keywords a new TV movie days or weeks late, so each refresh also searches titles for
+Christmas words (`pipeline.NEW_RELEASE_WORDS`). A hit still needs a Christmas word in its title or summary, and
+since Dec 8, 2026 it also needs *one* thing that vouches for it (`pipeline.vouched_for`): an IMDb id, any TMDB
+votes, US where-to-watch, a named network, a production company, its title on the US TV schedule, or a past
+hand review. A hit with none of those (yule logs, amateur uploads) is **held**: kept in `data/movies.json` with
+`"held": true`, off the site, and named in the run log's warnings. To publish a held movie, add it to
+`curation.json` "feature". The flag is re-checked on every refresh, so a held premiere goes live by itself once
+TMDB adds an IMDb id, votes or a network.
+
 ## Discovery first (Dec 7, 2026)
 The home page opens on **Most popular**: TMDB popularity (what's trending now) blended with TMDB vote count
 (how well known it is), both on a log scale (`site.mark_tiers`). The Picks Score is one of the sort options,

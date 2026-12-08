@@ -88,6 +88,44 @@ def new_release_hits(results, have: set[int], exclude: set[int]) -> dict[int, di
     return out
 
 
+# Title-search hits with nothing behind them (Dec 8 2026: yule logs, amateur YouTube uploads, a school panto)
+# are held back: kept in the dataset, off the site, and listed in the run log until something vouches for them.
+# A brand-new Hallmark or Lifetime premiere often has no IMDb id and no votes yet, so any one signal is enough.
+REVIEWED = DATA / "tags-reviewed.json"
+
+
+def _norm_title(t: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
+
+
+def aired_titles(airings_path: Path | None = None) -> set[str]:
+    """Normalised titles on the US TV schedule: matched airings plus the latest run's unmatched ones."""
+    titles = {_norm_title(t.split(" · ")[0]) for t in unmatched_airing_titles()}
+    try:
+        rows = json.loads((airings_path or DATA / "airings.json").read_text()).get("airings", [])
+    except (OSError, ValueError):
+        rows = []
+    return titles | {_norm_title(a.get("title", "")) for a in rows}
+
+
+def reviewed_ids(path: Path | None = None) -> set[int]:
+    try:
+        return set(json.loads((path or REVIEWED).read_text()).get("reviewed", []))
+    except (OSError, ValueError):
+        return set()
+
+
+def vouched_for(r: dict, aired: set[str], reviewed: set[int]) -> bool:
+    """Anything that says a title-search hit is a real, findable movie and not a stray upload."""
+    prov = r.get("providers") or {}
+    return bool(r.get("imdb_id")
+                or ((r.get("ratings") or {}).get("tmdb") or {}).get("votes")
+                or any(prov.get(k) for k in ("flatrate", "free", "ads", "rent", "buy"))
+                or r.get("broadcaster") or r.get("studios")
+                or _norm_title(r.get("title")) in aired
+                or r["tmdb_id"] in reviewed)
+
+
 def unmatched_airing_titles(path: Path | None = None) -> list[str]:
     """Titles from the latest TV-schedule run that matched no movie of ours ("Christmas in Canterbury ·
     Hallmark Channel · Dec 11 20:00"). Hand-entered rows ("(manual)") are reruns of movies we chose to
@@ -267,6 +305,13 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
                 record["ratings"][source] = rating
                 retained += 1
 
+    # Title-search hits: held back (off the site) unless something vouches for them, see vouched_for()
+    aired, reviewed, recent_ids = aired_titles(), reviewed_ids(), set(recent)
+    for r in records:
+        r.pop("held", None)   # stored only when true, so the daily data diff stays small
+        if r["tmdb_id"] in recent_ids and not vouched_for(r, aired, reviewed):
+            r["held"] = True
+
     catalog.dedupe_ids(records)
     still_missing = finalise(records, cur)
     log(f"done: {len(records)} movies, {sum(r['featured'] for r in records)} featured, "
@@ -280,6 +325,7 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
              "certifications_retained": certs_retained,
              **({"tmdb_gone": sorted(gone)} if gone else {}),
              "new_releases_added": len(from_recent),
+             "new_releases_held": sum(1 for r in records if r.get("held")),
              "list_titles_added": len(from_lists), **lists.summary(records, listed, still_missing)}
     return records, stats
 
@@ -344,6 +390,8 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
     for r in records:   # excluded since the last refresh: off the site now, out of the dataset on the next fetch
         if r["tmdb_id"] in excluded:
             r["featured"] = False
+        elif r.get("held") and r["tmdb_id"] not in feature:   # unvetted title-search hit
+            r["featured"] = False
         # No year and no release date at all: usually an unreleased TMDB stub (Dec 7 2026 filter audit found 17,
         # some ranking on the Black leads list with no poster). Hidden until it has a date or someone hand-picks it.
         elif not r.get("year") and r["tmdb_id"] not in hand_picked:
@@ -383,6 +431,11 @@ def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None 
     if unplaced:
         warnings.append(f"{len(unplaced)} streaming premiere(s) with no platform and no US provider: "
                         + "; ".join(unplaced[:10]) + ("; ..." if len(unplaced) > 10 else ""))
+    held = sorted(f"{r['title']} ({r['tmdb_id']})" for r in new if r.get("held"))
+    if held:
+        warnings.append(f"{len(held)} new title-search hit(s) held back, nothing vouches for them yet (to publish one, "
+                        "add its id to data/tags-reviewed.json or curation feature): "
+                        + "; ".join(held[:15]) + ("; ..." if len(held) > 15 else ""))
     if warnings:
         entry["warnings"] = warnings
     if error:
