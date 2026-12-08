@@ -1,6 +1,9 @@
 """/on-tv/: Christmas movies on TV right now and over the next two weeks.
 
-Built from data/airings.json (npp/airings.py). The page is static and rebuilt with every data
+Built from data/airings.json (npp/airings.py) plus, for Hallmark Channel, Hallmark Mystery, Hallmark Family
+and Great American Family, the research pass's schedule rows (data/research/tv-2026.json), merged and
+de-duplicated by npp/hallmark.py's schedule() (TMDB id first, then a same-network title match). Research
+rows that match no movie stay as unlinked rows ("Not in our guide yet"). The page is static and rebuilt with every data
 commit, but "right now" changes by the minute, so site/ontv.js works out what's on from each
 row's times and the visitor's time zone. With JavaScript off it is a plain day-by-day schedule
 in Eastern time.
@@ -82,10 +85,22 @@ def streaming_picks(movies: list[dict], n: int = 12) -> str:
             f'<div class="grid row">{"".join(site.card(m, "open-movie-ontv-stream") for m in picks)}</div></section>')
 
 
-def ontv_page(movies: list[dict], data: dict, today: date) -> str:
-    by_id = {m["id"]: m for m in movies}
+def schedule(movies: list[dict], data: dict, research: dict | None, today: date) -> list[dict]:
+    """Every airing from today on: airings.json as is for other networks, and for the Hallmark channels and
+    Great American Family the merged research + airings.json rows (each row keeps its sources and URLs)."""
+    from . import hallmark   # lazy: hallmark imports ontv
     first = today.isoformat()
-    rows = [a for a in data.get("airings", []) if a["et"][:10] >= first and (a["movie"] in by_id or not a["movie"])]
+    rows = [a for a in data.get("airings", [])
+            if a["et"][:10] >= first and hallmark.network_key(a["network"]) not in hallmark.ONTV_KEYS]
+    rows += hallmark.schedule(movies, data, research or {}, today, keys=hallmark.ONTV_KEYS)
+    rows.sort(key=lambda a: (a["start"], a["network"], a["title"]))
+    return rows
+
+
+def ontv_page(movies: list[dict], data: dict, today: date, research: dict | None = None) -> str:
+    from . import hallmark
+    by_id = {m["id"]: m for m in movies}
+    rows = [a for a in schedule(movies, data, research, today) if a["movie"] in by_id or not a["movie"]]
     days: dict[str, list[str]] = {}
     for a in rows:
         days.setdefault(a["et"][:10], []).append(row(a, by_id.get(a["movie"])))
@@ -102,12 +117,15 @@ def ontv_page(movies: list[dict], data: dict, today: date) -> str:
     if checked:
         t = datetime.fromisoformat(checked.replace("Z", "+00:00")).astimezone(air.ET)
         when = f" Listings checked {t:%b} {t.day} at {clock(t.strftime('%Y-%m-%dT%H:%M'))} ET."
-    n_movies = len({a["movie"] for a in rows if a["movie"]})
+    n_movies = len({a["movie"] or air.norm(a["title"]) for a in rows})
+    n_new = len({air.norm(a["title"]) for a in rows if not a["movie"]})
+    unlisted = f" ({n_new} of them not in our guide yet)" if n_new else ""
+    coverage = hallmark.coverage_note([a for a in rows if "research" in a["sources"]], hallmark.ONTV_CHANNELS)
     body = f"""<main class="ontv">
 <section class="hero wrap">
   <h1>Christmas movies on TV right now</h1>
-  <p>What's on and coming up over the next two weeks: {len(rows)} airings of {n_movies} movies from our list, each with where
-  to stream it if you'd rather not wait.{e(when)}</p>
+  <p>What's on and coming up over the next two weeks: {len(rows)} airings of {n_movies} movies{unlisted},
+  each with where to stream it if you'd rather not wait.{e(when)}</p>
   <p class="small"><a href="/hallmark/">Hallmark Christmas movies tonight &amp; this week →</a> The full Hallmark Channel and Hallmark Mystery schedule.</p>
   <fieldset class="pills wrapline tz" aria-label="Your time zone"><legend class="ask">Your time zone</legend>{zones}</fieldset>
   <p class="muted small tz-note">Times follow each channel's East Coast feed. West Coast feeds air at the same clock time,
@@ -126,12 +144,16 @@ def ontv_page(movies: list[dict], data: dict, today: date) -> str:
 <section class="wrap prose tv-about">
   <h2>Where these listings come from</h2>
   <p>We only use listings we're allowed to reuse, and we never scrape TV networks' websites. Freeform's 25 Days of Christmas
-  comes from Freeform's own press schedule, typed in by hand. Hallmark premieres and holiday specials come from
+  comes from Freeform's own press schedule, typed in by hand. The Hallmark Channel, Hallmark Mystery and Great American Family
+  schedules come from Hallmark's own published schedule and day-by-day TV listings articles, read by hand and kept as plain facts
+  with the page each came from. Hallmark premieres and holiday specials are also cross-checked against
   <a href="https://www.tvmaze.com" rel="noopener">TVmaze</a> (shared under
   <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>), and other TV premieres come
   from TMDB. Re-checked twice a day.</p>
-  <p>What's missing: most reruns on Hallmark, Lifetime, AMC, Great American Family and other cable channels aren't in any free
-  feed we can reuse, so if a movie isn't here it may still be on. Check your TV guide, or stream it instead.</p>
+  <p>What's missing: most reruns on Lifetime, AMC and other cable channels aren't in any free feed we can reuse, so if a movie
+  isn't here it may still be on. {e(coverage)} Days that aren't published yet are left out rather than guessed. Rows marked
+  "Not in our guide yet" are movies on those schedules that we haven't added to our list. Check your TV guide, or stream it
+  instead.</p>
 </section>
 </main>"""
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
