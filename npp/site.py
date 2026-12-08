@@ -182,10 +182,11 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         (out / "movies" / k).mkdir(exist_ok=True)
         (out / "movies" / k / "index.html").write_text(az_page(k, ms, groups))
     (out / "on-tv").mkdir(exist_ok=True)
-    (out / "on-tv" / "index.html").write_text(ontv.ontv_page(movies, tv_now, today))
     from . import hallmark   # /hallmark/: the Hallmark channels' schedule (research TV facts + airings.json)
+    research_tv = hallmark.load_research()   # /on-tv/ shows its Hallmark and Great American Family rows too
+    (out / "on-tv" / "index.html").write_text(ontv.ontv_page(movies, tv_now, today, research_tv))
     (out / "hallmark").mkdir(exist_ok=True)
-    (out / "hallmark" / "index.html").write_text(hallmark.hallmark_page(movies, tv_now, hallmark.load_research(), today))
+    (out / "hallmark" / "index.html").write_text(hallmark.hallmark_page(movies, tv_now, research_tv, today))
     from . import quiz   # lazy: quiz imports site. The Matchmaker quiz: dist/quiz.json + /match/ (site/match.js runs it)
     qdata = quiz.quiz_json(movies)
     (out / "quiz.json").write_text(qdata)
