@@ -64891,9 +64891,9 @@
   "year": 2007,
   "release_date": "2007-12-04",
   "premiere": {
-   "date": "2007-12-04",
+   "date": "2007-12-22",
    "how": "tv",
-   "where": null
+   "where": "Lifetime"
   },
   "runtime": 94,
   "certification": null,
@@ -64909,6 +64909,7 @@
    "comedy",
    "fake-dating",
    "family",
+   "lifetime",
    "romance"
   ],
   "keywords": [
@@ -128721,7 +128722,7 @@
   "premiere": {
    "date": "1994-11-26",
    "how": "tv",
-   "where": null
+   "where": "The Family Channel"
   },
   "runtime": 94,
   "certification": null,
@@ -288316,7 +288317,7 @@
   "premiere": {
    "date": "2022-11-01",
    "how": "streaming",
-   "where": null
+   "where": "Crackle"
   },
   "runtime": 90,
   "certification": null,
@@ -288433,7 +288434,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "tv",
+  "release": "streaming",
   "secretly": false,
   "score": {
    "picks": 30,

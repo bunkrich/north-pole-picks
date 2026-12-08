@@ -4215,6 +4215,33 @@
    },
    "source": "https://en.wikipedia.org/wiki/Dear_Santa_(2024_film)",
    "why": "Dear Santa (2024): Paramount+ streaming original premiered Nov 25, 2024"
+  },
+  "70809": {
+   "premiere": {
+    "date": "2007-12-22",
+    "how": "tv",
+    "where": "Lifetime"
+   },
+   "source": "https://www.nexttv.com/news/lifetime-unwraps-holiday-movie-stunt-369958",
+   "why": "The Family Holiday: premiered on Lifetime 2007-12-22 (Next TV says 'three days before' Christmas; Dec 8 2026 network research, batch 3); TMDB had no network"
+  },
+  "1032364": {
+   "premiere": {
+    "date": "2022-11-01",
+    "how": "streaming",
+    "where": "Crackle"
+   },
+   "source": "https://tvline.com/lists/christmas-tv-movies-netflix-hallmark-lifetime-2022-schedule/gac-family-christmas-movies-2022/",
+   "why": "Meeting Mr. Christmas: premiered on Crackle 2022-11-01 (Dec 8 2026 network research, batch 3); TMDB had no network"
+  },
+  "332325": {
+   "premiere": {
+    "date": "1994-11-26",
+    "how": "tv",
+    "where": "The Family Channel"
+   },
+   "source": "https://en.wikipedia.org/wiki/16th_Youth_in_Film_Awards",
+   "why": "Good King Wenceslas: premiered on The Family Channel 1994-11-26 (Dec 8 2026 network research, batch 3); date is TMDB's (the source names the network, not the day); TMDB had no network"
   }
  },
  "aliases": {

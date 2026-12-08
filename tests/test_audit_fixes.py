@@ -311,6 +311,23 @@ class AuditDecisionsDec7(unittest.TestCase):
         self.assertFalse([m["title"] for m in MOVIES.values() if m["featured"] and not m.get("year")])
 
 
+class NetworkResearchBatch3(unittest.TestCase):
+    """Dec 8 2026, batch 3: the last of the 68. Next TV (Lifetime 2007 lineup), Wikipedia, TVLine."""
+
+    def test_networks_and_shelves(self):
+        self.assertEqual(MOVIES[70809]["premiere"]["where"], "Lifetime")
+        self.assertIn("lifetime", MOVIES[70809]["vibes"])
+        self.assertEqual(MOVIES[332325]["premiere"]["where"], "The Family Channel")
+        self.assertEqual(MOVIES[1032364]["premiere"]["where"], "Crackle")
+        self.assertEqual(MOVIES[1032364]["release"], "streaming")   # Crackle original
+
+    def test_foreign_tv_movies_stay_off_us_lists(self):
+        # Sourced home-broadcaster premieres (ZDF, ARD, TF1...) are NOT stored as "premiere", which means the
+        # first US release: storing one would put a German TV movie on the US-only /new/ page.
+        for tid in (79384, 163490, 1082238, 1108902, 1437688, 1824823):
+            self.assertIsNone((MOVIES[tid].get("premiere") or {}).get("where"), MOVIES[tid]["title"])
+
+
 if __name__ == "__main__":
     unittest.main()
 
