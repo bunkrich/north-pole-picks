@@ -26852,6 +26852,7 @@
   "vibes": [
    "adventure",
    "comedy",
+   "faith",
    "international",
    "magic"
   ],
@@ -26897,7 +26898,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "spiral-2007",
@@ -29295,7 +29296,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "sick-girl-2007",
@@ -33596,7 +33597,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "nestor-the-long-eared-christmas-donkey-1977",
@@ -43885,7 +43886,7 @@
   },
   "broadcaster": [],
   "release": "theatrical",
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 32,
    "audience": 65,
@@ -43894,7 +43895,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "the-atomic-submarine-1959",
@@ -47710,7 +47711,7 @@
   },
   "broadcaster": [],
   "release": "theatrical",
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 30,
    "audience": 61,
@@ -47719,7 +47720,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "29th-street-1991",
@@ -49252,7 +49253,9 @@
   "tagline": "Mormon Tabernacle Choir Christmas",
   "genres": [],
   "vibes": [
+   "animated",
    "faith",
+   "kids",
    "short"
   ],
   "keywords": [
@@ -49300,7 +49303,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "a-christmas-without-snow-1980",
@@ -60880,7 +60883,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "bratz-babyz-save-christmas-2008",
@@ -63298,7 +63301,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "a-christmas-memory-1966",
@@ -72424,8 +72427,7 @@
    "drama",
    "family",
    "hallmark",
-   "romance",
-   "time-loop"
+   "romance"
   ],
   "keywords": [
    "christmas"
@@ -72466,7 +72468,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "annie-claus-is-coming-to-town-2011",
@@ -108935,6 +108937,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "faith",
    "family",
    "kids"
   ],
@@ -109016,7 +109019,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "finding-christmas-2013",
@@ -113767,7 +113770,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "christmas-miracle-in-caufield-u-s-a-1977",
@@ -116174,7 +116177,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "its-a-spongebob-christmas-2012",
@@ -122913,7 +122916,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "the-christmas-tree-1991",
@@ -123606,7 +123609,8 @@
    "TV Movie"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "faith"
   ],
   "keywords": [
    "christmas"
@@ -123744,7 +123748,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "special-delivery-2000",
@@ -126913,6 +126917,7 @@
    "adventure",
    "animated",
    "drama",
+   "faith",
    "kids",
    "short"
   ],
@@ -126952,7 +126957,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "christmas-spirits-1981",
@@ -144273,7 +144278,7 @@
    "BBC One"
   ],
   "release": "tv",
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 30,
    "audience": 60,
@@ -144282,7 +144287,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "ending-up-1989",
@@ -169587,7 +169592,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "christmas-in-mississippi-2017",
@@ -170109,7 +170114,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "the-spruces-and-the-pines-2017",
@@ -171144,7 +171149,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "santa-stole-our-dog-a-merry-doggone-christmas-2017",
@@ -220012,7 +220017,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "titina-2022",
@@ -241176,6 +241181,7 @@
    "Music"
   ],
   "vibes": [
+   "faith",
    "musical"
   ],
   "keywords": [
@@ -241220,7 +241226,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "the-princess-switch-3-romancing-the-star-2021",
@@ -241539,7 +241545,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "four-cousins-and-a-christmas-2021",
@@ -288207,7 +288213,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "santa-games-2022",
@@ -332114,7 +332120,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "blue-christmas-2024",
@@ -336383,7 +336389,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "last-exmas-2024",

@@ -246,7 +246,29 @@
   "143646": "The Littlest Angel (1969): Hallmark Hall of Fame musical from the Christmas book by Charles Tazewell",
   "1360791": "'Tis the Season to Be Irish (2024): Hallmark Countdown to Christmas, premiered Nov 10 2024 (whattowatch.com)",
   "1180655": "An Ice Palace Romance (2023): Hallmark Movies Now holiday premiere, Dec 14 2023 (bleedingcool.com)",
-  "1773195": "Winter Wonderlanes (2026): Hallmark Countdown to Christmas, premiered Oct 23 2026 (cinemablend.com)"
+  "1773195": "Winter Wonderlanes (2026): Hallmark Countdown to Christmas, premiered Oct 23 2026 (cinemablend.com)",
+  "279684": "Miracle in the Wilderness (1991): TNT Christmas western, family kidnapped at Christmas, aired Dec 9 1991 (wikipedia)",
+  "309804": "Paper Angels (2014): UP Christmas movie about the Salvation Army Angel Tree, premiered Nov 16 2014 (cbsnews)",
+  "1362915": "A Very Merry Beauty Salon (2024): Lifetime 'It's a Wonderful Lifetime' Christmas movie, Dec 7 2024 (whattowatch)",
+  "488447": "12 Days of Giving (2017): UPtv Christmas movie, a secret Santa gives gifts around town (movieguide)",
+  "249050": "Silver Bells (2013): UP Christmas movie, a sportscaster rings a Salvation Army kettle, Dec 1 2013 (prnewswire)",
+  "1032457": "Merry Kiss Cam (2022): Hulu holiday rom-com, premiered Nov 24 2022 (fox9)",
+  "23105": "The Greatest Store in the World (1999): BBC Christmas film set in a department store, aired Christmas Eve 1999 (wikipedia)",
+  "81394": "Three Wise Women (2010): Hallmark Countdown to Christmas, a bride's Christmas Eve wedding, Dec 14 2010 (thetvdb)",
+  "486859": "Angry Angel (2017): Freeform 25 Days of Christmas original, Nov 27 2017 (laughingplace)",
+  "487045": "Snowmance (2017): ION Christmas movie, a snowman comes to life, Nov 26 2017 (countdownuntilchristmas)",
+  "1325917": "The Finnish Line (2024): Hallmark Countdown to Christmas, Dec 1 2024 (tvfanatic)",
+  "786556": "Sit. Stay. Love. (2021): Australian Christmas rom-com, aired on Lifetime as The Dog Days of Christmas (wikipedia)",
+  "677538": "Carol of the Bells (2019): Christmas drama about a son finding his birth mother (commonsensemedia)",
+  "62505": "Expecting Mary (2010): Christmas comedy-drama, on DVD as A Very Mary Christmas (wikipedia)",
+  "46327": "Joy to the World (2003): animated nativity short (bug's-eye Bethlehem story)",
+  "57216": "A Natale mi sposo (2010): Italian Christmas comedy (cinepanettone) with Massimo Boldi (movieplayer.it)",
+  "26536": "The Little Drummer Boy Book II (1976): Rankin/Bass Christmas special",
+  "783596": "Amahl and the Night Visitors (1978): Menotti's Christmas opera about the Magi",
+  "308764": "A Star Shall Rise (1952): Christmas TV special about the Magi following the star",
+  "315096": "The Story of the Other Wise Man (1989): Henry van Dyke's Christmas story of a fourth Magus",
+  "18298": "The Three Kings (2001): animated story of the Magi journeying to Bethlehem",
+  "297124": "Il mio amico Babbo Natale 2 (2006): Italian Santa Claus TV movie"
  },
  "include": [
   162
@@ -387,7 +409,10 @@
   "32764": "71 Fragments of a Chronology of Chance: set Oct-Dec 1993, ends Dec 23; Christmas is backdrop",
   "15875": "Donovan's Reef (1963): John Ford comedy whose climax is the island's Christmas pageant",
   "28436": "The Curse of the Cat People (1944): set over Christmas, with caroling and a Christmas Eve climax",
-  "32008": "Blast of Silence (1961): a hitman's job in New York during Christmas week"
+  "32008": "Blast of Silence (1961): a hitman's job in New York during Christmas week",
+  "37343": "Cash on Demand (1961): a bank heist at Christmas, told like A Christmas Carol",
+  "43257": "Bundle of Joy (1956): department-store musical over Christmas and New Year's",
+  "387504": "K-9 and Company (1981): Doctor Who spin-off set over Christmas"
  },
  "vibes": {
   "1104171": [
@@ -2707,6 +2732,28 @@
   ],
   "1773195": [
    "hallmark"
+  ],
+  "81394": [
+   "-time-loop"
+  ],
+  "249050": [
+   "faith"
+  ],
+  "309804": [
+   "faith"
+  ],
+  "783596": [
+   "faith"
+  ],
+  "315096": [
+   "faith"
+  ],
+  "18298": [
+   "faith"
+  ],
+  "46327": [
+   "animated",
+   "kids"
   ]
  },
  "thanksgiving": {
