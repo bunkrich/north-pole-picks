@@ -1,122 +1,10 @@
 {
- "generated": "2026-12-08T00:02:51Z",
+ "generated": "2026-12-08T06:16:07Z",
  "window": [
-  "2026-12-07",
-  "2026-12-20"
+  "2026-12-08",
+  "2026-12-21"
  ],
  "airings": [
-  {
-   "movie": "home-alone-3-1997",
-   "title": "Home Alone 3",
-   "network": "Freeform",
-   "start": "2026-12-07T05:00:00Z",
-   "end": "2026-12-07T06:42:00Z",
-   "et": "2026-12-07T00:00",
-   "tbc": false,
-   "premiere": false,
-   "sources": [
-    "manual"
-   ],
-   "urls": [
-    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
-   ]
-  },
-  {
-   "movie": "santa-buddies-2009",
-   "title": "Santa Buddies",
-   "network": "Freeform",
-   "start": "2026-12-07T12:00:00Z",
-   "end": "2026-12-07T13:28:00Z",
-   "et": "2026-12-07T07:00",
-   "tbc": false,
-   "premiere": false,
-   "sources": [
-    "manual"
-   ],
-   "urls": [
-    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
-   ]
-  },
-  {
-   "movie": "home-alone-1990",
-   "title": "Home Alone",
-   "network": "Freeform",
-   "start": "2026-12-07T16:30:00Z",
-   "end": "2026-12-07T18:13:00Z",
-   "et": "2026-12-07T11:30",
-   "tbc": false,
-   "premiere": false,
-   "sources": [
-    "manual"
-   ],
-   "urls": [
-    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
-   ]
-  },
-  {
-   "movie": "home-alone-2-lost-in-new-york-1992",
-   "title": "Home Alone 2: Lost in New York",
-   "network": "Freeform",
-   "start": "2026-12-07T18:55:00Z",
-   "end": "2026-12-07T20:55:00Z",
-   "et": "2026-12-07T13:55",
-   "tbc": false,
-   "premiere": false,
-   "sources": [
-    "manual"
-   ],
-   "urls": [
-    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
-   ]
-  },
-  {
-   "movie": "the-santa-clause-1994",
-   "title": "The Santa Clause",
-   "network": "Freeform",
-   "start": "2026-12-07T21:30:00Z",
-   "end": "2026-12-07T23:07:00Z",
-   "et": "2026-12-07T16:30",
-   "tbc": false,
-   "premiere": false,
-   "sources": [
-    "manual"
-   ],
-   "urls": [
-    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
-   ]
-  },
-  {
-   "movie": "the-santa-clause-2-2002",
-   "title": "The Santa Clause 2",
-   "network": "Freeform",
-   "start": "2026-12-07T23:35:00Z",
-   "end": "2026-12-08T01:19:00Z",
-   "et": "2026-12-07T18:35",
-   "tbc": false,
-   "premiere": false,
-   "sources": [
-    "manual"
-   ],
-   "urls": [
-    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
-   ]
-  },
-  {
-   "movie": "a-very-jonas-christmas-movie-2025",
-   "title": "A Very Jonas Christmas Movie",
-   "network": "Freeform",
-   "start": "2026-12-08T02:00:00Z",
-   "end": "2026-12-08T03:18:00Z",
-   "et": "2026-12-07T21:00",
-   "tbc": false,
-   "premiere": true,
-   "sources": [
-    "manual"
-   ],
-   "urls": [
-    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
-   ]
-  },
   {
    "movie": "the-search-for-santa-paws-2010",
    "title": "The Search for Santa Paws",
@@ -2129,6 +2017,150 @@
    "start": "2026-12-21T04:20:00Z",
    "end": "2026-12-21T06:05:00Z",
    "et": "2026-12-20T23:20",
+   "tbc": false,
+   "premiere": false,
+   "sources": [
+    "manual"
+   ],
+   "urls": [
+    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+   ]
+  },
+  {
+   "movie": "eloise-at-christmastime-2003",
+   "title": "Eloise at Christmastime",
+   "network": "Freeform",
+   "start": "2026-12-21T12:00:00Z",
+   "end": "2026-12-21T13:27:00Z",
+   "et": "2026-12-21T07:00",
+   "tbc": false,
+   "premiere": false,
+   "sources": [
+    "manual"
+   ],
+   "urls": [
+    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+   ]
+  },
+  {
+   "movie": "ice-age-a-mammoth-christmas-2011",
+   "title": "Ice Age: A Mammoth Christmas",
+   "network": "Freeform",
+   "start": "2026-12-21T15:30:00Z",
+   "end": "2026-12-21T15:56:00Z",
+   "et": "2026-12-21T10:30",
+   "tbc": false,
+   "premiere": false,
+   "sources": [
+    "manual"
+   ],
+   "urls": [
+    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+   ]
+  },
+  {
+   "movie": "mickeys-twice-upon-a-christmas-2004",
+   "title": "Mickey's Twice Upon a Christmas",
+   "network": "Freeform",
+   "start": "2026-12-21T16:00:00Z",
+   "end": "2026-12-21T17:08:00Z",
+   "et": "2026-12-21T11:00",
+   "tbc": false,
+   "premiere": false,
+   "sources": [
+    "manual"
+   ],
+   "urls": [
+    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+   ]
+  },
+  {
+   "movie": "how-the-grinch-stole-christmas-2000",
+   "title": "How the Grinch Stole Christmas",
+   "network": "Freeform",
+   "start": "2026-12-21T17:30:00Z",
+   "end": "2026-12-21T19:15:00Z",
+   "et": "2026-12-21T12:30",
+   "tbc": false,
+   "premiere": false,
+   "sources": [
+    "manual"
+   ],
+   "urls": [
+    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+   ]
+  },
+  {
+   "movie": "santa-claus-is-comin-to-town-1970",
+   "title": "Santa Claus Is Comin' to Town",
+   "network": "Freeform",
+   "start": "2026-12-21T20:10:00Z",
+   "end": "2026-12-21T21:01:00Z",
+   "et": "2026-12-21T15:10",
+   "tbc": false,
+   "premiere": false,
+   "sources": [
+    "manual"
+   ],
+   "urls": [
+    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+   ]
+  },
+  {
+   "movie": "frosty-the-snowman-1969",
+   "title": "Frosty the Snowman",
+   "network": "Freeform",
+   "start": "2026-12-21T21:15:00Z",
+   "end": "2026-12-21T21:40:00Z",
+   "et": "2026-12-21T16:15",
+   "tbc": false,
+   "premiere": false,
+   "sources": [
+    "manual"
+   ],
+   "urls": [
+    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+   ]
+  },
+  {
+   "movie": "rudolph-the-red-nosed-reindeer-1964",
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "network": "Freeform",
+   "start": "2026-12-21T21:50:00Z",
+   "end": "2026-12-21T22:42:00Z",
+   "et": "2026-12-21T16:50",
+   "tbc": false,
+   "premiere": false,
+   "sources": [
+    "manual"
+   ],
+   "urls": [
+    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+   ]
+  },
+  {
+   "movie": "home-alone-1990",
+   "title": "Home Alone",
+   "network": "Freeform",
+   "start": "2026-12-21T22:55:00Z",
+   "end": "2026-12-22T00:38:00Z",
+   "et": "2026-12-21T17:55",
+   "tbc": false,
+   "premiere": false,
+   "sources": [
+    "manual"
+   ],
+   "urls": [
+    "https://www.detpress.com/freeform/pressrelease/freeforms-25-days-of-christmas-unwraps-a-month-of-holiday-favorites/"
+   ]
+  },
+  {
+   "movie": "home-alone-2-lost-in-new-york-1992",
+   "title": "Home Alone 2: Lost in New York",
+   "network": "Freeform",
+   "start": "2026-12-22T01:25:00Z",
+   "end": "2026-12-22T03:25:00Z",
+   "et": "2026-12-21T20:25",
    "tbc": false,
    "premiere": false,
    "sources": [
