@@ -57,6 +57,16 @@ MUSICAL_TEXT = re.compile(
     r"concert|program|evening|night|magic|spirit|gift|memory|memories|treat|wonderland|event|feast|"
     r"tradition|world|story|tale)\b)"
     r"|\bmusical (adaptation|version|comedy|film|retelling|take)\b", re.I)
+# Concerts & specials beyond catalog.is_concert (Music genre + "concert"/"special"): filmed ballets and Nutcrackers,
+# variety and music specials, choirs and parades. Calibrated on the ~90 hand-added "concert" tags in curation.json.
+PERFORMANCE_KW = {"concert", "concert film", "christmas concert", "live concert", "concert footage", "ballet",
+                  "ballet performance", "dance performance", "stage performance", "live performance", "stage show",
+                  "variety special", "variety show", "music special", "music program", "television special"}
+PERFORMANCE_TITLE = re.compile(r"\b(concert|ballet|nutcracker|tabernacle choir|choir|orchestra|rockefeller center|"
+                               r"tree lighting|carols from)\b|\blive\b(?!-action)", re.I)
+# A film *about* a performance, not a filmed one
+STORY_GENRES = {"Romance", "Drama", "Adventure", "Horror", "Thriller", "Crime", "Science Fiction", "Action", "Mystery",
+                "War", "Western", "History"}
 COZY_KW = {"small town", "cozy", "bakery", "baking", "cooking", "christmas tree farm", "inn", "bed and breakfast",
            "hometown", "christmas spirit", "christmas tradition", "cheerful", "comforting", "lighthearted", "heartwarming",
            "feel-good", "wholesome", "whimsical", "festive", "christmas cookies", "gingerbread", "christmas market",
@@ -203,6 +213,36 @@ def _is_streaming_platform(where: str | None) -> bool:
     return any(re.search(rf"(?<![a-z]){re.escape(p)}(?![a-z])", wl) for p in STREAMING_PLATFORMS)
 
 
+CONCERT_DOC_KW = {"concert", "concert film", "christmas concert", "live concert", "concert footage", "live performance"}
+MUSIC_SPECIAL_GENRES = ({"Music"}, {"Music", "TV Movie"}, {"Music", "Family"})
+PERFORMANCE_TITLE_GENRES = {"Music", "Family", "TV Movie", "Fantasy"}   # a title like "... Ballet: The Nutcracker"
+SPECIAL_KW = {"christmas special", "holiday special", "tv special", "television special"}
+
+
+def is_concert(r: dict, K: set[str], G: set[str]) -> bool:
+    """Concerts & specials: filmed concerts, ballets and Nutcrackers, TV music and variety specials.
+    Never animated, never a musical, never a romance; a documentary only when it is concert footage;
+    a story film (drama, adventure...) only when TMDB also files it under Music (The Hard Nut, The Royal Ballet)."""
+    if catalog.is_concert(r):
+        return True
+    if "Animation" in G or K & ANIMATION_KW or K & MUSICAL_KW or "Romance" in G:
+        return False
+    if "Documentary" in G and not K & CONCERT_DOC_KW:
+        return False
+    if G & STORY_GENRES and "Music" not in G:
+        return False
+    if K & PERFORMANCE_KW:
+        return True
+    if PERFORMANCE_TITLE.search(r.get("title") or "") and G <= PERFORMANCE_TITLE_GENRES:
+        return True
+    # A "TV special" with no genre but TV Movie (Christmas in Washington, Christmas with Snoop)
+    if K & SPECIAL_KW and G <= {"TV Movie"}:
+        return True
+    # A TMDB "Music" title with nothing else but TV Movie or Family is a music special (Kenny & Dolly, The
+    # Carpenters at Christmas, A Holly Dolly Christmas); anything with a story genre is a film about musicians.
+    return G in MUSIC_SPECIAL_GENRES
+
+
 def _is_carol(r: dict, K: set[str], G: set[str], ov_text: str) -> bool:
     if "Documentary" in G:
         return False
@@ -336,7 +376,7 @@ def derive(r: dict, extra: list[str] | None = None) -> list[str]:
         v.add("mystery")
     if ("Crime" in G or K & CRIME_KW) and "horror" not in v and "Documentary" not in G:
         v.add("crime")
-    if catalog.is_concert(r):
+    if not {"musical", "documentary"} & set(curated) and is_concert(r, K, G):   # hand-picked musicals and docs stay so
         v.add("concert")
     elif (K & MUSICAL_KW or MUSICAL_TEXT.search(text)) and "Documentary" not in G:
         v.add("musical")  # a making-of about a musical isn't one

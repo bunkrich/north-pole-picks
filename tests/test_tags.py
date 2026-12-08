@@ -274,6 +274,32 @@ class FilterAudit20261207Rules(unittest.TestCase):
         self.assertNotIn("documentary", v_live)
         self.assertNotIn("musical", v_live)
 
+    def test_concert_rule_finds_ballets_and_specials_but_not_films(self):
+        # Dec 8 2026: filmed ballets, TV music specials and choirs, calibrated on the hand-added "concert" tags
+        yes = [movie(title="The Nutcracker", genres=["Music", "Fantasy"], keywords=["ballet", "nutcracker"]),
+               movie(title="The Hard Nut", genres=["Drama", "Music"], keywords=["ballet", "nutcracker"]),
+               movie(title="Kenny & Dolly: A Christmas to Remember", genres=["Music", "TV Movie"]),
+               movie(title="The Carpenters at Christmas", genres=["Music"]),
+               movie(title="Royal Ballet & Opera 2026/27: The Nutcracker"),
+               movie(title="Christmas in Rockefeller Center 2026", genres=["Family"]),
+               movie(title="Christmas with Snoop", genres=["TV Movie"], keywords=["tv special"]),
+               movie(title="A Nonsense Christmas", genres=["Comedy"], keywords=["variety special"])]
+        for m in yes:
+            self.assertIn("concert", tags.derive(m), m["title"])
+        no = [movie(title="The Nutcracker and the Four Realms", genres=["Family", "Fantasy", "Adventure"]),
+              movie(title="A Nutcracker Christmas", genres=["Drama", "Family", "TV Movie", "Romance"], keywords=["ballet"]),
+              movie(title="Barbie in the Nutcracker", genres=["Animation", "Family"], keywords=["ballet"]),
+              movie(title="Dancing the Nutcracker: Inside the Royal Ballet", genres=["Documentary"], keywords=["ballet"]),
+              movie(title="Christmas Wafer", genres=["Family", "TV Movie", "Music"]),
+              movie(title="A Smoky Mountain Christmas", genres=["Music", "Fantasy", "TV Movie"]),
+              movie(title="Doctor Who: The Next Doctor", genres=["Science Fiction", "TV Movie"], keywords=["christmas special"])]
+        for m in no:
+            self.assertNotIn("concert", tags.derive(m), m["title"])
+        # A hand-picked musical or documentary stays one: the rule never puts "concert" next to it
+        wiggles = movie(title="The Wiggles: Go Santa Go", genres=["Family", "Music"], certification="G")
+        self.assertEqual(set(tags.derive(wiggles, ["musical"])) & {"concert", "musical"}, {"musical"})
+        self.assertNotIn("concert", tags.derive(movie(genres=[], keywords=["christmas special"]), ["documentary"]))
+
     def test_musical_text_rejects_school_musical_and_musical_celebration(self):
         self.assertNotIn("musical", tags.derive(movie(overview="Kids stage a school musical before Christmas.")))
         self.assertNotIn("musical", tags.derive(movie(overview="Join hosts for a musical christmas celebration.")))
