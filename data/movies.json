@@ -24176,7 +24176,7 @@
   },
   "broadcaster": [],
   "release": "theatrical",
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 34,
    "audience": 57,
@@ -36793,7 +36793,8 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "latino-leads"
   ],
   "keywords": [
    "christmas"
@@ -60656,7 +60657,7 @@
   },
   "broadcaster": [],
   "release": null,
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 34,
    "audience": 59,
@@ -122166,6 +122167,7 @@
    "Drama"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "drama",
    "grown-ups",
@@ -210139,7 +210141,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "a-date-by-christmas-eve-2019",
@@ -222404,7 +222406,7 @@
   },
   "broadcaster": [],
   "release": null,
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 30,
    "audience": 61,
@@ -236796,6 +236798,7 @@
    "Comedy"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "romance"
@@ -237880,6 +237883,7 @@
    "Romance"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "date-night",
    "romance"
@@ -270262,7 +270266,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-koala-brothers-christmas-2022",
@@ -287296,7 +287300,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "merry-textmas-2022",
@@ -302416,7 +302420,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "worlds-first-christmas-2023",
@@ -302523,6 +302527,7 @@
    "Comedy"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "cozy",
    "date-night",
@@ -308240,7 +308245,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "it-happened-at-christmas",
@@ -308296,7 +308301,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "christmas-on-morningside-lane",
@@ -308352,7 +308357,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "bringing-christmas-home-2023",
@@ -308728,7 +308733,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "time-for-her-to-come-home-for-christmas-2023",
@@ -320350,7 +320355,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "a-christmas-reckoning-2023",
@@ -322496,7 +322501,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "a-sudden-case-of-christmas-2024",
@@ -343123,7 +343128,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "merry-sports-bloopers-christmas-1996",
@@ -343445,7 +343450,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "christmas-special-vol-1-2022",
@@ -366012,7 +366017,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "paris-opera-ballet-the-nutcracker-2025",
@@ -371722,7 +371727,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-baby-sitters-special-christmas-1990",
@@ -373994,7 +373999,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "00k9-operation-christmas-2020",
@@ -375978,7 +375983,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "a-stocking-full-of-christmas-cliches-1991",
@@ -388700,6 +388705,6 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  }
 ]

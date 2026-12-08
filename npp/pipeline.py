@@ -334,8 +334,13 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
     mark_featured(records, cur.get("launch_limit"), cur.get("secretly_launch_limit"),
                   require_mention=require, feature=feature)
     excluded = set(cur.get("exclude", []))
+    hand_picked = feature | set(cur.get("include", []))
     for r in records:   # excluded since the last refresh: off the site now, out of the dataset on the next fetch
         if r["tmdb_id"] in excluded:
+            r["featured"] = False
+        # No year and no release date at all: usually an unreleased TMDB stub (Dec 7 2026 filter audit found 17,
+        # some ranking on the Black leads list with no poster). Hidden until it has a date or someone hand-picks it.
+        elif not r.get("year") and r["tmdb_id"] not in hand_picked:
             r["featured"] = False
     return missing
 

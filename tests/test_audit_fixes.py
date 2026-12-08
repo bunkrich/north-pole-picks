@@ -299,6 +299,18 @@ class FilterAudit20261207(unittest.TestCase):
             self.assertFalse(any(b in src for b in banned), f"{tid}: banned source {src}")
 
 
+class AuditDecisionsDec7(unittest.TestCase):
+    """Brent (Dec 7 night): "do what you think is best" on the Gemini audit's open calls."""
+
+    def test_leads_and_secretly_and_yearless(self):
+        for tid in (1104171, 308084, 768232, 770323):
+            self.assertIn("black-leads", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        self.assertIn("latino-leads", MOVIES[27765]["vibes"])
+        for tid in (15749, 56830, 726653):
+            self.assertTrue(MOVIES[tid]["secretly"], MOVIES[tid]["title"])
+        self.assertFalse([m["title"] for m in MOVIES.values() if m["featured"] and not m.get("year")])
+
+
 if __name__ == "__main__":
     unittest.main()
 
