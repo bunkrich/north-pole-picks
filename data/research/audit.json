@@ -573,6 +573,150 @@
    "set": {
     "text": "Based on Jackie Turner, a California college student without parents who placed an ad in December 2013 asking for a family to share the holidays with."
    }
+  },
+  {
+   "tmdb_id": 1219096,
+   "field": "set_in",
+   "match": "London Zoo",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1219096,
+   "field": "facts",
+   "match": "IWC Media's page announced a Channel 4 repeat for 21 December 2025 at 7.15pm.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1400511,
+   "field": "facts",
+   "match": "This performance was recorded at the National Opera of Ukraine in Kiev in May 20",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1400511,
+   "field": "facts",
+   "match": "The choreography in this staging is credited to Valery Kovtun.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1375343,
+   "field": "facts",
+   "match": "BET+ opened its holiday movie lineup with this film.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1549507,
+   "field": "facts",
+   "match": "Gilles Marini, Kym Johnson Herjavec and Carson Kressley are in the cast.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1382980,
+   "field": "set_in",
+   "match": "Miami",
+   "drop": true
+  },
+  {
+   "tmdb_id": 648686,
+   "field": "facts",
+   "match": "Scheduled to premiere on PBS stations beginning Saturday, November 16, 2019.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 648686,
+   "field": "facts",
+   "match": "Hosted by Gavin MacLeod of The Love Boat and Marion Ross of Happy Days.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1390577,
+   "field": "facts",
+   "match": "The film gathers highlights from three years of Jeong Dong-won's concerts, from ",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1390577,
+   "field": "facts",
+   "match": "CGV announced it would open Dec. 18 in 50 theaters nationwide, including CGV Yon",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1061850,
+   "field": "facts",
+   "match": "BYUtv billed it as the 19th annual Christmas with The Tabernacle Choir TV specia",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1061850,
+   "field": "facts",
+   "match": "PBS was set to air it Dec. 13, 2022, with BYUtv scheduled to follow on Dec. 18.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1061850,
+   "field": "filmed_in",
+   "match": "Conference Center at Temple Square, Salt Lake City",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1458249,
+   "field": "facts",
+   "match": "The cast includes Alex Moffat, Julia Stiles and David Cross.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 80085,
+   "field": "set_in",
+   "match": "The Plaza",
+   "drop": true
+  },
+  {
+   "tmdb_id": "315869",
+   "field": "facts",
+   "match": "The concert footage comes from the Mormon Tabernacle Choir's December 2013 holid",
+   "set": {
+    "text": "The concert footage comes from the Mormon Tabernacle Choir's 2013 Christmas shows at the LDS Conference Center."
+   }
+  },
+  {
+   "tmdb_id": "431221",
+   "field": "facts",
+   "match": "A kinescope recording of the 1955 telecast featuring Bill McIver as Amahl was di",
+   "set": {
+    "text": "The 1955 broadcast, with Bill McIver in the title role, survives as a kinescope that was transferred to digital in 2007 and released on DVD."
+   }
+  },
+  {
+   "tmdb_id": "431221",
+   "field": "facts",
+   "match": "Menotti wrote it expressly for TV, and it was the earliest opera created for Ame",
+   "set": {
+    "text": "NBC commissioned the piece from Menotti, making it America's first opera made for TV."
+   }
+  },
+  {
+   "tmdb_id": "708829",
+   "field": "facts",
+   "match": "Sinatra directed the special, and Nelson Riddle conducted its music.",
+   "set": {
+    "text": "Frank Sinatra served as director, with Nelson Riddle leading the music."
+   }
+  },
+  {
+   "tmdb_id": "653049",
+   "field": "facts",
+   "match": "In 2013 WPIX announced that the special, unseen since its 1981 broadcast, had be",
+   "set": {
+    "text": "WPIX revealed in December 2013 that the special, not shown since it first aired in 1981, had turned up in a long-forgotten vault in a basement."
+   }
+  },
+  {
+   "tmdb_id": "653049",
+   "field": "facts",
+   "match": "After the rediscovery drew acclaim, WPIX began repeating it every Christmas seas",
+   "set": {
+    "text": "The rediscovered special proved popular enough that WPIX has rerun it each Christmastime since."
+   }
   }
  ]
 }
