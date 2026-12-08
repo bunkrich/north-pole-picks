@@ -14,6 +14,8 @@ The README explains the pipeline, the score and the dataset in full. This file h
 - Tests: `python -m unittest discover -s tests -t .` (no network). `tests/test_benchmark.py` guards the ranking; if a change breaks it, fix the cause rather than loosening the benchmark.
 - Build: `python -m npp build`, then `python -m http.server -d dist` to preview.
 - Every refresh appends one line to `data/runs.jsonl`. Never trim it; it's the honest run log.
+- `data/curation-log.csv` is the change log for `data/curation.json`: one row per changed movie entry (tag override, sourced fact, exclude, Secretly pick...) with date, PR, which AI made it, and the reason/source. Brent asked for it Dec 7, 2026 so filters can be fine-tuned later. Any PR that edits curation.json appends its rows with `python tools/curation_log.py --base origin/main --ai <Claude|Gemini|ChatGPT> --pr <N>`. Append-only.
+- `data/curation.json` "thanksgiving" holds Thanksgiving movies kept off the site for a future Thanksgiving section (they're also in exclude).
 - `data/cost-log.csv` is the measured cost log (same columns and rules as Clubhouse Tonight's, Brent asked Dec 7, 2026): one row per Claude session or scheduled run that works on this repo. Append-only, never estimated, prices are "API list prices, not my bill". The Refresh data Action uses no Claude tokens, so it gets no row. `data/tag-review-runs.csv` is the daily tag check's run log.
 
 ## Shipping changes

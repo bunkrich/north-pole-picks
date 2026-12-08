@@ -107125,7 +107125,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "christmas-with-the-dead-2012",
@@ -233101,7 +233101,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "christmas-with-a-crown-2020",
@@ -234773,7 +234773,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-key-to-christmas-2020",
@@ -242443,7 +242443,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "a-tiny-house-christmas-2021",
@@ -364000,7 +364000,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "music-city-mistletoe-2025",

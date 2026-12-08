@@ -71,7 +71,7 @@ VIBE_LABELS = {
     "fake-dating": "Fake dating", "swap": "Swaps & switches", "time-loop": "Time loops & time travel",
     "snowed-in": "Snowed in & stranded", "faith": "Faith & Nativity", "lgbtq": "LGBTQ+",
     "adventure": "Adventure", "scifi": "Sci-fi", "crime": "Crime & heists", "history": "War & history",
-    "western": "Westerns & ranches", "stop-motion": "Stop-motion", "international": "International",
+    "western": "Westerns & ranches", "stop-motion": "Stop-motion", "international": "Non-English",
     "wedding": "Weddings", "dogs": "Dogs & pets", "true-story": "True stories", "sequel": "Sequels",
     "hanukkah": "Hanukkah & interfaith", "black-leads": "Black leads", "latino-leads": "Latino leads",
 }
@@ -1108,13 +1108,13 @@ VIBE_TITLES = {"classic": "Classic Christmas Movies (Before 1975)", "netflix-ori
                "adventure": "Christmas Adventure Movies", "scifi": "Sci-Fi Christmas Movies",
                "crime": "Christmas Crime and Heist Movies", "history": "Christmas War and History Movies",
                "western": "Christmas Westerns and Ranch Movies", "stop-motion": "Stop-Motion Christmas Movies and Specials",
-               "international": "International Christmas Movies", "wedding": "Christmas Wedding Movies",
+               "international": "Non-English Christmas Movies", "wedding": "Christmas Wedding Movies",
                "dogs": "Christmas Movies with Dogs and Pets", "true-story": "Christmas Movies Based on True Stories",
                "sequel": "Christmas Movie Sequels", "hanukkah": "Hanukkah and Interfaith Holiday Movies",
                "black-leads": "Christmas Movies with Black Leads", "latino-leads": "Christmas Movies with Latino Leads"}
 # Words a list page's "Best ..." heading keeps capitalised (names, not ordinary words)
 KEEP_CASE = ("Great American Family", "Black", "Latino", "Hanukkah", "Sci-Fi", "A Christmas Carol", "Christmas", "Hallmark", "Lifetime", "Netflix", "Santa", "Claus",
-             "LGBTQ+")
+             "LGBTQ+", "Non-English")
 DECADES = range(1900, 2030, 10)   # /best/1990s/ etc.; a decade with fewer than LIST_MIN movies is skipped
 LIST_MIN = 6     # skip a list page with fewer movies than this
 LIST_MAX = 100   # cards per list page; keeps every page light (the home page browses the rest)

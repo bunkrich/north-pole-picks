@@ -226,7 +226,12 @@
   396940,
   11326,
   1761463,
-  494678
+  494678,
+  792570,
+  245056,
+  757463,
+  762508,
+  1589514
  ],
  "exclude_why": {
   "_about": "Why each exclude is there: 'Title (year): reason'. Every exclude needs one; the hidden page /removed/ lists them all.",
@@ -237,7 +242,12 @@
   "396940": "Super Dark Times (2017): not set at Christmas; one 'christmas tree' TMDB keyword",
   "11326": "Tommy (1975): one Christmas song scene in a rock opera, not set at Christmas",
   "1761463": "A GRCmas Carol (2026): no IMDb entry, no distributor and no trace of a real release (checked Dec 6); TMDB's 'in theaters Dec 24' put it in the New for 2026 strip",
-  "494678": "Santa Claus: Serial Rapist (2016): not something we want on a Christmas movie site (Brent, Dec 7 2026)"
+  "494678": "Santa Claus: Serial Rapist (2016): not something we want on a Christmas movie site (Brent, Dec 7 2026)",
+  "792570": "The Thanksgiving Movie (2020): a Thanksgiving cartoon, not Christmas. Saved in curation 'thanksgiving' for a future Thanksgiving section",
+  "245056": "World Market of Sex (1979): a sex-exploitation thriller that only takes place on Christmas Eve; not right for the site (Dec 7 2026 filter audit)",
+  "757463": "2020 Hallmark Movies & Mysteries Preview Special (2020): a TV promo for upcoming movies, not a movie",
+  "762508": "2020 Hallmark Miracles of Christmas Preview Special (2020): a TV promo for upcoming movies, not a movie",
+  "1589514": "Germany Christmas Explore (no year): a travel walkthrough video, not a movie"
  },
  "secretly_christmas": {
   "844": "2046",
@@ -2369,6 +2379,12 @@
   "50105": [
    "grown-ups"
   ]
+ },
+ "thanksgiving": {
+  "_about": "Thanksgiving movies kept off the Christmas site but saved for a future Thanksgiving section (Brent, Dec 7 2026). id: Title (year).",
+  "792570": "The Thanksgiving Movie (2020)",
+  "9089": "Home for the Holidays (1995)",
+  "2609": "Planes, Trains and Automobiles (1987)"
  },
  "facts": {
   "_about": "Reviewed corrections for values TMDB has wrong (npp/pipeline.py apply_facts). Each needs a source. Fields: title (US title; the URL stays), year, release_date, certification, premiere {date, how, where}, release (theatrical/tv/streaming/video). A year change moves the URL: add the old one to site/_redirects.",
