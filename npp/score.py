@@ -27,7 +27,7 @@ should be near the top, the classics should stay there, and bad sequels should s
 Missing parts drop out and the remaining weights renormalise. A movie with no critics score
 at all is flagged `audience_only` so the site can say so. A vote-based rating with no votes behind
 it isn't a rating (TMDB shows 10.0 for a movie nobody has rated): it's ignored, so the movie stays
-unscored ("Too new to score") instead of getting the catalog average.
+unscored ("Not scored yet") instead of getting the catalog average.
 
 Every number shown on the site comes out of this file, and tests/test_score.py pins the
 behaviour down.

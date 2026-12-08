@@ -244,13 +244,14 @@ class BigCatalog(unittest.TestCase):
 
 
 class Unrated(unittest.TestCase):
-    def test_movie_with_no_ratings_says_too_new(self):
+    def test_movie_with_no_ratings_says_not_scored_yet(self):
         new = catalog.build_record(fixture("tmdb_elf.json") | {"vote_count": 0, "vote_average": 0})
         new["ratings"] = {}
         pipeline.finalise([new], {"launch_limit": None})
         self.assertIsNone(new["score"]["picks"])
         html = site.movie_page(new, "Dec 1, 2026")
-        self.assertIn("Too new to score", html)
+        self.assertIn("Not scored yet", html)
+        self.assertNotIn("Too new to score", html)
         self.assertNotIn("Picks Score None", html)
         self.assertNotIn('class="scorebox"', html)
 

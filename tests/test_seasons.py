@@ -1,4 +1,5 @@
 import tempfile
+import json
 import unittest
 from datetime import date
 from pathlib import Path
@@ -85,10 +86,16 @@ class Season(unittest.TestCase):
         self.assertEqual(seasons.archive_seasons(ms, date(2026, 12, 2)), [2025, 2024, 2023, 2022, 2021])
         self.assertEqual(seasons.archive_seasons(ms, date(2027, 8, 1))[0], 2026)   # rolls forward on its own
 
-    def test_fresh(self):
-        self.assertTrue(seasons.is_fresh(movie(1, "2026-12-01", picks=30, conf="low")))
-        self.assertTrue(seasons.is_fresh(movie(1, "2026-12-01")))
-        self.assertFalse(seasons.is_fresh(movie(1, "2026-12-01", picks=70, conf="medium")))
+    def test_new_means_this_season_only(self):
+        today = date(2026, 12, 8)
+        self.assertTrue(seasons.is_new(movie(1, "2026-12-01"), today))
+        self.assertTrue(seasons.is_new(movie(1, "2026-12-01", picks=70, conf="medium"), today))   # scored, still new
+        self.assertFalse(seasons.is_new(movie(1, "2021-12-01"), today))   # unscored 2021 movie: not New (Brent, Dec 8)
+        self.assertTrue(seasons.is_new(movie(1, "2026-12-01"), date(2027, 3, 1)))   # season runs to July
+
+    def test_unscored(self):
+        self.assertTrue(seasons.unscored(movie(1, "2021-12-01")))
+        self.assertFalse(seasons.unscored(movie(1, "2021-12-01", picks=30, conf="low")))
 
 
 class Pages(unittest.TestCase):
@@ -99,12 +106,23 @@ class Pages(unittest.TestCase):
             r = catalog.build_record(fixture("tmdb_elf.json") | {"id": 900 + i, "title": f"Snow <Day> {i}", "release_date": day})
             r["premiere"] = {"date": day, "how": "tv", "where": "Hallmark Channel"}
             new.append(r)
-        records = [elf, *new]
+        # An older movie nobody has rated yet: "Not scored yet", never "New" (Brent, Dec 8)
+        old = catalog.build_record(fixture("tmdb_elf.json") | {"id": 990, "title": "Quiet Snow", "release_date": "2025-12-05",
+                                                                 "vote_count": 0, "vote_average": 0})
+        old["ratings"], old["premiere"] = {}, {"date": "2025-12-05", "how": "tv", "where": "Hallmark Channel"}
+        records = [elf, *new, old]
         pipeline.finalise(records, {"launch_limit": None})
         with tempfile.TemporaryDirectory() as d:
             out = Path(d) / "dist"
             site.build(records, out, updated="Dec 2, 2026", games={}, today=date(2026, 12, 2))
             page = (out / "new" / "index.html").read_text()
+            self.assertEqual(page.count('class="score new"'), 2)   # both 2026 premieres, nothing else
+            archive = (out / "new" / "2025" / "index.html").read_text()
+            self.assertNotIn('class="score new"', archive)
+            self.assertEqual(archive.count("Not scored yet</p>"), 1)
+            client = json.loads((out / "movies.json").read_text())
+            self.assertEqual(sorted(r["id"] for r in client if r.get("nw")), ["snow-day-0-2026", "snow-day-1-2026"])
+            self.assertIn("Not enough ratings from our sources yet", (out / "movie" / "quiet-snow-2025" / "index.html").read_text())
             self.assertIn("New Christmas movies 2026", page)
             self.assertLess(page.index("Coming up"), page.index("Out now"))
             self.assertIn("Dec 10 · Hallmark Channel", page)

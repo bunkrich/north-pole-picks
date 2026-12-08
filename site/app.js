@@ -25,8 +25,10 @@
     const art = r.p
       ? `<img class="poster" src="${IMG}/w342${esc(r.p)}" srcset="${IMG}/w185${esc(r.p)} 185w, ${IMG}/w342${esc(r.p)} 342w, ${IMG}/w500${esc(r.p)} 500w" sizes="(max-width:600px) 45vw, 200px" width="342" height="513" alt="${esc(r.t)} poster" loading="lazy" decoding="async">`
       : placeholder(r);
-    const badge = r.tp ? `<span class="score pick" title="Top pick: one of the best-scored Christmas movies" aria-label="Top pick">🎄</span>` : "";
-    const stars = r.g ? `<p class="stars">${esc(r.g)}</p>` : "";
+    // Same rules as npp/site.py card(): "New" = premiered this season; no Picks Score = "Not scored yet"
+    const badge = r.nw ? `<span class="score new" title="New this season">New</span>`
+      : r.tp ? `<span class="score pick" title="Top pick: one of the best-scored Christmas movies" aria-label="Top pick">🎄</span>` : "";
+    const stars = r.g ? `<p class="stars">${esc(r.g)}</p>` : r.s == null ? `<p class="stars unscored">Not scored yet</p>` : "";
     const meta = [r.y, runtime(r.rt), r.c].filter(Boolean).join(" · ");
     const sv = r.w.map((k) => svcLabels[k]).filter(Boolean);
     const on = sv.length ? `<span class="on">${esc(sv[0])}${sv.length > 1 ? " +" + (sv.length - 1) : ""}</span>`

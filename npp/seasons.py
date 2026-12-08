@@ -166,7 +166,13 @@ def unplaced_streaming(m: dict) -> bool:
     return p.get("how") == "streaming" and not p.get("where") and not watchable_somewhere(m)
 
 
-def is_fresh(m: dict) -> bool:
-    """Too new for its score to mean much: show a 'New' tag instead of a number on release lists."""
-    s = m.get("score") or {}
-    return s.get("picks") is None or s.get("confidence") == "low"
+def is_new(m: dict, today: date) -> bool:
+    """The "New" tag: the movie premiered (or premieres) in the current season, by its US premiere date.
+    Until Dec 8, 2026 "New" meant "no Picks Score yet", so a 2021 movie with few ratings was tagged New on
+    /new/2021/ (Brent spotted it). New is now only about the release; a missing score is unscored()."""
+    return season_of(m) == current_season(today)
+
+
+def unscored(m: dict) -> bool:
+    """No Picks Score: not enough ratings from our licensed sources. Labelled "Not scored yet" everywhere."""
+    return (m.get("score") or {}).get("picks") is None

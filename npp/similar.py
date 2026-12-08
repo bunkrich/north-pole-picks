@@ -23,7 +23,7 @@ from collections import defaultdict
 
 COUNT = 6
 W_KEYWORDS, W_VIBE, W_GENRE, W_DIRECTOR, W_FRANCHISE = 10.0, 1.2, 0.5, 2.0, 4.0
-UNSCORED = 30            # movies too new to score are treated as a Picks Score of 30
+UNSCORED = 30            # unscored movies are treated as a Picks Score of 30
 COMMON_KEYWORD = 0.25    # keywords on more than this share of movies carry no signal
 NUMERAL = re.compile(r"\s+(\d+|ii|iii|iv|v|vi|part \w+)$")
 

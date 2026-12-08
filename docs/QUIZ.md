@@ -43,7 +43,7 @@ Stop when 5 or fewer are left, no question gains more than 0.05 bits, 10 questio
 "Show my matches". Ties go to the question id that sorts first, so the same answers always give the same quiz.
 
 Unknown stays unknown: a movie with no tag for a question counts as "Something else", never as a match, and an
-unscored movie is shown as "Not yet scored" after the scored ones, never treated as a 0 or a 45.
+unscored movie is shown as "Not scored yet" after the scored ones, never treated as a 0 or a 45.
 
 ## Test results (Dec 6, 2026, 2,868 movies)
 

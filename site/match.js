@@ -251,7 +251,7 @@
       <a class="mm-cardpost" href="/movie/${esc(m.id)}/" tabindex="-1" aria-hidden="true">${poster(m, 342)}</a>
       <div class="mm-cardbody">
         <h3><a href="/movie/${esc(m.id)}/">${esc(m.t)}</a> <span class="mm-y">${m.y || ""}</span></h3>
-        <p class="mm-score">${m.s != null ? `Picks Score <b>${m.s}</b>` : "Not yet scored"}</p>
+        <p class="mm-score">${m.s != null ? `Picks Score <b>${m.s}</b>` : "Not scored yet"}</p>
         ${shared ? "" : `<p class="mm-reason">${esc(reason(m))}</p>`}
         <a class="mm-watch" href="/movie/${esc(m.id)}/#watch" data-track="match-watch" data-movie="${esc(m.id)}" data-mine="${w.mine}">${esc(w.text)} ›</a>
       </div></li>`;
@@ -262,7 +262,7 @@
     return `<div class="mm-sheet-in"><div class="mm-grab" aria-hidden="true"></div>
       <h2>${S.pool.length.toLocaleString()} ${S.pool.length === 1 ? "movie" : "movies"} still in play</h2>
       <p class="mm-lede">Ranked the same way as your final picks.</p>
-      <ol class="mm-peeklist">${list.slice(0, 30).map((m) => `<li>${poster(m, 92)}<span><b>${esc(m.t)}</b> ${m.y || ""}<br><small>${m.s != null ? `Picks Score ${m.s}` : "Not yet scored"}</small></span></li>`).join("")}</ol>
+      <ol class="mm-peeklist">${list.slice(0, 30).map((m) => `<li>${poster(m, 92)}<span><b>${esc(m.t)}</b> ${m.y || ""}<br><small>${m.s != null ? `Picks Score ${m.s}` : "Not scored yet"}</small></span></li>`).join("")}</ol>
       ${list.length > 30 ? `<p class="mm-lede">and ${(list.length - 30).toLocaleString()} more</p>` : ""}
       <div class="mm-sheet-foot">${S.view === "q" ? `<button class="mm-go" type="button" data-act="finish">Show my matches</button>
       <button class="mm-ghost" type="button" data-act="unpeek">Keep answering</button>` : `<button class="mm-ghost" type="button" data-act="unpeek">Close</button>`}</div></div>`;

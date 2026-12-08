@@ -158,8 +158,13 @@ One record per movie in `data/movies.json`:
 `/new/` lists the current Christmas season: **Coming up** (soonest first) and **Out now** (newest first),
 each card showing its US premiere date and network. `/new/<year>/` keeps the last five seasons, best first.
 Nothing is hard-coded to a year ([`npp/seasons.py`](npp/seasons.py)): the season flips every July 1, "today" is
-US Eastern time, and the archive window rolls forward on its own. Movies too new to score show a **New** tag
-instead of a low-confidence number.
+US Eastern time, and the archive window rolls forward on its own.
+
+Two labels, one rule each, on every card (server-rendered and `site/app.js`) and the movie page (Dec 8, 2026):
+- **New** (red corner tag): the movie's US premiere is in the current season (`seasons.is_new`). Nothing else.
+- **Not scored yet** (under the title): no Picks Score, because our licensed sources don't have enough ratings
+  (`seasons.unscored`). An older movie can be unscored; it is never called New. Before Dec 8 one "New" tag meant
+  both, so 2021 movies with few ratings were tagged New on `/new/2021/`.
 
 ## Discovery first (Dec 7, 2026)
 The home page opens on **Most popular**: TMDB popularity (what's trending now) blended with TMDB vote count

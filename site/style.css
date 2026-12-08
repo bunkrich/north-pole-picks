@@ -93,7 +93,7 @@ img{display:block;max-width:100%}
 .card h3{margin:10px 0 0;font-size:15px;line-height:1.3;font-weight:650}
 .card .meta{margin:2px 0 0;color:var(--mut);font-size:13px}
 .card .on{margin-top:4px;font-size:12.5px;font-weight:600;color:var(--hi)}
-.card .stars{margin:2px 0 0;font-size:12.5px;color:var(--mut);font-variant-numeric:tabular-nums}
+.card .stars{margin:2px 0 0;font-size:12.5px;color:var(--mut);font-variant-numeric:tabular-nums}.card .stars.unscored{font-style:italic}
 
 .secretly{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
 .secretly h2{margin:0;font-size:clamp(24px,3.5vw,32px);letter-spacing:-.02em}

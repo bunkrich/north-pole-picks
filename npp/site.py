@@ -326,11 +326,15 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 
 
 # -- pages --------------------------------------------------------------------------------------
-def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: bool = False,
+UNSCORED_LABEL = "Not scored yet"   # same words in site/app.js and site/match.js
+
+
+def card(m: dict, track: str = "open-movie", meta: str | None = None,
          today: date | None = None, rank: int | None = None) -> str:
-    """meta replaces the year line (release lists show the premiere date); fresh swaps a
-    low-confidence score for a 'New' tag, since three votes say nothing about a movie yet.
-    today (release lists): mark movies playing in theaters, and tag the card with how it premiered."""
+    """meta replaces the year line (release lists show the premiere date).
+    today (release lists): mark movies playing in theaters, and tag the card with how it premiered.
+    The corner tag is "New" for this season's releases (m["is_new"], set in build()), else 🎄 for a top pick.
+    A movie with no Picks Score says "Not scored yet" under its title instead of a rating line."""
     sv = [SERVICE_LABELS[k] for k in services(m)]
     # Catalog cards: "Rent or buy" instead of a blank slot. Release lists skip it: their date line already
     # says where it premiered ("Dec 4 · In theaters"), and a premium rental would read as a contradiction.
@@ -343,16 +347,17 @@ def card(m: dict, track: str = "open-movie", meta: str | None = None, fresh: boo
         if seasons.in_theaters(m, today) == "now":
             on = '<span class="on th">🎟️ In theaters now</span>'
         how = f' data-how="{e((m.get("premiere") or {}).get("how") or "other")}"'
-    badge = ('<span class="score new" title="Too new to score">New</span>' if fresh else
+    badge = ('<span class="score new" title="New this season">New</span>' if m.get("is_new") else
              '<span class="score pick" title="Top pick: one of the best-scored Christmas movies" aria-label="Top pick">🎄</span>' if m.get("top_pick") else "")
-    stars = f'<p class="stars">{e(rating)}</p>' if (rating := card_rating(m)) else ""
+    stars = (f'<p class="stars">{e(rating)}</p>' if (rating := card_rating(m)) else
+             f'<p class="stars unscored">{UNSCORED_LABEL}</p>' if seasons.unscored(m) else "")
     return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="{e(track)}" data-movie="{e(m["id"])}"{how}>'
             f'<div class="art">{poster(m["poster"], m["title"], year=m.get("year"), key=m["id"])}{badge}</div>'
             f'<h3>{f"<span class=rank>{rank}.</span> " if rank else ""}{e(m["title"])}</h3><p class="meta">{e(meta_line(m) if meta is None else meta)}</p>{stars}{on}</a>')
 
 
 def release_card(m: dict, today: date, track: str = "open-new") -> str:
-    return card(m, track, meta=seasons.premiere_label(m, today), fresh=seasons.is_fresh(m), today=today)
+    return card(m, track, meta=seasons.premiere_label(m, today), today=today)
 
 
 # The browse page server-renders this many top cards (fast first paint, works without JavaScript);
@@ -796,8 +801,10 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
         lists_li = (f'<li title="Named on {b["lists"]} of the {b["of"]} best-of lists we track">'
                     f'<span>Best-of lists</span><b>{b["lists"]} of {b["of"]}</b></li>')
     pick_tag = '<span class="badge pick">🎄 Top pick</span>' if m.get("top_pick") else ""
-    noscore = ('<p class="muted noscore"><span class="badge">Too new to score</span> Not enough ratings yet. '
-               'We\'ll score it once people start watching.</p>')
+    noscore = (f'<p class="muted noscore"><span class="badge">{UNSCORED_LABEL}</span> '
+               + ("It's new this season, so there aren't enough ratings yet. We'll score it once people start watching.</p>"
+                  if seasons.is_new(m, today or seasons.today_us()) else
+                  "Not enough ratings from our sources yet to give it a Picks Score.</p>"))
     # Up top: the ratings people know (only sources whose terms allow display) and best-of lists.
     # The Picks Score sits lower down, with how it was worked out: the site is for finding a movie.
     ratebox = (f'<div class="ratebox"><ul class="sub">{srcs}{lists_li}</ul>{pick_tag}</div>'
@@ -1036,8 +1043,8 @@ def new_page(movies: list[dict], today: date, archive: list[int], moves: list[di
     grid = lambda ms: f'<div class="grid">{"".join(release_card(m, today) for m in ms)}</div>'
     soon = (f'<section class="wrap"><h2>📅 Coming up</h2><p class="muted small">Premiere dates are US dates. '
             f'TV movies usually air at 8 PM on the network and stream later.</p>{grid(upcoming)}</section>' if upcoming else "")
-    now = (f'<section class="wrap"><h2>🍿 Out now</h2><p class="muted small">Newest first. Movies tagged <b>New</b> don\'t '
-           f'have enough ratings for a Picks Score yet.</p>{grid(out)}</section>' if out else "")
+    now = (f'<section class="wrap"><h2>🍿 Out now</h2><p class="muted small">Newest first. Movies that say <b>{UNSCORED_LABEL}</b> '
+           f'don\'t have enough ratings for a Picks Score yet.</p>{grid(out)}</section>' if out else "")
     empty = "" if upcoming or out else f'<section class="wrap"><p class="muted">No {season} Christmas movies announced yet. Check back soon.</p></section>'
     total = len(upcoming) + len(out)
     body = f"""<main>
@@ -1061,12 +1068,12 @@ def new_page(movies: list[dict], today: date, archive: list[int], moves: list[di
 def season_page(movies: list[dict], season: int, current: int, archive: list[int]) -> str:
     """/new/<year>/: a finished season, best first."""
     ranked = seasons.best_of(movies, season)
-    grid = "".join(card(m, "open-new-archive", fresh=seasons.is_fresh(m)) for m in ranked)
+    grid = "".join(card(m, "open-new-archive") for m in ranked)
     body = f"""<main>
 <section class="hero wrap">
   <h1>Best new Christmas movies of {season}</h1>
-  <p>All {len(ranked)} Christmas movies that premiered in {season}, ranked by Picks Score. Movies tagged <b>New</b>
-  still don't have enough ratings to score.</p>
+  <p>All {len(ranked)} Christmas movies that premiered in {season}, ranked by Picks Score. Movies that say <b>{UNSCORED_LABEL}</b>
+  don't have enough ratings for a Picks Score yet, so they're listed after the rest.</p>
   {season_nav(current, archive, season)}
 </section>
 <section class="wrap"><div class="grid">{grid}</div></section>
@@ -1363,6 +1370,8 @@ def client_json(movies: list[dict], aliases: dict[str, list[str]] | None = None)
             row["g"] = rating
         if m.get("top_pick"):
             row["tp"] = 1
+        if m.get("is_new"):
+            row["nw"] = 1   # app.js shows the "New" tag (premiered this season)
         rows.append(row)
     return json.dumps(rows, separators=(",", ":"), ensure_ascii=False)
 
@@ -1408,6 +1417,8 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     mark_tiers(movies)
     updated = updated or data_updated() or date.today().strftime("%b %-d, %Y")
     today = today or seasons.today_us()
+    for m in movies:   # in memory, like top_pick: every card and movies.json read the same flag
+        m["is_new"] = seasons.is_new(m, today)
     season, archive = seasons.current_season(today), seasons.archive_seasons(movies, today)
     games = load_games() if games is None else games
     by_id = {m["id"]: m for m in movies}

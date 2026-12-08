@@ -187,7 +187,7 @@ def gain(q: dict, pool: list[dict], opts: list[list]) -> float:
 
 
 def rank(pool: list[dict]) -> list[dict]:
-    """Scored movies first, best Picks Score first; unscored ("Not yet scored") after them by popularity.
+    """Scored movies first, best Picks Score first; unscored ("Not scored yet") after them by popularity.
     One movie per franchise. Unknown stays unknown: never treated as 0 or 45."""
     scored = sorted((m for m in pool if m["s"] is not None), key=lambda m: (-m["s"], -m["pop"], m["id"]))
     unscored = sorted((m for m in pool if m["s"] is None), key=lambda m: (-m["pop"], m["id"]))
