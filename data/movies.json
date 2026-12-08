@@ -26245,7 +26245,7 @@
   "year": 2002,
   "release_date": "2002-12-24",
   "premiere": {
-   "date": "2002-12-11",
+   "date": "2002-12-14",
    "how": "tv",
    "where": "Hallmark Channel"
   },
@@ -27035,7 +27035,7 @@
   "year": 1968,
   "release_date": "1968-12-19",
   "premiere": {
-   "date": "1968-12-19",
+   "date": "1968-12-23",
    "how": "tv",
    "where": "NBC"
   },
@@ -141451,7 +141451,7 @@
   "year": 2015,
   "release_date": "2015-10-31",
   "premiere": {
-   "date": "2015-12-01",
+   "date": "2016-10-04",
    "how": "video",
    "where": null
   },
@@ -286239,9 +286239,9 @@
   "year": 2022,
   "release_date": "2022-11-21",
   "premiere": {
-   "date": "2022-12-16",
+   "date": "2022-12-01",
    "how": "streaming",
-   "where": "Tello Films"
+   "where": "DivaBoxOffice.TV"
   },
   "runtime": 90,
   "certification": null,
@@ -286342,7 +286342,7 @@
    ]
   },
   "broadcaster": [],
-  "release": "streaming",
+  "release": "tv",
   "secretly": false,
   "score": {
    "picks": 30,
@@ -311136,7 +311136,7 @@
   "year": 2023,
   "release_date": "2023-10-17",
   "premiere": {
-   "date": "2024-11-10",
+   "date": "2024-11-17",
    "how": "tv",
    "where": "UPtv"
   },
@@ -361738,7 +361738,7 @@
   "year": 2025,
   "release_date": "2025-12-10",
   "premiere": {
-   "date": "2025-11-28",
+   "date": "2026-11-29",
    "how": "tv",
    "where": "Lifetime"
   },

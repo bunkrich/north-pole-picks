@@ -3505,24 +3505,19 @@
   },
   "373048": {
    "premiere": {
-    "date": "2015-12-01",
+    "date": "2016-10-04",
     "how": "video",
     "where": null
    },
    "release": "video",
-   "source": "https://theschlockpit.com/2015/12/03/all-through-the-house-2015/",
-   "why": "All Through the House (2015): direct-to-VOD/video slasher released Dec 2015; TMDB filed it as theatrical"
+   "source": "https://en.wikipedia.org/wiki/All_Through_the_House",
+   "why": "All Through the House (2015): festival premiere Oct 31, 2015; US release on VOD (Gravitas) Oct 4, 2016; TMDB filed it as theatrical"
   },
   "450545": {
-   "premiere": {
-    "date": "2018-12-04",
-    "how": "video",
-    "where": null
-   },
    "release": "video",
    "certification": "TV-MA",
    "source": "https://www.backseatmafia.com/dvd-review-secret-santa/",
-   "why": "Secret Santa (2018): indie horror-comedy released direct to DVD/VOD on Dec 4, 2018 (rated TV-MA on Prime Video US: https://www.primevideo.com/detail/0IIHEANKT3GKP4UFMO7ABPEKBO); TMDB filed it as theatrical with no US rating"
+   "why": "Secret Santa (2018): indie horror-comedy released direct to DVD/VOD (UK DVD Nov 5, 2018) (rated TV-MA on Prime Video US: https://www.primevideo.com/detail/0IIHEANKT3GKP4UFMO7ABPEKBO); TMDB filed it as theatrical with no US rating"
   },
   "426576": {
    "premiere": {
@@ -3569,14 +3564,9 @@
   "834001": {
    "year": 1995,
    "certification": "TV-G",
-   "premiere": {
-    "date": "1995-12-01",
-    "how": "tv",
-    "where": null
-   },
    "release": "tv",
    "source": "https://tubitv.com/movies/564293/nutcracker-on-ice",
-   "why": "Nutcracker on Ice: 1995 TV-G figure-skating television special; TMDB had no year and misfiled a later theatrical date"
+   "why": "Nutcracker on Ice: 1995 TV-G figure-skating television special (Tubi); TMDB had no year and misfiled a later theatrical date"
   },
   "1192396": {
    "premiere": {
@@ -3716,11 +3706,6 @@
    },
    "source": "https://www.greatamericanfamily.com/2023/06/01/great-american-christmas-in-july-returns-june-30-with-around-the-clock-holiday-films-and-the-world-premiere-of-a-belgian-chocolate-christmas/",
    "why": "A Belgian Chocolate Christmas: Great American Family world premiere on Jul 8, 2023; TMDB had 2022"
-  },
-  "562466": {
-   "year": 2017,
-   "source": "https://www.tvinsider.com/show/christmas-on-the-coast/",
-   "why": "Christmas on the Coast: INSP Films 2017 holiday movie; TMDB used the 2018 UPtv airing year"
   },
   "653765": {
    "certification": "TV-MA",
@@ -3879,12 +3864,12 @@
   },
   "17639": {
    "premiere": {
-    "date": "2002-12-11",
+    "date": "2002-12-14",
     "how": "tv",
     "where": "Hallmark Channel"
    },
-   "source": "https://www.tvline.com/2334575/earliest-hallmark-christmas-movies-world-war-2-drama-silent-night-linda-hamilton/",
-   "why": "Silent Night (2002): Hallmark Channel original WWII drama premiered Dec 11, 2002; TMDB omitted the network"
+   "source": "https://en.wikipedia.org/wiki/Silent_Night_(2002_film)",
+   "why": "Silent Night (2002): Hallmark WWII drama, original release Dec 14, 2002 per Wikipedia (Gemini had Dec 11); Hallmark per TVLine"
   },
   "777361": {
    "premiere": {
@@ -4039,23 +4024,18 @@
   },
   "1580225": {
    "premiere": {
-    "date": "2025-11-28",
+    "date": "2026-11-29",
     "how": "tv",
     "where": "Lifetime"
    },
    "certification": "TV-PG",
-   "source": "https://www.mylifetime.com/movies/a-firefighters-christmas-calendar",
-   "why": "A Firefighter's Christmas Calendar: Lifetime original movie rated TV-PG, premiered Nov 28, 2025"
+   "source": "https://www.tvline.com/2287622/2026-lifetime-christmas-movies-schedule-full-cast-photos-list/",
+   "why": "A Firefighter's Christmas Calendar: rated TV-PG on mylifetime.com; US premiere on Lifetime Sun Nov 29, 2026 (aired first on Canada's W Network Dec 21, 2025; Gemini had Nov 28, 2025)"
   },
   "77848": {
-   "premiere": {
-    "date": "2006-12-11",
-    "how": "tv",
-    "where": "Lifetime"
-   },
    "certification": "TV-PG",
-   "source": "https://www.blu-ray.com/Under-the-Mistletoe/1497470/",
-   "why": "Under the Mistletoe (2006): Lifetime TV movie rated TV-PG, premiered Dec 11, 2006"
+   "source": "https://www.rottentomatoes.com/m/under_the_mistletoe",
+   "why": "Under the Mistletoe (2006): Lifetime TV movie rated TV-PG (Rotten Tomatoes); premiere date removed (sources disagree: Dec 4 vs Dec 11, 2006)"
   },
   "36494": {
    "premiere": {
@@ -4119,15 +4099,6 @@
    },
    "source": "https://www.tvguide.com/news/great-american-family-christmas-movie-calendar-2025-the-full-schedule/",
    "why": "A Christmas Prayer: Great American Family premiere Saturday Oct 18, 2025 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
-  },
-  "1106722": {
-   "premiere": {
-    "date": "2023-12-16",
-    "how": "tv",
-    "where": "Great American Family"
-   },
-   "source": "https://www.greatamericanfamily.com/movie/christmas-in-maple-hills/",
-   "why": "Christmas in Maple Hills: Great American Family original movie premiered Dec 16, 2023"
   },
   "531438": {
    "premiere": {
@@ -4207,14 +4178,9 @@
    "why": "Wham!: Last Christmas Unwrapped: BBC Two documentary premiered Dec 14, 2024 in the UK before Netflix US streaming"
   },
   "550385": {
-   "premiere": {
-    "date": "2018-11-18",
-    "how": "tv",
-    "where": "UPtv"
-   },
    "release": "tv",
    "source": "https://www.tvinsider.com/show/christmas-with-a-view/",
-   "why": "Christmas with a View: UPtv TV movie premiere (not a Netflix Original; Netflix acquired streaming rights later)"
+   "why": "Christmas with a View: TV movie (not a Netflix Original); premiere date removed, Gemini's Nov 18, 2018 UPtv date belongs to Christmas on the Coast"
   },
   "252539": {
    "premiere": {
@@ -4299,22 +4265,12 @@
   },
   "1161980": {
    "premiere": {
-    "date": "2024-11-10",
+    "date": "2024-11-17",
     "how": "tv",
     "where": "UPtv"
    },
-   "source": "https://press.upentertainment.com/uptvs-most-uplifting-christmas-ever-returns-november-1/",
-   "why": "A Very English Christmas: UPtv 2024 holiday lineup premiere on Nov 10, 2024"
-  },
-  "1838810": {
-   "premiere": {
-    "date": "2025-11-01",
-    "how": "tv",
-    "where": "UPtv"
-   },
-   "certification": "TV-PG",
-   "source": "https://my.upfaithandfamily.com/a-snowflake-christmas",
-   "why": "A Snowflake Christmas: UPtv / UP Faith & Family original holiday movie rated TV-PG"
+   "source": "https://www.movieguide.org/news-articles/grab-the-popcorn-uptv-is-launching-12-new-christmas-movies.html",
+   "why": "A Very English Christmas: UPtv 2024 premiere Sunday Nov 17 at 7pm ET (Gemini had Nov 10)"
   },
   "82375": {
    "premiere": {
@@ -4331,26 +4287,17 @@
     "how": "tv",
     "where": "BYUtv"
    },
-   "source": "https://en.wikipedia.org/wiki/Christmas_Jars",
-   "why": "Christmas Jars: BYUtv original TV film premiered Dec 1, 2019 (after Fathom screening)"
-  },
-  "770323": {
-   "premiere": {
-    "date": "2020-12-06",
-    "how": "tv",
-    "where": "Bounce TV"
-   },
-   "source": "https://www.tvinsider.com/show/marry-me-this-christmas/",
-   "why": "Marry Me This Christmas: Bounce TV original holiday romance"
+   "source": "https://www.standard.net/entertainment/2019/nov/25/holidays-looking-merry-and-bright-with-strong-programming-on-byutv/",
+   "why": "Christmas Jars: BYUtv TV premiere at 6pm Dec 1, 2019 (Standard-Examiner)"
   },
   "1029231": {
    "premiere": {
-    "date": "2022-12-16",
+    "date": "2022-12-01",
     "how": "streaming",
-    "where": "Tello Films"
+    "where": "DivaBoxOffice.TV"
    },
-   "source": "https://www.tellofilms.com/products/merry-gay-movie",
-   "why": "Merry & Gay: Tello Films original streaming holiday romance"
+   "source": "https://taggmagazine.com/merry-and-gay/",
+   "why": "Merry & Gay: released Dec 1, 2022 on DivaBoxOffice.TV (later on Tello Films; Gemini had Dec 16 on Tello)"
   },
   "31066": {
    "premiere": {
@@ -4390,12 +4337,12 @@
   },
   "18846": {
    "premiere": {
-    "date": "1968-12-19",
+    "date": "1968-12-23",
     "how": "tv",
     "where": "NBC"
    },
    "source": "https://en.wikipedia.org/wiki/The_Little_Drummer_Boy_(TV_special)",
-   "why": "The Little Drummer Boy (1968): Rankin/Bass special premiered on NBC Dec 19, 1968; fixes truncated TMDB note"
+   "why": "The Little Drummer Boy (1968): Rankin/Bass special first aired on Canada's CTV Dec 19, 1968; US premiere on NBC four days later (Dec 23); fixes truncated TMDB note"
   },
   "59191": {
    "premiere": {
