@@ -115,7 +115,7 @@ def ai_for(pr: str, message: str) -> str:
     """Which AI made a PR: from its branch name (claude/, gemini/, codex/ or chatgpt/), else commit trailers."""
     if pr:
         try:
-            ref = subprocess.run(["gh", "api", f"repos/bunkrich/northpolepicks/pulls/{pr}", "--jq", ".head.ref"],
+            ref = subprocess.run(["gh", "api", f"repos/bunkrich/north-pole-picks/pulls/{pr}", "--jq", ".head.ref"],
                                  capture_output=True, text=True, check=True).stdout.strip().lower()
             for prefix, name in (("claude/", "Claude"), ("gemini/", "Gemini"), ("codex/", "ChatGPT"),
                                  ("chatgpt/", "ChatGPT")):
