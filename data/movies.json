@@ -58603,7 +58603,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "falling-in-love-1984",
@@ -59864,7 +59864,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "the-earth-is-a-sinful-song-1973",
@@ -67208,7 +67208,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "a-christmas-tale-2005",
@@ -85402,7 +85402,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "a-hobos-christmas-1987",
@@ -136417,7 +136417,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "on-the-twelfth-day-of-christmas-2015",
@@ -314411,7 +314411,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "joyeux-noel-2023",
@@ -335196,7 +335196,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "trivia-at-st-nicks-2024",
@@ -376442,6 +376442,8 @@
   ],
   "vibes": [
    "comedy",
+   "cozy",
+   "hallmark",
    "romance"
   ],
   "keywords": [
@@ -376512,7 +376514,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "save-the-date-for-christmas-2026",

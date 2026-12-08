@@ -238,7 +238,15 @@
   "1586820": "Elmo and Mark Rober's Merry Giftmas (2025): Sesame Street Christmas special",
   "1131755": "A Creature Was Stirring (2023): Christmas horror, title from 'Twas the Night Before Christmas",
   "489146": "That Time of Year (2018): Danish comedy about a family's Christmas Eve gathering",
-  "24046": "Bernard and the Genie (1991): BBC Christmas TV film with Lenny Henry as the genie"
+  "24046": "Bernard and the Genie (1991): BBC Christmas TV film with Lenny Henry as the genie",
+  "55210": "Fallen Angel (2003): Hallmark Hall of Fame Christmas movie with Gary Sinise",
+  "75474": "A Very Merry Daughter of the Bride (2008): Lifetime Christmas wedding comedy",
+  "52691": "A Wish for Wings That Work (1991): Opus the Penguin's Christmas special, with Santa",
+  "366630": "The Bridge (2015): Karen Kingsbury adaptation, premiered Dec 2015 in Hallmark's Countdown to Christmas (broadwayworld.com)",
+  "143646": "The Littlest Angel (1969): Hallmark Hall of Fame musical from the Christmas book by Charles Tazewell",
+  "1360791": "'Tis the Season to Be Irish (2024): Hallmark Countdown to Christmas, premiered Nov 10 2024 (whattowatch.com)",
+  "1180655": "An Ice Palace Romance (2023): Hallmark Movies Now holiday premiere, Dec 14 2023 (bleedingcool.com)",
+  "1773195": "Winter Wonderlanes (2026): Hallmark Countdown to Christmas, premiered Oct 23 2026 (cinemablend.com)"
  },
  "include": [
   162
@@ -2696,6 +2704,9 @@
   "570556": [
    "family",
    "magic"
+  ],
+  "1773195": [
+   "hallmark"
   ]
  },
  "thanksgiving": {
