@@ -307,6 +307,11 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
 .air .bdg.sc{font-variant-numeric:tabular-nums}
 .tv-about{padding-top:24px}.tv-about h2{font-size:18px}.tv-about p{color:var(--mut);font-size:14.5px}
 @media(max-width:600px){.air{grid-template-columns:64px 48px 1fr;gap:10px}.tv-art .poster{width:48px}.air .when{font-size:14px}.air h3{font-size:15px}}
+/* /hallmark/: the channel pills filter rows with CSS alone (no JavaScript needed) */
+.hm .tonight{margin:10px 0 0;max-width:75ch}
+.hm .chs{margin-top:12px}
+.hm:has(#ch-hc:checked) .air:not([data-ch="hc"]),.hm:has(#ch-hm:checked) .air:not([data-ch="hm"]),.hm:has(#ch-hf:checked) .air:not([data-ch="hf"]){display:none}
+.hm:has(#ch-hc:checked) .tv-day:not(:has(.air[data-ch="hc"]:not([hidden]))),.hm:has(#ch-hm:checked) .tv-day:not(:has(.air[data-ch="hm"]:not([hidden]))),.hm:has(#ch-hf:checked) .tv-day:not(:has(.air[data-ch="hf"]:not([hidden])))){display:none}
 
 /* behind the scenes: researched facts, each linked to its source */
 .bts{margin-top:40px}.bts h2{font-size:20px;margin:0 0 12px;letter-spacing:-.01em}
