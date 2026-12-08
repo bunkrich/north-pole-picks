@@ -213,7 +213,17 @@
   "169644": "Stalled",
   "495151": "Doctor Who: Twice Upon a Time",
   "91417": "Dragons: Gift of the Night Fury",
-  "1537084": "Three Wisest Men (2025): Hallmark Christmas original, plot summary never says Christmas"
+  "1537084": "Three Wisest Men (2025): Hallmark Christmas original, plot summary never says Christmas",
+  "1092329": "Journey to Bethlehem (2023): a musical of the Nativity story (Sony/Affirm); summary never says Christmas",
+  "1697911": "Drummer Boy (2026): Angel Studios' Christmas musical set in the Revolutionary War (angel.com press release)",
+  "60695": "Sundays at Tiffany's (2010): Lifetime movie built around Christmas Eve, Jane's birthday; premiered Dec 6 2010",
+  "27933": "The Legend of Frosty the Snowman (2005): Frosty the Snowman sequel, a Christmas-season animated special",
+  "1166012": "Checkin' It Twice (2023): opened Hallmark's Countdown to Christmas 2023 (whattowatch.com)",
+  "50327": "To Grandmother's House We Go (1992): the Olsen twins' Christmas TV movie (ABC, Dec 1992)",
+  "1773280": "An Angel in My Stocking (2026): Hallmark Countdown to Christmas premiere, Dec 6 2026 (entertainmentnow.com)",
+  "26538": "Jack Frost (1979): Rankin/Bass holiday special",
+  "70984": "Silent Night, Deadly Night 5: The Toy Maker (1991): Christmas horror sequel, a killer Santa toy maker",
+  "1255775": "Merv (2025): Prime Video holiday rom-com about second chances at Christmas (Christian Post, Dec 2025)"
  },
  "include": [
   162
@@ -351,7 +361,8 @@
   "9489": "You've Got Mail",
   "26319": "The Man Who Came to Dinner (1942)",
   "453191": "The Big Bad Fox and Other Tales: only 1 of its 3 stories is about Christmas",
-  "32764": "71 Fragments of a Chronology of Chance: set Oct-Dec 1993, ends Dec 23; Christmas is backdrop"
+  "32764": "71 Fragments of a Chronology of Chance: set Oct-Dec 1993, ends Dec 23; Christmas is backdrop",
+  "15875": "Donovan's Reef (1963): John Ford comedy whose climax is the island's Christmas pageant"
  },
  "vibes": {
   "1104171": [
@@ -2657,6 +2668,13 @@
   ],
   "1754943": [
    "faith"
+  ],
+  "1773280": [
+   "hallmark",
+   "magic"
+  ],
+  "60695": [
+   "magic"
   ]
  },
  "thanksgiving": {
