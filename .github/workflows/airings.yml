@@ -64,3 +64,20 @@ jobs:
           git commit -m "data: TV airings $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep 5; done
           exit 1
+
+      # Discord (added Dec 8, 2026): every run posts one card to #run-logs on the private Brent HQ Alerts server;
+      # a failed or "needs Brent" run also posts to #alerts. Secrets DISCORD_RUNLOGS_WEBHOOK and
+      # DISCORD_ALERTS_WEBHOOK; unset = skipped. Never fails the workflow.
+      - name: Post to Discord
+        if: always()
+        env:
+          DISCORD_RUNLOGS_WEBHOOK: ${{ secrets.DISCORD_RUNLOGS_WEBHOOK }}
+          DISCORD_ALERTS_WEBHOOK: ${{ secrets.DISCORD_ALERTS_WEBHOOK }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          status=$(python3 -c "import json;print(json.loads(open('data/airings_runs.jsonl').read().strip().splitlines()[-1])['status'])" 2>/dev/null || echo failed)
+          if [ "$JOB_STATUS" != "success" ]; then status=failed; fi
+          python3 .github/scripts/discord_notify.py --site "North Pole Picks" --job "TV airings" \
+            --status "$status" --from-jsonl data/airings_runs.jsonl --summary "{errors}" \
+            --field "Airings={airings} · {matched} matched" --field "Days read={days_ok} of {of}" \
+            --field "Conflicts / time TBC={conflicts} / {time_tbc}" || true
