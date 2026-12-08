@@ -11,7 +11,9 @@
 
   // "Secretly Christmas" movies (set at Christmas, not about it) live in their own grid below the main ranking
   const cards = new Map([...grid.children, ...(secretGrid?.children ?? [])].map((el) => [el.dataset.id, el]));
-  // Only the top cards are server-rendered; the rest are drawn from /movies.json on first use.
+  // Only the top cards are server-rendered; the rest are drawn from /movies.json (about 200 KB gzipped).
+  // It is fetched on first use, not on every visit: when you focus or tap the search and filters, when you
+  // scroll near the end of the list, or straight away if the page opens with a filter (a link or a saved service).
   const svcLabels = JSON.parse(grid.dataset.svcLabels || "{}");
   const IMG = "https://image.tmdb.org/t/p";
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -73,13 +75,17 @@
   const jump = document.querySelector(".jump");
   let rows = [];
   let loaded = false;
+  let loading = null;            // the movies.json request, once started
+  let failed = false;
+  const results = grid.closest(".results");
+  const total = Number(grid.dataset.total || 0);   // movies in the main list (only the top ones are in the HTML)
   const PAGE = 120;              // cards drawn at a time; the button loads the next page
   let limit = PAGE;
   const more = document.createElement("button");
   more.className = "btn more";
   more.type = "button";
   more.textContent = "Show more movies";
-  more.hidden = true;
+  more.hidden = total <= grid.children.length;   // offer the rest before movies.json has arrived
   grid.after(more);
   const track = (name, props) => window.nppTrack?.(name, props);
   let searchTimer;
@@ -112,7 +118,11 @@
     if (strip) strip.hidden = Boolean(state.q || state.vibe.size || state.sort !== "popular" || (svcTapped && state.svc.size));
     pressPills();
     drawActive();
-    if (!loaded) return; // Keep the server-rendered cards while loading, including after a failure.
+    if (!loaded) {   // Keep the server-rendered cards while loading, including after a failure.
+      if (loading && !failed) { count.textContent = "Loading all the movies…"; results?.setAttribute("aria-busy", "true"); }
+      return;
+    }
+    results?.removeAttribute("aria-busy");
     const terms = fold(state.q).split(" ").filter(Boolean);
     const blank = state.q.trim() && !terms.length;   // only punctuation typed: match nothing, not everything
     const shown = rows
@@ -162,7 +172,7 @@
     if (fcount) { fcount.textContent = picks.length; fcount.hidden = !picks.length; }
   }
 
-  fetch("/movies.json").then((r) => {
+  const load = () => loading ??= fetch("/movies.json").then((r) => {
     if (!r.ok) throw new Error("Catalog request failed");
     return r.json();
   }).then((data) => {
@@ -172,18 +182,36 @@
     loaded = true;
     render();
   }).catch(() => {
+    failed = true;
+    results?.removeAttribute("aria-busy");
     // the grid can't be filtered now, so don't show a remembered service as if it were applied
     state.svc.clear(); pressPills(); drawActive();
     count.textContent = "The full catalog could not load. Showing the initial picks. Reload to try search and filters again.";
     q.disabled = true;
     sort.disabled = true;
+    more.hidden = true;
     document.querySelectorAll(".svcs .pill, .vibes .pill").forEach((pill) => { pill.disabled = true; });
   });
+  // A page that opens filtered (a shared ?vibe= link, a saved service) needs the full list right away.
+  if (state.q || state.vibe.size || state.svc.size || state.sort !== "popular") load();
+  // Otherwise start loading as soon as someone reaches for the search or filters (focus or tap, the phone's
+  // Filters button included), so it has usually arrived by the time they pick something...
+  finder.addEventListener("focusin", load, { once: true });
+  finder.addEventListener("pointerdown", load, { once: true });
+  // ...or when they scroll to within a couple of screens of the end of the server-rendered cards.
+  if ("IntersectionObserver" in window && !more.hidden) {
+    const near = new IntersectionObserver((seen) => {
+      if (seen.some((x) => x.isIntersecting)) { near.disconnect(); load(); }
+    }, { rootMargin: "0px 0px 1500px 0px" });
+    near.observe(more);
+  }
   more.addEventListener("click", () => {
     const previousCount = grid.children.length;
     limit += PAGE;
-    render();
-    grid.children[previousCount]?.focus();
+    const show = () => { render(); grid.children[previousCount]?.focus(); };
+    if (loaded) { show(); return; }
+    more.disabled = true; more.textContent = "Loading more movies…";
+    load().then(() => { more.disabled = false; more.textContent = "Show more movies"; if (loaded) show(); });
   });
   const clearAll = () => {
     state.q = ""; state.sort = "popular";

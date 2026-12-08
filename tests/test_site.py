@@ -238,6 +238,7 @@ class BigCatalog(unittest.TestCase):
             grid = index.split('id="grid"')[1].split("</div>\n")[0]
             self.assertEqual(grid.count('class="card"'), site.SSR_CARDS)
             self.assertIn("data-svc-labels", index)
+            self.assertIn(f'data-total="{len(records)}"', index)   # app.js offers "Show more" before movies.json loads
             self.assertIn(f"browse all {len(records)}", index)            # no-JS note
             self.assertEqual(len(json.loads((out / "movies.json").read_text())), len(records))  # JS gets them all
             self.assertTrue((out / "movie" / "m-149" / "index.html").exists())                   # every page built

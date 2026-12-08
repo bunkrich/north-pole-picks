@@ -390,7 +390,7 @@ def release_card(m: dict, today: date, track: str = "open-new") -> str:
 
 
 # The browse page server-renders this many top cards (fast first paint, works without JavaScript);
-# app.js draws the rest from /movies.json, which it loads anyway for search and filters.
+# app.js draws the rest from /movies.json, which it fetches on first use (search, filters, or scrolling near the end).
 SSR_CARDS = 120
 
 
@@ -474,7 +474,7 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
   <div class="countrow"><p class="count" id="count" aria-live="polite">{len(main):,} movies</p>
   {f'<a class="jump" href="#secretly" data-track="jump-secretly">🎁 Secretly Christmas ({len(secret)}) ↓</a>' if secret else ""}
 </div>
-  <div class="grid" id="grid" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
+  <div class="grid" id="grid" data-total="{len(main)}" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
   {f'<noscript><p class="muted">Showing the top {SSR_CARDS}. Turn on JavaScript to browse all {len(main)}.</p></noscript>' if len(main) > SSR_CARDS else ""}
 </section>
 <section id="secretly" class="wrap secretly">
