@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from npp import catalog, pipeline, site
+from npp import catalog, list_pages, pipeline, site
 from tests.helpers import fixture, imdb_on
 
 
@@ -285,8 +285,8 @@ class ListPages(unittest.TestCase):
         long = elf | {"title": "A Very Long Christmas Movie Title That Goes On"}
         # a title too long to fit keeps the movie name and "Where to Watch" whole and drops the extras
         self.assertEqual(site.movie_title(long), "A Very Long Christmas Movie Title That Goes On (2003): Where to Watch")
-        old = site.LIST_MIN
-        site.LIST_MIN = 1
+        old = list_pages.LIST_MIN
+        list_pages.LIST_MIN = 1
         try:
             with tempfile.TemporaryDirectory() as d:
                 out = Path(d) / "dist"
@@ -297,7 +297,7 @@ class ListPages(unittest.TestCase):
                 self.assertIn('href="/best/2000s/"', (out / "index.html").read_text())
                 self.assertIn("2000s Christmas Movies", (out / "movie" / "elf-2003" / "index.html").read_text())
         finally:
-            site.LIST_MIN = old
+            list_pages.LIST_MIN = old
 
     def test_clip_cuts_at_a_word(self):
         self.assertEqual(site.clip("short"), "short")
@@ -309,8 +309,8 @@ class ListPages(unittest.TestCase):
         elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
         records = [elf]
         pipeline.finalise(records, {"launch_limit": None})
-        old = site.LIST_MIN
-        site.LIST_MIN = 1
+        old = list_pages.LIST_MIN
+        list_pages.LIST_MIN = 1
         try:
             with tempfile.TemporaryDirectory() as d:
                 out = Path(d) / "dist"
@@ -328,7 +328,7 @@ class ListPages(unittest.TestCase):
                 self.assertIn('content="noindex"', nf)
                 self.assertNotIn('rel="canonical"', nf)
         finally:
-            site.LIST_MIN = old
+            list_pages.LIST_MIN = old
 
 
 class SearchIndex(unittest.TestCase):
