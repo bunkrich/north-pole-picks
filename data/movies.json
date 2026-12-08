@@ -24319,7 +24319,7 @@
   },
   "broadcaster": [],
   "release": "theatrical",
-  "secretly": false,
+  "secretly": true,
   "score": {
    "picks": 37,
    "audience": 61,
@@ -24328,7 +24328,7 @@
    "confidence": "medium",
    "audience_only": false
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "the-christmas-miracle-of-jonathan-toomey-2007",
@@ -33917,7 +33917,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "frostys-winter-wonderland-1976",
@@ -37030,7 +37030,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "frosty-returns-1992",
@@ -52879,7 +52879,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "snow-2004",
@@ -62401,6 +62401,7 @@
    "date-night",
    "drama",
    "lifetime",
+   "magic",
    "romance"
   ],
   "keywords": [
@@ -62503,7 +62504,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "journey-to-the-christmas-star-1976",
@@ -65252,7 +65253,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "christmas-child-2004",
@@ -301316,7 +301317,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "somewhere-in-love-2024",
@@ -311587,7 +311588,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "a-vineyard-christmas-2023",
@@ -329013,7 +329014,7 @@
    "confidence": "medium",
    "audience_only": false
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "alex-edelman-just-for-us-2024",
@@ -372807,7 +372808,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "waste-management-2026",
@@ -377532,6 +377533,8 @@
   "vibes": [
    "cozy",
    "date-night",
+   "hallmark",
+   "magic",
    "romance",
    "small-town"
   ],
@@ -377576,7 +377579,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": false
+  "featured": true
  },
  {
   "id": "the-snowflake-effect-2026",
