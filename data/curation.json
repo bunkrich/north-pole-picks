@@ -3500,7 +3500,7 @@
     "where": null
    },
    "release": "video",
-   "source": "https://www.blu-ray.com/Christmas-Trade/544328/",
+   "source": "https://beatgoeson.com/products/christmas-trade",
    "why": "Christmas Trade: direct-to-DVD/digital release on Nov 3, 2015; TMDB filed it as theatrical"
   },
   "373048": {
@@ -3530,15 +3530,10 @@
    "why": "Shared Rooms: released Nov 15, 2016 on DVD/VOD by Wolfe Video. Re-checked Dec 8 2026"
   },
   "248561": {
-   "premiere": {
-    "date": "2013-11-01",
-    "how": "video",
-    "where": null
-   },
    "release": "video",
    "certification": "NR",
    "source": "https://www.blu-ray.com/Krampus-The-Christmas-Devil/373642/",
-   "why": "Krampus: The Christmas Devil: unrated direct-to-DVD release in Nov 2013; TMDB wrongly tagged it NC-17 and theatrical"
+   "why": "Krampus: The Christmas Devil: unrated (blu-ray.com: \"Not rated\") direct-to-DVD/digital release, premiere date removed (sources disagree); TMDB wrongly tagged it NC-17 and theatrical"
   },
   "489420": {
    "premiere": {
@@ -3645,9 +3640,8 @@
   },
   "1547917": {
    "year": 2025,
-   "certification": "TV-G",
    "source": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA037964/melt-my-heart-this-christmas",
-   "why": "Melt My Heart This Christmas: 2025 Hallmark Channel TV-G Countdown to Christmas premiere; TMDB had 2026"
+   "why": "Melt My Heart This Christmas: 2025 Hallmark movie; TV-G rating removed (Apple TV lists it Unrated, no source for TV-G)"
   },
   "1132388": {
    "year": 2023,
@@ -3682,9 +3676,9 @@
   },
   "178221": {
    "year": 2012,
-   "certification": "TV-G",
-   "source": "https://en.wikipedia.org/wiki/Christian_Vuissa",
-   "why": "Silent Night (BYUtv): 2012 historical TV film by Christian Vuissa (rated TV-G on BYUtv: https://www.byutv.org/silent-night); TMDB had 2013"
+   "certification": "PG",
+   "source": "https://tv.apple.com/us/movie/silent-night/umc.cmc.12266xs0mcoxjesae0gtie2h5",
+   "why": "Silent Night (BYUtv): 2012 historical film by Christian Vuissa, rated PG on Apple TV (Gemini had TV-G, unsourced); TMDB had 2013"
   },
   "241999": {
    "year": 2012,
@@ -4043,8 +4037,8 @@
     "how": "tv",
     "where": "Lifetime"
    },
-   "source": "https://www.mainliningchristmas.com/2025/11/a-different-kind-of-christmas-1996.html",
-   "why": "A Different Kind of Christmas (1996): Lifetime original TV movie premiered Dec 9, 1996"
+   "source": "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9612/961207/12100066.htm",
+   "why": "A Different Kind of Christmas: Lifetime TV movie; Roanoke Times listings of Sat Dec 7, 1996 put it on Lifetime that Monday (Dec 9, 1996)"
   },
   "1152738": {
    "premiere": {
