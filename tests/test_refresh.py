@@ -1,12 +1,14 @@
+import gzip
 import json
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from npp import catalog, pipeline
+from npp import catalog, pipeline, site
 from npp.__main__ import main
 from npp.score import score_all
+from npp.sources import IMDbRatings
 import contextlib
 
 from tests.helpers import fixture, imdb_on
@@ -112,14 +114,11 @@ class RefreshTests(unittest.TestCase):
 
 class IMDbDataset(unittest.TestCase):
     def test_parse_keeps_only_wanted_rows(self):
-        from npp.sources import IMDbRatings
         lines = ["tt0319343\t7.1\t312345\n", "tt0000001\t5.7\t2100\n", "tt0099785\tbad\t1\n", "junk\n"]
         self.assertEqual(IMDbRatings.parse(lines, {"tt0319343", "tt0099785"}),
                          {"tt0319343": {"value": 7.1, "votes": 312345, "via": "imdb-dataset"}})
 
     def test_reads_the_gzip_and_never_raises(self):
-        import gzip
-        from npp.sources import IMDbRatings
         with tempfile.TemporaryDirectory() as tmp:
             src = IMDbRatings(Path(tmp))
             with gzip.open(src.path, "wt") as f:
@@ -173,5 +172,4 @@ class FailedRunLog(unittest.TestCase):
     def test_failed_runs_never_set_the_sites_updated_date(self):
         pipeline.append_run({"at": "2026-12-01T09:00:00+00:00", "status": "ok"})
         main(["fail", "--new", "publish failed"])
-        from npp import site
         self.assertEqual(site.data_updated(self.log), "Dec 1, 2026")

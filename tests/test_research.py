@@ -1,3 +1,5 @@
+import importlib.util
+import pathlib
 import unittest
 from datetime import date
 
@@ -59,7 +61,6 @@ if __name__ == "__main__":
 
 class MergeVerdictsTest(unittest.TestCase):
     def test_fix_and_drop_use_raw_indexes(self):
-        import importlib.util, pathlib
         spec = importlib.util.spec_from_file_location("rm", pathlib.Path(__file__).resolve().parents[1] / "tools" / "research_merge.py")
         rm = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(rm)

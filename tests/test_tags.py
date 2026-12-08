@@ -2,7 +2,7 @@
 that decide it, plus checks against the committed dataset."""
 import unittest
 
-from npp import catalog, pipeline, tags
+from npp import catalog, pipeline, site, tags
 from npp.sources import Wikidata
 
 
@@ -229,20 +229,17 @@ class InData(unittest.TestCase):
 
 class SiteLabels(unittest.TestCase):
     def test_every_tag_has_a_label_title_and_row(self):
-        from npp import site
         rows = [v for _, tags_ in site.VIBE_ROWS for v in tags_]
         self.assertEqual(sorted(rows), sorted(tags.ALL))
         self.assertEqual(set(site.VIBE_LABELS), set(tags.ALL))
         self.assertEqual(set(site.VIBE_TITLES), set(tags.ALL))
 
     def test_advisory_line(self):
-        from npp import site
         self.assertEqual(site.advisory_line({"certification": "PG-13", "advisories": ["Language", "Some Violence"]}),
                          "Rated PG-13 for language and some violence.")
         self.assertEqual(site.advisory_line({"advisories": ["Language"]}), "Content: language.")
 
     def test_release_line_on_movie_page(self):
-        from npp import site
         self.assertEqual(set(tags.RELEASE_LABELS), {"theatrical", "tv", "streaming", "video"})
         from tests.test_site import fixture
         elf = catalog.build_record(fixture("tmdb_elf.json"))

@@ -25,10 +25,14 @@ whole 14-day window fresh). Every run appends one line to data/airings_runs.json
 from __future__ import annotations
 
 import json
+import os
 import re
 import unicodedata
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+
+from . import catalog, pipeline, seasons
+from .http import Http
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "airings.json"
@@ -288,15 +292,12 @@ def load(path: Path = OUT) -> dict:
 
 def run(today: date | None = None, http=None) -> dict:
     """Fetch, match, save data/airings.json and append one honest line to the run log."""
-    from . import catalog, pipeline, seasons
-    from .http import Http
     today = today or seasons.today_us()
     http = http or Http(cache_dir=ROOT / ".cache" / "tvmaze", ttl_seconds=3 * 3600, min_interval=0.6)
     movies = catalog.load(pipeline.CATALOG)
     aliases = {k: v for k, v in pipeline.load_curation().get("aliases", {}).items() if not k.startswith("_")}
     manual = json.loads(MANUAL.read_text()).get("airings", []) if MANUAL.exists() else []
     entries, errors = fetch_tvmaze(http, window(today))
-    import os
     if os.environ.get("AIRINGS_DUMP"):   # debugging aid for the workflow: a trimmed copy of what TVmaze sent
         keep = [{"name": x.get("name"), "type": x.get("type"), "airstamp": x.get("airstamp"), "runtime": x.get("runtime"),
                  "show": {k: (x.get("show") or {}).get(k) for k in ("name", "type", "genres", "premiered", "runtime")}

@@ -11,7 +11,7 @@ import json
 import unittest
 from pathlib import Path
 
-from npp import pipeline
+from npp import pipeline, seasons, site, tags
 
 ROOT = Path(__file__).resolve().parent.parent
 MOVIES = {r["tmdb_id"]: r for r in json.loads((ROOT / "data" / "movies.json").read_text())}
@@ -261,7 +261,6 @@ class FilterAudit20261207(unittest.TestCase):
         self.assertNotIn("horror", MOVIES[726653]["vibes"])
 
     def test_catalog_has_zero_contradictions_and_no_banned_fact_sources(self):
-        from npp import tags
         featured = [r for r in MOVIES.values() if r.get("featured")]
         for r in featured:
             v = set(r.get("vibes", []))
@@ -338,7 +337,6 @@ class NetworkResearchBatch3(unittest.TestCase):
         # Sourced home-broadcaster premieres (ZDF, ARD, TF1...) are NOT stored as "premiere", which means the
         # first US release: storing one would put a German TV movie on the US-only /new/ page.
         # Their home premieres live in "home_premiere" instead (Dec 8: Brent said yes to a separate field).
-        from npp import seasons, site
         for tid in (79384, 163490, 1082238, 1108902, 1437688, 1824823):
             self.assertIsNone((MOVIES[tid].get("premiere") or {}).get("where"), MOVIES[tid]["title"])
             self.assertTrue(MOVIES[tid]["home_premiere"]["where"], MOVIES[tid]["title"])
@@ -374,7 +372,6 @@ class NetworkResearchBatch5(unittest.TestCase):
         self.assertIn("lifetime", m["vibes"])
 
     def test_home_premieres_not_us_premieres(self):
-        from npp import site
         # Das Erste (filmportal) and CBC Gem's "Exclusive Canadian Premiere" are not first US releases
         for tid in (306986, 944936):
             self.assertIsNone((MOVIES[tid].get("premiere") or {}).get("where"), MOVIES[tid]["title"])

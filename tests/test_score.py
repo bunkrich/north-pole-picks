@@ -68,17 +68,14 @@ class ZeroVotes(unittest.TestCase):
     """Dec 7 audit: Say Cheese (2026) had TMDB 10.0 from 0 votes and scored 60, the catalog average,
     while a movie with 100 real votes scored about 30."""
     def test_a_zero_vote_rating_is_no_rating(self):
-        from npp.score import score
         s = score({"tmdb": {"value": 10.0, "votes": 0}}, MEANS)
         self.assertIsNone(s["picks"])
         self.assertEqual(s["confidence"], "low")
 
     def test_zero_vote_ratings_do_not_move_the_catalog_mean(self):
-        from npp.score import catalog_means
         recs = [{"ratings": {"tmdb": {"value": 6.0, "votes": 50}}}, {"ratings": {"tmdb": {"value": 10.0, "votes": 0}}}]
         self.assertEqual(catalog_means(recs)["tmdb"], 60.0)
 
     def test_confidence_counts_tmdb_votes_like_everything_else(self):
-        from npp.score import confidence
         # 275 TMDB votes ≈ 2,200 IMDb-sized votes: medium, like Ebenezer (2026) with a Metascore
         self.assertEqual(confidence({"tmdb": {"value": 6.5, "votes": 275}, "metacritic": {"value": 46}}), "medium")

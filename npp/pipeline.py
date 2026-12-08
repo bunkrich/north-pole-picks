@@ -14,6 +14,7 @@ import json
 import re
 import os
 import sys
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 from . import catalog, lists, seasons, tags
@@ -213,7 +214,6 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
 
     # This season's premieres TMDB hasn't keyworded yet: a title search for recent years, plus the TV
     # schedule's unmatched titles (an exact title match from this year or last only).
-    from datetime import date
     this_year = date.today().year
     recent: dict[int, dict] = {}
     for word in NEW_RELEASE_WORDS:
@@ -402,7 +402,6 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
 # -- run log ------------------------------------------------------------------------------------
 def run_entry(old: list[dict], new: list[dict], stats: dict, status: str | None = None, error: str | None = None) -> dict:
     """One honest line per refresh: what ran, what changed, and anything that needed a human."""
-    from datetime import datetime, timezone
     before, after = {r["tmdb_id"]: r for r in old}, {r["tmdb_id"]: r for r in new}
     changed = sum(1 for k in before.keys() & after.keys()
                   if (before[k].get("score"), before[k].get("providers")) != (after[k].get("score"), after[k].get("providers")))
@@ -469,7 +468,6 @@ def mark_last_failed(error: str, new: bool = False) -> dict:
     line. If the last line is already a failure (the fetch itself crashed), keep it and add the reason.
     new=True: nothing was logged for this run, so append a fresh "failed" line instead.
     """
-    from datetime import datetime, timezone
     lines = RUNLOG.read_text().splitlines() if RUNLOG.exists() else []
     if lines and not new:
         entry = json.loads(lines[-1])

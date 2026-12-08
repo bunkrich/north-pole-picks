@@ -1,7 +1,7 @@
 """'📺 CBS · Dec 12' on cards for movies that air on TV soon but aren't on a main streaming service (Dec 8 2026)."""
 import json
 import unittest
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 
 from npp import site
 
@@ -50,5 +50,4 @@ class CardLabel(unittest.TestCase):
         self.assertNotIn("tv", json.loads(site.client_json([self.movie()]))[0])
 
     def test_release_lists_skip_it_because_the_date_line_names_the_network(self):
-        from datetime import date
         self.assertNotIn("soon-tv", site.card(self.movie(on_tv="📺 CBS · Dec 12"), meta="Dec 12 · CBS", today=date(2026, 12, 8)))

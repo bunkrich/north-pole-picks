@@ -12,6 +12,7 @@ No framework and no network. Every page is plain HTML that works without JavaScr
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import re
@@ -28,7 +29,7 @@ try:
 except Exception:  # no tz database: fixed EST is close enough in Nov-Jan
     ET = timezone(timedelta(hours=-5))
 
-from . import catalog, changes, leaving, lists, research, seasons
+from . import airings, catalog, changes, leaving, lists, research, seasons
 from . import tags as tags_mod
 from .similar import similar
 
@@ -42,7 +43,6 @@ IMG = "https://image.tmdb.org/t/p"
 
 def asset(name: str) -> str:
     """/app.js?v=<content hash>: CSS and JS are cached for a day, so every change gets a new URL."""
-    import hashlib
     return f"/{name}?v={hashlib.sha256((SRC / name).read_bytes()).hexdigest()[:10]}"
 
 # Categories (npp/tags.py derives them). Three rows of filters on the home page, in this order; the first row's
@@ -1224,7 +1224,7 @@ def browse_links(movies: list[dict]) -> str:
             '<p class="muted small"><a href="/movies/">Every Christmas movie, A–Z →</a></p></section>')
 
 
-def list_page(path: str, heading: str, ranked: list[dict], updated: str, season: int) -> str:
+def list_page(path: str, heading: str, ranked: list[dict], updated: str, season: int, links: str = "") -> str:
     is_svc = path.startswith("/streaming/")
     if is_svc:
         label = SERVICE_LABELS[path.split("/")[2]]
@@ -1255,16 +1255,13 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
   <p>{lede}</p>
 </section>
 <section class="wrap"><div class="grid">{grid}</div>{more}</section>
-{browse_links_cache[0]}
+{links}
 </main>"""
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": h1, "item": f"{BASE_URL}{path}"}]}
     full = f"{title} · North Pole Picks"
     return page(full if len(full) <= TITLE_MAX else title, desc, path, body, jsonld=[item_list(ranked, h1), crumbs])
-
-
-browse_links_cache = [""]
 
 
 # -- A–Z index: /movies/ and /movies/<letter>/ ---------------------------------------------------
@@ -1319,7 +1316,7 @@ def az_row(m: dict) -> str:
     return (f'<li><a href="/movie/{e(m["id"])}/">{e(m["title"])}</a> <span class="muted">{e(" · ".join(bits))}</span></li>')
 
 
-def az_index_page(groups: dict[str, list[dict]]) -> str:
+def az_index_page(groups: dict[str, list[dict]], links: str = "") -> str:
     total = sum(len(v) for v in groups.values())
     rows = "".join(f'<li><a href="/movies/{k}/">{AZ_LABEL(k)}</a> <span class="muted">{len(v):,} movies</span></li>'
                    for k, v in groups.items())
@@ -1331,7 +1328,7 @@ def az_index_page(groups: dict[str, list[dict]]) -> str:
   {az_nav(groups)}
 </section>
 <section class="wrap"><ul class="azlist letters">{rows}</ul></section>
-{browse_links_cache[0]}
+{links}
 </main>"""
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},
@@ -1462,7 +1459,7 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     mark_tiers(movies)
     updated = updated or data_updated() or date.today().strftime("%b %-d, %Y")
     today = today or seasons.today_us()
-    from . import airings, ontv   # the "on TV right now" page (data/airings.json, refreshed twice a day)
+    from . import ontv   # lazy: ontv imports site. The "on TV right now" page (data/airings.json, refreshed twice a day)
     tv_now = airings.load()
     # A build for a given day (tests, rebuilds) reads TV as of that day's noon ET; a normal build reads now.
     now = (datetime.now(timezone.utc) if today is None or today == seasons.today_us() else
@@ -1498,21 +1495,21 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     (out / "removed" / "index.html").write_text(removed_page())
     (out / "drinking-games").mkdir(exist_ok=True)
     (out / "drinking-games" / "index.html").write_text(games_page(with_game))
-    browse_links_cache[0] = browse_links(movies)
+    links = browse_links(movies)   # the same footer of list links on every list page and the A–Z index
     targets = list_targets(movies)
     for path, heading, ranked in targets:
         d = out / path.strip("/")
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(list_page(path, heading, ranked, updated, season))
+        (d / "index.html").write_text(list_page(path, heading, ranked, updated, season, links))
     groups = az_groups(movies, today)
     (out / "movies").mkdir(exist_ok=True)
-    (out / "movies" / "index.html").write_text(az_index_page(groups))
+    (out / "movies" / "index.html").write_text(az_index_page(groups, links))
     for k, ms in groups.items():
         (out / "movies" / k).mkdir(exist_ok=True)
         (out / "movies" / k / "index.html").write_text(az_page(k, ms, groups))
     (out / "on-tv").mkdir(exist_ok=True)
     (out / "on-tv" / "index.html").write_text(ontv.ontv_page(movies, tv_now, today))
-    from . import quiz   # the Matchmaker quiz: dist/quiz.json + /match/ (site/match.js runs it)
+    from . import quiz   # lazy: quiz imports site. The Matchmaker quiz: dist/quiz.json + /match/ (site/match.js runs it)
     qdata = quiz.quiz_json(movies)
     (out / "quiz.json").write_text(qdata)
     (out / "match").mkdir(exist_ok=True)

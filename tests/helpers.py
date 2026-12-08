@@ -1,5 +1,8 @@
 import json
 from pathlib import Path
+from unittest.mock import patch
+
+from npp import catalog
 
 FIX = Path(__file__).parent / "fixtures"
 
@@ -10,6 +13,4 @@ def fixture(name: str) -> dict:
 
 def imdb_on():
     """Turn IMDb ratings on for a test, as if IMDb had granted permission (see catalog.IMDB_LICENSED)."""
-    from unittest.mock import patch
-    from npp import catalog
     return patch.dict(catalog.LICENSED_RATINGS, catalog.IMDB_LICENSED)

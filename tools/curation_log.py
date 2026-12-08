@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import datetime
 import json
 import re
 import subprocess
@@ -156,7 +157,6 @@ def main() -> None:
         return backfill()
     if not a.ai:
         sys.exit("--ai is required (Claude, Gemini, ChatGPT or Brent)")
-    import datetime
     rows = diff(load_at(a.base), load_at(None), titles())
     n = append(rows, {"date": a.date or datetime.date.today().isoformat(), "pr": a.pr, "ai": a.ai, "commit": ""})
     print(f"logged {n} curation changes to {LOG.relative_to(ROOT)}")

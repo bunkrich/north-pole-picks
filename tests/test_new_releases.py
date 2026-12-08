@@ -6,6 +6,7 @@ from pathlib import Path
 from unittest import mock
 
 from npp import pipeline
+from npp.catalog import _trailer
 
 
 class NewReleaseHits(unittest.TestCase):
@@ -70,7 +71,6 @@ if __name__ == "__main__":
 
 class TrailerFallback(unittest.TestCase):
     def test_english_first_then_any_language_then_teasers(self):
-        from npp.catalog import _trailer
         v = lambda key, lang, typ="Trailer", official=True: {"key": key, "site": "YouTube", "type": typ,
                                                              "iso_639_1": lang, "official": official}
         self.assertEqual(_trailer({"videos": {"results": [v("fr1", "fr"), v("en1", "en", official=False)]}}), "en1")

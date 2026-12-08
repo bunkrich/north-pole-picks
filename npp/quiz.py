@@ -12,6 +12,7 @@ browser. site/match.js mirrors it line for line; if you change one, change the o
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 from collections import Counter
@@ -273,7 +274,6 @@ class Engine:
 # -- the page ------------------------------------------------------------------------------------
 def match_page(data: str, targets: list[tuple[str, str, list[dict]]]) -> str:
     """/match/. The quiz needs JavaScript; without it the page offers the hand-picked list pages instead."""
-    import hashlib
     v = hashlib.sha256(data.encode()).hexdigest()[:10]
     picks = ("cozy", "comedy", "romance", "kids", "family", "date-night", "hallmark", "animated", "classic", "tearjerker")
     have = {p: h for p, h, _ in targets}

@@ -8,7 +8,6 @@ in Eastern time.
 from __future__ import annotations
 
 from datetime import date, datetime, timedelta
-from html import escape
 
 from . import airings as air
 from . import site
