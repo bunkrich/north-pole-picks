@@ -47,8 +47,12 @@ def notability(r: dict) -> int:
 
 # TMDB's "christmas" keyword is noisy (a single Christmas scene earns it), so the main list can require
 # the movie to actually be about Christmas: a Christmas word in its title or plot summary.
+# "Santa" but not a saint or a place: Santa Cecilia (the Rome orchestra), Santa Fe, Santa Maria, Santa Cruz, or
+# Santana / Santander / Santano (and Noël Coward isn't Noël). Dec 8 2026: the new-release title search let ~20 of those onto the main list.
+SANTA = (r"\bsanta(?!n)(?!\s+(?:fe|cecilia|maria|marta|cruz|monica|barbara|clara|rosa|ana|lucia|teresa|"
+         r"catalina|cristina|águeda|agueda|eulalia|sofia|isabel|elena)\b)")
 CHRISTMAS_WORDS = re.compile(
-    r"christmas|x-?mas|\bsanta|\bnoel|\bnoël|\byule|\badvent\b|mistletoe|nativity|"
+    r"christmas|x-?mas|" + SANTA + r"|\bno[eë]l(?!\s+coward)|\byule|\badvent\b|mistletoe|nativity|"
     r"scrooge|grinch|nutcracker|\bclaus\b|\bjingle|krampus", re.I)
 # Winter words that aren't Christmas on their own ("a holiday romance" can be a summer vacation; Frozen has
 # "sleigh-pulling reindeer"): they only count when the movie also has a Christmas-specific TMDB keyword.

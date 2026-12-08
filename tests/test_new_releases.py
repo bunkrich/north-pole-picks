@@ -20,6 +20,19 @@ class NewReleaseHits(unittest.TestCase):
         ]
         self.assertEqual(sorted(pipeline.new_release_hits(results, have={5}, exclude={6})), [1, 2, 4])
 
+    def test_santa_the_saint_or_place_is_not_christmas(self):
+        """Dec 8 2026: Santa Cecilia orchestra concerts, Santa Fe, Santana, Santander made the main list."""
+        no = ["Wagner: La Valchiria", "At the End of the Santa Fe Trail", "Vem fan är Papi Santana?",
+              "SANTANDER 2025", "Terra de Santa Cruz", "Santa Águeda", "Santano",
+              "Fallen Angels by Noël Coward"]
+        overviews = {"Wagner: La Valchiria": "The Orchestra of the Accademia Nazionale di Santa Cecilia performs."}
+        for title in no:
+            self.assertFalse(pipeline.mentions_christmas({"title": title, "overview": overviews.get(title, "")}), title)
+        yes = ["Santa Claus Operation", "Santa's Slay", "Santas in the Barn", "Dear Santa", "Santa-N the Red Awakening",
+               "Santaphobia", "Santa Fe Christmas"]   # the last one says Christmas anyway
+        for title in yes:
+            self.assertTrue(pipeline.mentions_christmas({"title": title, "overview": ""}), title)
+
 
 class UnmatchedAiringTitles(unittest.TestCase):
     def test_reads_the_latest_run_and_skips_manual_rows(self):

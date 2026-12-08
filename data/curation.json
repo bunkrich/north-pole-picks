@@ -231,7 +231,12 @@
   245056,
   757463,
   762508,
-  1589514
+  1589514,
+  1837215,
+  1423632,
+  1825242,
+  1754215,
+  1756399
  ],
  "exclude_why": {
   "_about": "Why each exclude is there: 'Title (year): reason'. Every exclude needs one; the hidden page /removed/ lists them all.",
@@ -247,7 +252,12 @@
   "245056": "World Market of Sex (1979): a sex-exploitation thriller that only takes place on Christmas Eve; not right for the site (Dec 7 2026 filter audit)",
   "757463": "2020 Hallmark Movies & Mysteries Preview Special (2020): a TV promo for upcoming movies, not a movie",
   "762508": "2020 Hallmark Miracles of Christmas Preview Special (2020): a TV promo for upcoming movies, not a movie",
-  "1589514": "Germany Christmas Explore (no year): a travel walkthrough video, not a movie"
+  "1589514": "Germany Christmas Explore (no year): a travel walkthrough video, not a movie",
+  "1837215": "A Paw Patrol Christmas (2025): duplicate TMDB entry of 1507275 (same title, date and runtime; no IMDb id)",
+  "1423632": "A Charlie Brown Christmas (2025): duplicate TMDB entry of the 1965 special (13187), no IMDb id",
+  "1825242": "The Christmas Reverie (2026): duplicate TMDB entry of 1822651 (same title, date and runtime)",
+  "1754215": "Santa : Le concert au cinéma (2026): concert film by the French singer Santa (ex-Hyphen Hyphen), not Christmas (pathe.fr, allocine.fr)",
+  "1756399": "Santa, le concert événement (2026): concert by the French singer Santa (ex-Hyphen Hyphen), not Christmas"
  },
  "secretly_christmas": {
   "15749": "While She Was Out (2008): a thriller that happens on Christmas Eve, not about Christmas",
@@ -2396,6 +2406,221 @@
   ],
   "50105": [
    "grown-ups"
+  ],
+  "1434158": [
+   "grown-ups"
+  ],
+  "1550233": [
+   "lgbtq"
+  ],
+  "1563897": [
+   "romance",
+   "royal"
+  ],
+  "1563903": [
+   "royal",
+   "swap"
+  ],
+  "1575369": [
+   "fake-dating",
+   "comedy"
+  ],
+  "1575377": [
+   "black-leads"
+  ],
+  "1859672": [
+   "black-leads",
+   "-theatrical"
+  ],
+  "1575382": [
+   "mystery"
+  ],
+  "1585476": [
+   "faith",
+   "history"
+  ],
+  "1587027": [
+   "romance",
+   "date-night"
+  ],
+  "1587524": [
+   "horror",
+   "thriller",
+   "spooky",
+   "grown-ups"
+  ],
+  "1587722": [
+   "concert"
+  ],
+  "1858374": [
+   "concert",
+   "-theatrical"
+  ],
+  "1595589": [
+   "documentary"
+  ],
+  "1604170": [
+   "concert"
+  ],
+  "1824966": [
+   "concert"
+  ],
+  "1749825": [
+   "grown-ups"
+  ],
+  "1770657": [
+   "faith"
+  ],
+  "1771940": [
+   "magic"
+  ],
+  "1776670": [
+   "faith"
+  ],
+  "1777575": [
+   "family"
+  ],
+  "1843420": [
+   "concert"
+  ],
+  "1448282": [
+   "magic"
+  ],
+  "1448808": [
+   "faith",
+   "family"
+  ],
+  "1472299": [
+   "comedy"
+  ],
+  "1481889": [
+   "lgbtq"
+  ],
+  "1483678": [
+   "concert",
+   "-kids"
+  ],
+  "1548594": [
+   "concert"
+  ],
+  "1597541": [
+   "concert",
+   "-royal",
+   "-date-night"
+  ],
+  "1670821": [
+   "concert"
+  ],
+  "1702761": [
+   "concert"
+  ],
+  "1560393": [
+   "-santa"
+  ],
+  "1568830": [
+   "romance",
+   "date-night"
+  ],
+  "1571181": [
+   "mystery"
+  ],
+  "1578223": [
+   "drama"
+  ],
+  "1587385": [
+   "horror",
+   "spooky",
+   "grown-ups"
+  ],
+  "1588609": [
+   "romance",
+   "date-night"
+  ],
+  "1595809": [
+   "concert"
+  ],
+  "1601328": [
+   "concert"
+  ],
+  "1862387": [
+   "concert"
+  ],
+  "1603836": [
+   "concert"
+  ],
+  "1603898": [
+   "concert",
+   "-documentary"
+  ],
+  "1603790": [
+   "concert",
+   "-documentary"
+  ],
+  "1605271": [
+   "concert"
+  ],
+  "1707785": [
+   "concert"
+  ],
+  "1857368": [
+   "concert"
+  ],
+  "1855647": [
+   "concert"
+  ],
+  "1859105": [
+   "concert",
+   "-theatrical"
+  ],
+  "1858671": [
+   "concert"
+  ],
+  "1604306": [
+   "-western"
+  ],
+  "1610659": [
+   "animated",
+   "kids"
+  ],
+  "1650645": [
+   "documentary"
+  ],
+  "1690737": [
+   "comedy",
+   "drama"
+  ],
+  "1799521": [
+   "romance",
+   "date-night"
+  ],
+  "1801857": [
+   "romance",
+   "date-night"
+  ],
+  "1823922": [
+   "romance",
+   "date-night"
+  ],
+  "1825633": [
+   "romance",
+   "date-night"
+  ],
+  "1836867": [
+   "magic"
+  ],
+  "1847404": [
+   "comedy",
+   "family"
+  ],
+  "1851747": [
+   "documentary"
+  ],
+  "1858564": [
+   "romance",
+   "date-night"
+  ],
+  "1754943": [
+   "faith"
   ]
  },
  "thanksgiving": {

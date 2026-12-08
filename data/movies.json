@@ -344731,7 +344731,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "a-charlie-brown-christmas-2025",
@@ -344803,7 +344803,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-christmas-hot-dog-2017",
@@ -345448,6 +345448,7 @@
   "vibes": [
    "comedy",
    "drama",
+   "grown-ups",
    "international",
    "short"
   ],
@@ -346582,6 +346583,7 @@
   ],
   "vibes": [
    "family",
+   "magic",
    "romance"
   ],
   "keywords": [],
@@ -346711,6 +346713,8 @@
   ],
   "vibes": [
    "drama",
+   "faith",
+   "family",
    "tearjerker"
   ],
   "keywords": [],
@@ -347653,6 +347657,7 @@
   "genres": [],
   "vibes": [
    "carol",
+   "comedy",
    "cozy",
    "small-town"
   ],
@@ -348474,6 +348479,7 @@
   ],
   "vibes": [
    "comedy",
+   "lgbtq",
    "wedding"
   ],
   "keywords": [],
@@ -348532,8 +348538,8 @@
   ],
   "vibes": [
    "adventure",
+   "concert",
    "family",
-   "kids",
    "magic",
    "theatrical"
   ],
@@ -355307,7 +355313,7 @@
   "tagline": null,
   "genres": [],
   "vibes": [
-   "musical"
+   "concert"
   ],
   "keywords": [],
   "poster": "/5TTGu1SdVwDv0n5hy2tsPsHTaXl.jpg",
@@ -356006,6 +356012,7 @@
    "comedy",
    "cozy",
    "date-night",
+   "lgbtq",
    "romance",
    "small-town"
   ],
@@ -357205,7 +357212,6 @@
   ],
   "vibes": [
    "documentary",
-   "santa",
    "theatrical"
   ],
   "keywords": [],
@@ -357815,6 +357821,8 @@
   ],
   "vibes": [
    "family",
+   "romance",
+   "royal",
    "snowed-in"
   ],
   "keywords": [],
@@ -357922,7 +357930,9 @@
    "Family"
   ],
   "vibes": [
-   "family"
+   "family",
+   "royal",
+   "swap"
   ],
   "keywords": [],
   "poster": "/kqJwlUzjU37ZpAcdZHnMteSYZQj.jpg",
@@ -359314,7 +359324,10 @@
   "overview": "Two strangers find love, but are unfortunately separated. They reconnect on Christmas Eve five years later.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "date-night",
+   "romance"
+  ],
   "keywords": [],
   "poster": "/sdTuWld7nWtgN7f9DLKattRa8Ze.jpg",
   "backdrop": null,
@@ -359840,6 +359853,7 @@
   "vibes": [
    "comedy",
    "family",
+   "mystery",
    "theatrical",
    "thriller"
   ],
@@ -360428,7 +360442,9 @@
    "TV Movie"
   ],
   "vibes": [
+   "comedy",
    "date-night",
+   "fake-dating",
    "romance"
   ],
   "keywords": [],
@@ -360518,6 +360534,7 @@
    "TV Movie"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "family"
   ],
@@ -360609,6 +360626,7 @@
   "vibes": [
    "cozy",
    "date-night",
+   "mystery",
    "romance",
    "small-town"
   ],
@@ -361281,7 +361299,9 @@
   "overview": "Thirty-year-old LaDonne, a hotel housekeeper and single mother of twins, fights to stay sober and stable. When job loss and family strain push her to a breaking point and arrest, rehab offers a chance at redemption. Guided by a counselor and a kind stranger, LaDonne begins to heal. Her brave performance at a Christmas event becomes a turning point, rebuilding dreams and finding hope.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "drama"
+  ],
   "keywords": [],
   "poster": null,
   "backdrop": null,
@@ -362268,7 +362288,9 @@
   ],
   "vibes": [
    "documentary",
-   "drama"
+   "drama",
+   "faith",
+   "history"
   ],
   "keywords": [],
   "poster": "/yXPmDhPj26JqEekHIruDtENSrsj.jpg",
@@ -362879,7 +362901,9 @@
    "Comedy"
   ],
   "vibes": [
-   "comedy"
+   "comedy",
+   "date-night",
+   "romance"
   ],
   "keywords": [],
   "poster": "/nOAnQUM5SD0w4diL92ifFH51pbi.jpg",
@@ -363015,7 +363039,11 @@
   "overview": "An anthology film featuring three tales of Halloween hijinx, Thanksgiving terror, and Christmas carnage.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "grown-ups",
+   "horror",
+   "spooky"
+  ],
   "keywords": [],
   "poster": "/o4tnB6Ep24mM9WaevYkoKFE02SL.jpg",
   "backdrop": "/3w7DuBirWzg9w7j9EjfjPiX4Rdq.jpg",
@@ -363068,7 +363096,11 @@
    "Drama"
   ],
   "vibes": [
-   "drama"
+   "drama",
+   "grown-ups",
+   "horror",
+   "spooky",
+   "thriller"
   ],
   "keywords": [],
   "poster": "/fyxFwvTt4hTffeuJoZFEaTeFLBA.jpg",
@@ -363187,7 +363219,9 @@
    "Music",
    "TV Movie"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [],
   "poster": "/owWpFf6jkoyXe03Mqga0kwtFK17.jpg",
   "backdrop": null,
@@ -363532,7 +363566,9 @@
   ],
   "vibes": [
    "adventure",
-   "dogs"
+   "date-night",
+   "dogs",
+   "romance"
   ],
   "keywords": [],
   "poster": "/gkRucXPHyfdiCuOoAewTMSEjzsa.jpg",
@@ -365431,6 +365467,7 @@
   "genres": [],
   "vibes": [
    "cozy",
+   "documentary",
    "hallmark",
    "small-town"
   ],
@@ -365540,7 +365577,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [],
   "poster": "/oUYNXpkZF4ZoGWMnPdCYI3x6C4u.jpg",
   "backdrop": "/xfAJXVtq5iGqL3pZ0G15GvMA84P.jpg",
@@ -365621,7 +365660,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-lyric-theatre-a-christmas-carol-2025",
@@ -366040,10 +366079,9 @@
    "Romance"
   ],
   "vibes": [
-   "date-night",
+   "concert",
    "magic",
-   "romance",
-   "royal"
+   "romance"
   ],
   "keywords": [
    "ballet",
@@ -367306,7 +367344,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [],
   "poster": "/eYpabHi2h4KnULCAt68IRVrHXSe.jpg",
   "backdrop": "/26GghbhrLyX6iJJOPASTKxLxbHc.jpg",
@@ -368530,7 +368570,7 @@
    "TV Movie"
   ],
   "vibes": [
-   "documentary",
+   "concert",
    "family"
   ],
   "keywords": [
@@ -368584,7 +368624,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [],
   "poster": "/dUKwpAsf5aPXSPfab79zpl3frGn.jpg",
   "backdrop": null,
@@ -368634,7 +368676,7 @@
    "Documentary"
   ],
   "vibes": [
-   "documentary"
+   "concert"
   ],
   "keywords": [],
   "poster": "/ohPyx52dviWVfCn19evIQKghFuz.jpg",
@@ -368840,7 +368882,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [],
   "poster": "/e6YMJl2kI0VwzZ0y6OtIky6FAPG.jpg",
   "backdrop": "/loysBaeeKlogKROwlFeb1MvnelQ.jpg",
@@ -368955,9 +368999,7 @@
   "overview": "A live NFL Christmas Day special featuring a matchup between the Dallas Cowboys and the Washington Commanders, blending holiday festivities with high-energy professional football action. Originally livestreamed on December 25, 2025, the game is part of the NFL’s Christmas Gameday series on Netflix and showcases exciting gridiron competition and seasonal entertainment for sports fans.",
   "tagline": "NFL action meets Christmas Day excitement.",
   "genres": [],
-  "vibes": [
-   "western"
-  ],
+  "vibes": [],
   "keywords": [],
   "poster": "/31gduhCYwOB33j5PEbBOitELinh.jpg",
   "backdrop": "/3dinUXLdM3wMA7neteSGQtaEXRB.jpg",
@@ -369252,6 +369294,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "international"
   ],
   "keywords": [],
@@ -369894,7 +369937,9 @@
   "tagline": null,
   "genres": [],
   "vibes": [
-   "international"
+   "animated",
+   "international",
+   "kids"
   ],
   "keywords": [],
   "poster": "/5ENM1jCIL0iybfehcxXCA8tYJoq.jpg",
@@ -370715,7 +370760,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "santa-maria-2026",
@@ -370770,7 +370815,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "christmas-in-glendale-2026",
@@ -370922,6 +370967,7 @@
   "tagline": null,
   "genres": [],
   "vibes": [
+   "documentary",
    "santa"
   ],
   "keywords": [],
@@ -371271,7 +371317,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-nutcracker-wish-2026",
@@ -371444,7 +371490,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "two-christmases-one-lesya-2027",
@@ -371815,7 +371861,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [],
   "poster": "/2gcT0YFO4tURnARsE9DQRpCP0mG.jpg",
   "backdrop": null,
@@ -372229,7 +372277,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "no-ritmo-da-resistencia-memorias-do-carnaval-de-santa-maria-2026",
@@ -372281,7 +372329,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "sr-papai-noel-2026",
@@ -372453,6 +372501,8 @@
   "tagline": null,
   "genres": [],
   "vibes": [
+   "comedy",
+   "drama",
    "santa"
   ],
   "keywords": [],
@@ -373141,7 +373191,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "royal-ballet-opera-2026-27-the-nutcracker-2026",
@@ -373159,7 +373209,9 @@
   "overview": "At a cosy Christmas party, young Clara meets the mysterious magician Drosselmeyer, who gives her a nutcracker doll. When the guests have departed and the house is asleep, Clara sneaks downstairs in search of her favourite gift. Instead, she finds Drosselmeyer, who whisks her away on a journey into a whole world of enchantment: fantastical landscapes of flurried snow and glittering confection where toys come alive and the magic never stops.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [],
   "poster": "/cNRsvKn2hg9osBglDUultULrg1C.jpg",
   "backdrop": "/gOz5N5xERQQjZ5Jn2sqCWtsP04K.jpg",
@@ -373271,7 +373323,9 @@
   "overview": "Andre Rieu's annual concert celebrating the magic of Christmas.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [],
   "poster": "/6jVby5VFD1fKSwe0Q1q7X4G3fbN.jpg",
   "backdrop": "/kw9phBlPUZ57K8ssNuYBhdn69EV.jpg",
@@ -373802,7 +373856,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "a-proud-family-wizmas-2026",
@@ -375141,6 +375195,7 @@
   ],
   "vibes": [
    "carol",
+   "grown-ups",
    "horror",
    "spooky"
   ],
@@ -375295,7 +375350,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "holidays-with-catfish-2026",
@@ -375384,6 +375439,7 @@
   ],
   "vibes": [
    "date-night",
+   "faith",
    "romance"
   ],
   "keywords": [],
@@ -375559,7 +375615,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-christmas-switch-2026",
@@ -376356,6 +376412,7 @@
   ],
   "vibes": [
    "drama",
+   "faith",
    "family",
    "theatrical"
   ],
@@ -376580,7 +376637,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "yes-christmas-2026",
@@ -376608,6 +376665,7 @@
   ],
   "vibes": [
    "family",
+   "magic",
    "romance"
   ],
   "keywords": [],
@@ -379796,6 +379854,7 @@
   "vibes": [
    "comedy",
    "date-night",
+   "faith",
    "romance",
    "wedding"
   ],
@@ -379927,6 +379986,7 @@
   ],
   "vibes": [
    "animated",
+   "family",
    "international",
    "kids"
   ],
@@ -381728,7 +381788,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "the-holiday-spark-2026",
@@ -382211,7 +382271,9 @@
   "tagline": null,
   "genres": [],
   "vibes": [
-   "lifetime"
+   "date-night",
+   "lifetime",
+   "romance"
   ],
   "keywords": [],
   "poster": null,
@@ -382802,6 +382864,8 @@
   "genres": [],
   "vibes": [
    "cozy",
+   "date-night",
+   "romance",
    "small-town"
   ],
   "keywords": [],
@@ -383685,7 +383749,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "a-cold-season-2026",
@@ -385330,7 +385394,10 @@
   "overview": "A content creator returns to Jamaica to save her family's failing spice business, but an unexpected romance with the man holding its future forces her to choose between love and legacy.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "date-night",
+   "romance"
+  ],
   "keywords": [],
   "poster": "/tFKVwDcfjgnrH3jK2v1LUWBpgyK.jpg",
   "backdrop": "/xrcYn488SC1b0SLMJnPitWXK3wj.jpg",
@@ -385508,6 +385575,7 @@
    "Family"
   ],
   "vibes": [
+   "concert",
    "family"
   ],
   "keywords": [],
@@ -385595,7 +385663,7 @@
    "confidence": "low",
    "audience_only": false
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "comedy-christmas-chaos-2025",
@@ -385701,7 +385769,9 @@
    "Drama"
   ],
   "vibes": [
+   "date-night",
    "drama",
+   "romance",
    "theatrical"
   ],
   "keywords": [],
@@ -386512,6 +386582,7 @@
   "tagline": null,
   "genres": [],
   "vibes": [
+   "magic",
    "theatrical"
   ],
   "keywords": [],
@@ -386732,7 +386803,7 @@
    "confidence": "low",
    "audience_only": true
   },
-  "featured": true
+  "featured": false
  },
  {
   "id": "a-snowflake-christmas-2026",
@@ -387119,7 +387190,9 @@
   "genres": [
    "TV Movie"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [
    "tv special"
   ],
@@ -387326,6 +387399,8 @@
   "tagline": null,
   "genres": [],
   "vibes": [
+   "comedy",
+   "family",
    "theatrical"
   ],
   "keywords": [],
@@ -387497,7 +387572,9 @@
   "overview": "Much-loved home cook Dame Mary Berry counts down her top 15 most popular Christmas recipes as chosen by you. She is joined by three sparkly guests, Miranda Hart, Greg James and Alexandra Burke, to help with the countdown and indulge in some festive fun.  To find out what your number one is, join Mary and her guests as they count down to a very merry and delicious Christmas!",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "documentary"
+  ],
   "keywords": [],
   "poster": "/b0BRSLEJZepFZBNdMHbX13edPs4.jpg",
   "backdrop": null,
@@ -387546,6 +387623,7 @@
    "Music"
   ],
   "vibes": [
+   "concert",
    "international"
   ],
   "keywords": [],
@@ -387855,7 +387933,9 @@
   "overview": "An exclusive global livestream of Mariah Carey's Christmastime holiday show at London's O2 Arena on November 30th, 2026.",
   "tagline": "IT'S TIME!",
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [],
   "poster": "/bmjcChbEH2JOahD5LjAz4M5xfnb.jpg",
   "backdrop": "/e90UFp6w8J8FpPJE8bW6NGZ6SLO.jpg",
@@ -387968,7 +388048,7 @@
    "Music"
   ],
   "vibes": [
-   "theatrical"
+   "concert"
   ],
   "keywords": [],
   "poster": "/u4p0SK8QJcwt78bXVjKqcHjapvK.jpg",
@@ -387991,7 +388071,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": null,
   "secretly": false,
   "score": {
    "picks": null,
@@ -388019,7 +388099,10 @@
   "overview": "When Margot Crezout struggles to save her late grandmother's café, a Christmas dating app called \"The Nicelist\" brings Ben into her life. As he helps revive her business, she discovers that true love may be worth more than her engagement.",
   "tagline": null,
   "genres": [],
-  "vibes": [],
+  "vibes": [
+   "date-night",
+   "romance"
+  ],
   "keywords": [],
   "poster": "/zhRcfe1RV9MY7b3HWaORVHGN7MK.jpg",
   "backdrop": null,
@@ -388084,6 +388167,7 @@
    "Family"
   ],
   "vibes": [
+   "concert",
    "family"
   ],
   "keywords": [],
@@ -388136,7 +388220,7 @@
   "tagline": null,
   "genres": [],
   "vibes": [
-   "theatrical"
+   "concert"
   ],
   "keywords": [],
   "poster": "/k5i1ax6yse05OcFZ7bujml4N4Hf.jpg",
@@ -388155,7 +388239,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": null,
   "secretly": false,
   "score": {
    "picks": null,
@@ -388191,10 +388275,10 @@
    "Family"
   ],
   "vibes": [
+   "black-leads",
    "comedy",
    "family",
-   "sequel",
-   "theatrical"
+   "sequel"
   ],
   "keywords": [],
   "poster": "/isntdghKtKYQY6Gz7fc5WyNOjW4.jpg",
@@ -388213,7 +388297,7 @@
    "buy": []
   },
   "broadcaster": [],
-  "release": "theatrical",
+  "release": null,
   "secretly": false,
   "score": {
    "picks": null,
@@ -388344,7 +388428,9 @@
   "genres": [
    "Music"
   ],
-  "vibes": [],
+  "vibes": [
+   "concert"
+  ],
   "keywords": [],
   "poster": "/uh9wUwPRzVVRoxJvVYRPBxQ0UKk.jpg",
   "backdrop": "/2XarCh9wEYSTNzMi0XXYPS1NDnQ.jpg",
