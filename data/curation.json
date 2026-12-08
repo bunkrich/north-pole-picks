@@ -3472,7 +3472,8 @@
    },
    "release": "video",
    "source": "https://en.wikipedia.org/wiki/Alone_for_Christmas",
-   "why": "Alone for Christmas (Bone Alone): The Asylum direct-to-DVD release on Oct 15, 2013; TMDB filed it as theatrical"
+   "why": "Alone for Christmas (Bone Alone): The Asylum direct-to-DVD release on Oct 15, 2013; TMDB filed it as theatrical",
+   "aka": "Alone for Christmas"
   },
   "365754": {
    "premiere": {
@@ -3544,7 +3545,8 @@
    },
    "release": "tv",
    "source": "https://cometoverhollywood.com/2016/12/12/musical-monday-general-electric-theater-presents-a-child-is-born-1955/",
-   "why": "A Child Is Born (1956): General Electric Theater TV broadcast on CBS, not a theatrical feature"
+   "why": "A Child Is Born (1956): General Electric Theater TV broadcast on CBS, not a theatrical feature",
+   "aka": "A Child Is Born"
   },
   "834001": {
    "year": 1995,
@@ -4044,7 +4046,8 @@
     "where": "Lifetime"
    },
    "source": "https://www.rottentomatoes.com/celebrity/caia_coley",
-   "why": "Will You Merry Me?: Lifetime original TV movie premiered Dec 21, 2008; TMDB omitted the network"
+   "why": "Will You Merry Me?: Lifetime original TV movie premiered Dec 21, 2008; TMDB omitted the network",
+   "aka": "Will You Merry Me?"
   },
   "36494": {
    "premiere": {
@@ -4062,16 +4065,16 @@
     "where": "Great American Family"
    },
    "source": "https://www.tvinsider.com/1152435/great-american-family-schedule-2024-christmas-movies-lineup/",
-   "why": "A Vintage Christmas: Great American Family 2024 Christmas lineup premiere on Oct 19, 2024"
+   "why": "Christmas in Scotland: Great American Family premiere Saturday Oct 19, 2024 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "1131992": {
    "premiere": {
-    "date": "2024-11-24",
+    "date": "2024-11-02",
     "how": "tv",
     "where": "Great American Family"
    },
    "source": "https://www.tvinsider.com/1152435/great-american-family-schedule-2024-christmas-movies-lineup/",
-   "why": "A Little Women's Christmas: Great American Family 2024 Christmas lineup premiere on Nov 24, 2024"
+   "why": "The Fabric of Christmas: Great American Family premiere Saturday Nov 2, 2024 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "1142366": {
    "premiere": {
@@ -4080,7 +4083,7 @@
     "where": "Great American Family"
    },
    "source": "https://www.tvinsider.com/1152435/great-american-family-schedule-2024-christmas-movies-lineup/",
-   "why": "Get Him Back for Christmas: Great American Family 2024 Christmas lineup premiere on Dec 21, 2024"
+   "why": "Christmas by Candlelight: Great American Family premiere Saturday Dec 21, 2024 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "1129782": {
    "premiere": {
@@ -4089,7 +4092,7 @@
     "where": "Great American Family"
    },
    "source": "https://www.tvguide.com/news/great-american-family-christmas-movie-calendar-2025-the-full-schedule/",
-   "why": "A Christmas Spark (2025): Great American Family 2025 schedule premiere on Nov 16, 2025"
+   "why": "Creating Christmas: Great American Family premiere Sunday Nov 16, 2025 (listed under its working title) (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "1463182": {
    "premiere": {
@@ -4107,7 +4110,7 @@
     "where": "Great American Family"
    },
    "source": "https://www.tvguide.com/news/great-american-family-christmas-movie-calendar-2025-the-full-schedule/",
-   "why": "A Royal Icing Christmas: Great American Family 2025 schedule premiere on Oct 18, 2025"
+   "why": "A Christmas Prayer: Great American Family premiere Saturday Oct 18, 2025 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "1106722": {
    "premiere": {
@@ -4229,8 +4232,8 @@
     "how": "tv",
     "where": "ION Television"
    },
-   "source": "https://www.nexttv.com/news/ion-slates-five-movie-premieres-over-holidays-357588",
-   "why": "A Snow Globe Christmas: ION Television original holiday movie premiered Dec 8, 2013 | Dec 8 2026 re-check: date 2013-12-08 -> 2013-12-01 per Next TV's Nov 2013 ION slate: 'Holiday Road Trip, on Sunday, Dec. 1'"
+   "source": "https://nexttv.com/news/ion-slates-five-movie-premieres-over-holidays-357588",
+   "why": "Holiday Road Trip: ION Television premiere Sunday Dec 1, 2013 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "245792": {
    "premiere": {
@@ -4238,17 +4241,8 @@
     "how": "tv",
     "where": "ION Television"
    },
-   "source": "https://www.nexttv.com/news/ion-slates-five-movie-premieres-over-holidays-357588",
-   "why": "Holiday Road Trip: ION Television original holiday movie premiered Nov 30, 2013 | Dec 8 2026 re-check: date 2013-11-30 -> 2013-12-08 per Next TV's Nov 2013 ION slate: 'Christmas Belle, on Sunday, Dec. 8'"
-  },
-  "426808": {
-   "premiere": {
-    "date": "2016-12-04",
-    "how": "tv",
-    "where": "ION Television"
-   },
-   "source": "https://www.nexttv.com/news/chevy-chase-stars-ion-s-vermont-christmas-vacation-159727",
-   "why": "A Firehouse Christmas: ION Television original holiday movie premiered Dec 17, 2016 | Dec 8 2026 re-check: date 2016-12-17 -> 2016-12-04 per Next TV's 2016 ION slate: 'A Cinderella Christmas airs Dec. 4'"
+   "source": "https://nexttv.com/news/ion-slates-five-movie-premieres-over-holidays-357588",
+   "why": "Christmas Belle: ION Television premiere Sunday Dec 8, 2013 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "488067": {
    "premiere": {
@@ -4256,8 +4250,8 @@
     "how": "tv",
     "where": "ION Television"
    },
-   "source": "https://www.nexttv.com/news/tara-reid-stars-ion-christmas-movie-169188",
-   "why": "A Christmas Cruise: ION Television original holiday movie premiered Dec 17, 2017 | Dec 8 2026 re-check: date 2017-12-17 -> 2017-12-10 per Next TV's 2017 ION slate: 'A Royal Christmas Ball airs December 10'"
+   "source": "https://www.globenewswire.com/news-release/2017/10/9/1142736/0/en/ION-Television-Celebrates-Very-Merry-Holiday-Season-With-Five-All-New-Original-Movies.html",
+   "why": "A Royal Christmas Ball: ION Television premiere Sunday Dec 10, 2017 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "488925": {
    "premiere": {
@@ -4265,8 +4259,8 @@
     "how": "tv",
     "where": "ION Television"
    },
-   "source": "https://www.nexttv.com/news/tara-reid-stars-ion-christmas-movie-169188",
-   "why": "A Christmas Solo: ION Television original holiday movie premiered Dec 10, 2017 | Dec 8 2026 re-check: date 2017-12-10 -> 2017-12-16 per Next TV's 2017 ION slate: 'A Christmas Cruise airs December 16' (PopCulture's 2017 schedule agrees)"
+   "source": "https://www.globenewswire.com/news-release/2017/10/9/1142736/0/en/ION-Television-Celebrates-Very-Merry-Holiday-Season-With-Five-All-New-Original-Movies.html",
+   "why": "A Christmas Cruise: ION Television premiere Saturday Dec 16, 2017 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "654766": {
    "premiere": {
@@ -4274,8 +4268,8 @@
     "how": "tv",
     "where": "ION Television"
    },
-   "source": "https://www.globenewswire.com/news-release/2019/10/28/1936153/0/en/ion-television-is-your-home-for-the-holidays-with-six-all-new-movie-premieres.html",
-   "why": "A Christmas Princess: ION Television 2019 original holiday movie premiered Dec 8, 2019"
+   "source": "https://lollychristmas.com/2019/10/ion-television-is-your-home-for-the-holidays-this-year",
+   "why": "Christmas Matchmakers: ION Television premiere Dec 8, 2019 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "748898": {
    "premiere": {
@@ -4283,17 +4277,8 @@
     "how": "tv",
     "where": "ION Television"
    },
-   "source": "https://www.globenewswire.com/news-release/2020/09/14/2092921/0/en/ion-television-is-your-home-for-the-holidays-with-four-all-new-movie-premieres.html",
-   "why": "A Christmas Exchange: ION Television 2020 original holiday movie premiered Dec 6, 2020"
-  },
-  "748897": {
-   "premiere": {
-    "date": "2020-11-29",
-    "how": "tv",
-    "where": "ION Television"
-   },
-   "source": "https://www.globenewswire.com/news-release/2020/09/14/2092921/0/en/ion-television-is-your-home-for-the-holidays-with-four-all-new-movie-premieres.html",
-   "why": "The Christmas Sitters: ION Television 2020 original holiday movie premiered Nov 29, 2020"
+   "source": "https://thesource.com/?p=589284",
+   "why": "Christmas Together: ION Television premiere Dec 6, 2020 (Dec 8 2026: corrected; Gemini's #68 entry had another movie's row)"
   },
   "428119": {
    "premiere": {
@@ -4322,15 +4307,6 @@
    "source": "https://press.upentertainment.com/uptvs-most-uplifting-christmas-ever-returns-november-1/",
    "why": "A Very English Christmas: UPtv 2024 holiday lineup premiere on Nov 10, 2024"
   },
-  "1157181": {
-   "premiere": {
-    "date": "2024-12-08",
-    "how": "tv",
-    "where": "UPtv"
-   },
-   "source": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_Up_TV",
-   "why": "The Case of the Christmas Diamond: UPtv 2024 holiday lineup premiere on Nov 17, 2024 | Dec 8 2026 re-check: date 2024-11-17 -> 2024-12-08 per Wikipedia's UPtv table, Original airdate December 8, 2024 (Movieguide's 2024 UPtv preview agrees)"
-  },
   "1838810": {
    "premiere": {
     "date": "2025-11-01",
@@ -4340,24 +4316,6 @@
    "certification": "TV-PG",
    "source": "https://my.upfaithandfamily.com/a-snowflake-christmas",
    "why": "A Snowflake Christmas: UPtv / UP Faith & Family original holiday movie rated TV-PG"
-  },
-  "1807995": {
-   "premiere": {
-    "date": "2026-11-13",
-    "how": "streaming",
-    "where": "Hulu"
-   },
-   "source": "https://press.hulu.com/schedule/november-2026/",
-   "why": "A Royal Christmas Proposal: Hulu streaming premiere listed on Hulu's Nov 2026 press schedule"
-  },
-  "847463": {
-   "premiere": {
-    "date": "2021-06-18",
-    "how": "streaming",
-    "where": "Tubi"
-   },
-   "source": "https://www.fox5ny.com/news/tubi-originals-holiday-most-wanted-santa-the-secrets-of-christmas-revealed",
-   "why": "Most Wanted Santa: Tubi Original holiday film premiered on Tubi in 2021"
   },
   "82375": {
    "premiere": {
@@ -4394,15 +4352,6 @@
    },
    "source": "https://www.tellofilms.com/products/merry-gay-movie",
    "why": "Merry & Gay: Tello Films original streaming holiday romance"
-  },
-  "1035919": {
-   "premiere": {
-    "date": "2022-12-04",
-    "how": "tv",
-    "where": "TV One"
-   },
-   "source": "https://www.thechurchsagharbor.org/event-calendar/sixth-annual-celebrating-creatives-of-color",
-   "why": "We Are Family (2022): TV One original holiday movie"
   },
   "31066": {
    "premiere": {

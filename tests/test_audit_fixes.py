@@ -120,7 +120,7 @@ class Facts(unittest.TestCase):
                 continue
             with self.subTest(tid):
                 self.assertTrue(fact.get("source"))
-                self.assertLessEqual(set(fact) - {"source", "why"}, pipeline.FACT_FIELDS)
+                self.assertLessEqual(set(fact) - {"source", "why", "aka"}, pipeline.FACT_FIELDS)
 
     def test_apply_facts_moves_url_and_rejects_unsourced(self):
         r = {"tmdb_id": 1, "title": "Frosty Returns", "year": 1993, "id": "frosty-returns-1993"}

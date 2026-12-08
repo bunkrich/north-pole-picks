@@ -295,7 +295,7 @@ def apply_facts(r: dict, fact: dict) -> None:
     files as a TV Movie); "year" also moves the movie's URL (the old one is kept as a redirect, see
     site/_redirects). Applied on every refresh and offline re-score, so a fix can't be lost to new data.
     """
-    unknown = set(fact) - FACT_FIELDS - {"source", "why"}
+    unknown = set(fact) - FACT_FIELDS - {"source", "why", "aka"}   # "aka": another title the source uses
     if unknown:
         raise ValueError(f"curation facts for {r['tmdb_id']}: unknown field(s) {sorted(unknown)}")
     if not fact.get("source"):
