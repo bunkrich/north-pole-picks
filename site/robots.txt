@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /me/
+
+Sitemap: https://northpolepicks.com/sitemap.xml

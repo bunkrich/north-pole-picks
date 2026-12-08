@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Is this me? · North Pole Picks</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="wrap prose me">
+  <h1 id="h">…</h1>
+  <p id="p"></p>
+  <p><button class="btn" id="b" type="button"></button></p>
+  <p class="muted">Stats: <a href="https://cloud.umami.is/analytics/us/websites">taps on Umami</a> ·
+    <a href="https://dash.cloudflare.com/">visits on Cloudflare</a> · <a href="/">back to the movies</a></p>
+</main>
+<script>
+{
+  const K = "umami.disabled", $ = (id) => document.getElementById(id);
+  const get = () => { try { return !!localStorage.getItem(K); } catch (e) { return false; } };
+  const draw = () => {
+    const off = get();
+    $("h").textContent = off ? "🙈 This device isn't counted" : "👀 This device is counted";
+    $("p").textContent = off ? "Your visits and taps here are left out of the stats, so any numbers you see are other people."
+                             : "Visits and taps on this device show up in the stats. Turn it off on every phone and laptop you use.";
+    $("b").textContent = off ? "Count this device again" : "Don't count this device";
+  };
+  $("b").addEventListener("click", () => {
+    try { get() ? localStorage.removeItem(K) : localStorage.setItem(K, "1"); }
+    catch (e) { $("p").textContent = "This browser blocks storage (private mode?), so it can't be excluded."; return; }
+    draw();
+  });
+  draw();
+}
+</script>
+</body>
+</html>

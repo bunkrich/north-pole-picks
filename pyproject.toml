@@ -1,0 +1,15 @@
+[project]
+name = "northpolepicks"
+version = "0.1.0"
+description = "Every Christmas movie, one score, and where to watch it."
+requires-python = ">=3.11"
+dependencies = []          # standard library only, on purpose
+authors = [{ name = "Brent Unkrich" }]
+license = { text = "MIT" }
+
+[project.scripts]
+npp = "npp.__main__:main"
+
+[tool.ruff]
+line-length = 125
+target-version = "py311"

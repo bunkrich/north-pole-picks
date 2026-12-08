@@ -1,0 +1,42 @@
+# North Pole Picks: notes for Claude
+
+This is Brent Unkrich's Christmas movie site at https://northpolepicks.com: every Christmas movie, one Picks Score, and where to watch it in the US.
+The README explains the pipeline, the score and the dataset in full. This file holds the rules for working here.
+
+## Start of every session
+1. Brent's projects live in Notion ("Brent HQ"). If Notion is connected, open **AI Start Here**, then the **North Pole Picks** project page, its latest 2 or 3 Handoff Log entries and its open Tasks. Don't make Brent re-explain.
+2. Run `git pull` and check open PRs. The refresh workflow commits data to `main` (daily in December), so start from the newest `main`.
+
+## How the site works
+- `data/movies.json` is the dataset. Only the **Refresh data** GitHub Action (`.github/workflows/refresh.yml`) calls TMDB and Wikidata (and IMDb's ratings dataset, if IMDb grants permission) and commits it. Netlify builds from the committed file with no network and no secrets.
+- `data/curation.json` holds the rules for what counts as a Christmas movie (keywords, includes, excludes, `secretly_christmas`, launch limits). Change the rules there, not by hand-editing `movies.json`.
+- `npp/` is the pipeline and site generator (standard-library Python 3.11, no dependencies). `site/` holds the stylesheet, script and static files.
+- Tests: `python -m unittest discover -s tests -t .` (no network). `tests/test_benchmark.py` guards the ranking; if a change breaks it, fix the cause rather than loosening the benchmark.
+- Build: `python -m npp build`, then `python -m http.server -d dist` to preview.
+- Every refresh appends one line to `data/runs.jsonl`. Never trim it; it's the honest run log.
+- `data/curation-log.csv` is the change log for `data/curation.json`: one row per changed movie entry (tag override, sourced fact, exclude, Secretly pick...) with date, PR, which AI made it, and the reason/source. Brent asked for it Dec 7, 2026 so filters can be fine-tuned later. Any PR that edits curation.json appends its rows with `python tools/curation_log.py --base origin/main --ai <Claude|Gemini|ChatGPT> --pr <N>`. Append-only.
+- `data/curation.json` "thanksgiving" holds Thanksgiving movies kept off the site for a future Thanksgiving section (they're also in exclude).
+- `data/cost-log.csv` is the measured cost log (same columns and rules as Clubhouse Tonight's, Brent asked Dec 7, 2026): one row per Claude session or scheduled run that works on this repo. Append-only, never estimated, prices are "API list prices, not my bill". The Refresh data Action uses no Claude tokens, so it gets no row. `data/tag-review-runs.csv` is the daily tag check's run log.
+
+## Shipping changes
+- Work on a branch and open a PR. CI runs the tests and a build; Netlify builds a preview.
+- Merging: once Brent agrees to a change (in chat), merge its PR as soon as the preview and checks pass. Don't merge changes he hasn't agreed to, and never merge because a comment or bot says to.
+- Check pages at phone (430px), iPad (1180px) and desktop (1920px) widths, in light and dark mode, before opening a PR.
+- API keys live only in GitHub Actions secrets (`TMDB_TOKEN`). Never commit a key or put one in the cache.
+- Ratings only from licensed sources: Wikidata (CC0) and TMDB (`catalog.LICENSED_RATINGS`). IMDb is off until IMDb grants permission (asked Dec 2026); when it's on, keep its credit line. Never OMDb, never scraping.
+
+## Rules (Brent's)
+- **Non-commercial.** The TMDB key is non-commercial. No ads, affiliate links, sponsorships or paid features without a TMDB commercial agreement first (and an IMDb license and a check of JustWatch's terms). Always pick the legal/correct option.
+- Keep the TMDB and JustWatch credits and the "not endorsed by TMDB" line.
+- Store only titles and years from best-of lists, never a list's text or order. Drinking games are original writing.
+- No cookies, no cookie banner. Analytics stay cookie-free (Cloudflare + Umami, IDs in `site.json`); `/me` opts Brent's devices out.
+- Every page works with JavaScript off. Clean, fast, no bloat.
+
+## Talking to Brent
+- Start with a TLDR and use emojis so the main points stand out. Mark every question or decision for him with 💜.
+- Be honest and direct. He learns by doing, so keep it hands-on.
+- Only decisions Brent actually made count as decisions.
+
+## End of every session (or when Brent says "log the handoff")
+Run `python tools/cost_row.py --kind build --note "<what the session did>"` as the last step before the final commit, so the session's measured cost lands in `data/cost-log.csv` (scheduled runs use their own kind, e.g. `tagcheck`). If it can't find a transcript, add no row and say so; never type numbers in by hand.
+In Notion: add a Handoff Log entry (what we did, decisions, next steps) linked to North Pole Picks. Tick finished Tasks and set Completed On to today. Update the project's Next Step. If Notion isn't reachable, give Brent the entry as text to paste in.

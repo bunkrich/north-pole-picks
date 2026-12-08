@@ -1,0 +1,14 @@
+{
+ "name": "North Pole Picks",
+ "short_name": "NP Picks",
+ "description": "Every Christmas movie, ranked, with where to stream it.",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#d6283f",
+ "icons": [
+  {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml"}
+ ]
+}

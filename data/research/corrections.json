@@ -1,0 +1,89 @@
+{
+ "about": "Fixes from the accuracy check on a random sample (Dec 6, 2026). Each entry drops or rewrites one researched item. 'match' is text found in the item; 'set' replaces fields on it.",
+ "fixes": [
+  {
+   "tmdb_id": 16274,
+   "field": "set_in",
+   "match": "Lake Placid",
+   "set": {
+    "place": "New York City (Park Avenue mansion)",
+    "region": "New York",
+    "country": "US",
+    "fictional": false
+   },
+   "why": "Lake Placid is only where the couple met before the story; the film takes place in New York."
+  },
+  {
+   "tmdb_id": 556803,
+   "field": "set_in",
+   "match": "Chicago",
+   "drop": true,
+   "why": "Stacy is from Chicago, but the story takes place in the kingdom."
+  },
+  {
+   "tmdb_id": 1261825,
+   "field": "set_in",
+   "match": "Burbank",
+   "drop": true,
+   "why": "Burbank is only the contest prize destination."
+  },
+  {
+   "tmdb_id": 38939,
+   "field": "connections",
+   "match": "Vault of Horror",
+   "set": {
+    "type": "related"
+   },
+   "why": "Followed as another EC anthology, not a direct sequel."
+  },
+  {
+   "tmdb_id": 483104,
+   "field": "facts",
+   "match": "Pele",
+   "drop": true,
+   "why": "Source doesn't say the castle plays the palace."
+  },
+  {
+   "tmdb_id": 755339,
+   "field": "facts",
+   "match": "Rio de Janeiro",
+   "set": {
+    "text": "It was shot in Rio de Janeiro in December 2019."
+   },
+   "why": "First-Netflix-film claim not supported."
+  },
+  {
+   "tmdb_id": 1441563,
+   "field": "facts",
+   "match": "Sun Peaks",
+   "set": {
+    "source": "https://www.aol.com/little-secret-features-big-modern-133000410.html"
+   },
+   "why": "Sun Peaks is supported by the AOL article, not the first source."
+  },
+  {
+   "tmdb_id": 9005,
+   "field": "box_office",
+   "set": {
+    "budget_usd": null
+   },
+   "why": "Source gives no budget."
+  },
+  {
+   "tmdb_id": 1001865,
+   "field": "facts",
+   "match": "1970 musical",
+   "set": {
+    "text": "It is an animated remake of the 1970 musical Scrooge."
+   },
+   "why": "Source doesn't say the songs were kept."
+  },
+  {
+   "tmdb_id": 363483,
+   "field": "set_in",
+   "match": "New York",
+   "drop": true,
+   "why": "Setting was inferred, not stated by a source."
+  }
+ ]
+}

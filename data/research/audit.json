@@ -1,0 +1,722 @@
+{
+ "about": "Fixes from the independent audit of 100 random new movies and a check of every 'fictional' place label (Dec 6, 2026). Same format as corrections.json; applied after the research is merged.",
+ "fixes": [
+  {
+   "tmdb_id": 11155,
+   "field": "set_in",
+   "match": "King Halihalki Island",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 13383,
+   "field": "set_in",
+   "match": "Santa's Toyland castle in outer space",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 13706,
+   "field": "set_in",
+   "match": "Hundred Acre Wood",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 20785,
+   "field": "set_in",
+   "match": "Frogtown Hollow",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 21448,
+   "field": "set_in",
+   "match": "House of Mouse",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 24833,
+   "field": "set_in",
+   "match": "Fernfield",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 26547,
+   "field": "set_in",
+   "match": "Junctionville",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 26809,
+   "field": "set_in",
+   "match": "North Pole",
+   "drop": true
+  },
+  {
+   "tmdb_id": 26847,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 26984,
+   "field": "set_in",
+   "match": "Toyland",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 28042,
+   "field": "set_in",
+   "match": "Beansboro",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 30059,
+   "field": "set_in",
+   "match": "Archipelago of Last Years",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 32611,
+   "field": "set_in",
+   "match": "Mother Goose Village",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 32611,
+   "field": "set_in",
+   "match": "Toyland",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 33719,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 40246,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 40934,
+   "field": "set_in",
+   "match": "North Pole City",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 43575,
+   "field": "set_in",
+   "match": "North Pole",
+   "drop": true
+  },
+  {
+   "tmdb_id": 43575,
+   "field": "set_in",
+   "match": "Island of Misfit Toys",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 48880,
+   "field": "set_in",
+   "match": "Forest of Burzee",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 80357,
+   "field": "set_in",
+   "match": "Hundred Acre Wood",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 85181,
+   "field": "set_in",
+   "match": "Calvin Finishing School for Girls",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 88096,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 120055,
+   "field": "set_in",
+   "match": "South Woodbourne",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 146405,
+   "field": "set_in",
+   "match": "Bethlehem",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 149235,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 238302,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 282848,
+   "field": "set_in",
+   "match": "Trenzalore",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 299582,
+   "field": "set_in",
+   "match": "Cordinia",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 366018,
+   "field": "set_in",
+   "match": "Silver Falls",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 369057,
+   "field": "set_in",
+   "match": "Balemont",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 370071,
+   "field": "set_in",
+   "match": "Pottersglen",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 453191,
+   "field": "set_in",
+   "match": "A French farm",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 479606,
+   "field": "set_in",
+   "match": "Bramble",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 479607,
+   "field": "set_in",
+   "match": "Carlton Heath",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 480623,
+   "field": "set_in",
+   "match": "Pine Bluff",
+   "drop": true
+  },
+  {
+   "tmdb_id": 484510,
+   "field": "set_in",
+   "match": "Bergen Town",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 554279,
+   "field": "set_in",
+   "match": "Christmas Creek",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 635885,
+   "field": "set_in",
+   "match": "Unnamed rust-belt town on the Monongahela River",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 656561,
+   "field": "set_in",
+   "match": "Christmas Town",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 767896,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 870358,
+   "field": "set_in",
+   "match": "Gotham City",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 936059,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 973471,
+   "field": "set_in",
+   "match": "Blackvale Academy",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 1028556,
+   "field": "set_in",
+   "match": "Evergreen Lane",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 1033052,
+   "field": "set_in",
+   "match": "Newville",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 1038627,
+   "field": "set_in",
+   "match": "Cobbledon Village",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 1045944,
+   "field": "set_in",
+   "match": "North Pole",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 1180841,
+   "field": "set_in",
+   "match": "Christmas Island",
+   "set": {
+    "fictional": null
+   }
+  },
+  {
+   "tmdb_id": 125504,
+   "field": "facts",
+   "match": "won't watch it",
+   "set": {
+    "text": "Peter Billingsley, the original Ralphie, had no part in it and has refused to watch it."
+   }
+  },
+  {
+   "tmdb_id": 421631,
+   "field": "facts",
+   "match": "glacier sequence",
+   "set": {
+    "text": "Getting to the snowy set meant daily trips by helicopter, snow cat or snowmobile."
+   }
+  },
+  {
+   "tmdb_id": 80357,
+   "field": "connections",
+   "match": "The New Adventures of Winnie the Pooh",
+   "set": {
+    "type": "based_on"
+   }
+  },
+  {
+   "tmdb_id": 6976,
+   "field": "connections",
+   "match": "Hansel and Gretel",
+   "drop": true
+  },
+  {
+   "tmdb_id": 877004,
+   "field": "facts",
+   "match": "Christopher Lloyd",
+   "set": {
+    "text": "Christopher Lloyd and Lea Thompson, who starred together in Back to the Future, reunite for another time-travel tale."
+   }
+  },
+  {
+   "tmdb_id": 899235,
+   "field": "set_in",
+   "match": "farm in Queensland",
+   "set": {
+    "place": "A farm in Queensland",
+    "country": "AU"
+   }
+  },
+  {
+   "tmdb_id": 1027338,
+   "field": "set_in",
+   "match": "\"Vermont\"",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1537081,
+   "field": "facts",
+   "match": "Reunites Erin Krakow",
+   "set": {
+    "text": "Pairs Erin Krakow with Tyler Hynes for a second time; their first film together was It Was Always You (2021)."
+   }
+  },
+  {
+   "tmdb_id": 746048,
+   "field": "facts",
+   "match": "gargled hydrogen peroxide",
+   "set": {
+    "text": "Danica McKellar recalled having to gargle hydrogen peroxide before a possible kiss scene."
+   }
+  },
+  {
+   "tmdb_id": 477623,
+   "field": "facts",
+   "match": "on US video",
+   "set": {
+    "text": "A UK production that opened in Britain in October 2017; Cinedigm put it out on video that November as Mother Krampus."
+   }
+  },
+  {
+   "tmdb_id": 426576,
+   "field": "facts",
+   "match": "jury award for best screenplay at QFest",
+   "drop": true
+  },
+  {
+   "tmdb_id": 307655,
+   "field": "facts",
+   "match": "where audiences vote films",
+   "set": {
+    "text": "It was one of the first films offered through Ourscreen at Picturehouse cinemas, a service that lets viewers pick films to bring to the big screen and book seats ahead."
+   }
+  },
+  {
+   "tmdb_id": 475249,
+   "field": "facts",
+   "match": "Norwegian slasher",
+   "set": {
+    "text": "A Norwegian horror film about a psychopathic killer, produced by Sanctum Film."
+   }
+  },
+  {
+   "tmdb_id": 877833,
+   "field": "facts",
+   "match": "co-wrote the script",
+   "set": {
+    "text": "Nikki DeLoach wrote the script together with Megan McNulty."
+   }
+  },
+  {
+   "tmdb_id": 748897,
+   "field": "facts",
+   "match": "returned to East Aurora",
+   "set": {
+    "text": "Filmmakers made a special trip to East Aurora the December before to film its Carolcade celebration."
+   }
+  },
+  {
+   "tmdb_id": 748897,
+   "field": "facts",
+   "match": "Vidler's",
+   "set": {
+    "text": "East Aurora locations seen on screen include Vidler's, the Aurora Theatre, Fowler's Chocolates and Main Street."
+   }
+  },
+  {
+   "tmdb_id": 80170,
+   "field": "facts",
+   "match": "16 years",
+   "set": {
+    "text": "About 2.1 million people watched it on CTV, making it the biggest Canadian TV Christmas special audience in 16 years."
+   }
+  },
+  {
+   "tmdb_id": 1029231,
+   "field": "facts",
+   "match": "fourth queer holiday",
+   "set": {
+    "text": "It was the fourth queer Christmas romance in four years from creator and producer Christin Baker."
+   }
+  },
+  {
+   "tmdb_id": 426578,
+   "field": "facts",
+   "match": "XLrator Media",
+   "set": {
+    "text": "XLrator Media put it out on video on demand and iTunes on December 6."
+   }
+  },
+  {
+   "tmdb_id": 805403,
+   "field": "facts",
+   "match": "Christopher Gable",
+   "set": {
+    "text": "BBC Two aired a filmed version of the Northern Ballet Theatre production staged by Christopher Gable."
+   }
+  },
+  {
+   "tmdb_id": 422005,
+   "field": "facts",
+   "match": "Finnish family comedy",
+   "set": {
+    "text": "A family comedy from Finland, based on a popular series of Finnish children's books."
+   }
+  },
+  {
+   "tmdb_id": 811947,
+   "field": "facts",
+   "match": "fallen on hard times",
+   "set": {
+    "text": "Schneider plays a made-up version of himself: a one-time TV star whose career has slipped."
+   }
+  },
+  {
+   "tmdb_id": 571908,
+   "field": "facts",
+   "match": "killer St. Nick",
+   "set": {
+    "text": "A James Crow horror anthology with stories involving Krampus, a deadly Santa and carolers who kill."
+   }
+  },
+  {
+   "tmdb_id": 362883,
+   "field": "facts",
+   "match": "Jackie Turner",
+   "set": {
+    "text": "Based on Jackie Turner, a California college student without parents who placed an ad in December 2013 asking for a family to share the holidays with."
+   }
+  },
+  {
+   "tmdb_id": 1219096,
+   "field": "set_in",
+   "match": "London Zoo",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1219096,
+   "field": "facts",
+   "match": "IWC Media's page announced a Channel 4 repeat for 21 December 2025 at 7.15pm.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1400511,
+   "field": "facts",
+   "match": "This performance was recorded at the National Opera of Ukraine in Kiev in May 20",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1400511,
+   "field": "facts",
+   "match": "The choreography in this staging is credited to Valery Kovtun.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1375343,
+   "field": "facts",
+   "match": "BET+ opened its holiday movie lineup with this film.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1549507,
+   "field": "facts",
+   "match": "Gilles Marini, Kym Johnson Herjavec and Carson Kressley are in the cast.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1382980,
+   "field": "set_in",
+   "match": "Miami",
+   "drop": true
+  },
+  {
+   "tmdb_id": 648686,
+   "field": "facts",
+   "match": "Scheduled to premiere on PBS stations beginning Saturday, November 16, 2019.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 648686,
+   "field": "facts",
+   "match": "Hosted by Gavin MacLeod of The Love Boat and Marion Ross of Happy Days.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1390577,
+   "field": "facts",
+   "match": "The film gathers highlights from three years of Jeong Dong-won's concerts, from ",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1390577,
+   "field": "facts",
+   "match": "CGV announced it would open Dec. 18 in 50 theaters nationwide, including CGV Yon",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1061850,
+   "field": "facts",
+   "match": "BYUtv billed it as the 19th annual Christmas with The Tabernacle Choir TV specia",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1061850,
+   "field": "facts",
+   "match": "PBS was set to air it Dec. 13, 2022, with BYUtv scheduled to follow on Dec. 18.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1061850,
+   "field": "filmed_in",
+   "match": "Conference Center at Temple Square, Salt Lake City",
+   "drop": true
+  },
+  {
+   "tmdb_id": 1458249,
+   "field": "facts",
+   "match": "The cast includes Alex Moffat, Julia Stiles and David Cross.",
+   "drop": true
+  },
+  {
+   "tmdb_id": 80085,
+   "field": "set_in",
+   "match": "The Plaza",
+   "drop": true
+  },
+  {
+   "tmdb_id": "315869",
+   "field": "facts",
+   "match": "The concert footage comes from the Mormon Tabernacle Choir's December 2013 holid",
+   "set": {
+    "text": "The concert footage comes from the Mormon Tabernacle Choir's 2013 Christmas shows at the LDS Conference Center."
+   }
+  },
+  {
+   "tmdb_id": "431221",
+   "field": "facts",
+   "match": "A kinescope recording of the 1955 telecast featuring Bill McIver as Amahl was di",
+   "set": {
+    "text": "The 1955 broadcast, with Bill McIver in the title role, survives as a kinescope that was transferred to digital in 2007 and released on DVD."
+   }
+  },
+  {
+   "tmdb_id": "431221",
+   "field": "facts",
+   "match": "Menotti wrote it expressly for TV, and it was the earliest opera created for Ame",
+   "set": {
+    "text": "NBC commissioned the piece from Menotti, making it America's first opera made for TV."
+   }
+  },
+  {
+   "tmdb_id": "708829",
+   "field": "facts",
+   "match": "Sinatra directed the special, and Nelson Riddle conducted its music.",
+   "set": {
+    "text": "Frank Sinatra served as director, with Nelson Riddle leading the music."
+   }
+  },
+  {
+   "tmdb_id": "653049",
+   "field": "facts",
+   "match": "In 2013 WPIX announced that the special, unseen since its 1981 broadcast, had be",
+   "set": {
+    "text": "WPIX revealed in December 2013 that the special, not shown since it first aired in 1981, had turned up in a long-forgotten vault in a basement."
+   }
+  },
+  {
+   "tmdb_id": "653049",
+   "field": "facts",
+   "match": "After the rediscovery drew acclaim, WPIX began repeating it every Christmas seas",
+   "set": {
+    "text": "The rediscovered special proved popular enough that WPIX has rerun it each Christmastime since."
+   }
+  }
+ ]
+}

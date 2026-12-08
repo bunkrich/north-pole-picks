@@ -1,0 +1,66 @@
+# Pulls the next 14 days of Christmas movie airings (TVmaze schedule + our own data + hand-entered
+# press-release airings) into data/airings.json for the /on-tv/ page, and logs every run in
+# data/airings_runs.jsonl. Netlify sees the commit and redeploys.
+# Twice a day from mid-November to early January: early morning after the data refresh, and early
+# afternoon to re-check tonight's listings. Every run re-pulls the whole window, so anything in the
+# next week is re-checked at least twice a day.
+name: Refresh TV airings
+on:
+  schedule:
+    - cron: "41 10 * 11,12,1 *"   # 5:41 AM ET
+    - cron: "41 18 * 11,12,1 *"   # 1:41 PM ET
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh            # never races the movie data refresh for a push to main
+  cancel-in-progress: false
+
+jobs:
+  airings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch airings
+        id: fetch
+        env:
+          AIRINGS_DUMP: /tmp/tvmaze-dump.json
+        run: python -m npp airings
+      - name: Site still builds
+        id: validate
+        run: python -m unittest discover -s tests -t . && python -m npp build
+      # Rejected data is never published: put yesterday's airings back and mark this run failed in the log.
+      - name: Record failed validation
+        if: failure() && steps.fetch.outcome == 'success' && steps.validate.outcome == 'failure'
+        run: |
+          git checkout -- data/airings.json
+          python - <<'PY'
+          import json, pathlib
+          p = pathlib.Path("data/airings_runs.jsonl"); lines = p.read_text().splitlines()
+          last = json.loads(lines[-1]); last["status"] = "failed"; last.setdefault("errors", []).append("validation failed: tests or build rejected the new airings")
+          lines[-1] = json.dumps(last, ensure_ascii=False); p.write_text("\n".join(lines) + "\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tvmaze-dump
+          path: /tmp/tvmaze-dump.json
+          retention-days: 7
+          if-no-files-found: ignore
+      # Commit even a failed run's log line: the run log is the honest history.
+      - name: Commit airings + run log
+        if: always()
+        run: |
+          git config user.name "north-pole-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/airings.json data/airings_runs.jsonl 2>/dev/null || true
+          git diff --cached --quiet && { echo "Nothing to commit"; exit 0; }
+          git commit -m "data: TV airings $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep 5; done
+          exit 1

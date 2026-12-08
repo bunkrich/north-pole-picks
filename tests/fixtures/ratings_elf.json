@@ -1,0 +1,15 @@
+{
+ "imdb": {
+  "value": 7.1,
+  "votes": 312345,
+  "via": "imdb-dataset"
+ },
+ "rt": {
+  "value": 85,
+  "via": "wikidata"
+ },
+ "metacritic": {
+  "value": 64,
+  "via": "wikidata"
+ }
+}

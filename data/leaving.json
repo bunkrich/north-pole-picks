@@ -1,0 +1,33 @@
+{
+  "checked": "2026-12-07",
+  "items": [
+    {"tmdb_id": 1150019, "service": "netflix", "date": "2026-12-15"},
+    {"tmdb_id": 1173912, "service": "netflix", "date": "2026-12-15"},
+    {"tmdb_id": 899382, "service": "prime", "date": "2026-12-16"},
+    {"tmdb_id": 9656, "service": "peacock", "date": "2026-12-26"},
+    {"tmdb_id": 1814951, "service": "peacock", "date": "2026-12-31"},
+    {"tmdb_id": 162, "service": "hulu", "date": "2027-01-01"},
+    {"tmdb_id": 562, "service": "hulu", "date": "2027-01-01"},
+    {"tmdb_id": 850, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 909, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 927, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 1573, "service": "hulu", "date": "2027-01-01"},
+    {"tmdb_id": 5255, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 5825, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 9043, "service": "hulu", "date": "2027-01-01"},
+    {"tmdb_id": 9279, "service": "hulu", "date": "2027-01-01"},
+    {"tmdb_id": 10719, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 11520, "service": "paramount", "date": "2027-01-01"},
+    {"tmdb_id": 12193, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 13400, "service": "paramount", "date": "2027-01-01"},
+    {"tmdb_id": 13673, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 13675, "service": "paramount", "date": "2027-01-01"},
+    {"tmdb_id": 17379, "service": "paramount", "date": "2027-01-01"},
+    {"tmdb_id": 20334, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 25842, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 29381, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 338964, "service": "paramount", "date": "2027-01-01"},
+    {"tmdb_id": 338967, "service": "max", "date": "2027-01-01"},
+    {"tmdb_id": 450322, "service": "max", "date": "2027-01-01"}
+  ]
+}

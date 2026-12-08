@@ -1,0 +1,112 @@
+# Pulls fresh data from TMDB + IMDb's ratings dataset + Wikidata and commits data/movies.json if anything changed.
+# Netlify sees the commit and redeploys. Daily in December, weekly the rest of the year.
+name: Refresh data
+on:
+  schedule:
+    - cron: "17 9 * 12 *"     # every day in December, 4:17 AM ET
+    - cron: "17 9 * 1-11 1"   # Mondays the rest of the year
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      # API responses and IMDb's ratings file are cached between runs (keys are never part of the cache).
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: api-cache-${{ github.run_id }}
+          restore-keys: api-cache-
+      - name: Fetch + score
+        id: fetch
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+          SA_RAPIDAPI_KEY: ${{ secrets.SA_RAPIDAPI_KEY }}
+        run: python -m npp fetch
+      # Keep this run's fetched data for 7 days, so a run the tests reject can still be inspected
+      # (the failure step below puts movies.json back before anything is committed).
+      - name: Keep fetched data for inspection
+        if: always() && steps.fetch.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: fetched-data
+          path: |
+            data/movies.json
+            data/runs.jsonl
+          retention-days: 7
+      - name: Tests still pass on fresh data
+        id: validate
+        # The tests must never write to the freshly fetched data files (until Dec 7 one test wiped
+        # data/changes.json here, right before the commit): snapshot them and fail the run if they change.
+        run: |
+          snap="$RUNNER_TEMP/data-snapshot"; mkdir -p "$snap"
+          cp data/movies.json data/runs.jsonl data/changes.json data/leaving.json "$snap"/
+          python -m unittest discover -s tests -t .
+          for f in movies.json runs.jsonl changes.json leaving.json; do
+            cmp -s "data/$f" "$snap/$f" || { echo "::error::the test suite modified data/$f"; exit 1; }
+          done
+          python -m npp build
+      - name: Commit data + run log
+        id: publish
+        if: success()
+        run: |
+          git diff --quiet data/ && { echo "No changes"; exit 0; }
+          git config user.name "north-pole-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/movies.json data/runs.jsonl data/changes.json data/leaving.json
+          git commit -m "data: refresh $(date -u +%Y-%m-%d) ($(python -c 'import json;print(len(json.load(open("data/movies.json"))))') movies)"
+          # Other sessions can push to main while the fetch runs (Dec 4 run 47462916350 lost its data this way).
+          # This commit only touches data/ files, so rebase it onto the new main and try once more.
+          # If the rebase conflicts (someone else changed the same data files), give up and let the failure step log it.
+          git push && exit 0
+          echo "::warning::push rejected; rebasing the data commit onto the latest main and retrying once"
+          git pull --rebase origin main || { git rebase --abort || true; exit 1; }
+          git push
+      # A rejected run never publishes data, but it still goes in the run log: put movies.json back,
+      # mark this run "failed" and commit only data/runs.jsonl.
+      - name: Record failed run (run log only)
+        if: failure()
+        run: |
+          git checkout -- data/movies.json data/changes.json data/leaving.json 2>/dev/null || true
+          if [ "${{ steps.fetch.outcome }}" = "success" ] && [ "${{ steps.validate.outcome }}" = "failure" ]; then
+            python -m npp fail "validation failed: tests or build rejected the new data"
+          elif [ "${{ steps.publish.outcome }}" = "failure" ]; then
+            git fetch -q origin main && git reset -q --hard origin/main   # the publish commit never landed; log the failure on top of main
+            python -m npp fail --new "publish failed: could not push the new data"
+          elif git diff --quiet data/runs.jsonl; then
+            python -m npp fail --new "run failed before the fetch could log it"
+          fi
+          git config user.name "north-pole-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/runs.jsonl
+          git diff --cached --quiet && exit 0
+          git commit -m "data: run log $(date -u +%Y-%m-%d) (refresh failed, catalog unchanged)"
+          git pull -q --rebase --autostash origin main || true
+          git push
+      # Failure alarm (added Dec 7, 2026; Brent approved): ping Healthchecks.io after every run, /fail if any step
+      # failed (fetch, tests, build or publish). The newest run-log line rides along as the message.
+      # Secret HC_NPP_URL; unset = skipped. Never fails the workflow. Pause the check in Healthchecks after the
+      # Christmas season, when this runs weekly instead of daily.
+      - name: Ping Healthchecks
+        if: always()
+        env:
+          HC_NPP_URL: ${{ secrets.HC_NPP_URL }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          if [ -z "$HC_NPP_URL" ]; then echo "no HC_NPP_URL secret set, skipping"; exit 0; fi
+          suffix=""
+          if [ "$JOB_STATUS" != "success" ]; then suffix="/fail"; fi
+          echo "job=$JOB_STATUS -> ping${suffix:- success}"
+          curl -fsS -m 10 --retry 3 --data-raw "$(tail -n 1 data/runs.jsonl 2>/dev/null | cut -c1-9000)" "$HC_NPP_URL$suffix" > /dev/null || echo "::warning::Healthchecks ping failed"

@@ -1,0 +1,4 @@
+date,started_et,finished_et,outcome,new_movies,checked,fixes,pr,merged,notes
+2026-12-07,12:20,15:15,ok,2810,2810,123,#55 #56 #58 #60 #62,yes,"Initial hand review of every main-list movie (batches by Picks Score rank)"
+2026-12-07,22:45,22:58,ok,318,318,62,#71,no,"Hand review of the 318 main-list movies the Dec 7 refresh added (premiere title search, PR #53); plus regex fix dropping 12 Santa-saint/place false matches and 5 excludes (3 duplicates, 2 concerts by the singer Santa). Opened as a PR, not merged."
+2026-12-08,14:41,14:41,ok,0,0,0,,yes,"No new main-list movies and no held titles since the last review"

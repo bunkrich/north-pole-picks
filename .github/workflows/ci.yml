@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -t . -v
+      - name: Site builds from the committed dataset
+        run: python -m npp build
+      # The Matchmaker quiz runs in the browser (site/match.js) but is designed and tested in Python (npp/quiz.py).
+      # Replay 200 random answer paths through both on the freshly built dist/quiz.json; fail if they disagree.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Quiz logic agrees in Python and JavaScript
+        run: python tools/quiz_parity.py

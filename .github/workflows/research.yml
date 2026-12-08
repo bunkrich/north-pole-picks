@@ -1,0 +1,36 @@
+# Open-data research pass (Wikidata + Wikipedia pageviews). Writes data/research/*.json and commits
+# them to the branch it ran on. No API keys needed. Run by hand, or by pushing a change to the fetch tool.
+name: Research data
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/research-*"]
+    paths: ["tools/research_fetch.py", ".github/workflows/research.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch Wikidata + pageviews
+        run: python tools/research_fetch.py
+      - name: Commit research data
+        run: |
+          git diff --quiet data/research/ 2>/dev/null && [ -z "$(git status --porcelain data/research/)" ] && { echo "No changes"; exit 0; }
+          git config user.name "north-pole-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/research/
+          git commit -m "research: open data $(date -u +%Y-%m-%d)"
+          git pull -q --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
