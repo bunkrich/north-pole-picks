@@ -325,6 +325,19 @@ class FilterAudit20261207Rules(unittest.TestCase):
         self.assertNotIn("date-night", tags.derive(movie(genres=["Romance", "Documentary"])))
         self.assertNotIn("date-night", tags.derive(movie(genres=["Romance"], runtime=20)))
         self.assertIn("date-night", tags.derive(movie(genres=["Romance", "Comedy"], runtime=95)))
+
+    def test_made_for_tv_romances_are_not_date_night_unless_hand_picked(self):
+        """Brent, Dec 8 2026: TV romances were 72% of Date night and buried The Holiday and Love Actually."""
+        hallmark = movie(genres=["Romance", "Comedy"], premiere={"how": "tv", "where": "Hallmark Channel"})
+        tv_movie = movie(genres=["Romance", "TV Movie"])
+        netflix = movie(genres=["Romance", "Comedy", "TV Movie"], premiere={"how": "streaming", "where": "Netflix"})
+        for m in (hallmark, tv_movie):
+            v = tags.derive(m)
+            self.assertNotIn("date-night", v)
+            self.assertIn("romance", v)                      # still on Romance
+        self.assertIn("cozy", tags.derive(hallmark))         # and on Cozy
+        self.assertIn("date-night", tags.derive(netflix))    # a streaming original stays
+        self.assertIn("date-night", tags.derive(hallmark, ["date-night"]))   # curation puts one back
         # cozy excludes history (e.g., WWII dramas on Hallmark)
         self.assertNotIn("cozy", tags.derive(movie(genres=["Drama", "War"],
                                                    premiere={"how": "tv", "where": "Hallmark Channel"})))

@@ -386,8 +386,12 @@ def derive(r: dict, extra: list[str] | None = None) -> list[str]:
         v.add("grown-ups")
     if mins and mins < 40:
         v.add("short")
+    # Date night is for the big-screen and streaming rom-coms (The Holiday, Love Actually, Happiest Season).
+    # Made-for-TV romances (Hallmark, Lifetime, GAF, UPtv...) were 72% of the shelf and buried them; they live
+    # on Cozy, Romance and their network shelves instead. A curated "date-night" still puts one back (Brent, Dec 8).
     if ("romance" in v and "family" not in v and "kids" not in v and "animated" not in v
-            and not scary and not (v & {"history", "action", "documentary", "concert", "short"})):
+            and not scary and not (v & {"history", "action", "documentary", "concert", "short"})
+            and release_type(r, v) != "tv"):
         v.add("date-night")
 
     # mood
