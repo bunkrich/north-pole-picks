@@ -79,3 +79,18 @@ class ZeroVotes(unittest.TestCase):
     def test_confidence_counts_tmdb_votes_like_everything_else(self):
         # 275 TMDB votes ≈ 2,200 IMDb-sized votes: medium, like Ebenezer (2026) with a Metascore
         self.assertEqual(confidence({"tmdb": {"value": 6.5, "votes": 275}, "metacritic": {"value": 46}}), "medium")
+
+
+class ShelfRank(unittest.TestCase):
+    """Hallmark / Lifetime / GAF movies are ranked against each other (Brent, Dec 9 2026)."""
+
+    def test_rating_and_crowd_both_count_and_unrated_go_last(self):
+        from npp.score import shelf_order, shelf_scores
+        mk = lambda i, v, n: {"tmdb_id": i, "popularity": 0, "ratings": {"tmdb": {"value": v, "votes": n}} if n else {}}
+        shelf = [mk(1, 6.0, 20), mk(2, 7.2, 170), mk(3, 9.5, 2), mk(4, 6.6, 250), mk(5, None, 0)]
+        sc = shelf_scores(shelf)
+        self.assertNotIn(5, sc)
+        self.assertGreater(sc[2], sc[4])          # better rated, similar crowd
+        self.assertGreater(sc[2], sc[3])          # 2 votes at 9.5 don't beat 170 at 7.2
+        self.assertEqual([r["tmdb_id"] for r in shelf_order(shelf)][-1], 5)
+        self.assertEqual(len(set(sc.values())), len(sc))   # it actually tells them apart

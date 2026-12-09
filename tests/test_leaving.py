@@ -48,7 +48,9 @@ class Parse(unittest.TestCase):
         p = leaving.params()
         self.assertEqual((p["country"], p["change_type"], p["show_type"]), ("us", "expiring", "movie"))
         self.assertIn("hbo.subscription", p["catalogs"])
-        self.assertEqual(len(p["catalogs"].split(",")), len(site.SERVICES))
+        # every big service the API covers; Hallmark+, Philo and fubo (added Dec 9 2026) aren't API catalogs
+        self.assertEqual(len(p["catalogs"].split(",")), len(leaving.API_SERVICES))
+        self.assertLessEqual(set(leaving.API_SERVICES.values()), {k for k, _, _ in site.SERVICES})
 
 
 class Fetch(unittest.TestCase):

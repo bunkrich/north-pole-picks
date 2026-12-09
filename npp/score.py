@@ -144,3 +144,38 @@ def score_all(records: list[dict], total_lists: int = 0) -> None:
     means = catalog_means(records)
     for r in records:
         r["score"] = score(r.get("ratings", {}), means, len(r.get("lists", [])), total_lists)
+
+
+# -- Shelf rank (Brent, Dec 9 2026) --------------------------------------------------------------------------
+# TV-movie shelves have almost no ratings: the median Hallmark movie has ~14 TMDB votes, so on the Picks Score
+# the 479 scored Hallmark movies shared just 10 values (307 were exactly 30). Within a shelf, compare a movie with
+# its peers instead: its TMDB rating shrunk toward the *shelf* average (prior SHELF_PRIOR votes, not the catalog's
+# 150), blended 50/50 with how many people rated it, as a percentile within the shelf. The /best/<shelf>/ pages and
+# the movie page's "where it ranks" use this order. The Picks Score itself is unchanged (tests/test_benchmark.py).
+SHELVES = ("hallmark", "lifetime", "gaf")
+SHELF_PRIOR = 15
+
+
+def shelf_scores(records: list[dict]) -> dict[int, float]:
+    """tmdb_id -> 0-100 shelf score for the movies in `records` (one shelf) that have TMDB votes."""
+    rated = [(r["tmdb_id"], r["ratings"]["tmdb"]) for r in records if usable("tmdb", (r.get("ratings") or {}).get("tmdb"))]
+    if not rated:
+        return {}
+    c = mean(t["value"] for _, t in rated)
+    logs = sorted(math.log1p(t["votes"]) for _, t in rated)
+    out = {}
+    for tid, t in rated:
+        v, lv = t["votes"], math.log1p(t["votes"])
+        adj = (v / (v + SHELF_PRIOR)) * t["value"] + (SHELF_PRIOR / (v + SHELF_PRIOR)) * c
+        quality = max(0.0, min(1.0, (adj - c) / 2 + 0.5))   # the shelf average = 0.5; ±1 star = the ends
+        crowd_pct = sum(x <= lv for x in logs) / len(logs)
+        out[tid] = round(100 * (0.5 * quality + 0.5 * crowd_pct), 2)
+    return out
+
+
+def shelf_order(records: list[dict]) -> list[dict]:
+    """One shelf, best first by shelf score; movies with no TMDB votes go last (newest premieres first)."""
+    sc = shelf_scores(records)
+    return sorted(records, key=lambda r: (r["tmdb_id"] in sc, sc.get(r["tmdb_id"], 0), r.get("popularity") or 0),
+                  reverse=True)
+
