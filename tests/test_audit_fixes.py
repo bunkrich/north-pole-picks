@@ -234,6 +234,8 @@ class FilterAudit20261207(unittest.TestCase):
             self.assertIn("gaf", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
         for tid in (1001865, 531438, 567141, 755339, 643058, 563766, 774259):
             self.assertIn("netflix-original", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
+        # 550385 Christmas with a View: its curation fact drops the wrong UPtv premiere, so fresh TMDB data shows a later
+        # Netflix streaming date; a "-netflix-original" vibe override (Dec 9) keeps it untagged (not a Netflix Original).
         for tid in (1560148, 1398264, 550385):
             self.assertNotIn("netflix-original", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
         # Garbage premiere.where cleaned
