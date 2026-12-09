@@ -7,6 +7,8 @@
 name: Refresh TV airings
 on:
   schedule:
+    # Dec 9, 2026: after the Dec 8 repo re-creation GitHub never fired these schedules (0 scheduled runs);
+    # this edit re-registers them. If scheduled runs stop again, push any change to this file.
     - cron: "41 10 * 11,12,1 *"   # 5:41 AM ET
     - cron: "41 18 * 11,12,1 *"   # 1:41 PM ET
   workflow_dispatch:
