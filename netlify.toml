@@ -1,6 +1,7 @@
-# Netlify only renders the committed dataset; it never calls TMDB, IMDb or Wikidata.
+# Netlify only renders the pinned dataset; it never calls TMDB, IMDb or Wikidata. The licensed data files come from
+# the private repo in data/licensed.lock (env DATA_REPO_TOKEN: a read-only token for that repo only).
 [build]
-  command = "python3 -m npp build"
+  command = "python3 tools/licensed_data.py pull && python3 -m npp build"
   publish = "dist"
 
 [build.environment]
