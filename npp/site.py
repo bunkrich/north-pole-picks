@@ -212,12 +212,69 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         (d / "index.html").write_text(movie_page(m, updated, [by_id[i] for i in alike[m["id"]]], games.get(m["id"]), today,
                                                  moves_by.get(m["tmdb_id"]), ranks.get(m["id"]), extras.get(m["id"]),
                                                  places, tv_checked))
+    holiday_urls = holiday_pages(movies, by_id, out, updated, today, places, tv_checked)
     urls = ([f"{BASE_URL}/", f"{BASE_URL}/match/", f"{BASE_URL}/on-tv/", f"{BASE_URL}/hallmark/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
             + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in targets]
             + [f"{BASE_URL}/movies/"] + [f"{BASE_URL}/movies/{k}/" for k in groups]
             + ([f"{BASE_URL}/set-in/"] + [f"{BASE_URL}/set-in/{s}/" for s, _, _ in summary] if summary else [])
-            + [f"{BASE_URL}/movie/{m['id']}/" for m in movies if not thin(m, today)])
+            + [f"{BASE_URL}/movie/{m['id']}/" for m in movies if not thin(m, today)] + holiday_urls)
     stamp = today.isoformat()   # every page is rebuilt from the daily data refresh
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + "".join(f"<url><loc>{u}</loc><lastmod>{stamp}</lastmod></url>" for u in urls) + "</urlset>\n")
     return len(movies)
+
+
+def holiday_pages(movies: list[dict], by_id: dict[str, dict], out: Path, updated: str, today: date,
+                  places: dict[str, str], tv_checked: str) -> list[str]:
+    """/thanksgiving/ and /hanukkah/ (npp/holidays.py): a browse page with search and filters, its own movies.json,
+    and a movie page for each movie that isn't a Christmas movie. Returns the URLs for the sitemap."""
+    from . import holidays, pipeline
+    from .home import browse_page
+    from .layout import hot_scale, hot_value
+    cur, stored, scale = pipeline.load_curation(), holidays.load(), hot_scale(movies)
+    sections: dict[str, list[dict]] = {}
+    for key in holidays.HOLIDAYS:
+        ms = holidays.section(key, stored.get(key, []), movies, cur)
+        for m in ms:
+            if not m.get("holiday_only"):
+                continue
+            if m["id"] in by_id and by_id[m["id"]]["tmdb_id"] != m["tmdb_id"]:
+                m["id"] = f"{m['id']}-{m['tmdb_id']}"   # same title and year as a Christmas movie
+            m.update(hot=hot_value(m, scale), top_pick=False, is_new=seasons.is_new(m, today), on_tv=None)
+        if ms:
+            sections[key] = ms
+    urls: list[str] = []
+    for key, ms in sections.items():
+        h = holidays.HOLIDAYS[key]
+        others = " · ".join(['<a href="/">🎄 Christmas movies</a>'] + [
+            f'<a href="{o.path}">{o.emoji} {o.label} movies</a>' for k, o in holidays.HOLIDAYS.items()
+            if k != key and k in sections])
+        hero = (f"<h1>{h.emoji} {h.label} movies</h1>\n  <p>{len(ms):,} {h.label} movies and where to stream each one in the US. "
+                f"{e(h.blurb)} Updated {e(updated)}.</p>\n  <p class=\"muted small\">{others}</p>")
+        footer = f'<section class="wrap lists"><h2>More holidays</h2><p>{others}</p></section>'
+        d = out / key
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(browse_page(
+            ms, path=h.path, hero=hero, footer=footer, data_src=f"{h.path}movies.json", noun=f"{h.label} movies",
+            title=f"{h.label} Movies: Where to Stream Every One · North Pole Picks",
+            desc=f"All {len(ms)} {h.label} movies with where to stream each one in the US. Search and filter by service, mood and more.",
+            list_name=f"{h.label} movies"))
+        (d / "movies.json").write_text(client_json(ms, load_aliases()))
+        urls.append(f"{BASE_URL}{h.path}")
+        ranked = sorted((m for m in ms if (m.get("score") or {}).get("picks") is not None),
+                        key=lambda m: m["score"]["picks"], reverse=True)
+        rank = {m["tmdb_id"]: (h.path, f"{h.label} movies", i, len(ranked)) for i, m in enumerate(ranked, 1)}
+        local = {m["id"]: m for m in ms}
+        alike = similar(ms)
+        for m in ms:
+            if not m.get("holiday_only"):
+                continue
+            md = out / "movie" / m["id"]
+            md.mkdir(parents=True, exist_ok=True)
+            (md / "index.html").write_text(movie_page(
+                m, updated, [local[i] for i in alike.get(m["id"], []) if i in local], None, today, None,
+                [rank[m["tmdb_id"]]] if m["tmdb_id"] in rank else None, None, places, tv_checked))
+            if not thin(m, today):
+                urls.append(f"{BASE_URL}/movie/{m['id']}/")
+    return urls
+

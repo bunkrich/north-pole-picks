@@ -78,6 +78,8 @@ def browse_links(movies: list[dict]) -> str:
             f'{vibe_navs}'
             f'<p class="muted small">Best by decade</p><nav class="pills wrapline" aria-label="By decade">'
             f'{"".join(link(p, t) for p, t in decades)}</nav>'
+            '<p class="muted small">Other holidays</p><nav class="pills wrapline" aria-label="Other holidays">'
+            f'{link("/thanksgiving/", "🦃 Thanksgiving")}{link("/hanukkah/", "🕎 Hanukkah")}</nav>'
             '<p class="muted small"><a href="/movies/">Every Christmas movie, A–Z →</a></p></section>')
 
 

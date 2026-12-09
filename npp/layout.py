@@ -123,13 +123,26 @@ def mark_tiers(movies: list[dict]) -> None:
     main = sorted((m for m in movies if not m.get("secretly") and (m.get("score") or {}).get("picks") is not None),
                   key=lambda m: m["score"]["picks"], reverse=True)
     cut = main[max(0, round(len(main) * TOP_PICK_SHARE) - 1)]["score"]["picks"] if main else None
-    votes = lambda m: ((m.get("ratings") or {}).get("tmdb") or {}).get("votes") or 0
-    top_pop = math.log1p(max((m.get("popularity") or 0 for m in movies), default=0)) or 1
-    top_votes = math.log1p(max((votes(m) for m in movies), default=0)) or 1
+    scale = hot_scale(movies)
     for m in movies:
         p = (m.get("score") or {}).get("picks")
         m["top_pick"] = bool(cut is not None and p is not None and p >= cut and not m.get("secretly"))
-        m["hot"] = round(500 * (math.log1p(m.get("popularity") or 0) / top_pop + math.log1p(votes(m)) / top_votes))
+        m["hot"] = hot_value(m, scale)
+
+
+def _tmdb_votes(m: dict) -> int:
+    return ((m.get("ratings") or {}).get("tmdb") or {}).get("votes") or 0
+
+
+def hot_scale(movies: list[dict]) -> tuple[float, float]:
+    """The catalog's top popularity and top vote count (log scale) that "Most popular" is measured against."""
+    return (math.log1p(max((m.get("popularity") or 0 for m in movies), default=0)) or 1,
+            math.log1p(max((_tmdb_votes(m) for m in movies), default=0)) or 1)
+
+
+def hot_value(m: dict, scale: tuple[float, float]) -> int:
+    top_pop, top_votes = scale
+    return round(500 * (math.log1p(m.get("popularity") or 0) / top_pop + math.log1p(_tmdb_votes(m)) / top_votes))
 
 
 def hot(m: dict) -> int:
