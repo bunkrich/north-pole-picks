@@ -321,6 +321,20 @@ class ListPages(unittest.TestCase):
                 self.assertIn("/movie/elf-2003/", page)
                 self.assertIn('"@type": "BreadcrumbList"', page)
                 self.assertFalse((out / "best" / "netflix-original").exists())
+                # every list page gets the compact search bar, its own ranking in order.json, and app.js
+                for f in built:
+                    html = f.read_text()
+                    self.assertIn('id="browse" class="wrap finder listbar"', html)
+                    self.assertIn('<option value="rank">Ranked</option>', html)
+                    order = f.parent / "order.json"
+                    self.assertIn(f'data-order="/{order.parent.relative_to(out).as_posix()}/order.json"', html)
+                    self.assertEqual(json.loads(order.read_text()), ["elf-2003"])
+                    self.assertIn("app.js", html)
+                    # a /streaming/ page narrows by kind and mood; every other list by streaming service
+                    if "/streaming/" in f.as_posix():
+                        self.assertNotIn('data-dd="svc"', html)
+                    else:
+                        self.assertNotIn('data-dd="type"', html)
                 sitemap = (out / "sitemap.xml").read_text()
                 self.assertIn("<lastmod>", sitemap)
                 self.assertIn("/best/", sitemap)
@@ -424,3 +438,21 @@ class IndexablePages(unittest.TestCase):
             sm = (out / "sitemap.xml").read_text()
             self.assertIn("/movie/elf-2003/", sm)
             self.assertNotIn(f"/movie/{bare['id']}/", sm)
+
+
+class ListPageBar(unittest.TestCase):
+    def test_no_js_link_keeps_the_list_filter(self):
+        elf = catalog.build_record(fixture("tmdb_elf.json"), fixture("ratings_elf.json"))
+        pipeline.finalise([elf], {"launch_limit": None})
+        old = list_pages.LIST_MAX
+        list_pages.LIST_MAX = 0   # force the "Showing the top N" line
+        try:
+            html = list_pages.list_page("/best/comedy/", "Christmas Comedies", [elf], "Dec 1, 2026", 2026)
+            self.assertIn('<noscript><p class="muted small">Showing the top 0 of 1. <a href="/?vibe=comedy#browse">', html)
+            html = list_pages.list_page("/streaming/netflix/", "Christmas Movies on Netflix", [elf], "Dec 1, 2026", 2026)
+            self.assertIn('href="/?svc=netflix#browse"', html)
+            html = list_pages.list_page("/best/2000s/", "2000s Christmas Movies", [elf], "Dec 1, 2026", 2026)
+            self.assertIn('href="/#browse"', html)
+            self.assertIn(list_pages.LIST_NOSCRIPT_CSS, html)   # no JavaScript: the bar and count stay hidden
+        finally:
+            list_pages.LIST_MAX = old

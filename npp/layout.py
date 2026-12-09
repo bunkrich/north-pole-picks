@@ -520,3 +520,66 @@ def _picks(m: dict) -> int:
     """Picks Score for sorting, unscored last (a real score of 0 still counts)."""
     p = (m.get("score") or {}).get("picks")
     return -1 if p is None else p
+
+
+# -- the search + filters bar: the home page, the holiday pages and every list page share it (site/app.js) --------
+HOME_SORTS = (("popular", "Most popular"), ("picks", "Picks Score"), ("new", "Newest"), ("old", "Oldest"), ("az", "A–Z"))
+# A list page opens on its own ranking ("rank" = the order in its order.json), so "Picks Score" would repeat it
+LIST_SORTS = (("rank", "Ranked"), ("popular", "Most popular"), ("new", "Newest"), ("old", "Oldest"), ("az", "A–Z"))
+
+
+def finder(movies: list[dict], *, placeholder: str, panels: tuple[str, ...] = ("svc", "type", "mood", "story"),
+           quick: bool = True, sorts: tuple[tuple[str, str], ...] = HOME_SORTS, cls: str = "") -> str:
+    """The <section id="browse"> bar app.js drives. Only the filters some movie in `movies` has are offered:
+    a dropdown with nothing to pick is left out. The first sort is the page's default."""
+    present = {v for m in movies for v in m["vibes"]}
+    have = {k for m in movies for k in services(m)}
+
+    def vibe_pills(tags) -> str:
+        return "".join(f'<button class="pill" type="button" aria-pressed="false" data-vibe="{v}">{e(VIBE_LABELS[v])}</button>'
+                       for v in tags if v in present)
+    origins = vibe_pills(v for v in VIBE_ROWS[0][1] if v in ORIGIN_TAGS)
+    styles = vibe_pills(v for v in VIBE_ROWS[0][1] if v not in ORIGIN_TAGS)
+    moods, stories = vibe_pills(VIBE_ROWS[1][1]), vibe_pills(VIBE_ROWS[2][1])
+    svc_pills = "".join(f'<button class="pill svc" type="button" aria-pressed="false" data-svc="{k}">{e(label)}</button>'
+                        for k, label in SERVICE_LABELS.items() if k in have)
+
+    def dropdown(key: str, label: str, inner: str, long: str = "") -> str:
+        more = f'<span class="dd-long">{e(long)}</span>' if long else ""
+        return (f'<details class="dd" data-dd="{key}"><summary><span class="dd-l">{e(label)}{more}</span>'
+                f'<span class="n" aria-hidden="true"></span></summary><div class="dd-body">{inner}</div></details>')
+    type_parts = "".join(f'<p class="dd-h">{h}</p><div class="pills wrapline vibes" role="group" aria-label="{h}">{p}</div>'
+                         for h, p in (("Where it premiered", origins), ("Genre and style", styles)) if p)
+    built = {
+        "svc": svc_pills and dropdown("svc", "Streaming", '<p class="dd-note">Pick all you have. We remember them on this device.</p>'
+                                      '<div class="pills wrapline svcs" role="group" aria-label="Streaming services">'
+                                      '<button class="pill svc" type="button" aria-pressed="true" data-svc="">Anywhere</button>'
+                                      f'{svc_pills}</div>'),
+        "type": type_parts and dropdown("type", "Type", type_parts),
+        "mood": moods and dropdown("mood", "Mood", f'<div class="pills wrapline vibes" role="group" '
+                                   f'aria-label="Mood and who is watching">{moods}</div>', " & who's watching"),
+        "story": stories and dropdown("story", "Story", f'<div class="pills wrapline vibes" role="group" '
+                                      f'aria-label="What happens">{stories}</div>'),
+    }
+    panel = "".join(built[k] for k in panels)
+    quick_pills = vibe_pills(QUICK_PICKS) if quick else ""
+    options = "".join(f'<option value="{k}">{e(label)}</option>' for k, label in sorts)
+    filters = (f'<button class="fbtn ftoggle" id="ftoggle" type="button" aria-expanded="false" aria-controls="fpanel">'
+               f'{SLIDERS_ICON}Filters<span class="n" id="fcount" hidden></span></button>'
+               '<div class="fpanel" id="fpanel" aria-label="Filters">'
+               '<div class="fhead"><h2>Filters</h2><button class="linkbtn" type="button" data-clear>Clear all</button>'
+               '<button class="fclose" id="fclose" type="button" aria-label="Close filters">×</button></div>'
+               f'<div class="fbody">{panel}</div>'
+               '<div class="ffoot"><button class="btn fshow" id="fshow" type="button">Show movies</button></div></div>') if panel else ""
+    quick_row = (f'<div class="quick"><span class="qlabel" id="quick-label">Quick picks</span>'
+                 f'<div class="pills vibes" role="group" aria-labelledby="quick-label">{quick_pills}</div></div>') if quick_pills else ""
+    return f"""<section id="browse" class="wrap finder{f' {cls}' if cls else ''}">
+  <div class="fbar">
+    <input id="q" type="search" placeholder="{e(placeholder)}" aria-label="Search movies" autocomplete="off">
+    {filters}
+    <label class="sortby"><span>Sort</span><select id="sort">{options}</select></label>
+  </div>
+  {'<div class="fscrim" id="fscrim" hidden></div>' if panel else ""}
+  {quick_row}
+  <div class="active" id="active" aria-label="Filters in use" hidden></div>
+</section>"""

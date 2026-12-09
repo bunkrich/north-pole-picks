@@ -352,7 +352,8 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
 .n{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:#d6283f;color:#fff;font-size:12px;font-weight:700}
 .n:empty{display:none}
 .dd-body{position:absolute;z-index:8;top:calc(100% + 8px);left:0;width:min(460px,calc(100vw - 32px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--bg);box-shadow:0 18px 48px rgba(0,0,0,.22)}
-.dd[data-dd=story] .dd-body{left:auto;right:0}
+.dd[data-dd=mood] .dd-body,.dd[data-dd=story] .dd-body{left:auto;right:0}   /* near the right end: open leftward so they stay on screen */
+.listbar .dd-body{left:auto;right:0}   /* a list page's dropdowns sit at the right end of a short bar: open leftward */
 .dd-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
 .dd-h~.dd-h{margin-top:14px}
 .dd-body .pills{gap:8px;padding:0}
