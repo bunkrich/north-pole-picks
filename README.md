@@ -246,3 +246,7 @@ Built by **Brent Unkrich** ([@bunkrich](https://github.com/bunkrich)) with Claud
 Movie data and images from [TMDB](https://www.themoviedb.org). Streaming availability from
 [JustWatch](https://www.justwatch.com). Critics scores via [Wikidata](https://www.wikidata.org) (CC0).
 This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+## Run logs → Discord
+
+Every routine run posts one card to `#run-logs` on the private **Brent HQ Alerts** Discord server (the data refresh and the TV airings refresh). A run that failed also posts to `#alerts`. Healthchecks.io stays the alarm for a run that never happens and posts to `#health` itself. The cards come from `.github/scripts/discord_notify.py` (the same file in every project repo, so every message looks the same). The webhook URLs live only in the GitHub Actions secrets `DISCORD_RUNLOGS_WEBHOOK` and `DISCORD_ALERTS_WEBHOOK`; a missing secret skips that channel and never fails a workflow.
