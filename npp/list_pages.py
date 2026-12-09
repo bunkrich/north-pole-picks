@@ -1,12 +1,13 @@
 """The ranked list pages: /best/<vibe>/, decades and /streaming/<service>/, plus the "browse all lists" block."""
 from __future__ import annotations
 
+import json
 import re
 
 from .score import SHELVES, shelf_order
 from .layout import (
-    BASE_URL, SERVICE_LABELS, TITLE_MAX, VIBE_LABELS, VIBE_ROWS, card, clip, decade_path, e, item_list, page,
-    service_path, services, vibe_path,
+    BASE_URL, LIST_SORTS, SERVICE_LABELS, TITLE_MAX, VIBE_LABELS, VIBE_ROWS, asset, card, clip, decade_path, e, finder,
+    item_list, page, service_path, services, vibe_path,
 )
 
 
@@ -44,7 +45,9 @@ KEEP_CASE = ("Great American Family", "Black", "Latino", "Hanukkah", "Sci-Fi", "
              "LGBTQ+", "Non-English")
 DECADES = range(1900, 2030, 10)   # /best/1990s/ etc.; a decade with fewer than LIST_MIN movies is skipped
 LIST_MIN = 6     # skip a list page with fewer movies than this
-LIST_MAX = 100   # cards per list page; keeps every page light (the home page browses the rest)
+LIST_MAX = 100   # cards server-rendered per list page; app.js draws the rest when you filter or tap "Show more"
+# Without JavaScript a list page looks as it always has: no search bar, no count, just the ranked cards
+LIST_NOSCRIPT_CSS = "<noscript><style>.finder,.countrow{display:none!important}</style></noscript>"
 SHELF_PATHS = {vibe_path(v) for v in SHELVES}
 
 
@@ -115,18 +118,39 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
     top =", ".join(m["title"] for m in ranked[:3])
     desc = clip(f"{lede.split('.')[0]}. Top picks: {top}.")
     grid = "".join(card(m, "open-list", rank=i) for i, m in enumerate(ranked[:LIST_MAX], 1))
-    more = (f'<p class="muted small">Showing the top {LIST_MAX} of {len(ranked)}. '
-            f'<a href="/#browse">Search and filter all of them →</a></p>' if len(ranked) > LIST_MAX else "")
+    slug = path.split("/")[2]
+    # The home page opens filtered to this list's own vibe or service (a decade has no filter there)
+    home = f"/?svc={slug}#browse" if is_svc else f"/?vibe={slug}#browse" if slug in VIBE_LABELS else "/#browse"
+    more = (f'<noscript><p class="muted small">Showing the top {LIST_MAX} of {len(ranked)}. '
+            f'<a href="{home}">Search and filter all of them →</a></p></noscript>' if len(ranked) > LIST_MAX else "")
+    # The compact bar (layout.finder): a /streaming/ page narrows by kind, mood and story; every other list
+    # by the services you have. app.js reads /movies.json (shared with the home page, so usually cached)
+    # plus this page's order.json, which keeps the page's own ranking.
+    bar = finder(ranked, placeholder=f"Search these {len(ranked):,} movies", quick=False, sorts=LIST_SORTS, cls="listbar",
+                 panels=("type", "mood", "story") if is_svc else ("svc",))
+    grid_attrs = (f'data-src="/movies.json" data-order="{path}order.json" data-total="{len(ranked)}" '
+                  f'data-svc-labels="{e(json.dumps(SERVICE_LABELS))}"')
     body = f"""<main>
 <section class="hero wrap">
   <h1>{e(h1)}</h1>
   <p>{lede}{on_tv_link}</p>
 </section>
-<section class="wrap"><div class="grid">{grid}</div>{more}</section>
+{bar}
+<section class="wrap results" aria-label="Movies">
+  <div class="countrow"><p class="count" id="count" aria-live="polite">{len(ranked):,} movies</p></div>
+  <div class="grid" id="grid" {grid_attrs}>{grid}</div>{more}
+</section>
 {links}
 </main>"""
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": h1, "item": f"{BASE_URL}{path}"}]}
     full = f"{title} · North Pole Picks"
-    return page(full if len(full) <= TITLE_MAX else title, desc, path, body, jsonld=[item_list(ranked, h1), crumbs])
+    return page(full if len(full) <= TITLE_MAX else title, desc, path, body, jsonld=[item_list(ranked, h1), crumbs],
+                scripts=f'<script src="{asset("search.js")}" defer></script><script src="{asset("app.js")}" defer></script>',
+                head=LIST_NOSCRIPT_CSS)
+
+
+def list_order(ranked: list[dict]) -> str:
+    """/<list>/order.json: the list's movie ids, best first. app.js keeps this order for "Ranked"."""
+    return json.dumps([m["id"] for m in ranked], separators=(",", ":"))

@@ -193,6 +193,12 @@ with `ItemList` + `BreadcrumbList` structured data. Searches like "christmas mov
 instead of a filtered query string. Movie pages carry `Movie` schema with director, genre, runtime, rating and an
 IMDb `sameAs` link, plus breadcrumbs.
 
+Each list page also has a compact search bar (`layout.finder`, driven by `site/app.js`, the same script as the home
+page): search inside the list, sort it, and narrow it by streaming service, or on a `/streaming/` page by Type, Mood
+and Story. It filters the whole list, not just the 100 cards in the HTML: app.js reads `/movies.json` plus the page's
+own `order.json` (its movie ids, best first), so "Ranked" keeps the page's order. With JavaScript off the bar is hidden
+and the page is the plain ranked list.
+
 Categories come from `npp/tags.py`: kind (TMDB genres, so Thriller is no longer Action and TMDB's "Music" is no longer
 "Musical"), origin (the US premiere network and Wikidata's original broadcaster beat the production company), mood,
 audience and story tags from TMDB keywords, rating and plot summary. Re-derive offline with `python -m npp score`;
