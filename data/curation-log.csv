@@ -1448,3 +1448,7 @@ date,pr,ai,section,tmdb_id,title,change,detail,reason,source,commit
 2026-12-08,91,Claude,feature,81394,Three Wise Women (2010),added,,"Three Wise Women (2010): Hallmark Countdown to Christmas, a bride's Christmas Eve wedding, Dec 14 2010 (thetvdb)",,
 2026-12-08,7,Claude,vibes,1814938,A Country Christmas Wish (2026),added,magic romance,"Had no tags; plot: wish over a carved elf, romance with a horse trainer",TMDB overview,
 2026-12-08,7,Claude,vibes,573085,Merry Christmas Octopus (1987),added,-animated kids,"Live action with stop-motion octopuses, not an animated film; kids kept",TMDB overview,
+2026-12-08,10,Claude,exclude_why,491174,The Chrisley Knows Best Holiday Special (2017),added,,"The Chrisley Knows Best Holiday Special (2017): an episode of the reality series, not a movie (Brent, Dec 8 2026: remove non-movies)",,
+2026-12-08,10,Claude,exclude_why,67629,Holiday Fire (2008),added,,"Holiday Fire (2008): a fireplace video with holiday carols, not a movie (Brent, Dec 8 2026: remove non-movies)",,
+2026-12-08,10,Claude,exclude,491174,The Chrisley Knows Best Holiday Special (2017),added,,"The Chrisley Knows Best Holiday Special (2017): an episode of the reality series, not a movie (Brent, Dec 8 2026: remove non-movies)",,
+2026-12-08,10,Claude,exclude,67629,Holiday Fire (2008),added,,"Holiday Fire (2008): a fireplace video with holiday carols, not a movie (Brent, Dec 8 2026: remove non-movies)",,
