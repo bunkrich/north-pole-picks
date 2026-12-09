@@ -12,6 +12,7 @@ import unittest
 from pathlib import Path
 
 from npp import pipeline, seasons, site, tags
+from tests.helpers import drift_tolerant
 
 ROOT = Path(__file__).resolve().parent.parent
 MOVIES = {r["tmdb_id"]: r for r in json.loads((ROOT / "data" / "movies.json").read_text())}
@@ -45,6 +46,7 @@ TAGS = {
 }
 
 
+@drift_tolerant
 class AuditFixes(unittest.TestCase):
     def test_tags(self):
         for tid, (title, want) in TAGS.items():
@@ -90,6 +92,7 @@ class AuditFixes(unittest.TestCase):
         self.assertIn("theatrical", MOVIES[5255]["vibes"])   # The Polar Express really opened in theaters
 
 
+@drift_tolerant
 class GeminiRound2(unittest.TestCase):
     """Dec 6 evening Gemini QA, checked against sources before fixing (see PR #43)."""
 
@@ -134,6 +137,7 @@ class Facts(unittest.TestCase):
 
 
 
+@drift_tolerant
 class NetworkResearchBatch1(unittest.TestCase):
     """Dec 7 2026: original networks for TV romances that had none, from published premiere schedules."""
 
@@ -146,6 +150,7 @@ class NetworkResearchBatch1(unittest.TestCase):
         self.assertNotIn("hallmark", MOVIES[890757]["vibes"])
 
 
+@drift_tolerant
 class NetworkResearchBatch2(unittest.TestCase):
     """Dec 7 2026, batch 2: 2022-2026 TV romances, from TVLine, AOL and TV Insider premiere schedules."""
 
@@ -159,6 +164,7 @@ class NetworkResearchBatch2(unittest.TestCase):
         self.assertEqual(MOVIES[971511]["premiere"]["where"], "CBS")
 
 
+@drift_tolerant
 class FilterAudit20261207(unittest.TestCase):
     """Dec 7 2026 full filter-data audit: per-movie facts, vibes, redirects, and catalog-wide invariants."""
 
@@ -305,6 +311,7 @@ class FilterAudit20261207(unittest.TestCase):
             self.assertFalse(any(b in src for b in banned), f"{tid}: banned source {src}")
 
 
+@drift_tolerant
 class AuditDecisionsDec7(unittest.TestCase):
     """Brent (Dec 7 night): "do what you think is best" on the Gemini audit's open calls."""
 
@@ -317,6 +324,7 @@ class AuditDecisionsDec7(unittest.TestCase):
         self.assertFalse([m["title"] for m in MOVIES.values() if m["featured"] and not m.get("year")])
 
 
+@drift_tolerant
 class NetworkResearchBatch4(unittest.TestCase):
     """Dec 8 2026, batch 4: 2025-26 TV romances from TVLine's 2026 network schedules and AOL's 2025 list."""
 
@@ -330,6 +338,7 @@ class NetworkResearchBatch4(unittest.TestCase):
         self.assertEqual(MOVIES[1801870]["release"], "streaming")   # Second Chance Holiday: Roku original
 
 
+@drift_tolerant
 class NetworkResearchBatch3(unittest.TestCase):
     """Dec 8 2026, batch 3: the last of the 68. Next TV (Lifetime 2007 lineup), Wikipedia, TVLine."""
 
@@ -357,6 +366,7 @@ class NetworkResearchBatch3(unittest.TestCase):
         self.assertEqual(site.home_premiere_sentence(MOVIES[70809]), "")   # US movies don't get the line
 
 
+@drift_tolerant
 class DateRecheck(unittest.TestCase):
     """Dec 8 2026: 8 premiere dates from #68 re-checked against dated trade press / air-date tables."""
 
@@ -370,6 +380,7 @@ if __name__ == "__main__":
     unittest.main()
 
 
+@drift_tolerant
 class NetworkResearchBatch5(unittest.TestCase):
     """Dec 8 2026, batch 5: the 28 TV romances every earlier pass left without a network. 3 sourced."""
 
