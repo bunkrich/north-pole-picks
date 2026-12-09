@@ -1452,3 +1452,4 @@ date,pr,ai,section,tmdb_id,title,change,detail,reason,source,commit
 2026-12-08,10,Claude,exclude_why,67629,Holiday Fire (2008),added,,"Holiday Fire (2008): a fireplace video with holiday carols, not a movie (Brent, Dec 8 2026: remove non-movies)",,
 2026-12-08,10,Claude,exclude,491174,The Chrisley Knows Best Holiday Special (2017),added,,"The Chrisley Knows Best Holiday Special (2017): an episode of the reality series, not a movie (Brent, Dec 8 2026: remove non-movies)",,
 2026-12-08,10,Claude,exclude,67629,Holiday Fire (2008),added,,"Holiday Fire (2008): a fireplace video with holiday carols, not a movie (Brent, Dec 8 2026: remove non-movies)",,
+2026-12-09,17,Claude,vibes,550385,Christmas with a View (2018),added,-netflix-original,,,
