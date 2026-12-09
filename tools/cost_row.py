@@ -10,6 +10,7 @@ table it falls back to the harness's own running total (the transcript's latest 
 Usage:  python tools/cost_row.py --kind build --note "tag review"   (prints the row and appends it)
         python tools/cost_row.py --kind tagcheck --dry-run
 Measured "through this step": anything the session does after it runs (commit, push, PR) isn't in the row.
+Run it again later in the same session and the new row holds only the usage since the earlier row(s).
 """
 from __future__ import annotations
 
@@ -114,6 +115,28 @@ def row(kind: str, note: str, path: Path) -> dict:
     }
 
 
+NUMERIC = ("minutes", "steps", "tokens_new", "tokens_reread", "tokens_written", "tokens_out")
+
+
+def increment(r: dict, log: Path) -> dict:
+    """A session that already has rows (it logged mid-way, then kept working) gets only what it used since:
+    the earlier rows' numbers are subtracted, so the log stays a plain sum and nothing is counted twice."""
+    if not log.exists() or not r.get("session"):
+        return r
+    with log.open(newline="", encoding="utf-8") as f:
+        before = [x for x in csv.DictReader(f) if x.get("session") == r["session"]]
+    if not before:
+        return r
+    out = dict(r)
+    for k in NUMERIC:
+        if isinstance(r.get(k), int):
+            out[k] = r[k] - sum(int(x[k] or 0) for x in before)
+    out["cost_usd_list"] = f"{float(r['cost_usd_list']) - sum(float(x['cost_usd_list'] or 0) for x in before):.2f}"
+    out["cost_by_model"] = f"{r['model']} {out['cost_usd_list']}" if "+" not in r["model"] else r["cost_by_model"] + " (session total)"
+    out["note"] = f"{r['note']}; adds to {len(before)} earlier row(s) for this session (session total ${r['cost_usd_list']})"
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--kind", required=True, help="build, tagcheck, or another short name")
@@ -121,7 +144,7 @@ def main() -> None:
     ap.add_argument("--transcript", type=Path)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
-    r = row(a.kind, a.note, a.transcript or newest_transcript())
+    r = increment(row(a.kind, a.note, a.transcript or newest_transcript()), LOG)
     print(json.dumps(r, indent=1))
     if a.dry_run:
         return
