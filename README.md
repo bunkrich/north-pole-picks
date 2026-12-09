@@ -194,8 +194,9 @@ instead of a filtered query string. Movie pages carry `Movie` schema with direct
 IMDb `sameAs` link, plus breadcrumbs.
 
 Each list page also has a compact search bar (`layout.finder`, driven by `site/app.js`, the same script as the home
-page): search inside the list, sort it, and narrow it by streaming service, or on a `/streaming/` page by Type, Mood
-and Story. It filters the whole list, not just the 100 cards in the HTML: app.js reads `/movies.json` plus the page's
+page): search inside the list, sort it, and narrow it by streaming service and mood, or on a `/streaming/` page by
+Type, Mood and Story. Only pills that narrow the list are offered: at least 3 movies and under 90% of it ("Cozy" isn't
+offered on `/best/hallmark/`, where it fits 494 of 496), and a dropdown with fewer than 2 pills left is dropped. It filters the whole list, not just the 100 cards in the HTML: app.js reads `/movies.json` plus the page's
 own `order.json` (its movie ids, best first), so "Ranked" keeps the page's order. With JavaScript off the bar is hidden
 and the page is the plain ranked list.
 

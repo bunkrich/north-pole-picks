@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
@@ -525,19 +526,27 @@ def _picks(m: dict) -> int:
 # -- the search + filters bar: the home page, the holiday pages and every list page share it (site/app.js) --------
 HOME_SORTS = (("popular", "Most popular"), ("picks", "Picks Score"), ("new", "Newest"), ("old", "Oldest"), ("az", "A–Z"))
 # A list page opens on its own ranking ("rank" = the order in its order.json), so "Picks Score" would repeat it
+# finder(prune=True): a pill must match at least this many movies, and fewer than this share of the list
+PRUNE_MIN_MOVIES, PRUNE_MAX_SHARE, PRUNE_MIN_PILLS = 3, 0.9, 2
 LIST_SORTS = (("rank", "Ranked"), ("popular", "Most popular"), ("new", "Newest"), ("old", "Oldest"), ("az", "A–Z"))
 
 
 def finder(movies: list[dict], *, placeholder: str, panels: tuple[str, ...] = ("svc", "type", "mood", "story"),
-           quick: bool = True, sorts: tuple[tuple[str, str], ...] = HOME_SORTS, cls: str = "") -> str:
+           quick: bool = True, sorts: tuple[tuple[str, str], ...] = HOME_SORTS, cls: str = "", prune: bool = False) -> str:
     """The <section id="browse"> bar app.js drives. Only the filters some movie in `movies` has are offered:
-    a dropdown with nothing to pick is left out. The first sort is the page's default."""
-    present = {v for m in movies for v in m["vibes"]}
+    a dropdown with nothing to pick is left out. The first sort is the page's default.
+    prune (list pages): offer only the kind/mood/story pills that actually narrow the list, and drop a
+    dropdown left with fewer than PRUNE_MIN_PILLS of them (on /best/hallmark/ "Cozy" matches 494 of 496)."""
+    counts = Counter(v for m in movies for v in m["vibes"])
     have = {k for m in movies for k in services(m)}
+    useful = (lambda v: PRUNE_MIN_MOVIES <= counts[v] < PRUNE_MAX_SHARE * len(movies)) if prune else (lambda v: counts[v] > 0)
 
     def vibe_pills(tags) -> str:
+        shown = [v for v in tags if useful(v)]
+        if prune and len(shown) < PRUNE_MIN_PILLS:
+            return ""
         return "".join(f'<button class="pill" type="button" aria-pressed="false" data-vibe="{v}">{e(VIBE_LABELS[v])}</button>'
-                       for v in tags if v in present)
+                       for v in shown)
     origins = vibe_pills(v for v in VIBE_ROWS[0][1] if v in ORIGIN_TAGS)
     styles = vibe_pills(v for v in VIBE_ROWS[0][1] if v not in ORIGIN_TAGS)
     moods, stories = vibe_pills(VIBE_ROWS[1][1]), vibe_pills(VIBE_ROWS[2][1])
