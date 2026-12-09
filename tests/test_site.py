@@ -456,3 +456,22 @@ class ListPageBar(unittest.TestCase):
             self.assertIn(list_pages.LIST_NOSCRIPT_CSS, html)   # no JavaScript: the bar and count stay hidden
         finally:
             list_pages.LIST_MAX = old
+
+
+class ListBarPrune(unittest.TestCase):
+    def test_only_pills_that_narrow_the_list(self):
+        from npp.layout import finder
+        # 20 movies: all cozy (no use as a filter), 6 family, 2 kids (too few), 4 date night
+        ms = [{"vibes": ["cozy"] + (["family"] if i < 6 else []) + (["kids"] if i < 2 else [])
+               + (["date-night"] if 10 <= i < 14 else [])} for i in range(20)]
+        html = finder(ms, placeholder="x", panels=("mood",), quick=False, prune=True)
+        self.assertIn('data-vibe="family"', html)
+        self.assertIn('data-vibe="date-night"', html)
+        self.assertNotIn('data-vibe="cozy"', html)
+        self.assertNotIn('data-vibe="kids"', html)
+        # one useful pill is not worth a dropdown
+        html = finder([{"vibes": ["cozy"] + (["family"] if i < 6 else [])} for i in range(20)],
+                      placeholder="x", panels=("mood",), quick=False, prune=True)
+        self.assertNotIn('data-dd="mood"', html)
+        # the home page (no prune) offers every pill some movie has
+        self.assertIn('data-vibe="cozy"', finder(ms, placeholder="x", panels=("mood",), quick=False))

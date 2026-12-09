@@ -124,10 +124,10 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
     more = (f'<noscript><p class="muted small">Showing the top {LIST_MAX} of {len(ranked)}. '
             f'<a href="{home}">Search and filter all of them →</a></p></noscript>' if len(ranked) > LIST_MAX else "")
     # The compact bar (layout.finder): a /streaming/ page narrows by kind, mood and story; every other list
-    # by the services you have. app.js reads /movies.json (shared with the home page, so usually cached)
+    # by the services you have and by mood. Only pills that narrow this list are offered (prune). app.js reads /movies.json (shared with the home page, so usually cached)
     # plus this page's order.json, which keeps the page's own ranking.
-    bar = finder(ranked, placeholder=f"Search these {len(ranked):,} movies", quick=False, sorts=LIST_SORTS, cls="listbar",
-                 panels=("type", "mood", "story") if is_svc else ("svc",))
+    bar = finder(ranked, placeholder=f"Search these {len(ranked):,} movies", quick=False, sorts=LIST_SORTS, cls="listbar", prune=True,
+                 panels=("type", "mood", "story") if is_svc else ("svc", "mood"))
     grid_attrs = (f'data-src="/movies.json" data-order="{path}order.json" data-total="{len(ranked)}" '
                   f'data-svc-labels="{e(json.dumps(SERVICE_LABELS))}"')
     body = f"""<main>
