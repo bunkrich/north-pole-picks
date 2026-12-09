@@ -17,6 +17,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--new", action="store_true", help="for fail: this run has no log line yet, add one")
     args = ap.parse_intermixed_args(argv)   # "fail --new <reason>": options between positionals (Python 3.11)
 
+    # The licensed data files live in a private repo (tools/licensed_data.py). Without them every command
+    # would quietly see an empty catalog: build an empty site, or "add" every movie on the next refresh.
+    if args.command not in ("fail", "drift") and not pipeline.CATALOG.exists():   # those two only write the run log
+        print(f"{pipeline.CATALOG.relative_to(pipeline.ROOT)} is missing. Licensed data lives in a private repo;"
+              " get it with: python tools/licensed_data.py pull", file=sys.stderr)
+        return 2
+
     if args.command in ("fetch", "all"):
         old = catalog.load(pipeline.CATALOG)
         try:

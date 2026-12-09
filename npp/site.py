@@ -32,7 +32,7 @@ from .layout import (  # noqa: F401
     runtime, service_key, service_path, services, short_date, streams, theater_row, thin, vibe_path, with_year,
 )
 from .list_pages import (  # noqa: F401
-    DECADES, KEEP_CASE, LIST_MAX, LIST_MIN, LIST_VIBES, VIBE_TITLES, browse_links, list_page, list_targets,
+    DECADES, KEEP_CASE, LIST_MAX, LIST_MIN, LIST_VIBES, VIBE_TITLES, browse_links, list_order, list_page, list_targets,
 )
 from .new_pages import (  # noqa: F401
     HOW_FILTERS, how_filter, leaving_section, moves_section, new_page, season_nav, season_page,
@@ -177,6 +177,7 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
         d = out / path.strip("/")
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(list_page(path, heading, ranked, updated, season, links))
+        (d / "order.json").write_text(list_order(ranked))
     groups = az_groups(movies, today)
     (out / "movies").mkdir(exist_ok=True)
     (out / "movies" / "index.html").write_text(az_index_page(groups, links))

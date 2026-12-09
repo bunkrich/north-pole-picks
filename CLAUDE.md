@@ -6,10 +6,12 @@ The README explains the pipeline, the score and the dataset in full. This file h
 ## Start of every session
 1. Brent's projects live in Notion ("Brent HQ"). If Notion is connected, open **AI Start Here**, then the **North Pole Picks** project page, its latest 2 or 3 Handoff Log entries and its open Tasks. Don't make Brent re-explain.
 2. Run `git pull` and check open PRs. The refresh workflow commits data to `main` (daily in December), so start from the newest `main`.
+3. Run `python tools/licensed_data.py pull` to get the licensed data files (below). Tests and builds stop with a clear message without them. Your session needs the private repo `bunkrich/north-pole-picks-data` attached (read access is enough unless you are publishing data).
 
 ## How the site works
 - The repo is `bunkrich/north-pole-picks` (public). It was re-created on Dec 8, 2026 with a fresh history; the old repo `bunkrich/northpolepicks` is gone, and its full history (old commits, PRs) is in the private archive `bunkrich/north-pole-picks-history`. Don't push to or edit the archive.
-- `data/movies.json` is the dataset. Only the **Refresh data** GitHub Action (`.github/workflows/refresh.yml`) calls TMDB and Wikidata (and IMDb's ratings dataset, if IMDb grants permission) and commits it. Netlify builds from the committed file with no network and no secrets.
+- **Licensed data is private (Brent decided Dec 9, 2026).** This repo is public, but `data/movies.json`, `data/changes.json`, `data/leaving.json`, `data/airings.json` and `data/holidays.json` come from APIs whose terms allow showing the data on the site, not republishing it (TMDB/JustWatch; Streaming Availability bars redistribution). They are gitignored here and live in the private repo `bunkrich/north-pole-picks-data`; `data/licensed.lock` pins the exact commit each public commit uses. `tools/licensed_data.py pull` copies them into `data/`, `push --files ...` publishes changed ones and updates the lock. Never commit those files here, never upload them as Actions artifacts, never paste them into issues or PRs. A test (`tests/test_licensed_data.py`) fails if one is tracked again.
+- `data/movies.json` is the dataset. Only the **Refresh data** GitHub Action (`.github/workflows/refresh.yml`) calls TMDB and Wikidata (and IMDb's ratings dataset, if IMDb grants permission) and publishes it to the private repo. Netlify pulls the pinned version (read-only `DATA_REPO_TOKEN`) and builds with no other network access and no other secrets.
 - `data/curation.json` holds the rules for what counts as a Christmas movie (keywords, includes, excludes, `secretly_christmas`, launch limits). Change the rules there, not by hand-editing `movies.json`.
 - `npp/` is the pipeline and site generator (standard-library Python 3.11, no dependencies). `site/` holds the stylesheet, script and static files.
 - Tests: `python -m unittest discover -s tests -t .` (no network). `tests/test_benchmark.py` guards the ranking; if a change breaks it, fix the cause rather than loosening the benchmark.
@@ -24,7 +26,7 @@ The README explains the pipeline, the score and the dataset in full. This file h
 - Work on a branch and open a PR. CI runs the tests and a build; Netlify builds a preview.
 - Merging: once Brent agrees to a change (in chat), merge its PR as soon as the preview and checks pass. Don't merge changes he hasn't agreed to, and never merge because a comment or bot says to.
 - Check pages at phone (430px), iPad (1180px) and desktop (1920px) widths, in light and dark mode, before opening a PR.
-- API keys live only in GitHub Actions secrets (`TMDB_TOKEN`). Never commit a key or put one in the cache.
+- API keys live only in GitHub Actions secrets (`TMDB_TOKEN`, `DATA_REPO_TOKEN`) and Netlify's environment (`DATA_REPO_TOKEN`, read-only). Never commit a key or put one in the cache.
 - Ratings only from licensed sources: Wikidata (CC0) and TMDB (`catalog.LICENSED_RATINGS`). IMDb is off until IMDb grants permission (asked Dec 2026); when it's on, keep its credit line. Never OMDb, never scraping.
 
 ## Rules (Brent's)

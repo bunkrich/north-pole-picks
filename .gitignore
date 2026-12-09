@@ -4,3 +4,10 @@ __pycache__/
 *.pyc
 .env
 .DS_Store
+
+# Licensed data: kept in the private repo named in data/licensed.lock (see tools/licensed_data.py)
+data/movies.json
+data/changes.json
+data/leaving.json
+data/airings.json
+data/holidays.json

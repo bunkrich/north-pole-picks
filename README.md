@@ -22,11 +22,13 @@ flowchart LR
   F --> G[Static site<br/>1 page per movie]
 ```
 
-- **The dataset is the database.** `data/movies.json` is committed to the repo, sorted and
-  pretty-printed so every refresh is a reviewable git diff ("Elf left Max, arrived on Hulu").
+- **The dataset is the database, kept private.** `data/movies.json` is a sorted, pretty-printed JSON file, so
+  every refresh is a reviewable git diff ("Elf left Max, arrived on Hulu"). It's built from TMDB, JustWatch and
+  Streaming Availability data, whose terms allow showing it on the site but not republishing it, so it and the
+  other licensed files live in a private repo. `data/licensed.lock` pins the exact version each commit uses, and
+  `python tools/licensed_data.py pull` copies it into `data/` (the code, rules and run logs here are public).
 - **Fetching and building are separate.** Only the scheduled GitHub Action talks to the APIs.
-  Netlify builds from the committed file with no network and no secrets, so a deploy can't be
-  broken by an API outage.
+  Netlify builds from the pinned data with no API calls, so a deploy can't be broken by an API outage.
 - **Cached and polite.** Raw API responses are cached (never including API keys) and reused
   within a day, so a re-run only pays for what changed. IMDb's ratings file is downloaded once a run, but only while IMDb is switched on (it's off until IMDb grants permission).
 - **Licensed sources only.** Every rating carries a `via` tag saying where it came from, and
@@ -191,6 +193,12 @@ with `ItemList` + `BreadcrumbList` structured data. Searches like "christmas mov
 instead of a filtered query string. Movie pages carry `Movie` schema with director, genre, runtime, rating and an
 IMDb `sameAs` link, plus breadcrumbs.
 
+Each list page also has a compact search bar (`layout.finder`, driven by `site/app.js`, the same script as the home
+page): search inside the list, sort it, and narrow it by streaming service, or on a `/streaming/` page by Type, Mood
+and Story. It filters the whole list, not just the 100 cards in the HTML: app.js reads `/movies.json` plus the page's
+own `order.json` (its movie ids, best first), so "Ranked" keeps the page's order. With JavaScript off the bar is hidden
+and the page is the plain ranked list.
+
 Categories come from `npp/tags.py`: kind (TMDB genres, so Thriller is no longer Action and TMDB's "Music" is no longer
 "Musical"), origin (the US premiere network and Wikidata's original broadcaster beat the production company), mood,
 audience and story tags from TMDB keywords, rating and plot summary. Re-derive offline with `python -m npp score`;
@@ -219,7 +227,7 @@ npp/
   places.py     "set in" pages (/set-in/…)
   info_pages.py /about/, /drinking-games/, /removed/, 404
 site/           stylesheet, script and static files copied into dist/
-data/           movies.json (the dataset), curation.json (the rules), lists.json (best-of lists), drinking_games.json (hand-written games)
+data/           curation.json (the rules), lists.json (best-of lists), drinking_games.json (hand-written games), licensed.lock (pins the private dataset: movies.json etc.)
 tests/          unit tests with fixtures
 ```
 

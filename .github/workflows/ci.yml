@@ -12,11 +12,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      # Licensed data (movies.json etc.) lives in a private repo; copy the pinned version into data/ (tools/licensed_data.py)
+      - name: Get licensed data
+        env:
+          DATA_REPO_TOKEN: ${{ secrets.DATA_REPO_TOKEN }}
+        run: python tools/licensed_data.py pull
       - name: Lint (real errors only; rules in pyproject.toml)
         run: pipx run ruff==0.16.9 check npp tools tests
       - name: Unit tests
         run: python -m unittest discover -s tests -t . -v
-      - name: Site builds from the committed dataset
+      - name: Site builds from the pinned dataset
         run: python -m npp build
       # The Matchmaker quiz runs in the browser (site/match.js) but is designed and tested in Python (npp/quiz.py).
       # Replay 200 random answer paths through both on the freshly built dist/quiz.json; fail if they disagree.

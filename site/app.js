@@ -8,6 +8,8 @@
   const finder = $("#browse"), active = $("#active");
   const ftoggle = $("#ftoggle"), fpanel = $("#fpanel"), fscrim = $("#fscrim"), fshow = $("#fshow"), fcount = $("#fcount");
   if (!grid) return;
+  // The first sort option is the page's own order: "Most popular" on the home page, "Ranked" on a list page
+  const DEFAULT_SORT = sort.options[0].value;
 
   // "Secretly Christmas" movies (set at Christmas, not about it) live in their own grid below the main ranking
   const cards = new Map([...grid.children, ...(secretGrid?.children ?? [])].map((el) => [el.dataset.id, el]));
@@ -23,7 +25,8 @@
   function makeCard(r) {
     const a = document.createElement("a");
     a.className = "card"; a.href = `/movie/${r.id}/`;
-    a.dataset.id = r.id; a.dataset.track = "open-movie"; a.dataset.movie = r.id;
+    // On a list page a card keeps its place on the list ("9."), like npp/layout.py card(rank=...)
+    a.dataset.id = r.id; a.dataset.track = r.rank == null ? "open-movie" : "open-list"; a.dataset.movie = r.id;
     const art = r.p
       ? `<img class="poster" src="${IMG}/w342${esc(r.p)}" srcset="${IMG}/w185${esc(r.p)} 185w, ${IMG}/w342${esc(r.p)} 342w, ${IMG}/w500${esc(r.p)} 500w" sizes="(max-width:600px) 45vw, 200px" width="342" height="513" alt="${esc(r.t)} poster" loading="lazy" decoding="async">`
       : placeholder(r);
@@ -35,7 +38,7 @@
     const sv = r.w.map((k) => svcLabels[k]).filter(Boolean);
     const on = sv.length ? `<span class="on">${esc(sv[0])}${sv.length > 1 ? " +" + (sv.length - 1) : ""}</span>`
       : r.tv ? `<span class="on soon-tv">${esc(r.tv)}</span>` : r.o ? `<span class="on">${esc(r.o)}</span>` : r.b ? `<span class="on buy">Rent or buy</span>` : "";
-    a.innerHTML = `<div class="art">${art}${badge}</div><h3>${esc(r.t)}</h3><p class="meta">${esc(meta)}</p>${stars}${on}`;
+    a.innerHTML = `<div class="art">${art}${badge}</div><h3>${r.rank == null ? "" : `<span class=rank>${r.rank + 1}.</span> `}${esc(r.t)}</h3><p class="meta">${esc(meta)}</p>${stars}${on}`;
     return a;
   }
   const cardFor = (r) => cards.get(r.id) ?? cards.set(r.id, makeCard(r)).get(r.id);
@@ -54,7 +57,7 @@
   const saved = (() => { try { return localStorage.getItem(SAVED) || ""; } catch { return ""; } })();
   const state = {
     q: params.get("q") || "",
-    sort: [...sort.options].some((option) => option.value === params.get("sort")) ? params.get("sort") : "popular",
+    sort: [...sort.options].some((option) => option.value === params.get("sort")) ? params.get("sort") : DEFAULT_SORT,
     vibe: pick("vibe", params.get("vibe") ?? legacy),
     svc: pick("svc", params.has("svc") ? params.get("svc") : saved),
   };
@@ -63,7 +66,7 @@
   const syncUrl = () => {
     const p = new URLSearchParams();
     if (state.q) p.set("q", state.q);
-    if (state.sort !== "popular") p.set("sort", state.sort);
+    if (state.sort !== DEFAULT_SORT) p.set("sort", state.sort);
     if (state.svc.size) p.set("svc", [...state.svc].join(","));
     if (state.vibe.size) p.set("vibe", [...state.vibe].join(","));
     const qs = p.toString().replace(/%2C/g, ",");
@@ -105,6 +108,7 @@
   };
 
   const sorters = {
+    rank: (a, b) => a.rank - b.rank,   // a list page's order.json
     picks: (a, b) => (b.s ?? -1) - (a.s ?? -1) || b.pop - a.pop,
     popular: (a, b) => b.pop - a.pop,
     new: (a, b) => (b.y ?? 0) - (a.y ?? 0),
@@ -121,7 +125,7 @@
     // The New for 2026 strip sits between the filters and the results, so it steps aside once someone
     // filters. A service remembered from a past visit doesn't count, or regulars would never see it.
     const strip = document.querySelector(".newstrip");
-    if (strip) strip.hidden = Boolean(state.q || state.vibe.size || state.sort !== "popular" || (svcTapped && state.svc.size));
+    if (strip) strip.hidden = Boolean(state.q || state.vibe.size || state.sort !== DEFAULT_SORT || (svcTapped && state.svc.size));
     pressPills();
     drawActive();
     if (!loaded) {   // Keep the server-rendered cards while loading, including after a failure.
@@ -137,7 +141,7 @@
     const byMatch = (a, b) => hit.get(b) - hit.get(a) || b.pop - a.pop;
     const shown = (typed && !found ? [] : found ? [...hit.keys()] : rows)   // only punctuation typed: match nothing
       .filter((r) => vibeMatch(r.v) && (!state.svc.size || r.w.some((w) => state.svc.has(w))))
-      .sort(found && state.sort === "popular" ? byMatch : sorters[state.sort]);
+      .sort(found && state.sort === DEFAULT_SORT ? byMatch : sorters[state.sort]);
     const main = shown.filter((r) => !r.x), secret = shown.filter((r) => r.x);
     grid.replaceChildren(...main.slice(0, limit).map(cardFor));
     more.hidden = main.length <= limit;
@@ -172,7 +176,7 @@
         b.innerHTML = `${esc(labelOf(attr, v))}<span aria-hidden="true">×</span>`;
         active.append(b);
       }
-      if (picks.length || state.q || state.sort !== "popular") {
+      if (picks.length || state.q || state.sort !== DEFAULT_SORT) {
         const clear = document.createElement("button");
         clear.type = "button"; clear.className = "linkbtn"; clear.dataset.clear = ""; clear.textContent = "Clear all";
         active.append(clear);
@@ -187,11 +191,19 @@
     if (fcount) { fcount.textContent = picks.length; fcount.hidden = !picks.length; }
   }
 
-  // The home page reads /movies.json; a holiday page (/thanksgiving/) reads its own catalog (data-src)
-  const load = () => loading ??= fetch(grid.dataset.src || "/movies.json").then((r) => {
+  // The home page reads /movies.json; a holiday page (/thanksgiving/) reads its own catalog (data-src).
+  // A list page (/best/hallmark/) reads /movies.json too, plus its order.json (data-order): which movies are
+  // on the list, best first. Its rows are only those, in that order.
+  const getJson = (url) => fetch(url).then((r) => {
     if (!r.ok) throw new Error("Catalog request failed");
     return r.json();
-  }).then((data) => {
+  });
+  const load = () => loading ??= Promise.all([getJson(grid.dataset.src || "/movies.json"),
+    grid.dataset.order ? getJson(grid.dataset.order) : null]).then(([data, order]) => {
+    if (order) {
+      const byId = new Map(data.map((r) => [r.id, r]));
+      data = order.map((id, rank) => byId.has(id) && { ...byId.get(id), rank }).filter(Boolean);
+    }
     rows = data.map((r) => ({ ...r, key: fold(r.t).replace(/^(the|a|an) /, "") }));
     prepared = rows.map(window.nppSearch.prepare);
     loaded = true;
@@ -208,7 +220,7 @@
     document.querySelectorAll(".svcs .pill, .vibes .pill").forEach((pill) => { pill.disabled = true; });
   });
   // A page that opens filtered (a shared ?vibe= link, a saved service) needs the full list right away.
-  if (state.q || state.vibe.size || state.svc.size || state.sort !== "popular") load();
+  if (state.q || state.vibe.size || state.svc.size || state.sort !== DEFAULT_SORT) load();
   // Otherwise start loading as soon as someone reaches for the search or filters (focus or tap, the phone's
   // Filters button included), so it has usually arrived by the time they pick something...
   finder.addEventListener("focusin", load, { once: true });
@@ -229,9 +241,9 @@
     load().then(() => { more.disabled = false; more.textContent = "Show more movies"; if (loaded) show(); });
   });
   const clearAll = () => {
-    state.q = ""; state.sort = "popular";
+    state.q = ""; state.sort = DEFAULT_SORT;
     state.svc.clear(); state.vibe.clear();
-    q.value = ""; sort.value = "popular"; limit = PAGE;
+    q.value = ""; sort.value = DEFAULT_SORT; limit = PAGE;
     syncUrl(); render();
   };
 
