@@ -1,5 +1,5 @@
-# Pulls fresh data from TMDB + IMDb's ratings dataset + Wikidata and commits data/movies.json if anything changed.
-# Netlify sees the commit and redeploys. Daily in December, weekly the rest of the year.
+# Pulls fresh data from TMDB + IMDb's ratings dataset + Wikidata, pushes the licensed files (movies.json, changes.json,
+# leaving.json) to the private data repo and commits the run log + data/licensed.lock here. Netlify sees the commit and redeploys. Daily in December, weekly the rest of the year.
 name: Refresh data
 on:
   schedule:
@@ -25,6 +25,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      # Licensed data (movies.json etc.) lives in a private repo; copy the pinned version into data/ (tools/licensed_data.py)
+      - name: Get licensed data
+        env:
+          DATA_REPO_TOKEN: ${{ secrets.DATA_REPO_TOKEN }}
+        run: python tools/licensed_data.py pull
       # API responses and IMDb's ratings file are cached between runs (keys are never part of the cache).
       - uses: actions/cache@v4
         with:
@@ -37,17 +42,14 @@ jobs:
           TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
           SA_RAPIDAPI_KEY: ${{ secrets.SA_RAPIDAPI_KEY }}
         run: python -m npp fetch
-      # Keep this run's fetched data for 7 days, so a run the tests reject can still be inspected
-      # (the failure step below puts movies.json back before anything is committed).
-      - name: Keep fetched data for inspection
+      # Keep this run's log line for 7 days. The fetched data itself is licensed and this repo is public, so it is
+      # never an artifact here: data the tests reject goes to the private repo's "rejected" branch (failure step).
+      - name: Keep the run log for inspection
         if: always() && steps.fetch.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
-          name: fetched-data
-          path: |
-            data/movies.json
-            data/holidays.json
-            data/runs.jsonl
+          name: run-log
+          path: data/runs.jsonl
           retention-days: 7
       - name: Tests still pass on fresh data
         id: validate
@@ -71,16 +73,21 @@ jobs:
       - name: Commit data + run log
         id: publish
         if: success()
+        env:
+          DATA_REPO_TOKEN: ${{ secrets.DATA_REPO_TOKEN }}
         run: |
-          git diff --quiet data/ && { echo "No changes"; exit 0; }
+          msg="data: refresh $(date -u +%Y-%m-%d) ($(python -c 'import json;print(len(json.load(open("data/movies.json"))))') movies)"
+          # 1. the licensed files go to the private repo first (this also pins the new commit in data/licensed.lock),
+          # 2. then the run log + lock land here, which is what makes Netlify rebuild with the new data.
+          python tools/licensed_data.py push --files movies.json changes.json leaving.json holidays.json -m "$msg"
           git config user.name "north-pole-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/movies.json data/runs.jsonl data/changes.json data/leaving.json
-          if [ -f data/holidays.json ]; then git add data/holidays.json; fi
-          git commit -m "data: refresh $(date -u +%Y-%m-%d) ($(python -c 'import json;print(len(json.load(open("data/movies.json"))))') movies)"
+          git add data/runs.jsonl data/licensed.lock
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -m "$msg"
           # Other sessions can push to main while the fetch runs (Dec 4 run 47462916350 lost its data this way).
-          # This commit only touches data/ files, so rebase it onto the new main and try once more.
-          # If the rebase conflicts (someone else changed the same data files), give up and let the failure step log it.
+          # This commit only touches the run log and the lock, so rebase it onto the new main and try once more.
+          # If the rebase conflicts, give up and let the failure step log it (the private repo already has the data).
           git push && exit 0
           echo "::warning::push rejected; rebasing the data commit onto the latest main and retrying once"
           git pull --rebase origin main || { git rebase --abort || true; exit 1; }
@@ -89,9 +96,16 @@ jobs:
       # mark this run "failed" and commit only data/runs.jsonl.
       - name: Record failed run (run log only)
         if: failure()
+        env:
+          DATA_REPO_TOKEN: ${{ secrets.DATA_REPO_TOKEN }}
         run: |
-          git checkout -- data/movies.json data/changes.json data/leaving.json 2>/dev/null || true
-          git checkout -- data/holidays.json 2>/dev/null || rm -f data/holidays.json
+          if [ "${{ steps.fetch.outcome }}" = "success" ] && [ "${{ steps.validate.outcome }}" = "failure" ]; then
+            # park the rejected data in the private repo for inspection (never published, pin unchanged)
+            python tools/licensed_data.py push --branch rejected --files movies.json changes.json leaving.json holidays.json \
+              -m "rejected: refresh $(date -u +%Y-%m-%dT%H:%MZ) (run ${{ github.run_id }})" || echo "::warning::could not park the rejected data"
+          fi
+          git checkout -- data/licensed.lock 2>/dev/null || true
+          python tools/licensed_data.py pull || true   # put the pinned data back before anything is committed
           if [ "${{ steps.fetch.outcome }}" = "success" ] && [ "${{ steps.validate.outcome }}" = "failure" ]; then
             python -m npp fail "validation failed: tests or build rejected the new data"
           elif [ "${{ steps.publish.outcome }}" = "failure" ]; then

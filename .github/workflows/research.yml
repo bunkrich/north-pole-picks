@@ -23,6 +23,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      # Licensed data (movies.json etc.) lives in a private repo; copy the pinned version into data/ (tools/licensed_data.py)
+      - name: Get licensed data
+        env:
+          DATA_REPO_TOKEN: ${{ secrets.DATA_REPO_TOKEN }}
+        run: python tools/licensed_data.py pull
       - name: Fetch Wikidata + pageviews
         run: python tools/research_fetch.py
       - name: Commit research data
