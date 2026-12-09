@@ -228,7 +228,11 @@ class FilterAudit20261207(unittest.TestCase):
         # movie (Will You Merry Me?) and was removed in old-repo PR 80, so it is no longer tagged Lifetime.
         for tid in (744955, 69016, 82378, 150015, 150657, 744927, 764104, 993030, 1580225, 77848, 36494):
             self.assertIn("lifetime", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
-        for tid in (1152738, 1131992, 1142366, 1129782, 1463182, 1535440, 1106722, 1032588):
+        # 1106722 Christmas in Maple Hills (2023) left this list Dec 9: TMDB dropped its Great American Family
+        # premiere. It first came out on DVD (Nov 7, 2023) and Fox Nation, and isn't on GAF's 2023 originals list
+        # (tvinsider.com/gallery/great-american-family-christmas-movies-2023-schedule-cast-photos), so it isn't a GAF
+        # original. Its stale "gaf" check blocked the Dec 9 refreshes.
+        for tid in (1152738, 1131992, 1142366, 1129782, 1463182, 1535440, 1032588):
             self.assertIn("gaf", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
         for tid in (1001865, 531438, 567141, 755339, 643058, 563766, 774259):
             self.assertIn("netflix-original", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
