@@ -224,7 +224,9 @@ class FilterAudit20261207(unittest.TestCase):
             self.assertIn("hallmark", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
         for tid in (744955, 69016, 81307, 79987, 1394389, 1369064, 560447):
             self.assertNotIn("hallmark", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
-        for tid in (744955, 69016, 82378, 150015, 150657, 744927, 764104, 993030, 1580225, 77848, 42854, 36494):
+        # 42854 A Christmas Proposal (2008) left this list Dec 8: its "Lifetime premiere" fact came from a different
+        # movie (Will You Merry Me?) and was removed in old-repo PR 80, so it is no longer tagged Lifetime.
+        for tid in (744955, 69016, 82378, 150015, 150657, 744927, 764104, 993030, 1580225, 77848, 36494):
             self.assertIn("lifetime", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
         for tid in (1152738, 1131992, 1142366, 1129782, 1463182, 1535440, 1106722, 1032588):
             self.assertIn("gaf", MOVIES[tid]["vibes"], MOVIES[tid]["title"])
