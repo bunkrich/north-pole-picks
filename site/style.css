@@ -126,6 +126,7 @@ img{display:block;max-width:100%}
 }
 .tagline{font-style:italic;color:var(--mut);margin:10px 0 0}
 .scorebox{margin:0 0 10px}
+.shelf{margin:0 0 14px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);font-size:15px}.shelf b{color:var(--red);font-size:18px}
 .picks-col .scorebox h2{margin:0 0 6px}
 .pnum{display:inline-block;margin-left:6px;padding:0 8px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);font-variant-numeric:tabular-nums}
 .ratebox .sub li{font-size:15px}

@@ -80,6 +80,12 @@ SERVICES = [  # (key, label, provider-name prefixes)
     ("paramount", "Paramount+", ("paramount plus", "paramount+")),
     ("amc", "AMC+", ("amc+", "amc plus")),
     ("apple", "Apple TV", ("apple tv",)),
+    # Where Hallmark, Lifetime and GAF fans actually watch (Brent, Dec 9 2026): Hallmark's own subscription (on Amazon
+    # and Apple as "Hallmark+ ... Channel" and "Hallmark TV Amazon Channel", the same catalog) and the two live-TV
+    # bundles that carry those channels on demand. JustWatch lists Hallmark+ for ~420 of our movies, Philo ~680, fubo ~730.
+    ("hallmark-plus", "Hallmark+", ("hallmark+", "hallmark tv")),
+    ("philo", "Philo", ("philo",)),
+    ("fubo", "fubo", ("fubotv", "fubo")),
 ]
 SERVICE_LABELS = {k: label for k, label, _ in SERVICES} | {"free": "Free"}
 
@@ -243,7 +249,7 @@ def services(m: dict) -> list[str]:
 
 
 def other_service(m: dict) -> str | None:
-    """A subscription outside the 9 big services (Hallmark+, Criterion Channel, MGM+, Philo...), by name, for
+    """A subscription outside the 1-tap services (Criterion Channel, MGM+, UP Faith & Family...), by name, for
     movies services() has nothing for. Without it, a movie streaming on Hallmark+ was labelled "Rent or buy"."""
     p = m.get("providers") or {}
     paid = [x for x in p.get("flatrate", []) if service_key(x["name"]) is None]

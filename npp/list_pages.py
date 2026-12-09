@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import re
 
+from .score import SHELVES, shelf_order
 from .layout import (
     BASE_URL, SERVICE_LABELS, TITLE_MAX, VIBE_LABELS, VIBE_ROWS, card, clip, decade_path, e, item_list, page,
     service_path, services, vibe_path,
@@ -44,12 +45,15 @@ KEEP_CASE = ("Great American Family", "Black", "Latino", "Hanukkah", "Sci-Fi", "
 DECADES = range(1900, 2030, 10)   # /best/1990s/ etc.; a decade with fewer than LIST_MIN movies is skipped
 LIST_MIN = 6     # skip a list page with fewer movies than this
 LIST_MAX = 100   # cards per list page; keeps every page light (the home page browses the rest)
+SHELF_PATHS = {vibe_path(v) for v in SHELVES}
 
 
 def list_targets(movies: list[dict]) -> list[tuple[str, str, list[dict]]]:
     """(path, heading, movies best first) for every list page with enough movies."""
     main = [m for m in movies if not m.get("secretly")]
     out = [(vibe_path(v), VIBE_TITLES[v], [m for m in main if v in m["vibes"]]) for v in LIST_VIBES]
+    # TV-movie shelves rank movies against each other (score.shelf_order): their Picks Scores are nearly all the same
+    out = [(p, h, shelf_order(ms) if p in SHELF_PATHS else ms) for p, h, ms in out]
     out += [(service_path(k), f"Christmas Movies on {label}", [m for m in main if k in services(m)])
             for k, label in SERVICE_LABELS.items()]
     out += [(decade_path(d), f"{d}s Christmas Movies", [m for m in main if d <= (m.get("year") or 0) < d + 10])
@@ -100,6 +104,10 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
             plain = re.sub(rf"(?<![\w-]){re.escape(name.lower())}(?![\w])", name, plain)
         h1, title = f"Best {plain}", f"Best {heading}, Ranked ({season})"
         lede = f"All {len(ranked)} {plain} ranked by Picks Score, with where to stream each one in the US."
+        if path in SHELF_PATHS:
+            lede = (f"All {len(ranked)} {plain}, ranked against each other: how viewers rate each one compared with "
+                    "the rest of the channel's movies, and how many people have rated it. "
+                    "Where to stream each one in the US.")
         if heading[:4].isdigit():   # decade lists: "Best 1990s Christmas movies", "All 212 ... from the 1990s"
             lede = (f"All {len(ranked)} Christmas movies from the {heading[:5]}, ranked by Picks Score, "
                     "with where to stream each one in the US.")
