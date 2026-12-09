@@ -25,3 +25,6 @@ jobs:
           node-version: "22"
       - name: Quiz logic agrees in Python and JavaScript
         run: python tools/quiz_parity.py
+      # Search (site/search.js): rules on a tiny made-up catalog, then real searches against dist/movies.json
+      - name: Search finds what people type
+        run: node tools/search_check.mjs

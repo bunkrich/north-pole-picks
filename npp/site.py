@@ -82,6 +82,8 @@ def client_json(movies: list[dict], aliases: dict[str, list[str]] | None = None)
             row["b"] = 1   # app.js shows "Rent or buy" instead of a blank slot
         if other:
             row["a"] = " ".join(other)
+        if m.get("cast"):
+            row["ca"] = ", ".join(m["cast"][:4])   # search by actor (site/search.js); never shown on cards
         if rating := card_rating(m):
             row["g"] = rating
         if m.get("top_pick"):

@@ -67,6 +67,59 @@ def _directors(details: dict) -> str | None:
     return ", ".join(names[:3]) or None
 
 
+CAST_LIMIT = 5   # top-billed actors kept per movie: enough for "Starring" and for searching by actor
+
+
+def _cast(details: dict) -> list[str]:
+    """Top-billed actors from TMDB's credits (already fetched with the details, so no extra API call),
+    in billing order: ["Will Ferrell", "James Caan", ...]. People search for Christmas movies by star."""
+    names: list[str] = []
+    for c in sorted(details.get("credits", {}).get("cast", []), key=lambda c: c.get("order", 999)):
+        if c.get("name") and c["name"] not in names:
+            names.append(c["name"])
+        if len(names) == CAST_LIMIT:
+            break
+    return names
+
+
+# TMDB's US release "note" is free text: usually the network ("Hallmark Channel"), sometimes junk
+# ("Source: Facebook", "PBS (duration: 55:10)", a truncated URL). It is shown on movie pages and /new/ as
+# "premiered on ...", so it is cleaned to a network name here, and dropped when it isn't one (Dec 9, 2026 audit:
+# 25 published movies showed a junk note).
+NETWORK_NAMES = (   # (lower-case substring, canonical name), first match wins; order matters
+    ("hallmark hall of fame", "Hallmark Hall of Fame"), ("hall of fa", "Hallmark Hall of Fame"),
+    ("hallmark movies & mysteries", "Hallmark Movies & Mysteries"), ("hallmark movies and mysteries", "Hallmark Movies & Mysteries"),
+    ("hallmark mystery", "Hallmark Mystery"), ("hallmark movies now", "Hallmark Movies Now"), ("hallmark+", "Hallmark+"),
+    ("hallmark channel", "Hallmark Channel"), ("great american family", "Great American Family"),
+    ("great american pure flix", "Great American Pure Flix"), ("gac family", "GAC Family"), ("lifetime", "Lifetime"),
+    ("prime video", "Prime Video"), ("amazon", "Prime Video"), ("netflix", "Netflix"), ("disney+", "Disney+"),
+    ("disney plus", "Disney+"), ("disney channel", "Disney Channel"), ("abc family", "ABC Family"), ("freeform", "Freeform"),
+    ("hbo max", "HBO Max"), ("paramount+", "Paramount+"), ("peacock", "Peacock"), ("apple tv", "Apple TV+"),
+    ("hulu", "Hulu"), ("tubi", "Tubi"), ("youtube", "YouTube"), ("bet+", "BET+"), ("uptv", "UPtv"), ("up tv", "UPtv"),
+    ("ion television", "ION"), ("pbs", "PBS"), ("the cw", "The CW"), ("usa network", "USA Network"), ("fox family", "Fox Family"),
+    ("here! tv", "here! TV"),
+)
+NETWORK_EXACT = {"hallmark": "Hallmark", "ion": "ION", "up": "UPtv", "cbs": "CBS", "nbc": "NBC", "abc": "ABC", "fox": "FOX"}
+NOT_A_NETWORK = re.compile(r"source|https?:|www\.|\.com|premiere|release|version|duration|presented|available|"
+                           r"exclusive|broadcast|aired|\d|[(){}\[\];]", re.I)
+
+
+def clean_network(note: str | None) -> str | None:
+    """'Hallmark Channel' from TMDB's release note, or None when the note isn't a network name."""
+    note = (note or "").strip()
+    if not note:
+        return None
+    low = note.lower()
+    if low in NETWORK_EXACT:
+        return NETWORK_EXACT[low]
+    for key, name in NETWORK_NAMES:
+        if key in low:
+            return name
+    if len(note) > 30 or NOT_A_NETWORK.search(note):
+        return None
+    return note
+
+
 def _certification(details: dict) -> str | None:
     for country in details.get("release_dates", {}).get("results", []):
         if country.get("iso_3166_1") == US:
@@ -112,7 +165,7 @@ def _premiere(details: dict) -> dict | None:
                 digital = day
             if how and len(day) == 10 and (best is None or day < best["date"]):
                 note = (rel.get("note") or "").strip()
-                best = {"date": day, "how": how, "where": note[:40] if note and how != "theaters" else None}
+                best = {"date": day, "how": how, "where": clean_network(note) if how != "theaters" else None}
     if best is None:   # only a disc release (type 5): straight to video, like Disney's DVD sequels
         discs = sorted((rel.get("release_date") or "")[:10] for c in details.get("release_dates", {}).get("results", [])
                        if c.get("iso_3166_1") == US for rel in c.get("release_dates", []) if rel.get("type") == 5)
@@ -236,6 +289,7 @@ def build_record(details: dict, extra: dict | None = None) -> dict:
         "backdrop": details.get("backdrop_path"),
         "trailer": _trailer(details),
         "director": _directors(details),
+        "cast": _cast(details),
         "studios": [c["name"] for c in details.get("production_companies", []) if c.get("name")],
         "popularity": round(details.get("popularity") or 0, 2),
         "ratings": ratings,

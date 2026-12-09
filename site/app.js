@@ -74,6 +74,7 @@
   const saveSvc = () => { try { localStorage.setItem(SAVED, [...state.svc].join(",")); } catch { /* private mode */ } };
   const jump = document.querySelector(".jump");
   let rows = [];
+  let prepared = [];             // rows indexed for site/search.js
   let loaded = false;
   let loading = null;            // the movies.json request, once started
   let failed = false;
@@ -123,13 +124,15 @@
       return;
     }
     results?.removeAttribute("aria-busy");
-    const terms = fold(state.q).split(" ").filter(Boolean);
-    const blank = state.q.trim() && !terms.length;   // only punctuation typed: match nothing, not everything
-    const shown = rows
-      .filter((r) => vibeMatch(r.v)
-        && (!state.svc.size || r.w.some((w) => state.svc.has(w)))
-        && !blank && terms.every((t) => r.search.includes(t)))
-      .sort(sorters[state.sort]);
+    // site/search.js: word-start matching on titles, other titles and cast, category words ("hallmark"),
+    // near spellings when nothing matches. With a search and the default sort, best title match comes first.
+    const typed = state.q.trim();
+    const found = typed ? window.nppSearch.search(prepared, typed) : null;
+    const hit = found && new Map(found.rows.map(({ row, score }) => [row.r, score]));
+    const byMatch = (a, b) => hit.get(b) - hit.get(a) || b.pop - a.pop;
+    const shown = (typed && !found ? [] : found ? [...hit.keys()] : rows)   // only punctuation typed: match nothing
+      .filter((r) => vibeMatch(r.v) && (!state.svc.size || r.w.some((w) => state.svc.has(w))))
+      .sort(found && state.sort === "popular" ? byMatch : sorters[state.sort]);
     const main = shown.filter((r) => !r.x), secret = shown.filter((r) => r.x);
     grid.replaceChildren(...main.slice(0, limit).map(cardFor));
     more.hidden = main.length <= limit;
@@ -137,7 +140,8 @@
       secretGrid.replaceChildren(...secret.map(cardFor));
       secretGrid.parentElement.hidden = secret.length === 0;
     }
-    count.textContent = main.length ? `${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}`
+    const near = found?.fuzzy && main.length ? `Close matches for “${typed}”: ` : "";
+    count.textContent = main.length ? `${near}${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}`
       : secret.length ? "Only in Secretly Christmas below." : "No movies match. Try another filter.";
     if (fshow) fshow.textContent = main.length ? `Show ${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}`
       : secret.length ? `Show ${secret.length} in Secretly Christmas` : "No matches yet";
@@ -176,9 +180,8 @@
     if (!r.ok) throw new Error("Catalog request failed");
     return r.json();
   }).then((data) => {
-    rows = data.map((r) => ({
-      ...r, key: fold(r.t).replace(/^(the|a|an) /, ""), search: fold(`${r.t} ${r.y ?? ""} ${r.a ?? ""}`),
-    }));
+    rows = data.map((r) => ({ ...r, key: fold(r.t).replace(/^(the|a|an) /, "") }));
+    prepared = rows.map(window.nppSearch.prepare);
     loaded = true;
     render();
   }).catch(() => {

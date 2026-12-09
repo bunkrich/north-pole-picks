@@ -112,5 +112,5 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
     return page("North Pole Picks: Best Christmas Movies + Where to Stream",
                 f"All {len(main)} Christmas movies ranked by one score from audiences and critics, with where to stream "
                 "each in the US: Netflix, Prime Video, Hulu, Disney+ and more.",
-                "/", body, scripts=f'<script src="{asset("app.js")}" defer></script>', head=NOSCRIPT_CSS,
+                "/", body, scripts=f'<script src="{asset("search.js")}" defer></script><script src="{asset("app.js")}" defer></script>', head=NOSCRIPT_CSS,
                 jsonld=[site_ld, item_list(main, "Best Christmas movies")])
