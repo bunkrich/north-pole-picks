@@ -19,7 +19,7 @@ def main(argv: list[str] | None = None) -> int:
 
     # The licensed data files live in a private repo (tools/licensed_data.py). Without them every command
     # would quietly see an empty catalog: build an empty site, or "add" every movie on the next refresh.
-    if args.command != "fail" and not pipeline.CATALOG.exists():
+    if args.command not in ("fail", "drift") and not pipeline.CATALOG.exists():   # those two only write the run log
         print(f"{pipeline.CATALOG.relative_to(pipeline.ROOT)} is missing. Licensed data lives in a private repo;"
               " get it with: python tools/licensed_data.py pull", file=sys.stderr)
         return 2
