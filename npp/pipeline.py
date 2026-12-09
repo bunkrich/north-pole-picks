@@ -330,6 +330,28 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     return records, stats
 
 
+def fetch_holidays(christmas: list[dict]) -> tuple[dict[str, list[dict]], dict]:
+    """Thanksgiving and Hanukkah (npp/holidays.py), after the Christmas fetch: same TMDB cache, so movies already
+    fetched cost nothing. Never raises: a failure keeps the saved data/holidays.json and says so in the run log."""
+    from . import holidays
+    try:
+        cur = load_curation()
+        tmdb = TMDB(os.environ.get("TMDB_TOKEN", "").strip(), Http(CACHE / "tmdb", ttl_seconds=20 * 3600, min_interval=0.03))
+
+        def details_of(tid: int) -> dict | None:
+            try:
+                return tmdb.details(tid)
+            except HttpError as e:
+                if e.status != 404:
+                    raise
+                return None
+        data, stats = holidays.fetch(tmdb, cur, christmas, details_of, cur["min_runtime"], date.today().year, log)
+        return data, stats | {"holidays": "ok", "holidays_tmdb_requests": tmdb.http.live_requests}
+    except Exception as e:  # noqa: BLE001 - the Christmas refresh must still publish
+        log(f"holidays: failed ({type(e).__name__}: {e}); keeping the saved data")
+        return {}, {"holidays": f"failed: {type(e).__name__}: {str(e)[:150]}"}
+
+
 FACT_FIELDS = {"year", "release_date", "certification", "premiere", "release", "title", "home_premiere"}
 
 

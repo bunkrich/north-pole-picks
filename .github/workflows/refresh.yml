@@ -46,6 +46,7 @@ jobs:
           name: fetched-data
           path: |
             data/movies.json
+            data/holidays.json
             data/runs.jsonl
           retention-days: 7
       - name: Tests still pass on fresh data
@@ -59,8 +60,9 @@ jobs:
         run: |
           snap="$RUNNER_TEMP/data-snapshot"; mkdir -p "$snap"
           cp data/movies.json data/runs.jsonl data/changes.json data/leaving.json "$snap"/
+          if [ -f data/holidays.json ]; then cp data/holidays.json "$snap"/; fi
           python -m unittest discover -s tests -t .
-          for f in movies.json runs.jsonl changes.json leaving.json; do
+          for f in movies.json runs.jsonl changes.json leaving.json $( [ -f data/holidays.json ] && echo holidays.json ); do
             cmp -s "data/$f" "$snap/$f" || { echo "::error::the test suite modified data/$f"; exit 1; }
           done
           python -m npp build
@@ -74,6 +76,7 @@ jobs:
           git config user.name "north-pole-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/movies.json data/runs.jsonl data/changes.json data/leaving.json
+          if [ -f data/holidays.json ]; then git add data/holidays.json; fi
           git commit -m "data: refresh $(date -u +%Y-%m-%d) ($(python -c 'import json;print(len(json.load(open("data/movies.json"))))') movies)"
           # Other sessions can push to main while the fetch runs (Dec 4 run 47462916350 lost its data this way).
           # This commit only touches data/ files, so rebase it onto the new main and try once more.
@@ -88,6 +91,7 @@ jobs:
         if: failure()
         run: |
           git checkout -- data/movies.json data/changes.json data/leaving.json 2>/dev/null || true
+          git checkout -- data/holidays.json 2>/dev/null || rm -f data/holidays.json
           if [ "${{ steps.fetch.outcome }}" = "success" ] && [ "${{ steps.validate.outcome }}" = "failure" ]; then
             python -m npp fail "validation failed: tests or build rejected the new data"
           elif [ "${{ steps.publish.outcome }}" = "failure" ]; then
