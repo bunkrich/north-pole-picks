@@ -1,4 +1,4 @@
-"""Command line: python -m npp {fetch|score|build|all|fail|airings}"""
+"""Command line: python -m npp {fetch|score|build|all|fail|airings|drift}"""
 from __future__ import annotations
 
 import argparse
@@ -12,8 +12,8 @@ from .http import Http
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="npp", description=__doc__)
-    ap.add_argument("command", choices=["fetch", "score", "build", "all", "fail", "airings"])
-    ap.add_argument("reason", nargs="?", default="validation failed", help="for fail: why the run was rejected")
+    ap.add_argument("command", choices=["fetch", "score", "build", "all", "fail", "airings", "drift"])
+    ap.add_argument("reason", nargs="?", default="validation failed", help="for fail: why the run was rejected; for drift: the drift file")
     ap.add_argument("--new", action="store_true", help="for fail: this run has no log line yet, add one")
     args = ap.parse_intermixed_args(argv)   # "fail --new <reason>": options between positionals (Python 3.11)
 
@@ -46,6 +46,10 @@ def main(argv: list[str] | None = None) -> int:
         pipeline.log(f"re-scored {len(records)} movies")
     if args.command == "fail":
         pipeline.log(f"run log: {pipeline.mark_last_failed(args.reason, new=args.new)}")
+    if args.command == "drift":
+        from pathlib import Path
+        entry = pipeline.note_drift(Path(args.reason))
+        pipeline.log(f"data drift noted in the run log: {entry.get('data_drift')}" if entry else "no data drift")
     if args.command == "airings":
         entry = airings.run()
         pipeline.log(f"airings run log: {entry}")

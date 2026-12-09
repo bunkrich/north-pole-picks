@@ -50,6 +50,10 @@ jobs:
           retention-days: 7
       - name: Tests still pass on fresh data
         id: validate
+        # Per-movie data checks (tests/helpers.py drift_tolerant) don't block a refresh: they write here instead,
+        # and the next step copies them into the run log. Logic tests, the build and the benchmark still block.
+        env:
+          NPP_DATA_DRIFT_LOG: ${{ runner.temp }}/data-drift.txt
         # The tests must never write to the freshly fetched data files (until Dec 7 one test wiped
         # data/changes.json here, right before the commit): snapshot them and fail the run if they change.
         run: |
@@ -60,6 +64,8 @@ jobs:
             cmp -s "data/$f" "$snap/$f" || { echo "::error::the test suite modified data/$f"; exit 1; }
           done
           python -m npp build
+      - name: Note data drift in the run log
+        run: python -m npp drift "$RUNNER_TEMP/data-drift.txt"
       - name: Commit data + run log
         id: publish
         if: success()
@@ -128,4 +134,4 @@ jobs:
           python3 .github/scripts/discord_notify.py --site "North Pole Picks" --job "Data refresh" \
             --status "$status" --from-jsonl data/runs.jsonl --summary "{error}" \
             --field "Movies={movies}" --field "Added / removed / changed={added} / {removed} / {changed}" \
-            --field "Streaming changes={streaming_changes}" || true
+            --field "Streaming changes={streaming_changes}" --attention-if data_drift || true

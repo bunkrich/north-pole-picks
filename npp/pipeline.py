@@ -488,6 +488,28 @@ def mark_last_failed(error: str, new: bool = False) -> dict:
     return entry
 
 
+def note_drift(path: Path) -> dict | None:
+    """Add the refresh's data drift to this run's log line (Refresh data workflow, after the tests passed).
+
+    path: the file the drift-tolerant tests wrote (tests/helpers.py data_expectation), one "Test.method: message"
+    line per audited value that no longer holds in the fresh TMDB data. The run still publishes; the log line gets
+    "data_drift" (which also sends the Discord card to #alerts) and a warning. Returns the updated entry, or None
+    when there was no drift.
+    """
+    found = [x.strip() for x in (path.read_text().splitlines() if path.exists() else []) if x.strip()]
+    lines = RUNLOG.read_text().splitlines() if RUNLOG.exists() else []
+    if not found or not lines:
+        return None
+    entry = json.loads(lines[-1])
+    entry["data_drift"] = found
+    entry["warnings"] = [*entry.get("warnings", []),
+                         f"{len(found)} audited value(s) changed in fresh TMDB data; published anyway. Pin the fact in "
+                         "data/curation.json or update the test (the next PR's CI fails until then)"]
+    lines[-1] = json.dumps(entry, ensure_ascii=False)
+    RUNLOG.write_text("\n".join(lines) + "\n")
+    return entry
+
+
 def append_run(entry: dict) -> None:
     RUNLOG.parent.mkdir(parents=True, exist_ok=True)
     with RUNLOG.open("a") as f:
