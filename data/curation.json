@@ -309,7 +309,9 @@
   1601844,
   1603415,
   1604850,
-  1861780
+  1861780,
+  67629,
+  491174
  ],
  "exclude_why": {
   "_about": "Why each exclude is there: 'Title (year): reason'. Every exclude needs one; the hidden page /removed/ lists them all.",
@@ -348,7 +350,9 @@
   "1601844": "A #ChristmasCarol (2025): an amateur YouTube musical upload with no release, not a movie (Brent, Dec 8 2026: remove non-movies)",
   "1603415": "The Swedish Llama Christmas Special (2025): an amateur party video upload, not a movie (Brent, Dec 8 2026: remove non-movies)",
   "1604850": "Another Merry Deranged Holy Unhinged Christmas Affair (2025): an amateur upload with no release information (Brent, Dec 8 2026: remove non-movies)",
-  "1861780": "ABOT:A Christmas special film (2026): an amateur upload with no release information (Brent, Dec 8 2026: remove non-movies)"
+  "1861780": "ABOT:A Christmas special film (2026): an amateur upload with no release information (Brent, Dec 8 2026: remove non-movies)",
+  "67629": "Holiday Fire (2008): a fireplace video with holiday carols, not a movie (Brent, Dec 8 2026: remove non-movies)",
+  "491174": "The Chrisley Knows Best Holiday Special (2017): an episode of the reality series, not a movie (Brent, Dec 8 2026: remove non-movies)"
  },
  "secretly_christmas": {
   "15749": "While She Was Out (2008): a thriller that happens on Christmas Eve, not about Christmas",
