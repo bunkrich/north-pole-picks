@@ -138,3 +138,29 @@ class DerivedVibes(unittest.TestCase):
                           keywords=["christmas carols", "charles dickens"], vibes=["musical", "family"])
         self.assertIn("musical", catalog.derived_vibes(white))
         self.assertIn("musical", catalog.derived_vibes(muppet))
+
+
+class CastAndNetworks(unittest.TestCase):
+    """Dec 9, 2026 audit: cast for search and "Starring"; TMDB's free-text release note cleaned to a network."""
+
+    def test_cast_is_top_billed_in_order(self):
+        d = fixture("tmdb_elf.json")
+        d["credits"]["cast"] = [{"name": "B", "order": 1}, {"name": "A", "order": 0}, {"name": "A", "order": 2}] + [
+            {"name": f"X{i}", "order": 3 + i} for i in range(9)]
+        self.assertEqual(catalog.build_record(d)["cast"], ["A", "B", "X0", "X1", "X2"])
+        d["credits"] = {}
+        self.assertEqual(catalog.build_record(d)["cast"], [])
+
+    def test_clean_network(self):
+        c = catalog.clean_network
+        self.assertEqual(c("Hallmark Channel"), "Hallmark Channel")
+        self.assertEqual(c("ION Television"), "ION")
+        self.assertEqual(c("UpTV"), "UPtv")
+        self.assertEqual(c("PBS (duration: 55:10)"), "PBS")
+        self.assertEqual(c("Aired as part of the Hallmark Hall of Fa"), "Hallmark Hall of Fame")
+        self.assertEqual(c("Amazon Prime, https://www.amazon.com/gp/"), "Prime Video")
+        self.assertEqual(c("TV One"), "TV One")
+        for junk in ("Source: Facebook", "video premiere", "Final Release", "English Version 2021",
+                     "Philadelphia, Pennsylvania broadcast reg", "", None):
+            self.assertIsNone(c(junk), junk)
+

@@ -297,6 +297,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     <div class="acts"><a class="btn" href="#watch" data-track="watch-jump" data-movie="{e(m["id"])}">{e(watch_cta(m, today or seasons.today_us()))}</a>{trailer}{'<a class="btn ghost" href="#drinking-game">🍻 Drinking game</a>' if game else ""}</div>
     <p class="overview">{e(m["overview"])}</p>
     {f'<p class="muted">{e(" · ".join(x for x in (("Directed by " + m["director"]) if m.get("director") else "", tags_mod.RELEASE_LABELS.get(m.get("release") or "", "")) if x))}</p>' if m.get("director") or m.get("release") else ""}
+    {f'<p class="muted">Starring {e(", ".join(m["cast"][:4]))}</p>' if m.get("cast") else ""}
     {f'<p class="muted">{e(home)}</p>' if (home := home_premiere_sentence(m)) else ""}
     {f'<p class="muted">{e(advisory_line(m))}</p>' if m.get("advisories") else ""}
     <div class="tags">{tags}</div>
@@ -318,6 +319,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
           "duration": f"PT{mins // 60}H{mins % 60}M" if mins else None, "contentRating": m.get("certification"),
           "inLanguage": m.get("lang"),
           "director": {"@type": "Person", "name": m["director"]} if m.get("director") else None,
+          "actor": [{"@type": "Person", "name": n} for n in m["cast"][:5]] if m.get("cast") else None,
           "sameAs": f"https://www.imdb.com/title/{m['imdb_id']}/" if m.get("imdb_id") else None}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "North Pole Picks", "item": f"{BASE_URL}/"},

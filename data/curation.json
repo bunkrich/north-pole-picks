@@ -311,7 +311,8 @@
   1604850,
   1861780,
   67629,
-  491174
+  491174,
+  1799527
  ],
  "exclude_why": {
   "_about": "Why each exclude is there: 'Title (year): reason'. Every exclude needs one; the hidden page /removed/ lists them all.",
@@ -352,7 +353,8 @@
   "1604850": "Another Merry Deranged Holy Unhinged Christmas Affair (2025): an amateur upload with no release information (Brent, Dec 8 2026: remove non-movies)",
   "1861780": "ABOT:A Christmas special film (2026): an amateur upload with no release information (Brent, Dec 8 2026: remove non-movies)",
   "67629": "Holiday Fire (2008): a fireplace video with holiday carols, not a movie (Brent, Dec 8 2026: remove non-movies)",
-  "491174": "The Chrisley Knows Best Holiday Special (2017): an episode of the reality series, not a movie (Brent, Dec 8 2026: remove non-movies)"
+  "491174": "The Chrisley Knows Best Holiday Special (2017): an episode of the reality series, not a movie (Brent, Dec 8 2026: remove non-movies)",
+  "1799527": "Love on the Christmas List (2026): a duplicate TMDB entry for the same Lifetime movie as 1770388 (same title, network, Dec 19 premiere and plot; this one has no cast, director or IMDb id). Found in the Dec 9 2026 audit."
  },
  "secretly_christmas": {
   "15749": "While She Was Out (2008): a thriller that happens on Christmas Eve, not about Christmas",
