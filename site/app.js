@@ -73,6 +73,11 @@
   // or tapping "Clear all" must not overwrite the services you saved (here and in the Matchmaker).
   const saveSvc = () => { try { localStorage.setItem(SAVED, [...state.svc].join(",")); } catch { /* private mode */ } };
   const jump = document.querySelector(".jump");
+  const HOLIDAY_PAGES = [[/thanksgiving|friendsgiving/i, "/thanksgiving/", "🦃 See all our Thanksgiving movies"],
+    [/hanukk?ah|chanukk?ah|menorah/i, "/hanukkah/", "🕎 See all our Hanukkah movies"]];
+  const hint = document.createElement("p");
+  hint.className = "hint"; hint.hidden = true;
+  count.after(hint);
   let rows = [];
   let prepared = [];             // rows indexed for site/search.js
   let loaded = false;
@@ -141,6 +146,12 @@
       secretGrid.parentElement.hidden = secret.length === 0;
     }
     const near = found?.fuzzy && main.length ? `Close matches for “${typed}”: ` : "";
+    // Thanksgiving and Hanukkah have their own pages: say so when someone searches for them elsewhere
+    const other = HOLIDAY_PAGES.find(([re, href]) => re.test(typed) && location.pathname !== href);
+    if (hint) {
+      hint.hidden = !other;
+      if (other) hint.innerHTML = `<a href="${other[1]}" data-track="holiday-hint">${other[2]} →</a>`;
+    }
     count.textContent = main.length ? `${near}${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}`
       : secret.length ? "Only in Secretly Christmas below." : "No movies match. Try another filter.";
     if (fshow) fshow.textContent = main.length ? `Show ${main.length.toLocaleString("en-US")} ${main.length === 1 ? "movie" : "movies"}`
@@ -176,7 +187,8 @@
     if (fcount) { fcount.textContent = picks.length; fcount.hidden = !picks.length; }
   }
 
-  const load = () => loading ??= fetch("/movies.json").then((r) => {
+  // The home page reads /movies.json; a holiday page (/thanksgiving/) reads its own catalog (data-src)
+  const load = () => loading ??= fetch(grid.dataset.src || "/movies.json").then((r) => {
     if (!r.ok) throw new Error("Catalog request failed");
     return r.json();
   }).then((data) => {

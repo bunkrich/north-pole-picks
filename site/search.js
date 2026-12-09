@@ -22,7 +22,7 @@
   // Words that name a filter. A query word that is one of these also matches movies with that category or service.
   // Keys must stay in step with npp/layout.py VIBE_ROWS and SERVICES.
   const TAGS = {
-    hallmark: ["v:hallmark", "s:hallmarkplus"], lifetime: ["v:lifetime"], gaf: ["v:gaf"], netflix: ["v:netflix-original", "s:netflix"],
+    hallmark: ["v:hallmark", "s:hallmark-plus"], philo: ["s:philo"], fubo: ["s:fubo"], lifetime: ["v:lifetime"], gaf: ["v:gaf"], netflix: ["v:netflix-original", "s:netflix"],
     disney: ["s:disney"], hulu: ["s:hulu"], prime: ["s:prime"], amazon: ["s:prime"], max: ["s:max"], hbo: ["s:max"],
     peacock: ["s:peacock"], paramount: ["s:paramount"], amc: ["s:amc"], free: ["s:free"],
     comedy: ["v:comedy"], comedies: ["v:comedy"], funny: ["v:comedy"], romance: ["v:romance"], romantic: ["v:romance"],
@@ -60,8 +60,7 @@
   }
 
   const startsAny = (words, v) => words.some((w) => w.startsWith(v));
-  const hasTag = (row, tags) => tags.some((x) => x[0] === "v" ? row.r.v.includes(x.slice(2)) : (row.r.w || []).includes(x.slice(2))
-    || (x === "s:hallmarkplus" && /hallmark/i.test(row.r.o || "")));
+  const hasTag = (row, tags) => tags.some((x) => x[0] === "v" ? row.r.v.includes(x.slice(2)) : (row.r.w || []).includes(x.slice(2)));
 
   // How a row matches one query word: "title" | "other" | "cast" | "tag" | "year" | null
   function matchWord(row, t, fuzzy) {

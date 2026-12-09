@@ -39,6 +39,25 @@ def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
 
 def index_page(movies: list[dict], updated: str, today: date | None = None) -> str:
     # Discovery first: the home page opens on what's popular; "Picks Score" is one of the sort options.
+    main = [m for m in movies if not m.get("secretly")]
+    hero = f"""<h1>Every Christmas movie, ranked.</h1>
+  <p>{len(main):,} movies, one Picks Score, and where to stream each one in the US. Updated {e(updated)}.</p>
+  <a class="cta" href="/match/" data-track="match-cta"><span class="cta-q">Not sure what to watch? </span><b>Take the Matchmaker quiz</b> ›</a>"""
+    site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "North Pole Picks", "url": f"{BASE_URL}/",
+               "description": "Every Christmas movie, one score, and where to watch it."}
+    return browse_page(
+        movies, path="/", hero=hero, strip=new_strip(movies, today or seasons.today_us()), footer=browse_links(movies),
+        title="North Pole Picks: Best Christmas Movies + Where to Stream",
+        desc=(f"All {len(main)} Christmas movies ranked by one score from audiences and critics, with where to stream "
+              "each in the US: Netflix, Prime Video, Hulu, Disney+ and more."),
+        list_name="Best Christmas movies", extra_ld=[site_ld])
+
+
+def browse_page(movies: list[dict], *, path: str, hero: str, title: str, desc: str, list_name: str,
+                strip: str = "", footer: str = "", data_src: str = "/movies.json", noun: str = "movies",
+                extra_ld: list[dict] | None = None) -> str:
+    """The search + filters + grid page: the home page, and each holiday's page (/thanksgiving/, /hanukkah/).
+    Only the filters some movie on the page has are offered. app.js reads the catalog from data-src."""
     main = sorted((m for m in movies if not m.get("secretly")), key=hot, reverse=True)
     secret = sorted((m for m in movies if m.get("secretly")), key=hot, reverse=True)
     present = {v for m in movies for v in m["vibes"]}
@@ -68,15 +87,18 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
                  f'{vibe_pills(VIBE_ROWS[2][1])}</div>'),
     ])
     quick = vibe_pills(QUICK_PICKS)
+    secret_cards = "".join(card(m) for m in secret)
+    secret_html = ('<section id="secretly" class="wrap secretly">\n  <h2>🎁 Secretly Christmas</h2>\n'
+                   '  <p class="muted">Great movies that happen at Christmas but aren\'t really about it. Yes, Die Hard is here. '
+                   'Argue amongst yourselves.</p>\n'
+                   f'  <div class="grid" id="grid-secretly">{secret_cards}</div>\n</section>') if secret else ""
     body = f"""<main>
 <section class="hero wrap">
-  <h1>Every Christmas movie, ranked.</h1>
-  <p>{len(main):,} movies, one Picks Score, and where to stream each one in the US. Updated {e(updated)}.</p>
-  <a class="cta" href="/match/" data-track="match-cta"><span class="cta-q">Not sure what to watch? </span><b>Take the Matchmaker quiz</b> ›</a>
+  {hero}
 </section>
 <section id="browse" class="wrap finder">
   <div class="fbar">
-    <input id="q" type="search" placeholder="Search {len(main):,} movies" aria-label="Search movies" autocomplete="off">
+    <input id="q" type="search" placeholder="Search {len(main):,} {e(noun)}" aria-label="Search movies" autocomplete="off">
     <button class="fbtn ftoggle" id="ftoggle" type="button" aria-expanded="false" aria-controls="fpanel">{SLIDERS_ICON}Filters<span class="n" id="fcount" hidden></span></button>
     <div class="fpanel" id="fpanel" aria-label="Filters">
       <div class="fhead"><h2>Filters</h2><button class="linkbtn" type="button" data-clear>Clear all</button>
@@ -92,25 +114,17 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
     <div class="pills vibes" role="group" aria-labelledby="quick-label">{quick}</div></div>
   <div class="active" id="active" aria-label="Filters in use" hidden></div>
 </section>
-{new_strip(movies, today or seasons.today_us())}
+{strip}
 <section class="wrap results" aria-label="Movies">
   <div class="countrow"><p class="count" id="count" aria-live="polite">{len(main):,} movies</p>
   {f'<a class="jump" href="#secretly" data-track="jump-secretly">🎁 Secretly Christmas ({len(secret)}) ↓</a>' if secret else ""}
 </div>
-  <div class="grid" id="grid" data-total="{len(main)}" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
+  <div class="grid" id="grid" data-src="{e(data_src)}" data-total="{len(main)}" data-svc-labels="{e(json.dumps(SERVICE_LABELS))}">{"".join(card(m) for m in main[:SSR_CARDS])}</div>
   {f'<noscript><p class="muted">Showing the top {SSR_CARDS}. Turn on JavaScript to browse all {len(main)}.</p></noscript>' if len(main) > SSR_CARDS else ""}
 </section>
-<section id="secretly" class="wrap secretly">
-  <h2>🎁 Secretly Christmas</h2>
-  <p class="muted">Great movies that happen at Christmas but aren't really about it. Yes, Die Hard is here. Argue amongst yourselves.</p>
-  <div class="grid" id="grid-secretly">{"".join(card(m) for m in secret)}</div>
-</section>
-{browse_links(movies)}
+{secret_html}
+{footer}
 </main>"""
-    site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "North Pole Picks", "url": f"{BASE_URL}/",
-               "description": "Every Christmas movie, one score, and where to watch it."}
-    return page("North Pole Picks: Best Christmas Movies + Where to Stream",
-                f"All {len(main)} Christmas movies ranked by one score from audiences and critics, with where to stream "
-                "each in the US: Netflix, Prime Video, Hulu, Disney+ and more.",
-                "/", body, scripts=f'<script src="{asset("search.js")}" defer></script><script src="{asset("app.js")}" defer></script>', head=NOSCRIPT_CSS,
-                jsonld=[site_ld, item_list(main, "Best Christmas movies")])
+    return page(title, desc, path, body,
+                scripts=f'<script src="{asset("search.js")}" defer></script><script src="{asset("app.js")}" defer></script>',
+                head=NOSCRIPT_CSS, jsonld=[*(extra_ld or []), item_list(main, list_name)])

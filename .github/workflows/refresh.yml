@@ -3,6 +3,8 @@
 name: Refresh data
 on:
   schedule:
+    # Dec 9, 2026: after the Dec 8 repo re-creation GitHub never fired these schedules (0 scheduled runs);
+    # this edit re-registers them. If scheduled runs stop again, push any change to this file.
     - cron: "17 9 * 12 *"     # every day in December, 4:17 AM ET
     - cron: "17 9 * 1-11 1"   # Mondays the rest of the year
   workflow_dispatch:
@@ -51,16 +53,23 @@ jobs:
           retention-days: 7
       - name: Tests still pass on fresh data
         id: validate
+        # Per-movie data checks (tests/helpers.py drift_tolerant) don't block a refresh: they write here instead,
+        # and the next step copies them into the run log. Logic tests, the build and the benchmark still block.
+        env:
+          NPP_DATA_DRIFT_LOG: ${{ runner.temp }}/data-drift.txt
         # The tests must never write to the freshly fetched data files (until Dec 7 one test wiped
         # data/changes.json here, right before the commit): snapshot them and fail the run if they change.
         run: |
           snap="$RUNNER_TEMP/data-snapshot"; mkdir -p "$snap"
           cp data/movies.json data/runs.jsonl data/changes.json data/leaving.json "$snap"/
+          if [ -f data/holidays.json ]; then cp data/holidays.json "$snap"/; fi
           python -m unittest discover -s tests -t .
-          for f in movies.json runs.jsonl changes.json leaving.json; do
+          for f in movies.json runs.jsonl changes.json leaving.json $( [ -f data/holidays.json ] && echo holidays.json ); do
             cmp -s "data/$f" "$snap/$f" || { echo "::error::the test suite modified data/$f"; exit 1; }
           done
           python -m npp build
+      - name: Note data drift in the run log
+        run: python -m npp drift "$RUNNER_TEMP/data-drift.txt"
       - name: Commit data + run log
         id: publish
         if: success()
@@ -70,7 +79,7 @@ jobs:
           msg="data: refresh $(date -u +%Y-%m-%d) ($(python -c 'import json;print(len(json.load(open("data/movies.json"))))') movies)"
           # 1. the licensed files go to the private repo first (this also pins the new commit in data/licensed.lock),
           # 2. then the run log + lock land here, which is what makes Netlify rebuild with the new data.
-          python tools/licensed_data.py push --files movies.json changes.json leaving.json -m "$msg"
+          python tools/licensed_data.py push --files movies.json changes.json leaving.json holidays.json -m "$msg"
           git config user.name "north-pole-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/runs.jsonl data/licensed.lock
@@ -92,7 +101,7 @@ jobs:
         run: |
           if [ "${{ steps.fetch.outcome }}" = "success" ] && [ "${{ steps.validate.outcome }}" = "failure" ]; then
             # park the rejected data in the private repo for inspection (never published, pin unchanged)
-            python tools/licensed_data.py push --branch rejected --files movies.json changes.json leaving.json \
+            python tools/licensed_data.py push --branch rejected --files movies.json changes.json leaving.json holidays.json \
               -m "rejected: refresh $(date -u +%Y-%m-%dT%H:%MZ) (run ${{ github.run_id }})" || echo "::warning::could not park the rejected data"
           fi
           git checkout -- data/licensed.lock 2>/dev/null || true
@@ -143,4 +152,4 @@ jobs:
           python3 .github/scripts/discord_notify.py --site "North Pole Picks" --job "Data refresh" \
             --status "$status" --from-jsonl data/runs.jsonl --summary "{error}" \
             --field "Movies={movies}" --field "Added / removed / changed={added} / {removed} / {changed}" \
-            --field "Streaming changes={streaming_changes}" || true
+            --field "Streaming changes={streaming_changes}" --attention-if data_drift || true

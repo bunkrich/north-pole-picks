@@ -330,6 +330,28 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
     return records, stats
 
 
+def fetch_holidays(christmas: list[dict]) -> tuple[dict[str, list[dict]], dict]:
+    """Thanksgiving and Hanukkah (npp/holidays.py), after the Christmas fetch: same TMDB cache, so movies already
+    fetched cost nothing. Never raises: a failure keeps the saved data/holidays.json and says so in the run log."""
+    from . import holidays
+    try:
+        cur = load_curation()
+        tmdb = TMDB(os.environ.get("TMDB_TOKEN", "").strip(), Http(CACHE / "tmdb", ttl_seconds=20 * 3600, min_interval=0.03))
+
+        def details_of(tid: int) -> dict | None:
+            try:
+                return tmdb.details(tid)
+            except HttpError as e:
+                if e.status != 404:
+                    raise
+                return None
+        data, stats = holidays.fetch(tmdb, cur, christmas, details_of, cur["min_runtime"], date.today().year, log)
+        return data, stats | {"holidays": "ok", "holidays_tmdb_requests": tmdb.http.live_requests}
+    except Exception as e:  # noqa: BLE001 - the Christmas refresh must still publish
+        log(f"holidays: failed ({type(e).__name__}: {e}); keeping the saved data")
+        return {}, {"holidays": f"failed: {type(e).__name__}: {str(e)[:150]}"}
+
+
 FACT_FIELDS = {"year", "release_date", "certification", "premiere", "release", "title", "home_premiere"}
 
 
@@ -484,6 +506,28 @@ def mark_last_failed(error: str, new: bool = False) -> dict:
         # Nothing was logged for this run yet (it died before or during fetching): add its own line
         entry = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "status": "failed", "error": error}
         lines.append(json.dumps(entry, ensure_ascii=False))
+    RUNLOG.write_text("\n".join(lines) + "\n")
+    return entry
+
+
+def note_drift(path: Path) -> dict | None:
+    """Add the refresh's data drift to this run's log line (Refresh data workflow, after the tests passed).
+
+    path: the file the drift-tolerant tests wrote (tests/helpers.py data_expectation), one "Test.method: message"
+    line per audited value that no longer holds in the fresh TMDB data. The run still publishes; the log line gets
+    "data_drift" (which also sends the Discord card to #alerts) and a warning. Returns the updated entry, or None
+    when there was no drift.
+    """
+    found = [x.strip() for x in (path.read_text().splitlines() if path.exists() else []) if x.strip()]
+    lines = RUNLOG.read_text().splitlines() if RUNLOG.exists() else []
+    if not found or not lines:
+        return None
+    entry = json.loads(lines[-1])
+    entry["data_drift"] = found
+    entry["warnings"] = [*entry.get("warnings", []),
+                         f"{len(found)} audited value(s) changed in fresh TMDB data; published anyway. Pin the fact in "
+                         "data/curation.json or update the test (the next PR's CI fails until then)"]
+    lines[-1] = json.dumps(entry, ensure_ascii=False)
     RUNLOG.write_text("\n".join(lines) + "\n")
     return entry
 

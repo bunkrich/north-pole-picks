@@ -26,7 +26,8 @@ URL = f"https://{HOST}/changes"
 MAX_PAGES = 16          # 16 pages x 25 = up to 400 expiring movies per run; ~496 requests a month in December
 # (raised from 8 on Dec 7 2026: 8 pages (200 movies) left later dates unchecked, so pre-Christmas departures were missed)
 
-# The API's service ids for our 1-tap services (site.SERVICES keys). Subscription catalogs only:
+# The API's service ids for our big 1-tap services (site.SERVICES keys; Hallmark+, Philo and fubo aren't API catalogs).
+# Subscription catalogs only:
 # a movie leaving a rent/buy store isn't what anyone means by "leaving Netflix".
 API_SERVICES = {"netflix": "netflix", "prime": "prime", "disney": "disney", "hulu": "hulu", "hbo": "max",
                 "peacock": "peacock", "paramount": "paramount", "amc": "amc", "apple": "apple"}

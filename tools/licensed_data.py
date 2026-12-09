@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 LOCK = DATA / "licensed.lock"
 CLONE = ROOT / ".cache" / "licensed"            # .cache/ is gitignored
-FILES = ("movies.json", "changes.json", "leaving.json", "airings.json")
+FILES = ("movies.json", "changes.json", "leaving.json", "airings.json", "holidays.json")
 BOT = ("north-pole-bot", "41898282+github-actions[bot]@users.noreply.github.com")
 
 

@@ -2782,6 +2782,14 @@
   "9089": "Home for the Holidays (1995)",
   "2609": "Planes, Trains and Automobiles (1987)"
  },
+ "hanukkah": {
+  "_about": "Hand-picked Hanukkah movies for the /hanukkah/ section (npp/holidays.py), even when their summary doesn't say Hanukkah. id: Title (year)."
+ },
+ "holiday_exclude": {
+  "_about": "Movies to keep off a holiday section (npp/holidays.py), by holiday: TMDB ids.",
+  "thanksgiving": [],
+  "hanukkah": []
+ },
  "facts": {
   "_about": "Reviewed corrections for values TMDB has wrong (npp/pipeline.py apply_facts). Each needs a source. Fields: title (US title; the URL stays), year, release_date, certification, premiere {date, how, where}, release (theatrical/tv/streaming/video). A year change moves the URL: add the old one to site/_redirects.",
   "734265": {

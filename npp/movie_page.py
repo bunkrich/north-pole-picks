@@ -11,7 +11,7 @@ from .layout import (
     other_service, page, poster, public_ratings, rating_text, services, short_date, streams, theater_row, thin,
     vibe_path, with_year,
 )
-from .list_pages import LIST_VIBES
+from .list_pages import LIST_VIBES, SHELF_PATHS
 
 
 def provider_row(label: str, items: list[dict], link: str | None = None, movie: str = "") -> str:
@@ -254,6 +254,10 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
                 f'<ul class="sub">{sub}</ul>'
                 f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/about/">how it works</a></p></div>'
                 if s.get("picks") is not None else noscore)
+    # Hallmark / Lifetime / GAF: their Picks Scores are nearly all alike, so say where it stands on its own shelf
+    shelf = next(((path, n, t) for path, _label, n, t in (ranks or []) if path in SHELF_PATHS), None)
+    shelf_line = (f'<p class="shelf"><b>#{shelf[1]:,}</b> of {shelf[2]:,} {e(VIBE_LABELS[shelf[0].split("/")[2]])} movies, '
+                  f'compared with each other · <a href="{e(shelf[0])}">see the list</a></p>' if shelf else "")
     only = ('<p class="muted aonly"><span class="badge">Audience-only</span> No critics score yet, so this one is '
             'based on audience ratings alone.</p>' if s.get("audience_only") else "")
     row = lambda label, items: provider_row(label, items, p.get("link"), m["id"])
@@ -305,7 +309,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
 </article>
 <section class="wrap two">
   <div id="watch"><h2>Where to watch {e(m["title"])}</h2>{watch}</div>
-  <div class="picks-col">{scorebox}{only}{note}</div>
+  <div class="picks-col">{shelf_line}{scorebox}{only}{note}</div>
 </section>
 {research_box(m, extra, places or {}, tv_checked)}
 {rank_box(m, ranks)}
