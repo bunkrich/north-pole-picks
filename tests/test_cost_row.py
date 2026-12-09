@@ -31,3 +31,27 @@ class CostRow(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Increment(unittest.TestCase):
+    def test_second_row_for_a_session_counts_only_the_increase(self):
+        import csv
+        import tempfile
+        from pathlib import Path
+        from tools import cost_row
+        with tempfile.TemporaryDirectory() as d:
+            log = Path(d) / "cost-log.csv"
+            first = {"date": "2026-12-09", "kind": "build", "minutes": 18, "model": "m", "steps": 100, "tokens_new": 10,
+                     "tokens_reread": 1000, "tokens_written": 50, "tokens_out": 5, "cost_usd_list": "8.99",
+                     "cost_by_model": "m 8.99", "session": "s1", "note": "audit"}
+            with log.open("w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=cost_row.COLUMNS)
+                w.writeheader()
+                w.writerow(first)
+            later = first | {"minutes": 60, "steps": 250, "tokens_new": 30, "tokens_reread": 3000, "tokens_written": 80,
+                             "tokens_out": 12, "cost_usd_list": "20.50", "note": "follow-up"}
+            r = cost_row.increment(later, log)
+            self.assertEqual((r["minutes"], r["steps"], r["tokens_new"], r["tokens_out"], r["cost_usd_list"]),
+                             (42, 150, 20, 7, "11.51"))
+            self.assertIn("session total $20.50", r["note"])
+            self.assertEqual(cost_row.increment(later | {"session": "other"}, log)["cost_usd_list"], "20.50")
