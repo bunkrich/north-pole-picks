@@ -69,7 +69,7 @@ or with facts about the movie that are well established. A wrong tag costs us mo
 
 | id | Shown as | Means |
 |---|---|---|
-| hallmark | Hallmark | Premiered on Hallmark Channel / Hallmark Movies & Mysteries / Hallmark+ |
+| hallmark | Hallmark | Premiered on Hallmark Channel / Hallmark Movies & Mysteries / Hallmark+, or is a Hallmark Hall of Fame presentation (those count even when they aired on CBS, ABC or NBC) |
 | lifetime | Lifetime | Premiered on Lifetime |
 | gaf | Great American Family | Premiered on Great American Family / Great American Media |
 | netflix-original | Netflix originals | Premiered on Netflix in the US |
@@ -98,7 +98,7 @@ or `unknown`. Flag it in `reason` if it's wrong.
 | santa | Santa | A Santa figure drives the story (see rule 2) |
 | carol | A Christmas Carol | An adaptation or retelling of A Christmas Carol |
 | small-town | Small town | Set in a small town that matters to the story |
-| royal | Royal romance | A romance with a royal (prince, princess, king, queen). Must be a romance. Dukes and lords aren't counted today; ask in your summary if you think they should be |
+| royal | Royal romance | A romance with a royal (prince, princess, king, queen). Must be a romance. Titled nobility counts too: dukes, duchesses, earls, lords (Brent, Dec 10). Someone only mistaken for a noble doesn't |
 | fake-dating | Fake dating | Characters pretend to be a couple or married |
 | swap | Swaps & switches | Life swaps, body swaps, switched identities, look-alikes trading places |
 | time-loop | Time loops & time travel | Repeating a day, or travelling through time in either direction |
@@ -110,7 +110,7 @@ or `unknown`. Flag it in `reason` if it's wrong.
 | faith | Faith & Nativity | The Nativity, or a story centered on Christian faith |
 | hanukkah | Hanukkah & interfaith | Hanukkah or an interfaith Christmas/Hanukkah family is part of the story |
 | lgbtq | LGBTQ+ | A lead character is LGBTQ+, or a same-sex romance is central. A side character doesn't count |
-| black-leads | Black leads | The lead (or both leads of a two-hander) is Black |
+| black-leads | Black leads | The lead is Black; in a two-hander romance one Black lead is enough, even with a white co-lead (Brent, Dec 10) |
 | latino-leads | Latino leads | The lead (or both leads) is Latino/Latina |
 
 ## What to look for (where real errors tend to hide)
