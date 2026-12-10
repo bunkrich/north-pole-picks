@@ -1561,7 +1561,9 @@
   ],
   "1716604": [
    "black-leads",
-   "family"
+   "family",
+   "stop-motion",
+   "musical"
   ],
   "62238": [
    "black-leads"
@@ -1639,7 +1641,8 @@
    "concert"
   ],
   "1801852": [
-   "-concert"
+   "-concert",
+   "musical"
   ],
   "306685": [
    "-concert"
@@ -1864,7 +1867,8 @@
   ],
   "646732": [
    "comedy",
-   "romance"
+   "romance",
+   "black-leads"
   ],
   "1020182": [
    "-romance"
@@ -2295,7 +2299,8 @@
   ],
   "1559980": [
    "faith",
-   "black-leads"
+   "black-leads",
+   "musical"
   ],
   "355547": [
    "faith",
@@ -2952,6 +2957,15 @@
   ],
   "1567605": [
    "drama"
+  ],
+  "1427833": [
+   "-animated"
+  ],
+  "22081": [
+   "-snowed-in"
+  ],
+  "50332": [
+   "romance"
   ]
  },
  "thanksgiving": {
