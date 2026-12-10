@@ -1,0 +1,154 @@
+tmdb_id,title,year,change,proposed_by,verdict,why
+802217,8-Bit Christmas,2021,+kids,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1064137,A Biltmore Christmas,2023,-time-loop,ChatGPT+Gemini,rejected,"Tag is ""Time loops & time travel"": time travel belongs"
+47257,A Christmas Carol,1997,+musical,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+673737,A Christmas Gift from Bob,2020,-dogs,ChatGPT+Gemini,rejected,"Tag is ""Dogs & pets"": cats count"
+673737,A Christmas Gift from Bob,2020,-theatrical,Gemini,rejected,TMDB lists a dated US theatrical release
+42854,A Christmas Proposal,2008,+lifetime,Gemini,not applied,Judgement call or couldn't verify; left as is
+850,A Christmas Story,1983,-santa,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+36494,A Different Kind of Christmas,1996,-santa,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+13246,A Garfield Christmas,1987,-dogs,Gemini,rejected,Odie is a dog and a main character
+1602653,A Grand Biltmore Christmas,2026,-time-loop,ChatGPT+Gemini,rejected,"Tag is ""Time loops & time travel"": time travel belongs"
+1427833,A Mouse Hunt for Christmas,2025,-animated,Gemini,applied,Live-action film with CG mice (TMDB keyword: cgi-live action hybrid)
+27190,A Muppets Christmas: Letters to Santa,2008,+magic,ChatGPT,rejected,Brent Dec 10: Fantasy/Magic follows TMDB genre
+50652,A Nanny for Christmas,2010,-lifetime,Gemini,rejected,"Our premiere data: Lifetime, Nov 23 2010"
+1716604,A Proud Family Wizmas,2026,+musical,Gemini,applied,Six original songs by Kurt Farquhar; soundtrack released
+1716604,A Proud Family Wizmas,2026,+stop-motion,Gemini,applied,Stop-motion by HouseSpecial (Disney); the Dec 10 rejection was wrong
+1197662,A Sudden Case of Christmas,2024,-theatrical,Gemini,rejected,TMDB lists a dated US theatrical release
+1599329,All for Christmas,2026,+netflix-original,Gemini,not applied,Streams on Netflix but original vs licensed not confirmed
+1786829,An Unexpected Christmas Plan,2026,+comedy,Gemini,not applied,Judgement call or couldn't verify; left as is
+461928,Anna and the Apocalypse,2018,-magic,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+10147,Bad Santa,2003,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+338964,Bad Santa 2,2016,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+13459,Barbie in 'A Christmas Carol',2008,+magic,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+13459,Barbie in 'A Christmas Carol',2008,+musical,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+22081,Blizzard,2003,+magic,ChatGPT,same as Dec 10,Dec 10 verdict: question for Brent
+22081,Blizzard,2003,-snowed-in,Gemini,applied,"Blizzard is the reindeer; matched the title word, no storm in the plot"
+22081,Blizzard,2003,-theatrical,Gemini,rejected,TMDB lists a dated US theatrical release
+29381,Caged,1950,+crime,ChatGPT,same as Dec 10,Dec 10 verdict: not applied
+29381,Caged,1950,+grown-ups,ChatGPT,same as Dec 10,Dec 10 verdict: rejected
+17007,Call Me Claus,2001,+black-leads,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+768509,Captain Underpants Mega Blissmas,2020,+santa,Gemini,rejected,Brent Dec 10: Santa stays broad (any Santa figure who drives the story)
+768509,Captain Underpants Mega Blissmas,2020,-time-loop,ChatGPT+Gemini,rejected,"Tag is ""Time loops & time travel"": time travel belongs"
+13610,Christmas Cottage,2008,+true-story,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1799512,Christmas Everyday: Married and Bright,2026,+black-leads,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1799512,Christmas Everyday: Married and Bright,2026,+sequel,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+27230,Christmas Evil,1980,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+550025,Christmas in Evergreen: Letters to Santa,2018,+sequel,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+550025,Christmas in Evergreen: Letters to Santa,2018,-santa,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+630921,Christmas in Evergreen: Tidings of Joy,2019,+sequel,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+14094,Christmas in Wonderland,2007,+family,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+14094,Christmas in Wonderland,2007,+kids,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: not applied
+14094,Christmas in Wonderland,2007,-santa,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+1097870,Dear Santa,2024,-santa,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+46959,Dial Code Santa Claus,1990,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+46959,Dial Code Santa Claus,1990,-theatrical,Gemini,rejected,First US release was a 2018 theatrical restoration run
+747349,Dolly Parton's Christmas on the Square,2020,+magic,ChatGPT,same as Dec 10,Dec 10 verdict: question for Brent
+1697911,Drummer Boy,2026,+drama,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1697911,Drummer Boy,2026,+faith,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1567605,Ebenezer,2026,+drama,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1567605,Ebenezer,2026,+spooky,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: not applied
+1567605,Ebenezer,2026,+thriller,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1567605,Ebenezer,2026,-comedy,Gemini,not applied,Judgement call or couldn't verify; left as is
+59191,Eloise at Christmastime,2003,+romance,ChatGPT,same as Dec 10,Dec 10 verdict: rejected
+320004,Endless Night,2015,+history,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+320004,Endless Night,2015,+international,Gemini,rejected,"Tag is ""Non-English"": original language is English"
+320004,Endless Night,2015,-santa,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1827764,Family Guy The Peter Clause,2026,+grown-ups,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1827764,Family Guy The Peter Clause,2026,-santa,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+1801852,Fraggle Rock: A Holiday Gift,2026,+musical,Gemini,applied,Apple TV+ musical special; TMDB genre Music
+28042,Frosty Returns,1992,+magic,ChatGPT,same as Dec 10,Dec 10 verdict: question for Brent
+13675,Frosty the Snowman,1969,+magic,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+13675,Frosty the Snowman,1969,-musical,Gemini,same as Dec 10,Dec 10 verdict: rejected
+1189198,Genie,2023,+black-leads,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+646732,Ghosting: The Spirit of Christmas,2019,+black-leads,Gemini,applied,Aisha Dee and Kendrick Sampson lead
+646732,Ghosting: The Spirit of Christmas,2019,+lgbtq,Gemini,not applied,Judgement call or couldn't verify; left as is
+646732,Ghosting: The Spirit of Christmas,2019,+tearjerker,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+51531,Grandma Got Run Over by a Reindeer,2000,+musical,Gemini,not applied,Judgement call or couldn't verify; left as is
+1551025,Guarding Stars,2026,+fake-dating,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1551025,Guarding Stars,2026,-western,Gemini,rejected,"Tag is ""Westerns & ranches"": ranch setting counts"
+8871,How the Grinch Stole Christmas,2000,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+13377,How the Grinch Stole Christmas!,1966,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+1053110,I Believe in Santa,2022,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+36427,I Saw Mommy Kissing Santa Claus,2002,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+40154,In the Bleak Midwinter,1995,-lgbtq,Gemini,not applied,Judgement call or couldn't verify; left as is
+23998,"It's Christmastime Again, Charlie Brown",1992,-sequel,Gemini,not applied,Judgement call or couldn't verify; left as is
+13352,It's a Very Merry Muppet Christmas Movie,2002,+magic,ChatGPT,same as Dec 10,Dec 10 verdict: question for Brent
+26538,Jack Frost,1979,+musical,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+9279,Jingle All the Way,1996,-santa,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+289728,Jingle All the Way 2,2014,-santa,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+622855,Jingle Jangle: A Christmas Journey,2020,+adventure,ChatGPT,same as Dec 10,Dec 10 verdict: not applied
+1260649,Jumanji: Open World,2026,+action,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1260649,Jumanji: Open World,2026,-cozy,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1260649,Jumanji: Open World,2026,-theatrical,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: rejected
+50393,Kung Fu Panda Holiday,2010,-magic,Gemini,rejected,Brent Dec 10: Fantasy/Magic follows TMDB genre
+732670,LEGO Star Wars Holiday Special,2020,-time-loop,ChatGPT+Gemini,rejected,"Tag is ""Time loops & time travel"": time travel belongs"
+4837,La Collectionneuse,1967,+grown-ups,ChatGPT,same as Dec 10,Dec 10 verdict: not applied
+549053,Last Christmas,2019,-lgbtq,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+333348,Love the Coopers,2015,-snowed-in,Gemini,same as Dec 10,Dec 10 verdict: not applied
+26032,Make the Yuletide Gay,2009,-theatrical,Gemini,rejected,TMDB lists a dated US theatrical release
+1578488,Merry Christmas Aubrey Flint,2026,+drama,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1578488,Merry Christmas Aubrey Flint,2026,+family,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+864390,Mickey and Minnie Wish Upon a Christmas,2021,+magic,ChatGPT,same as Dec 10,Dec 10 verdict: question for Brent
+1715686,Mickey's Home Alone,2026,+musical,Gemini,not applied,Judgement call or couldn't verify; left as is
+25396,My Little Pony: A Very Minty Christmas,2005,+family,ChatGPT,same as Dec 10,Dec 10 verdict: not applied
+25396,My Little Pony: A Very Minty Christmas,2005,-santa,Gemini,rejected,Brent Dec 10: Santa stays broad (any Santa figure who drives the story)
+1441563,My Secret Santa,2025,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+49522,Nativity!,2009,+kids,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+49522,Nativity!,2009,+musical,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+26537,"Nestor, the Long-Eared Christmas Donkey",1977,+faith,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+877004,"Next Stop, Christmas",2021,-time-loop,ChatGPT+Gemini,rejected,"Tag is ""Time loops & time travel"": time travel belongs"
+25741,Niko and the Way to the Stars,2008,-theatrical,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+339543,Northpole: Open for Christmas,2015,+sequel,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+43236,Peyton Place,1957,-cozy,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+24951,Prancer,1989,-santa,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+30059,Rudolph's Shiny New Year,1976,+sequel,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+26847,Santa Baby,2006,+romance,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+14645,Santa Claus Is a Stinker,1982,-theatrical,Gemini,rejected,TMDB lists a dated US theatrical release
+31388,Santa with Muscles,1996,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+51450,Santa's Apprentice,2010,-theatrical,Gemini,same as Dec 10,Dec 10 verdict: not applied
+238302,Saving Santa,2013,-time-loop,Gemini,rejected,"Tag is ""Time loops & time travel"": time travel belongs"
+801937,"Silent Night, Deadly Night",2025,-santa,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+27414,"Silent Night, Deadly Night",1984,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+42709,"Silent Night, Deadly Night III: Better Watch Out!",1989,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+50719,"Silent Night, Deadly Night Part 2",1987,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+576920,Silver Skates,2020,-netflix-original,Gemini,rejected,First US release was Netflix; tag follows the US premiere
+1780407,Snoopy Presents: 12 Days of Snoopy,2026,-santa,Gemini,rejected,Brent Dec 10: Santa stays broad (any Santa figure who drives the story)
+50332,Snow,2004,+romance,ChatGPT,applied,Nick and zookeeper Buttercup romance is central
+14059,Snow Buddies,2008,-theatrical,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+716612,Spencer,2021,+royal,Gemini,rejected,"Tag is ""Royal romance"": needs a romance"
+65496,Student Services,2010,-theatrical,Gemini,rejected,TMDB lists a dated US theatrical release
+1034541,Terrifier 3,2024,-santa,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+15964,The Christmas Miracle of Jonathan Toomey,2007,+drama,ChatGPT,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1757174,The Christmas Switch,2026,+lgbtq,Gemini,not applied,Not verified: no source found for a central LGBTQ story
+96434,The Christmas Tango,2011,+lgbtq,Gemini,not applied,Judgement call or couldn't verify; left as is
+1472813,The Diary of a Chambermaid,2026,-theatrical,Gemini,not applied,French theatrical date is Apr 2027; see note on future releases
+36865,The Disappearance of Haruhi Suzumiya,2010,-time-loop,ChatGPT+Gemini,rejected,"Tag is ""Time loops & time travel"": time travel belongs"
+52268,The Dog Who Saved Christmas Vacation,2010,+kids,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: not applied
+52268,The Dog Who Saved Christmas Vacation,2010,+sequel,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+367538,The Flight Before Christmas,2015,+romance,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+27296,The Gingerdead Man,2005,-theatrical,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1559980,The Gospel of Christmas,2026,+black-leads,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+1559980,The Gospel of Christmas,2026,+musical,Gemini,applied,"Netflix calls it a musical drama; gospel singers lead, Kirk Franklin songs"
+524247,The Intruder,2019,+black-leads,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+611207,The Knight Before Christmas,2019,-time-loop,ChatGPT+Gemini,rejected,"Tag is ""Time loops & time travel"": time travel belongs"
+27933,The Legend of Frosty the Snowman,2005,+magic,ChatGPT,same as Dec 10,Dec 10 verdict: question for Brent
+24512,The Lemon Drop Kid,1951,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+48880,The Life and Adventures of Santa Claus,1985,+magic,ChatGPT,same as Dec 10,Dec 10 verdict: question for Brent
+48880,The Life and Adventures of Santa Claus,1985,+musical,ChatGPT,same as Dec 10,Dec 10 verdict: not applied
+2447,The Nativity Story,2006,+history,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+296100,The Night Before,2015,-hanukkah,Gemini,same as Dec 10,Dec 10 verdict: not applied
+26990,The Perfect Holiday,2007,-santa,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+1399914,The Simpsons: O C'mon All Ye Faithful,2024,-santa,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+1773286,The Snowflake Effect,2026,+magic,ChatGPT,same as Dec 10,Dec 10 verdict: question for Brent
+8128,The Sorcerer's Apprentice,1978,-kids,Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+355547,The Star,2017,-magic,Gemini,rejected,Brent Dec 10: Fantasy/Magic follows TMDB genre
+46044,The Stingiest Man in Town,1978,+musical,ChatGPT+Gemini,already done,Fixed in PR #29/#31 (they audited the pre-fix list)
+71887,The Ultimate Christmas Present,2000,+magic,ChatGPT,same as Dec 10,Dec 10 verdict: question for Brent
+956920,There's Something in the Barn,2023,+international,ChatGPT,rejected,"Tag is ""Non-English"": original language is English"
+956920,There's Something in the Barn,2023,-theatrical,Gemini,rejected,TMDB lists a dated US theatrical release
+5677,Trancers,1984,-time-loop,ChatGPT+Gemini,rejected,"Tag is ""Time loops & time travel"": time travel belongs"
+1050266,Who Killed Santa? A Murderville Murder Mystery,2022,-santa,ChatGPT+Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+13706,Winnie the Pooh: A Very Merry Pooh Year,2002,-santa,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+49245,Yogi Bear's All-Star Comedy Christmas Caper,1982,-santa,Gemini,same as Dec 10,Dec 10 verdict: question for Brent
+45851,Yogi's First Christmas,1980,+musical,Gemini,not applied,Judgement call or couldn't verify; left as is
