@@ -1,0 +1,145 @@
+tmdb_id,title,year,change,proposed_by,verdict,why
+852590,1000 Miles From Christmas,2021,+date-night,Gemini,not applied,Judgement call or couldn't verify; left as is
+852590,1000 Miles From Christmas,2021,+grown-ups,Gemini,not applied,Judgement call or couldn't verify; left as is
+852590,1000 Miles From Christmas,2021,-cozy,Gemini,not applied,Judgement call or couldn't verify; left as is
+852590,1000 Miles From Christmas,2021,-family,Gemini,not applied,Judgement call or couldn't verify; left as is
+479606,A Bramble House Christmas,2017,+romance,ChatGPT+Gemini+Claude,applied,"The central relationship between the nurse Willa and Finn is a developing romance, and the distributor classifies the film as romance."
+1231623,A Christmas Castle Proposal: A Royal in Paradise 2,2024,+gaf,ChatGPT+Gemini,applied,GAF premiere Oct 26 2024 (GAF press release)
+987919,A Christmas Mystery,2022,-santa,Gemini,not applied,Judgement call or couldn't verify; left as is
+890757,A Christmas Proposal,2021,+comedy,Gemini,not applied,Judgement call or couldn't verify; left as is
+890757,A Christmas Proposal,2021,+drama,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+890757,A Christmas Proposal,2021,+latino-leads,ChatGPT+Gemini+Claude,applied,CBS's original movie centers on Latino leads Maria and Julian played by Jessica Camacho and Adam Rodriguez and is a romantic drama.
+370071,A Christmas Star,2015,-theatrical,Gemini,not applied,Judgement call or couldn't verify; left as is
+428260,A Christmas in Vermont,2016,-date-night,ChatGPT+Gemini+Claude,applied,Our Dec 7 hand-add predates the Dec 8 rule that keeps TV romances off Date night
+877828,A Dickens of a Holiday!,2021,-carol,ChatGPT+Gemini,applied,Characters stage the play; not a retelling
+146712,A Fairly Odd Christmas,2012,+comedy,Gemini,applied,"Nickelodeon Christmas comedy film and direct sequel to A Fairly Odd Movie: Grow Up, Timmy Turner! (2011)."
+146712,A Fairly Odd Christmas,2012,+sequel,Gemini,applied,"Nickelodeon Christmas comedy film and direct sequel to A Fairly Odd Movie: Grow Up, Timmy Turner! (2011)."
+746051,"A Godwink Christmas: Second Chance, First Love",2020,+true-story,Gemini,not applied,Judgement call or couldn't verify; left as is
+1535221,A Grand Ole Opry Christmas,2025,+time-loop,ChatGPT+Gemini,applied,"The Opry's official synopsis states that Gentry is transported back in time, satisfying the time-travel definition."
+996767,A Holiday Spectacular,2022,+history,ChatGPT,not applied,History is war/period films by TMDB genre; a 1950s setting alone left as is
+1145635,A Merry Scottish Christmas,2023,-royal,ChatGPT+Gemini,question,Question for Brent: do dukes and other nobility count as Royal romance?
+739518,A New York Christmas Wedding,2020,+black-leads,Gemini,applied,"first_us_release is tv but should be streaming (Netflix premiere Nov 5, 2020); rated TV-MA on Netflix (grown-ups), streaming romance (date-night), and"
+739518,A New York Christmas Wedding,2020,+date-night,Gemini,not applied,Judgement call or couldn't verify; left as is
+739518,A New York Christmas Wedding,2020,+grown-ups,Gemini,not applied,Judgement call or couldn't verify; left as is
+739518,A New York Christmas Wedding,2020,release?,Claude,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+1180747,A Not So Royal Christmas,2023,-royal,ChatGPT+Gemini,applied,Groundskeeper posing as a count; no royal
+1142780,A Royal Date for Christmas,2023,-royal,Gemini,question,Question for Brent: do dukes and other nobility count as Royal romance?
+1695819,A Royal Stables Christmas,2026,+western,Gemini,not applied,Judgement call or couldn't verify; left as is
+146405,A Season for Miracles,1999,-hallmark,ChatGPT+Claude,question,"Question for Brent: Hallmark Hall of Fame on CBS/ABC (Gemini tagged these Hallmark on Dec 7, PR 68)"
+215963,A Sesame Street Christmas Carol,2006,+musical,Gemini,not applied,Judgement call or couldn't verify; left as is
+535809,A Shoe Addict's Christmas,2018,+carol,Gemini,applied,"A guardian angel takes Noelle to visit Christmases of past, present, and future, making it a retelling of A Christmas Carol."
+652786,A Very British Christmas,2019,+snowed-in,Gemini,not applied,Judgement call or couldn't verify; left as is
+748890,A Very Country Christmas Homecoming,2020,+sequel,ChatGPT+Gemini+Claude,applied,The UPtv film continues Zane and Jeannette's story after their honeymoon in the earlier Very Country Christmas films.
+238749,A Very Merry Mix-Up,2013,-swap,ChatGPT,applied,Wrong family by mistake; nobody swaps
+550651,A Very Nutty Christmas,2018,+romance,Gemini+Claude,applied,Lifetime holiday romance centered on baker Kate falling in love with a nutcracker come to life.
+551863,A Veteran's Christmas,2018,+romance,ChatGPT+Gemini+Claude,applied,A broken-down Jeep strands Grace in a small town where a local judge helps her and becomes her love interest.
+551863,A Veteran's Christmas,2018,+small-town,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+551863,A Veteran's Christmas,2018,+snowed-in,ChatGPT+Gemini,applied,A broken-down Jeep strands Grace in a small town where a local judge helps her and becomes her love interest.
+1570327,A Wild West Christmas,2025,+western,Gemini,not applied,Judgement call or couldn't verify; left as is
+656561,Alien Xmas,2020,+santa,Gemini,applied,Set at the North Pole in Christmas Town where Santa and his sleigh drive the story and finale.
+235887,All American Christmas Carol,2013,+grown-ups,Gemini,not applied,Judgement call or couldn't verify; left as is
+512474,All the Creatures Were Stirring,2018,+comedy,Gemini,not applied,Judgement call or couldn't verify; left as is
+427561,An American Girl Story: Maryellen 1955 - Extraordinary Christmas,2016,+history,ChatGPT+Gemini,not applied,History is war/period films by TMDB genre; a 1950s setting alone left as is
+874124,An Unexpected Christmas,2021,+fake-dating,Gemini,applied,"Jamie convinces his ex-girlfriend Emily to pretend they are still a couple for his family over Christmas, meeting fake-dating."
+630920,Angel Falls: A Novel Holiday,2019,+sequel,ChatGPT+Gemini+Claude,applied,Hallmark describes this movie as a follow-up to Christmas in Angel Falls.
+505063,Await Further Instructions,2018,+scifi,Gemini,applied,"Sci-fi horror film about a family trapped on Christmas by a mysterious black membrane sending instructions through their TV, meeting the scifi definit"
+299590,Best Christmas Party Ever,2014,+romance,Gemini+Claude,applied,"Hallmark romantic comedy centered on the romance between rival party planners Jennie and Nick, meeting the romance definition."
+78059,Call Me Mrs. Miracle,2010,+sequel,ChatGPT+Gemini,applied,Call Me Mrs. Miracle is a follow-up to the earlier Debbie Macomber's Mrs. Miracle television movie.
+475833,Christmas Encore,2017,-carol,ChatGPT,applied,Heroine stars in the play; not a retelling
+734278,Christmas Unwrapped,2020,+black-leads,Gemini,question,Question for Brent: one Black lead with a white co-lead
+733032,Christmas Waltz,2020,-wedding,Gemini,not applied,Judgement call or couldn't verify; left as is
+483548,Christmas in Angel Falls,2017,+romance,Gemini+Claude,applied,Hallmark Movies & Mysteries romance in which guardian angel Gabby falls for fire chief Jack while restoring the small town of Angel Falls.
+483548,Christmas in Angel Falls,2017,+small-town,Gemini,not applied,Judgement call or couldn't verify; left as is
+240820,Christmas in Conway,2013,-hallmark,ChatGPT+Claude,question,"Question for Brent: Hallmark Hall of Fame on CBS/ABC (Gemini tagged these Hallmark on Dec 7, PR 68)"
+240820,Christmas in Conway,2013,-wedding,ChatGPT+Gemini,applied,"Couple already married; ""wedding proposal"" is a flashback"
+746047,Christmas in Evergreen: Bells Are Ringing,2020,+black-leads,Gemini,applied,"Both romantic leads (Rukiya Bernard as Hannah and Antonio Cayonne as Elliot) are Black, meeting black-leads."
+358876,Christmas in Palm Springs,2014,+romance,Gemini,not applied,Judgement call or couldn't verify; left as is
+485612,Christmas in the Heartland,2017,release?,ChatGPT,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+1843420,Christmas with Snoop,2026,+black-leads,Claude,applied,"A special built around its star Snoop Dogg, so the lead is Black."
+934559,Christmas with the Campbells,2022,+grown-ups,ChatGPT+Gemini,applied,Despite its intentionally wholesome-looking setting the adult rom-com features explicit sexual humor and drug use.
+762879,Christmas...Again?!,2021,+latino-leads,Gemini,applied,"Stars Latina lead Scarlett Estevez (and a largely Latino family cast); also first_us_release should be tv, not streaming, as it premiered on Disney Ch"
+263945,Curious George: A Very Monkey Christmas,2009,+musical,ChatGPT+Gemini,not applied,Judgement call or couldn't verify; left as is
+1254251,Dashing Through the Snow,2025,+black-leads,Gemini+Claude,applied,Stars Black lead Gillian White as the US Marshal protagonist.
+145312,Dear Santa,2011,-santa,Gemini,applied,Only a letter to Santa; no Santa figure
+877690,Debbie Macomber's A Mrs. Miracle Christmas,2021,+sequel,ChatGPT+Gemini,applied,This is a later film in the Debbie Macomber Mrs. Miracle television movie franchise.
+371759,Doctor Who: The Husbands of River Song,2015,release?,Gemini,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+426670,Dolly Parton's Christmas of Many Colors: Circle of Love,2016,+history,ChatGPT,not applied,History is war/period films by TMDB genre; a 1950s setting alone left as is
+426670,Dolly Parton's Christmas of Many Colors: Circle of Love,2016,+sequel,ChatGPT+Gemini+Claude,applied,This is the follow-up to Coat of Many Colors and depicts Dolly Parton's childhood in the 1950s.
+426670,Dolly Parton's Christmas of Many Colors: Circle of Love,2016,-wedding,Gemini,applied,Wedding ring for an already-married wife; no wedding
+1044116,Dolly Parton's Mountain Magic Christmas,2022,+musical,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1044116,Dolly Parton's Mountain Magic Christmas,2022,-concert,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1773329,Double Booked for the Holidays,2026,-swap,Gemini,not applied,Judgement call or couldn't verify; left as is
+938030,Elf Me,2023,release?,Gemini,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+310524,Elmo's Christmas Countdown,2007,+musical,Gemini,applied,"Characters sing multiple songs as part of the story (including ""Carol of the Bells"" and ""I Want a Snuffleupagus for Christmas""), meeting the musical d"
+554288,Every Day Is Christmas,2018,+black-leads,Gemini+Claude,applied,Stars Black lead Toni Braxton (alongside Gloria Reuben and Michael Jai White).
+874239,Every Time a Bell Rings,2021,release?,Gemini,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+579299,Forgotten Christmas,2019,+sequel,Gemini,not applied,Judgement call or couldn't verify; left as is
+567145,Free Rein: The Twelve Neighs of Christmas,2018,+black-leads,Gemini,applied,Stars Black/Latina actress Jaylen Barron in the lead role of Zoe Phillips.
+1358987,Holiday Crashers,2024,-hanukkah,Gemini,not applied,Judgement call or couldn't verify; left as is
+1729134,Holiday Touchdown: A Bears Love Story,2026,+sequel,Gemini,applied,Follow-up installment in Hallmark's Holiday Touchdown NFL film series after A Chiefs Love Story (2024) and A Bills Love Story (2025).
+1485002,Holiday Touchdown: A Bills Love Story,2025,+sequel,Gemini,applied,"Second film in Hallmark's Holiday Touchdown series, following Holiday Touchdown: A Chiefs Love Story (2024)."
+1518521,Karen Kingsbury's The Christmas Ring,2025,+faith,Gemini,not applied,Judgement call or couldn't verify; left as is
+252665,Little Spirit: Christmas in New York,2008,release?,Gemini,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+369056,Magic Stocking,2015,+romance,Gemini,applied,Hallmark Movies & Mysteries romance centered on a widow opening her heart to a local artist (Bridget Regan and Victor Webster).
+1386749,Merry Missed Connection,2026,-swap,Gemini,applied,"Swapped diaries, not lives or identities"
+1037929,Mickey Saves Christmas,2022,+musical,Gemini,applied,Stop-motion special with multiple original songs sung by the characters as part of the story (released on a 5-track cast EP).
+1180739,"Miracle in Bethlehem, PA",2023,+snowed-in,Gemini,not applied,Judgement call or couldn't verify; left as is
+649520,My Best Friend's Christmas,2019,-date-night,Gemini,not applied,Judgement call or couldn't verify; left as is
+874194,My Christmas Family Tree,2021,-dogs,Gemini,not applied,Judgement call or couldn't verify; left as is
+275604,My Friends Tigger & Pooh: Super Sleuth Christmas Movie,2007,+musical,Gemini,not applied,Judgement call or couldn't verify; left as is
+139380,Nativity 2: Danger in the Manger!,2012,+kids,Gemini,not applied,Judgement call or couldn't verify; left as is
+139380,Nativity 2: Danger in the Manger!,2012,+musical,Gemini,not applied,Judgement call or couldn't verify; left as is
+295049,"Nativity 3: Dude, Where's My Donkey?!",2014,+kids,Gemini,not applied,Judgement call or couldn't verify; left as is
+295049,"Nativity 3: Dude, Where's My Donkey?!",2014,+musical,Gemini,not applied,Judgement call or couldn't verify; left as is
+141614,"Niko 2: Little Brother, Big Trouble",2012,-theatrical,Gemini,applied,"US release was Lionsgate DVD (Oct 2013), like Niko 1 in round 1"
+299579,Northpole,2014,+black-leads,Claude,question,Question for Brent: one Black lead with a white co-lead
+52688,November Christmas,2010,-hallmark,Claude,question,"Question for Brent: Hallmark Hall of Fame on CBS/ABC (Gemini tagged these Hallmark on Dec 7, PR 68)"
+1828828,On the Last Day of Christmas,2026,+black-leads,Gemini,not applied,Couldn't verify the cast (2026 or unclear lead)
+1828828,On the Last Day of Christmas,2026,-comedy,Gemini,not applied,Judgement call or couldn't verify; left as is
+1023798,Pentatonix: Around the World for the Holidays,2022,+concert,Gemini,applied,"Scripted musical variety special, not a documentary"
+1023798,Pentatonix: Around the World for the Holidays,2022,-documentary,Gemini,applied,"Scripted musical variety special, not a documentary"
+988428,"Planes, Trains, and Christmas Trees",2022,+lifetime,Gemini,rejected,Our premiere record: UPtv
+305455,Santa Claus,2014,-theatrical,Gemini,not applied,Judgement call or couldn't verify; left as is
+1325888,Santa Tell Me,2024,-santa,Gemini,not applied,Judgement call or couldn't verify; left as is
+1578318,Santa's Workshop,2026,+musical,Gemini,not applied,Judgement call or couldn't verify; left as is
+245881,Scooby-Doo! Haunted Holidays,2012,+dogs,Gemini,applied,"Titular lead character Scooby-Doo is a dog, meeting the dogs & pets definition."
+245881,Scooby-Doo! Haunted Holidays,2012,-snowed-in,Claude,applied,"Blizzard and a snowman, but nobody is stranded"
+278818,Sesame Street: Elmo Saves Christmas,1996,+musical,ChatGPT+Gemini+Claude,applied,"This Sesame Street narrative musical features Santa granting Elmo a wish that Christmas occur every day, which drives the story."
+278818,Sesame Street: Elmo Saves Christmas,1996,+santa,ChatGPT+Gemini,applied,"This Sesame Street narrative musical features Santa granting Elmo a wish that Christmas occur every day, which drives the story."
+278818,Sesame Street: Elmo Saves Christmas,1996,+time-loop,Gemini+Claude,applied,"Characters sing six songs as part of the story (musical), Elmo rescues Santa Claus from a chimney to kick off the plot (santa), and Santa's reindeer L"
+1516208,She's Making a List,2025,+santa,Gemini,not applied,Judgement call or couldn't verify; left as is
+308686,"Signed, Sealed, Delivered for Christmas",2014,+sequel,Gemini,not applied,Judgement call or couldn't verify; left as is
+308686,"Signed, Sealed, Delivered for Christmas",2014,-santa,Gemini,not applied,Judgement call or couldn't verify; left as is
+70984,"Silent Night, Deadly Night 5: The Toy Maker",1991,-santa,Gemini,applied,Killer toymaker; no Santa figure drives it
+68591,Snowglobe,2007,+black-leads,Gemini,applied,"ABC Family TV-PG romantic comedy about a young adult woman (not made for children, breaking kids), starring Afro-Cuban actress Christina Milian as sol"
+68591,Snowglobe,2007,+comedy,Gemini,applied,"ABC Family TV-PG romantic comedy about a young adult woman (not made for children, breaking kids), starring Afro-Cuban actress Christina Milian as sol"
+68591,Snowglobe,2007,+latino-leads,Gemini+Claude,applied,"ABC Family TV-PG romantic comedy about a young adult woman (not made for children, breaking kids), starring Afro-Cuban actress Christina Milian as sol"
+68591,Snowglobe,2007,+romance,Gemini+Claude,applied,"ABC Family TV-PG romantic comedy about a young adult woman (not made for children, breaking kids), starring Afro-Cuban actress Christina Milian as sol"
+68591,Snowglobe,2007,-kids,Gemini+Claude,applied,"ABC Family TV-PG romantic comedy about a young adult woman (not made for children, breaking kids), starring Afro-Cuban actress Christina Milian as sol"
+475830,Switched for Christmas,2017,+romance,ChatGPT+Gemini+Claude,applied,"The twin sisters switch lives and each develops a romantic relationship, making romance a central component of the story."
+1035654,The Apology,2022,+snowed-in,Gemini,not applied,Judgement call or couldn't verify; left as is
+145152,The Cat in the Hat Knows a Lot About Christmas!,2012,+musical,ChatGPT+Gemini,applied,PBS describes this narrative special as containing multiple elaborate musical numbers.
+226354,The Christmas Candle,2013,+faith,ChatGPT+Gemini+Claude,applied,This 19th-century story centers on an English minister's crisis of Christian faith and a village's belief in miracles.
+226354,The Christmas Candle,2013,+history,ChatGPT,not applied,History is war/period films by TMDB genre; a 1950s setting alone left as is
+480626,The Christmas Cottage,2017,+snowed-in,Gemini,not applied,Judgement call or couldn't verify; left as is
+1023803,The Hip Hop Nutcracker,2022,+black-leads,Gemini,applied,"Headlined by Black leads Rev Run, Comfort Fedoke, Du-Shaunt ""Fik-Shun"" Stegall, Cache Melvin, and Stephen ""tWitch"" Boss."
+555850,The Holiday Calendar,2018,+date-night,Gemini,not applied,Judgement call or couldn't verify; left as is
+1382316,The Holiday Hitman,2026,+black-leads,Gemini,not applied,Couldn't verify the cast (2026 or unclear lead)
+305387,The Magic Snowflake,2013,+sequel,Gemini,applied,Standalone sequel to the 2010 French animated film Santa's Apprentice.
+28559,The Munsters' Scary Little Christmas,1996,+santa,Gemini,applied,Grandpa accidentally teleports Santa Claus and his elves to the Munster Mansion and getting Santa home drives a central plotline.
+74496,The Nutcracker and the Mouseking,2004,+international,Gemini,rejected,Our record: original language English
+1655538,The One,2026,+faith,Gemini,not applied,Judgement call or couldn't verify; left as is
+212970,The Powerpuff Girls: 'Twas the Fight Before Christmas,2003,release?,Gemini,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+75765,The Santa Trap,2002,release?,Gemini,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+1761233,The Toymaker's Christmas Romance,2026,+carol,Gemini,not applied,Judgement call or couldn't verify; left as is
+500464,The Trouble with Mistletoe,2017,release?,Gemini,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+1547915,Tidings for the Season,2025,+black-leads,Gemini,applied,"Both romantic leads are Black (B.J. Britt and Tamera Mowry-Housley), meeting the black-leads definition."
+1028551,Time for Him to Come Home for Christmas,2022,+sequel,ChatGPT+Gemini,applied,Hallmark's 2022 premiere announcement explicitly identifies it as the fifth installment of the Time to Come Home franchise.
+874230,Time for Them to Come Home for Christmas,2021,+sequel,ChatGPT+Gemini,applied,Hallmark's own 2021 release identifies this as the fourth installment of the Time to Come Home movie franchise.
+307650,Tom and Jerry Santa's Little Helpers,2014,release?,Gemini,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+627470,Twinkle All the Way,2019,-lgbtq,Gemini+Claude,applied,"Lead romance is heterosexual (Sarah Drew and Ryan McPartlin); the gay couple are supporting characters, which does not meet the lgbtq definition."
+1252382,Tyler Perry's Finding Joy,2025,+snowed-in,Gemini,not applied,Judgement call or couldn't verify; left as is
+1359243,Unwrapping Christmas: Mia's Prince,2024,+sequel,ChatGPT+Gemini,applied,This is the second Unwrapping Christmas franchise movie and first_us_release should be streaming rather than tv because it premiered on Hallmark+.
+870359,Urkel Saves Santa: The Movie!,2023,+musical,ChatGPT+Gemini,applied,The Warner Bros. animated film is a musical comedy with characters performing songs in the narrative.
+85348,Walk a Mile in My Pradas,2011,release?,Gemini,not applied,Release-type fix: needs a sourced premiere fact; batched for later
+486820,Wrapped Up In Christmas,2017,+black-leads,Gemini,question,Question for Brent: one Black lead with a white co-lead

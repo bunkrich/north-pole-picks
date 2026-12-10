@@ -882,7 +882,12 @@
    "-royal"
   ],
   "68591": [
-   "-scifi"
+   "-scifi",
+   "romance",
+   "comedy",
+   "-kids",
+   "latino-leads",
+   "black-leads"
   ],
   "716612": [
    "history"
@@ -1211,7 +1216,8 @@
    "sequel"
   ],
   "483548": [
-   "hallmark"
+   "hallmark",
+   "romance"
   ],
   "764316": [
    "romance",
@@ -1264,7 +1270,8 @@
   ],
   "28559": [
    "-horror",
-   "spooky"
+   "spooky",
+   "santa"
   ],
   "35966": [
    "concert"
@@ -1347,7 +1354,9 @@
    "kids"
   ],
   "426670": [
-   "true-story"
+   "true-story",
+   "sequel",
+   "-wedding"
   ],
   "367732": [
    "grown-ups"
@@ -1425,7 +1434,8 @@
    "lgbtq"
   ],
   "1023803": [
-   "concert"
+   "concert",
+   "black-leads"
   ],
   "313736": [
    "concert"
@@ -1523,8 +1533,7 @@
    "romance"
   ],
   "428260": [
-   "romance",
-   "date-night"
+   "romance"
   ],
   "881077": [
    "black-leads",
@@ -1541,7 +1550,8 @@
    "black-leads"
   ],
   "870359": [
-   "black-leads"
+   "black-leads",
+   "musical"
   ],
   "488969": [
    "black-leads"
@@ -2120,7 +2130,8 @@
    "carol"
   ],
   "554288": [
-   "carol"
+   "carol",
+   "black-leads"
   ],
   "566389": [
    "carol"
@@ -2129,7 +2140,8 @@
    "-royal"
   ],
   "1359243": [
-   "-royal"
+   "-royal",
+   "sequel"
   ],
   "565918": [
    "-royal"
@@ -2225,7 +2237,8 @@
    "time-loop"
   ],
   "535809": [
-   "time-loop"
+   "time-loop",
+   "carol"
   ],
   "282848": [
    "time-loop"
@@ -2407,7 +2420,8 @@
    "sequel"
   ],
   "1037929": [
-   "stop-motion"
+   "stop-motion",
+   "musical"
   ],
   "80529": [
    "stop-motion"
@@ -2607,7 +2621,8 @@
    "family"
   ],
   "1843420": [
-   "concert"
+   "concert",
+   "black-leads"
   ],
   "1448282": [
    "magic"
@@ -2966,6 +2981,147 @@
   ],
   "50332": [
    "romance"
+  ],
+  "479606": [
+   "romance"
+  ],
+  "475830": [
+   "romance"
+  ],
+  "551863": [
+   "romance",
+   "snowed-in"
+  ],
+  "299590": [
+   "romance"
+  ],
+  "550651": [
+   "romance"
+  ],
+  "369056": [
+   "romance"
+  ],
+  "78059": [
+   "sequel"
+  ],
+  "877690": [
+   "sequel"
+  ],
+  "630920": [
+   "sequel"
+  ],
+  "748890": [
+   "sequel"
+  ],
+  "874230": [
+   "sequel"
+  ],
+  "1028551": [
+   "sequel"
+  ],
+  "1485002": [
+   "sequel"
+  ],
+  "1729134": [
+   "sequel"
+  ],
+  "146712": [
+   "sequel",
+   "comedy"
+  ],
+  "305387": [
+   "sequel"
+  ],
+  "890757": [
+   "latino-leads"
+  ],
+  "762879": [
+   "latino-leads"
+  ],
+  "1254251": [
+   "black-leads"
+  ],
+  "1547915": [
+   "black-leads"
+  ],
+  "746047": [
+   "black-leads"
+  ],
+  "567145": [
+   "black-leads"
+  ],
+  "739518": [
+   "black-leads"
+  ],
+  "627470": [
+   "-lgbtq"
+  ],
+  "226354": [
+   "faith"
+  ],
+  "145152": [
+   "musical"
+  ],
+  "278818": [
+   "musical",
+   "santa",
+   "time-loop"
+  ],
+  "310524": [
+   "musical"
+  ],
+  "656561": [
+   "santa"
+  ],
+  "1535221": [
+   "time-loop"
+  ],
+  "145312": [
+   "-santa"
+  ],
+  "70984": [
+   "-santa"
+  ],
+  "1180747": [
+   "-royal"
+  ],
+  "877828": [
+   "-carol"
+  ],
+  "475833": [
+   "-carol"
+  ],
+  "1023798": [
+   "concert",
+   "-documentary"
+  ],
+  "240820": [
+   "-wedding"
+  ],
+  "238749": [
+   "-swap"
+  ],
+  "1386749": [
+   "-swap"
+  ],
+  "245881": [
+   "dogs",
+   "-snowed-in"
+  ],
+  "141614": [
+   "-theatrical"
+  ],
+  "1231623": [
+   "gaf"
+  ],
+  "934559": [
+   "grown-ups"
+  ],
+  "505063": [
+   "scifi"
+  ],
+  "874124": [
+   "fake-dating"
   ]
  },
  "thanksgiving": {
