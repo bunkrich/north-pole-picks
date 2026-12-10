@@ -1,0 +1,244 @@
+tmdb_id,title,year,change,proposed_by,verdict,why
+26547,'Twas the Night Before Christmas,1974,+musical,ChatGPT,applied,Rankin/Bass special built around original songs
+43267,29th Street,1991,+true-story,ChatGPT,applied,Based on Frank Pesce's real 1976 lottery win
+47257,A Christmas Carol,1997,+musical,ChatGPT,applied,Animated musical with original songs (Tim Curry)
+27190,A Muppets Christmas: Letters to Santa,2008,+musical,ChatGPT,applied,Muppets special with original Paul Williams songs
+50652,A Nanny for Christmas,2010,+romance,Gemini,applied,Ally and Danny's romance is the main plot
+563710,Angela's Christmas,2017,+faith,ChatGPT,applied,Angela takes baby Jesus from the church crib; faith is central
+461928,Anna and the Apocalypse,2018,-magic,ChatGPT,applied,"Zombie musical, not fantasy"
+31510,Ben-Hur: A Tale of the Christ,1925,+history,ChatGPT,applied,Historical epic set in Roman-era Judea
+51593,Christmas Caper,2007,+crime,ChatGPT,applied,Lead is a con artist hiding out after a con
+13610,Christmas Cottage,2008,+true-story,ChatGPT,applied,Semi-autobiographical story of Thomas Kinkade
+11155,Christmas Vacation 2: Cousin Eddie's Island Adventure,2003,+snowed-in,ChatGPT,applied,Family is stranded on a tropical island (Snowed in & stranded)
+550025,Christmas in Evergreen: Letters to Santa,2018,+small-town,Gemini,applied,Set in the small town of Evergreen
+630921,Christmas in Evergreen: Tidings of Joy,2019,+small-town,Gemini,applied,Set in the small town of Evergreen
+1697911,Drummer Boy,2026,+drama,ChatGPT,applied,Revolutionary War drama
+10426,Friday After Next,2002,-drama,ChatGPT,applied,"Broad stoner comedy, not a drama"
+17207,Houseguest,1995,+black-leads,ChatGPT,applied,Sinbad leads
+26538,Jack Frost,1979,+musical,ChatGPT,applied,Rankin/Bass special with original songs
+1260649,Jumanji: Open World,2026,+action,ChatGPT,applied,Jumanji films are action-adventure
+1260649,Jumanji: Open World,2026,-cozy,ChatGPT + Gemini,applied,"Big action-adventure blockbuster, not cozy"
+51384,"Lovely, Still",2009,+tearjerker,ChatGPT,applied,Elderly man with Alzheimer's; famously sad ending
+13373,Millions,2005,+faith,ChatGPT,applied,Damian talks with saints; faith is central
+569982,Mr. 365,2018,-lifetime,ChatGPT,applied,"Passionflix original, not a Lifetime premiere"
+49522,Nativity!,2009,+faith,ChatGPT,applied,Story is a school Nativity play
+25852,Nothing Like the Holidays,2008,-date-night,ChatGPT,applied,"Family ensemble drama, not a date-night rom-com"
+25852,Nothing Like the Holidays,2008,-romance,ChatGPT,applied,Family ensemble drama; romance is a subplot
+48395,Rare Exports: A Christmas Tale,2010,+comedy,ChatGPT,applied,Dark comedy
+30059,Rudolph's Shiny New Year,1976,+sequel,Gemini,applied,Sequel to Rudolph the Red-Nosed Reindeer (1964)
+14059,Snow Buddies,2008,-theatrical,ChatGPT,applied,Direct-to-video Disney release
+65496,Student Services,2010,+true-story,ChatGPT,applied,Based on the memoir 'Mes cheres etudes'
+645757,That Christmas,2024,+small-town,ChatGPT,applied,Set in the seaside town of Wellington-on-Sea
+1045944,The Boss Baby: Christmas Bonus,2022,+comedy,ChatGPT,applied,Boss Baby is a comedy franchise
+46526,The Christmas Card,2006,+small-town,ChatGPT,applied,Set in the small town of Nevada City
+15964,The Christmas Miracle of Jonathan Toomey,2007,+drama,ChatGPT,applied,"Grief drama about a widow, her son and a woodcarver"
+30768,The Christmas Shoes,2002,+faith,ChatGPT,applied,Based on the Christian song by NewSong; faith themes central
+13705,The Christmas Star,1986,+crime,ChatGPT,applied,Lead is an escaped counterfeiter
+367538,The Flight Before Christmas,2015,+romance,ChatGPT,applied,Two strangers stranded together fall in love
+27296,The Gingerdead Man,2005,-theatrical,Gemini,applied,Full Moon direct-to-video release
+524247,The Intruder,2019,+black-leads,ChatGPT,applied,Michael Ealy and Meagan Good lead
+290512,The Mountain Between Us,2017,+snowed-in,ChatGPT,applied,Stranded on a mountain after a plane crash
+785533,The Princess Switch 3: Romancing the Star,2021,+crime,ChatGPT,applied,Heist plot: a stolen relic
+13767,The Santa Clause 3: The Escape Clause,2006,+time-loop,ChatGPT,applied,Escape Clause rewinds time to before Scott became Santa
+46044,The Stingiest Man in Town,1978,+musical,ChatGPT,applied,Overview: 'reinvented as a 49-minute musical'
+15250,This Christmas,2007,-date-night,ChatGPT,applied,"Family ensemble drama, not a date-night rom-com"
+15250,This Christmas,2007,-romance,ChatGPT,applied,Family ensemble drama; romance is a subplot
+5677,Trancers,1984,-spooky,ChatGPT,applied,"Sci-fi action, not spooky"
+850,A Christmas Story,1983,-santa,ChatGPT + Gemini,applied (both AIs agree),Santa is a single mall-Santa scene; the story is the BB gun
+364067,A Very Murray Christmas,2015,+concert,ChatGPT + Gemini,applied (both AIs agree),"Variety special (guest stars singing), not a book musical"
+17007,Call Me Claus,2001,+black-leads,ChatGPT + Gemini,applied (both AIs agree),Whoopi Goldberg leads
+1799512,Christmas Everyday: Married and Bright,2026,+black-leads,ChatGPT + Gemini,applied (both AIs agree),"Black leads (Fancy, Jaylen)"
+1799512,Christmas Everyday: Married and Bright,2026,+sequel,ChatGPT + Gemini,applied (both AIs agree),Sequel to Christmas Everyday
+550025,Christmas in Evergreen: Letters to Santa,2018,+sequel,ChatGPT + Gemini,applied (both AIs agree),Sequel to Christmas in Evergreen (2017)
+630921,Christmas in Evergreen: Tidings of Joy,2019,+sequel,ChatGPT + Gemini,applied (both AIs agree),Third Christmas in Evergreen film
+14094,Christmas in Wonderland,2007,+family,ChatGPT + Gemini,applied (both AIs agree),PG family comedy about three kids
+1097870,Dear Santa,2024,-santa,ChatGPT + Gemini,applied (both AIs agree),"The letter summons Satan, not Santa"
+1697911,Drummer Boy,2026,+faith,ChatGPT + Gemini,applied (both AIs agree),Faith-based musical drama; overview: 'a story of faith and forgiveness'
+1567605,Ebenezer,2026,+drama,ChatGPT + Gemini,applied (both AIs agree),"Gothic Dickens adaptation; drama, not just comedy"
+320004,Endless Night,2015,+history,ChatGPT + Gemini,applied (both AIs agree),1908 Arctic expedition drama
+320004,Endless Night,2015,+true-story,ChatGPT + Gemini,applied (both AIs agree),Josephine Peary's real expedition
+320004,Endless Night,2015,-santa,ChatGPT + Gemini,applied (both AIs agree),North Pole is only the explorers' goal; no Santa
+1827764,Family Guy The Peter Clause,2026,+grown-ups,ChatGPT + Gemini,applied (both AIs agree),Family Guy is adult animation (PG-13 or higher)
+1189198,Genie,2023,+black-leads,ChatGPT + Gemini,applied (both AIs agree),"Paapa Essiedu plays the lead, Bernard"
+1551025,Guarding Stars,2026,+fake-dating,ChatGPT + Gemini,applied (both AIs agree),Bodyguard and star pretend to be a couple; central premise
+9279,Jingle All the Way,1996,-santa,ChatGPT + Gemini,applied (both AIs agree),Story is the Turbo-Man toy; only fake Santas in one scene
+289728,Jingle All the Way 2,2014,-santa,ChatGPT + Gemini,applied (both AIs agree),Story is two dads competing for a toy
+11661,Joyeux Noel,2005,-romance,ChatGPT + Gemini,applied (both AIs agree),War drama about the 1914 truce; romance is a subplot
+549053,Last Christmas,2019,-lgbtq,ChatGPT + Gemini,applied (both AIs agree),Kate's sister is the gay character; leads are straight (rule: leads only)
+26537,"Nestor, the Long-Eared Christmas Donkey",1977,+faith,ChatGPT + Gemini,applied (both AIs agree),Nestor carries Mary to Bethlehem
+25741,Niko and the Way to the Stars,2008,-theatrical,ChatGPT + Gemini,applied (both AIs agree),US release was direct to DVD (Weinstein)
+339543,Northpole: Open for Christmas,2015,+sequel,ChatGPT + Gemini,applied (both AIs agree),Sequel to Northpole (2014)
+49041,Pee-wee's Playhouse Christmas Special,1988,+concert,ChatGPT + Gemini,applied (both AIs agree),Variety special with guest stars
+43236,Peyton Place,1957,-cozy,ChatGPT + Gemini,applied (both AIs agree),"Melodrama with rape, incest and suicide"
+1034541,Terrifier 3,2024,-santa,ChatGPT + Gemini,applied (both AIs agree),Art the Clown in a stolen Santa suit; no Santa story
+52268,The Dog Who Saved Christmas Vacation,2010,+sequel,ChatGPT + Gemini,applied (both AIs agree),Sequel to The Dog Who Saved Christmas
+9043,The Family Stone,2005,-lgbtq,ChatGPT + Gemini,applied (both AIs agree),Gay brother Thad is a side character (rule: leads only)
+1559980,The Gospel of Christmas,2026,+black-leads,ChatGPT + Gemini,applied (both AIs agree),Black pastor and family lead
+51790,The Road to Christmas,2006,+snowed-in,Gemini,applied (both AIs agree),Stranded on her way to her wedding
+8128,The Sorcerer's Apprentice,1978,-kids,ChatGPT + Gemini,applied (both AIs agree),"Dark tale of black magic and death, not for young kids"
+36494,A Different Kind of Christmas,1996,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+1716604,A Proud Family Wizmas,2026,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+13755,A Town Without Christmas,2001,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+1425122,A Very Jonas Christmas Movie,2025,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+51985,An All Dogs Christmas Carol,1998,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+13664,Annabelle's Wish,1997,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+10147,Bad Santa,2003,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+338964,Bad Santa 2,2016,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+13248,"Bah, Humduck!: A Looney Tunes Christmas",2006,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+13459,Barbie in 'A Christmas Carol',2008,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+22081,Blizzard,2003,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+17007,Call Me Claus,2001,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+46163,Casper's First Christmas,1979,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+35257,Christmas Carol: The Movie,2001,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+27230,Christmas Evil,1980,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+939541,Christmas at the Kringles,2026,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+550025,Christmas in Evergreen: Letters to Santa,2018,-santa,Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+14094,Christmas in Wonderland,2007,-santa,Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+46959,Dial Code Santa Claus,1990,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+747349,Dolly Parton's Christmas on the Square,2020,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+91417,Dragons: Gift of the Night Fury,2011,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+1749825,Ebenezer Scrooge: A Christmas Carol Horror,2026,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+26386,Ernest Saves Christmas,1988,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+1827764,Family Guy The Peter Clause,2026,-santa,ChatGPT,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+5375,Fred Claus,2007,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+28042,Frosty Returns,1992,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+13675,Frosty the Snowman,1969,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+26539,Frosty's Winter Wonderland,1976,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+50063,He-Man and She-Ra: A Christmas Special,1985,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+8871,How the Grinch Stole Christmas,2000,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+13377,How the Grinch Stole Christmas!,1966,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+1053110,I Believe in Santa,2022,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+36427,I Saw Mommy Kissing Santa Claus,2002,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+13352,It's a Very Merry Muppet Christmas Movie,2002,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+549053,Last Christmas,2019,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+864390,Mickey and Minnie Wish Upon a Christmas,2021,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+49742,Mister Magoo's Christmas Carol,1962,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+1441563,My Secret Santa,2025,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+24951,Prancer,1989,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+31388,Santa with Muscles,1996,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+238302,Saving Santa,2013,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+801937,"Silent Night, Deadly Night",2025,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+27414,"Silent Night, Deadly Night",1984,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+42709,"Silent Night, Deadly Night III: Better Watch Out!",1989,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+50719,"Silent Night, Deadly Night Part 2",1987,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+632856,Spirited,2022,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+1045944,The Boss Baby: Christmas Bonus,2022,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+27933,The Legend of Frosty the Snowman,2005,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+24512,The Lemon Drop Kid,1951,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+48880,The Life and Adventures of Santa Claus,1985,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+40934,The Night They Saved Christmas,1984,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+26990,The Perfect Holiday,2007,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+1399914,The Simpsons: O C'mon All Ye Faithful,2024,-santa,ChatGPT,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+1773286,The Snowflake Effect,2026,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+36301,The Tangerine Bear: Home in Time for Christmas!,2000,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+71887,The Ultimate Christmas Present,2000,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+50577,The Year Without a Santa Claus,2006,+magic,ChatGPT,question for Brent,"Should Santa, ghost and living-snowman movies count as Fantasy?"
+1050266,Who Killed Santa? A Murderville Murder Mystery,2022,-santa,ChatGPT + Gemini,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+13706,Winnie the Pooh: A Very Merry Pooh Year,2002,-santa,ChatGPT,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+49245,Yogi Bear's All-Star Comedy Christmas Caper,1982,-santa,ChatGPT,question for Brent,"Santa figure is central (mall Santa, killer Santa, impersonator) but not the real Santa"
+81393,12 Dates of Christmas,2011,+date-night,ChatGPT,rejected,"Rule: made-for-TV romances live on Cozy/Romance, not Date night (Brent, Dec 8)"
+758879,A Castle for Christmas,2021,-royal,ChatGPT,rejected,Hand-tagged: she falls for a Scottish duke
+31143,A Dog Named Christmas,2009,-hallmark,ChatGPT,rejected,Hallmark Hall of Fame film; Hall of Fame counts as Hallmark
+1570488,A Dog's Perfect Christmas,2026,+family,Gemini,rejected,PG-13 dramedy about a medical emergency
+1716604,A Proud Family Wizmas,2026,+stop-motion,ChatGPT,rejected,"2D animation, not stop-motion"
+1774011,A Rescue Dog for Christmas,2026,-gaf,ChatGPT,rejected,Our data: premiered on Great American Family
+1652348,A Second Chance Christmas,2026,-gaf,ChatGPT,rejected,Our data: premiered on Great American Family
+1776668,A Sweet Christmas Anniversary,2026,-gaf,ChatGPT,rejected,Our data: premiered on Great American Family
+1664264,A Very Arctic Christmas,2026,-gaf,ChatGPT,rejected,Our data: premiered on Great American Family
+1355755,An Almost Christmas Story,2024,-magic,ChatGPT,rejected,Talking-owl fantasy; TMDB files it as Fantasy
+551808,Black Christmas,2019,+grown-ups,ChatGPT,rejected,PG-13; Grown-ups only is for R/sexual/very dark
+29381,Caged,1950,+grown-ups,ChatGPT,rejected,Not rated; prison drama is not adult-only
+550385,Christmas with a View,2018,+netflix-original,Gemini,rejected,"Pinned Dec 8 as not a Netflix Original (licensed, not made by Netflix)"
+1443151,Double Trouble,2026,-theatrical,ChatGPT,rejected,Limited US theatrical release Oct 9 2026 (Seismic Releasing)
+59191,Eloise at Christmastime,2003,+romance,ChatGPT,rejected,Kids' movie; the romance is a side plot
+13675,Frosty the Snowman,1969,-musical,ChatGPT,rejected,"Hand-tagged: built around the song, with Jimmy Durante singing"
+22681,Homecoming,2009,+thriller,ChatGPT,rejected,Rule: horror movies don't also get Thriller
+1260649,Jumanji: Open World,2026,-theatrical,ChatGPT,rejected,Opens in US theaters Dec 25 2026
+287903,Krampus,2015,+grown-ups,ChatGPT,rejected,PG-13
+508,Love Actually,2003,-wedding,ChatGPT,rejected,Hand-tagged: Peter and Juliet's wedding is a key set piece
+734265,Love Hard,2021,-grown-ups,Gemini,rejected,Rated TV-MA (sourced fact in curation.json)
+1715686,Mickey's Home Alone,2026,+dogs,ChatGPT,rejected,Pluto is in every Mickey special; not a dog story
+25741,Niko and the Way to the Stars,2008,-international,Gemini,rejected,"Original language is Finnish; the rule is the original language, not the US dub"
+916053,Something from Tiffany's,2022,+swap,ChatGPT,rejected,A mixed-up ring is not a swap or switch story
+1768108,The Christmas Ornament Library,2026,-gaf,ChatGPT,rejected,Premiered on Great American Pure Flix (GAF's streamer)
+1757174,The Christmas Switch,2026,-international,Gemini,rejected,Swedish original (Bara till jul)
+367538,The Flight Before Christmas,2015,+date-night,ChatGPT,rejected,"Rule: made-for-TV romances live on Cozy/Romance, not Date night (Brent, Dec 8)"
+524247,The Intruder,2019,+grown-ups,ChatGPT,rejected,PG-13
+1684294,"Three Generations, One Christmas",2026,-gaf,ChatGPT,rejected,Our data: premiered on Great American Family
+1430593,Tinsel Town,2025,-theatrical,Gemini,rejected,Limited US theatrical release Nov 28 2025
+6976,Whoever Slew Auntie Roo?,1972,+grown-ups,ChatGPT,rejected,Rated PG
+43267,29th Street,1991,+drama,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+17979,A Christmas Carol,2009,-kids,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+50652,A Nanny for Christmas,2010,-lifetime,ChatGPT + Gemini,not applied,Judgement call or couldn't verify; left as is
+1716604,A Proud Family Wizmas,2026,+adventure,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1716604,A Proud Family Wizmas,2026,+musical,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1776668,A Sweet Christmas Anniversary,2026,+mystery,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1776668,A Sweet Christmas Anniversary,2026,-royal,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1664264,A Very Arctic Christmas,2026,+adventure,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1664264,A Very Arctic Christmas,2026,+snowed-in,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1425122,A Very Jonas Christmas Movie,2025,+santa,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1599329,All for Christmas,2026,+netflix-original,Gemini,not applied,Judgement call or couldn't verify; left as is
+1599329,All for Christmas,2026,+wedding,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+52055,An American Christmas Carol,1979,-kids,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1786829,An Unexpected Christmas Plan,2026,+cozy,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1786829,An Unexpected Christmas Plan,2026,+date-night,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+987490,Best. Christmas. Ever!,2023,+family,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+29381,Caged,1950,+crime,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+46163,Casper's First Christmas,1979,+family,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+50454,Christmas Angel,2009,-dogs,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+13610,Christmas Cottage,2008,-romance,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+21501,Christmas Story,2007,+drama,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+11155,Christmas Vacation 2: Cousin Eddie's Island Adventure,2003,+adventure,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+14094,Christmas in Wonderland,2007,+crime,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+14094,Christmas in Wonderland,2007,+kids,Gemini,not applied,Judgement call or couldn't verify; left as is
+13356,Christmas in the Clouds,2001,+theatrical,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1611767,Clashing Through the Snow,2026,-small-town,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+37615,Cover Up,1949,+crime,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1519780,Diary of a Wimpy Kid Christmas: The Getaway,2026,+adventure,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1697911,Drummer Boy,2026,-romance,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1567605,Ebenezer,2026,+spooky,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+320004,Endless Night,2015,+snowed-in,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+50063,He-Man and She-Ra: A Christmas Special,1985,+scifi,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+149235,Help for the Holidays,2012,+romance,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+26538,Jack Frost,1979,+romance,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+622855,Jingle Jangle: A Christmas Journey,2020,+adventure,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+4837,La Collectionneuse,1967,+grown-ups,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+4837,La Collectionneuse,1967,-date-night,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+11982,Look Who's Talking Now!,1993,-romance,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+333348,Love the Coopers,2015,-family,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+333348,Love the Coopers,2015,-snowed-in,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+864390,Mickey and Minnie Wish Upon a Christmas,2021,+santa,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+15400,Mickey's Once Upon a Christmas,1999,+santa,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1455686,Mission Santa: Yoyo To The Rescue,2025,-international,Gemini,not applied,Judgement call or couldn't verify; left as is
+24070,Mixed Nuts,1994,+grown-ups,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+24070,Mixed Nuts,1994,-date-night,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+24070,Mixed Nuts,1994,-romance,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+25396,My Little Pony: A Very Minty Christmas,2005,+family,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+25396,My Little Pony: A Very Minty Christmas,2005,+musical,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+40767,No Man of Her Own,1950,+swap,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+339543,Northpole: Open for Christmas,2015,+romance,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+567604,Once Upon a Deadpool,2018,+scifi,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+567604,Once Upon a Deadpool,2018,+sequel,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+43236,Peyton Place,1957,+grown-ups,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+43236,Peyton Place,1957,-date-night,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+32307,Santa Claus Conquers the Martians,1964,+family,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+32307,Santa Claus Conquers the Martians,1964,+kids,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+51450,Santa's Apprentice,2010,-theatrical,Gemini,not applied,Judgement call or couldn't verify; left as is
+664574,Silent Night,2021,+drama,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1780407,Snoopy Presents: 12 Days of Snoopy,2026,+comedy,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1567113,The Christmas Carols,2025,+comedy,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1567113,The Christmas Carols,2025,+drama,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1768108,The Christmas Ornament Library,2026,+mystery,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+52268,The Dog Who Saved Christmas Vacation,2010,+kids,ChatGPT + Gemini,not applied,Judgement call or couldn't verify; left as is
+48880,The Life and Adventures of Santa Claus,1985,+musical,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1137888,The Man with the Bag,2026,-kids,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+296100,The Night Before,2015,-hanukkah,ChatGPT + Gemini,not applied,Judgement call or couldn't verify; left as is
+154030,The Tower,2012,+thriller,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1684294,"Three Generations, One Christmas",2026,+faith,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1684294,"Three Generations, One Christmas",2026,+latino-leads,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+50327,To Grandmother's House We Go,1992,+crime,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+13398,Tokyo Godfathers,2003,+grown-ups,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+23719,Trapped in Paradise,1994,-romance,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1458249,Unbearable Christmas,2026,+adventure,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+1771940,"Yes, Christmas",2026,+comedy,ChatGPT,not applied,Judgement call or couldn't verify; left as is
+49245,Yogi Bear's All-Star Comedy Christmas Caper,1982,+family,ChatGPT,not applied,Judgement call or couldn't verify; left as is

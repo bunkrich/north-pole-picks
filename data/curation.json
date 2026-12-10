@@ -447,7 +447,8 @@
    "netflix-original"
   ],
   "645757": [
-   "netflix-original"
+   "netflix-original",
+   "small-town"
   ],
   "13382": [
    "musical"
@@ -468,7 +469,8 @@
    "musical"
   ],
   "26537": [
-   "musical"
+   "musical",
+   "faith"
   ],
   "26539": [
    "musical",
@@ -495,8 +497,9 @@
    "musical"
   ],
   "364067": [
-   "musical",
-   "netflix-original"
+   "netflix-original",
+   "concert",
+   "-musical"
   ],
   "411": [
    "-faith"
@@ -546,7 +549,8 @@
    "faith"
   ],
   "10426": [
-   "black-leads"
+   "black-leads",
+   "-drama"
   ],
   "1043581": [
    "lgbtq"
@@ -638,7 +642,9 @@
    "-dogs"
   ],
   "15250": [
-   "black-leads"
+   "black-leads",
+   "-date-night",
+   "-romance"
   ],
   "1537084": [
    "-wedding",
@@ -718,7 +724,9 @@
    "-wedding"
   ],
   "25852": [
-   "latino-leads"
+   "latino-leads",
+   "-date-night",
+   "-romance"
   ],
   "26984": [
    "-wedding",
@@ -747,7 +755,8 @@
   "31510": [
    "-hanukkah",
    "-royal",
-   "-date-night"
+   "-date-night",
+   "history"
   ],
   "32933": [
    "-dogs"
@@ -843,7 +852,8 @@
   "5677": [
    "-mystery",
    "-crime",
-   "-santa"
+   "-santa",
+   "-spooky"
   ],
   "568850": [
    "-history",
@@ -977,9 +987,9 @@
    "-history"
   ],
   "9043": [
-   "lgbtq",
    "-cozy",
-   "tearjerker"
+   "tearjerker",
+   "-lgbtq"
   ],
   "927": [
    "-dogs"
@@ -1013,7 +1023,8 @@
    "fake-dating"
   ],
   "290512": [
-   "-cozy"
+   "-cozy",
+   "snowed-in"
   ],
   "325373": [
    "-santa",
@@ -1033,9 +1044,9 @@
    "family"
   ],
   "549053": [
-   "lgbtq",
    "tearjerker",
-   "-santa"
+   "-santa",
+   "-lgbtq"
   ],
   "734265": [
    "fake-dating"
@@ -1196,7 +1207,8 @@
    "kids"
   ],
   "339543": [
-   "hallmark"
+   "hallmark",
+   "sequel"
   ],
   "483548": [
    "hallmark"
@@ -1210,7 +1222,8 @@
    "date-night"
   ],
   "17007": [
-   "comedy"
+   "comedy",
+   "black-leads"
   ],
   "13760": [
    "family",
@@ -1262,7 +1275,8 @@
    "-cozy"
   ],
   "51790": [
-   "romance"
+   "romance",
+   "snowed-in"
   ],
   "60629": [
    "musical",
@@ -2073,7 +2087,8 @@
    "santa"
   ],
   "30059": [
-   "santa"
+   "santa",
+   "sequel"
   ],
   "1142164": [
    "-carol"
@@ -2278,7 +2293,8 @@
    "-faith"
   ],
   "1559980": [
-   "faith"
+   "faith",
+   "black-leads"
   ],
   "355547": [
    "faith",
@@ -2457,7 +2473,8 @@
    "concert"
   ],
   "13767": [
-   "magic"
+   "magic",
+   "time-loop"
   ],
   "611207": [
    "magic"
@@ -2774,6 +2791,166 @@
   ],
   "550385": [
    "-netflix-original"
+  ],
+  "1551025": [
+   "fake-dating"
+  ],
+  "1260649": [
+   "-cozy",
+   "action"
+  ],
+  "1697911": [
+   "faith",
+   "drama"
+  ],
+  "26547": [
+   "musical"
+  ],
+  "43267": [
+   "true-story"
+  ],
+  "47257": [
+   "musical"
+  ],
+  "27190": [
+   "musical"
+  ],
+  "50652": [
+   "romance"
+  ],
+  "563710": [
+   "faith"
+  ],
+  "461928": [
+   "-magic"
+  ],
+  "51593": [
+   "crime"
+  ],
+  "13610": [
+   "true-story"
+  ],
+  "1799512": [
+   "black-leads",
+   "sequel"
+  ],
+  "11155": [
+   "snowed-in"
+  ],
+  "550025": [
+   "sequel",
+   "small-town"
+  ],
+  "630921": [
+   "sequel",
+   "small-town"
+  ],
+  "14094": [
+   "family"
+  ],
+  "320004": [
+   "history",
+   "true-story",
+   "-santa"
+  ],
+  "1827764": [
+   "grown-ups"
+  ],
+  "1189198": [
+   "black-leads"
+  ],
+  "17207": [
+   "black-leads"
+  ],
+  "26538": [
+   "musical"
+  ],
+  "11661": [
+   "-romance"
+  ],
+  "51384": [
+   "tearjerker"
+  ],
+  "13373": [
+   "faith"
+  ],
+  "569982": [
+   "-lifetime"
+  ],
+  "49522": [
+   "faith"
+  ],
+  "25741": [
+   "-theatrical"
+  ],
+  "49041": [
+   "concert"
+  ],
+  "43236": [
+   "-cozy"
+  ],
+  "48395": [
+   "comedy"
+  ],
+  "14059": [
+   "-theatrical"
+  ],
+  "65496": [
+   "true-story"
+  ],
+  "1045944": [
+   "comedy"
+  ],
+  "46526": [
+   "small-town"
+  ],
+  "15964": [
+   "drama"
+  ],
+  "30768": [
+   "faith"
+  ],
+  "13705": [
+   "crime"
+  ],
+  "52268": [
+   "sequel"
+  ],
+  "367538": [
+   "romance"
+  ],
+  "27296": [
+   "-theatrical"
+  ],
+  "524247": [
+   "black-leads"
+  ],
+  "785533": [
+   "crime"
+  ],
+  "8128": [
+   "-kids"
+  ],
+  "46044": [
+   "musical"
+  ],
+  "850": [
+   "-santa"
+  ],
+  "9279": [
+   "-santa"
+  ],
+  "289728": [
+   "-santa"
+  ],
+  "1034541": [
+   "-santa"
+  ],
+  "1097870": [
+   "-santa"
+  ],
+  "1567605": [
+   "drama"
   ]
  },
  "thanksgiving": {
