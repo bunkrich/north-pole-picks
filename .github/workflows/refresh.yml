@@ -4,7 +4,7 @@ name: Refresh data
 on:
   schedule:
     # Dec 9, 2026: after the Dec 8 repo re-creation GitHub never fired these schedules (0 scheduled runs);
-    # this edit re-registers them. If scheduled runs stop again, push any change to this file.
+    # this edit re-registers them. If scheduled runs stop again, push any change to this file. Brent Dec 10
     - cron: "23 9 * 12 *"     # every day in December, 4:23 AM ET
     - cron: "17 9 * 1-11 1"   # Mondays the rest of the year
   workflow_dispatch:
