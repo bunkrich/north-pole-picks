@@ -407,6 +407,7 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
             # Critics and editors call it a Christmas movie but its plot summary never says so
             # (Kiss Kiss Bang Bang, About a Boy): it belongs in Secretly Christmas, not unpublished.
             require and r["tmdb_id"] in on_a_list and r["tmdb_id"] not in feature and not mentions_christmas(r))
+    tags.franchise_sequels(records, cur.get("vibes", {}))   # needs every record's title and premiere network
     catalog.dedupe_ids(records)   # after facts: a corrected year changes a URL and could collide with another
     score_all(records, total_lists=len(lists.scoring_lists(listed)))
     mark_featured(records, cur.get("launch_limit"), cur.get("secretly_launch_limit"),

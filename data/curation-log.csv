@@ -1525,3 +1525,4 @@ date,pr,ai,section,tmdb_id,title,change,detail,reason,source,commit
 2026-12-10,29,Claude,vibes,850,A Christmas Story (1983),added,-santa,-santa Santa is a single mall-Santa scene; the story is the BB gun,"Top-500 tag audit (ChatGPT/Gemini), verified by Claude; docs/tag-audit-2026-12-10.csv",
 2026-12-10,29,Claude,vibes,9043,The Family Stone (2005),changed,-lgbtq (dropped lgbtq),-lgbtq Gay brother Thad is a side character (rule: leads only),"Top-500 tag audit (ChatGPT/Gemini), verified by Claude; docs/tag-audit-2026-12-10.csv",
 2026-12-10,29,Claude,vibes,9279,Jingle All the Way (1996),added,-santa,-santa Story is the Turbo-Man toy; only fake Santas in one scene,"Top-500 tag audit (ChatGPT/Gemini), verified by Claude; docs/tag-audit-2026-12-10.csv",
+2026-12-10,31,Claude,vibes,431605,Cunk on Christmas (2016),changed,-faith,Mockumentary that only mentions the nativity story; not a Nativity story,New Nativity rule (PR 31),

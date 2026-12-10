@@ -443,3 +443,37 @@ class FilterAudit20261207Rules(unittest.TestCase):
         # Broadcaster fallback yields "tv" when premiere is absent
         self.assertEqual(tags.release_type(movie(broadcaster=["BBC One"])), "tv")
 
+
+
+class TopFiveHundredAuditRules(unittest.TestCase):
+    """Dec 10 2026 top-500 tag audit (docs/TAG-AUDIT-2026-12-10.md): three patterns the rules missed."""
+
+    def test_nativity_stories_are_faith(self):
+        self.assertIn("faith", tags.derive(movie(title="Nativity!", overview="A teacher directs the school play.")))
+        self.assertIn("faith", tags.derive(movie(overview="Back home, she plans to revive the town's live nativity.")))
+        self.assertIn("faith", tags.derive(movie(overview="A donkey carries Mary to Bethlehem for the birth of Jesus.")))
+        # Bethlehem, Pennsylvania is a town; a nativity figurine is a plot device, not a Nativity story
+        self.assertNotIn("faith", tags.derive(movie(overview="Snowed in near Bethlehem, PA, a new mom finds love.")))
+        self.assertNotIn("faith", tags.derive(movie(
+            overview="The children break a Nativity scene figurine from their father's collection.")))
+        # concerts and documentaries that mention the Nativity aren't Nativity stories
+        self.assertNotIn("faith", tags.derive(movie(genres=["Documentary"], overview="The history of the nativity story.")))
+
+    def test_rankin_bass_specials_are_musicals(self):
+        rb = ["Rankin/Bass Productions"]
+        self.assertIn("musical", tags.derive(movie(genres=["Animation", "Family", "TV Movie"], studios=rb)))
+        # Festival of Family Classics cartoons (A Christmas Tree, 1972) aren't TV-movie specials
+        self.assertNotIn("musical", tags.derive(movie(genres=["Animation", "Family", "Fantasy"], studios=rb)))
+        self.assertNotIn("musical", tags.derive(movie(genres=["Animation", "TV Movie"], studios=["Hanna-Barbera"])))
+
+    def test_franchise_sequels_need_the_same_network(self):
+        def rec(i, title, year, where):
+            return movie(tmdb_id=i, title=title, year=year, premiere={"date": f"{year}-12-01", "how": "tv", "where": where})
+        records = [rec(1, "A Godwink Christmas", 2018, "Hallmark Movies & Mysteries"),
+                   rec(2, "A Godwink Christmas: Meant For Love", 2019, "Hallmark Movies & Mysteries"),
+                   rec(3, "Elf", 2003, None), rec(4, "Elf: The Musical", 2017, None),          # no network: no guess
+                   rec(5, "Scrooge", 1951, "Theaters"), rec(6, "Scrooge", 1970, "Theaters"),
+                   rec(7, "Scrooge: A Christmas Carol", 2022, "Theaters"),                    # two "Scrooge"s
+                   rec(8, "A Godwink Christmas: Miracle of Love", 2021, "Hallmark Movies & Mysteries")]
+        self.assertEqual(tags.franchise_sequels(records, {"8": ["-sequel"]}), 1)
+        self.assertEqual([r["tmdb_id"] for r in records if "sequel" in r["vibes"]], [2])
