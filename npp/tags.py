@@ -151,6 +151,13 @@ FAITH_KW = {"christian film", "christian faith", "christianity", "nativity", "bi
             "faith-based", "faith-based movie", "nativity of jesus", "virgin mary", "birth of jesus", "christian",
             "christian music", "christian drama", "christian comedy", "gospel", "pastor",
             "christmas pageant", "nativity play"}  # not "church" or "prayer": Die Hard 2 and In Bruges have those
+# Nativity stories from the plot summary (Dec 10 2026 audit: Nativity!, Nestor and Angela's Christmas had no faith
+# keyword). Not "Bethlehem" alone (Bethlehem, PA) and not a nativity figurine as a plot device.
+FAITH_TEXT = re.compile(
+    r"\b(the|a|live|school|church|life-sized|magical|biblical) nativity\b(?! scene figurine)"
+    r"|\bnativity (play|pageant|story|presentation)\b|\bbirth of (jesus|christ)\b|\bthe christ child\b"
+    r"|\bmary,? and joseph\b|\bjoseph and mary\b|\bto bethlehem\b", re.I)
+FAITH_TITLE = re.compile(r"\bnativity\b", re.I)
 STOPMOTION_KW = {"stop motion", "claymation", "rankin bass", "stop-motion animation", "puppet animation"}
 STOPMOTION_TEXT = re.compile(r"\b(stop[- ]motion|claymation)\b", re.I)
 SCIFI_KW = {"alien", "robot", "android", "outer space", "space travel", "martian", "extraterrestrial", "cyborg",
@@ -241,6 +248,37 @@ def is_concert(r: dict, K: set[str], G: set[str]) -> bool:
     # A TMDB "Music" title with nothing else but TV Movie or Family is a music special (Kenny & Dolly, The
     # Carpenters at Christmas, A Holly Dolly Christmas); anything with a story genre is a film about musicians.
     return G in MUSIC_SPECIAL_GENRES
+
+
+def franchise_sequels(records: list[dict], curated: dict) -> int:
+    """Tag "Base Title: Subtitle" as a sequel when exactly one earlier movie is called "Base Title" and both
+    premiered on the same network (A Godwink Christmas: Meant For Love, Christmas with a Prince: The Royal Baby).
+    The same-network check keeps remakes and specials out (Elf: The Musical, Scrooge: A Christmas Carol).
+    Needs the whole catalog, so it runs after derive(). A curated "-sequel" still wins. Returns how many it tagged."""
+    def where(r: dict) -> str:
+        return ((r.get("premiere") or {}).get("where") or "").lower()
+    by_title: dict[str, list[dict]] = {}
+    for r in records:
+        by_title.setdefault((r.get("title") or "").lower(), []).append(r)
+    n = 0
+    for r in records:
+        title = r.get("title") or ""
+        if ":" not in title or "sequel" in r["vibes"] or "-sequel" in (curated.get(str(r["tmdb_id"])) or []):
+            continue
+        base = by_title.get(title.split(":")[0].strip().lower(), [])
+        if (len(base) == 1 and base[0] is not r and (base[0].get("year") or 9999) < (r.get("year") or 0)
+                and where(r) and where(r) == where(base[0])):
+            r["vibes"] = sorted({*r["vibes"], "sequel"})
+            n += 1
+    return n
+
+
+def rankin_bass_special(r: dict, G: set[str]) -> bool:
+    """Rankin/Bass's animated TV specials are song-driven musicals (Dec 10 2026 audit: 'Twas the Night Before
+    Christmas, Jack Frost and The Stingiest Man in Town were missing it). Their Festival of Family Classics
+    cartoons (A Christmas Tree) have no TV Movie or Music genre and stay out."""
+    return ("Animation" in G and bool(G & {"TV Movie", "Music"})
+            and any("rankin" in s.lower() for s in (r.get("studios") or [])))
 
 
 def _is_carol(r: dict, K: set[str], G: set[str], ov_text: str) -> bool:
@@ -380,6 +418,8 @@ def derive(r: dict, extra: list[str] | None = None) -> list[str]:
         v.add("concert")
     elif (K & MUSICAL_KW or MUSICAL_TEXT.search(text)) and "Documentary" not in G:
         v.add("musical")  # a making-of about a musical isn't one
+    elif rankin_bass_special(r, G):
+        v.add("musical")
     if "Documentary" in G and "concert" not in v:
         v.add("documentary")
     if year and year < 1975:
@@ -467,7 +507,8 @@ def derive(r: dict, extra: list[str] | None = None) -> list[str]:
         v.add("time-loop")
     if K & SNOW_KW or SNOW_TEXT.search(text):
         v.add("snowed-in")
-    if K & FAITH_KW:
+    if (K & FAITH_KW or FAITH_TITLE.search(r.get("title") or "")
+            or (FAITH_TEXT.search(text) and not v & {"concert", "documentary"})):
         v.add("faith")
     if K & LGBTQ_KW:
         v.add("lgbtq")
