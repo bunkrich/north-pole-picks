@@ -4,6 +4,10 @@
   command = "python3 tools/licensed_data.py pull && python3 -m npp build"
   publish = "dist"
 
+[functions]
+  # submission-created.mjs forwards contact-form messages to Discord (env DISCORD_FORMS_WEBHOOK, secret)
+  directory = "netlify/functions"
+
 [build.environment]
   PYTHON_VERSION = "3.11"
 

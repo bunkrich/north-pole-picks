@@ -48,7 +48,8 @@ from .places import (  # noqa: F401
     place_page, places_index_page,
 )
 from .info_pages import (  # noqa: F401
-    about_page, games_page, load_games, not_found_page, removed_page,
+    about_page, games_page, load_games, not_found_page, privacy_page, removed_page, score_page,
+    thanks_page,
 )
 from .az import (  # noqa: F401
     ARTICLES, AZ_LABEL, CURRENT, az_groups, az_index_page, az_key, az_nav, az_page, az_row, sort_title,
@@ -166,6 +167,9 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     (out / "movies.json").write_text(client_json(movies, load_aliases()))
     (out / "about").mkdir(exist_ok=True)
     (out / "about" / "index.html").write_text(about_page())
+    for sub, html in (("about/thanks", thanks_page()), ("how-we-score", score_page()), ("privacy", privacy_page())):
+        (out / sub).mkdir(parents=True, exist_ok=True)
+        (out / sub / "index.html").write_text(html)
     (out / "404.html").write_text(not_found_page())
     (out / "removed").mkdir(parents=True, exist_ok=True)
     (out / "removed" / "index.html").write_text(removed_page())
@@ -214,7 +218,7 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
                                                  moves_by.get(m["tmdb_id"]), ranks.get(m["id"]), extras.get(m["id"]),
                                                  places, tv_checked))
     holiday_urls = holiday_pages(movies, by_id, out, updated, today, places, tv_checked)
-    urls = ([f"{BASE_URL}/", f"{BASE_URL}/match/", f"{BASE_URL}/on-tv/", f"{BASE_URL}/hallmark/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/drinking-games/"]
+    urls = ([f"{BASE_URL}/", f"{BASE_URL}/match/", f"{BASE_URL}/on-tv/", f"{BASE_URL}/hallmark/", f"{BASE_URL}/new/", f"{BASE_URL}/about/", f"{BASE_URL}/how-we-score/", f"{BASE_URL}/privacy/", f"{BASE_URL}/drinking-games/"]
             + [f"{BASE_URL}/new/{y}/" for y in archive] + [f"{BASE_URL}{p}" for p, _, _ in targets]
             + [f"{BASE_URL}/movies/"] + [f"{BASE_URL}/movies/{k}/" for k in groups]
             + ([f"{BASE_URL}/set-in/"] + [f"{BASE_URL}/set-in/{s}/" for s, _, _ in summary] if summary else [])

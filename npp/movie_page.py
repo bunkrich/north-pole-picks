@@ -89,6 +89,14 @@ def rank_box(m: dict, ranks: list[tuple[str, str, int, int]] | None) -> str:
     return f'<section class="wrap ranks"><h2>Where {e(m["title"])} ranks</h2><ul class="rk">{items}</ul></section>'
 
 
+def report_link(m: dict, topic: str) -> str:
+    """Link to the About page's contact form with this movie and topic filled in (by a tiny script; with
+    JavaScript off the form still works and the reader types the title)."""
+    from urllib.parse import urlencode
+    movie = f'{m["title"]} ({m["year"]}) {BASE_URL}/movie/{m["id"]}/' if m.get("year") else f'{m["title"]} {BASE_URL}/movie/{m["id"]}/'
+    return e("/about/?" + urlencode({"topic": topic, "movie": movie}) + "#contact")
+
+
 def _host(url: str) -> str:
     h = url.split("//", 1)[-1].split("/", 1)[0].removeprefix("www.")
     return {"en.wikipedia.org": "Wikipedia", "wikidata.org": "Wikidata"}.get(h, h)
@@ -193,7 +201,7 @@ def research_box(m: dict, x: dict | None, places: dict[str, str], tv_checked: st
     return (f'<section class="wrap bts" id="behind-the-scenes"><h2>Behind the scenes</h2>{"".join(blocks)}'
             f'<details class="srcl"><summary>Sources ({len(srcs)})</summary><ol>{refs}</ol>'
             '<p class="muted small">Facts are written in our own words from the pages listed. Spot something wrong? '
-            '<a href="/about/">Tell us</a>.</p></details></section>')
+            f'<a href="{report_link(m, "wrong-info")}">Tell us</a>.</p></details></section>')
 
 
 def critics_outlets(ratings: dict) -> int:
@@ -229,7 +237,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
               and (k != "imdb" or imdb_on())]
     also = ", ".join(hidden[:-1]) + " and " + hidden[-1] if len(hidden) > 1 else "".join(hidden)
     note = (f'<p class="muted small">The Picks Score also draws on {also}. ' if also else '<p class="muted small">') + \
-        '<a href="/about/">How we score</a></p>'
+        '<a href="/how-we-score/">How we score</a></p>'
     # The Critics sub-score is shown only when it blends two outlets: with Rotten Tomatoes alone it would
     # just be the Tomatometer under another name. It still counts toward the Picks Score either way.
     shown = {"audience", "crowd"} | ({"critics"} if critics_outlets(r) >= 2 else set())
@@ -252,7 +260,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
                if srcs or lists_li or pick_tag else noscore if s.get("picks") is None else "")
     scorebox = (f'<div class="scorebox"><h2>Picks Score <b class="pnum">{s["picks"]}</b></h2>'
                 f'<ul class="sub">{sub}</ul>'
-                f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/about/">how it works</a></p></div>'
+                f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/how-we-score/">how it works</a></p></div>'
                 if s.get("picks") is not None else noscore)
     # Hallmark / Lifetime / GAF: their Picks Scores are nearly all alike, so say where it stands on its own shelf
     shelf = next(((path, n, t) for path, _label, n, t in (ranks or []) if path in SHELF_PATHS), None)
@@ -274,6 +282,8 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     if p.get("link"):
         watch += (f'<p class="muted"><a href="{e(p["link"])}" rel="noopener" data-track="where-to-watch" '
                   f'data-movie="{e(m["id"])}">Check watch options via TMDB / JustWatch</a></p>')
+    watch += (f'<p class="muted small">Listing wrong? <a href="{report_link(m, "where-to-watch")}" '
+              f'data-track="report" data-movie="{e(m["id"])}">Report it</a>.</p>')
     trailer = (f'<a class="btn ghost" href="https://www.youtube.com/watch?v={e(m["trailer"])}" rel="noopener" '
                f'data-track="trailer" data-movie="{e(m["id"])}">▶ Watch trailer</a>'
                if m.get("trailer") else "")

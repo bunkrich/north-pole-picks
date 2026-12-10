@@ -1,4 +1,5 @@
-"""Small standalone pages: /about/, /drinking-games/, /removed/ and the 404 page."""
+"""Small standalone pages: /about/ (with the contact form), /how-we-score/, /privacy/, /drinking-games/,
+/removed/ and the 404 page."""
 from __future__ import annotations
 
 import json
@@ -10,7 +11,7 @@ from .layout import ROOT, card, e, imdb_on, page
 from .movie_page import GAME_NOTE
 
 
-def about_page() -> str:
+def score_page() -> str:
     listed = lists.load()
     scoring = lists.scoring_lists(listed)
     sources = "".join(f'<li><a href="{e(L["url"])}" rel="nofollow noopener" target="_blank">{e(L["publisher"])}</a>: '
@@ -54,7 +55,7 @@ while our own data still lists the movie on that service.</p>
 <h2>Confidence</h2>
 <p><b>High</b> means three or more rating sources and 5,000+ votes. <b>Medium</b> means two sources and 300+ votes.
 Everything else is <b>low</b>, so treat it as a rough guide.</p>
-<p class="muted">Built by Brent Unkrich. Movie data and ratings are refreshed regularly throughout December.</p>
+<p class="muted">Movie data and ratings are refreshed every day in December. <a href="/about/">About North Pole Picks</a>.</p>
 </main>"""
     body = (body.replace("{audience_sources}", "IMDb ratings (from IMDb's own dataset) and TMDB ratings" if imdb_on()
                          else "TMDB ratings")
@@ -64,7 +65,120 @@ Everything else is <b>low</b>, so treat it as a rough guide.</p>
             .replace("{leaving_url}", leaving.CREDIT_URL).replace("{leaving_name}", leaving.CREDIT_NAME))
     return page("How the Picks Score Works · North Pole Picks",
                 "How North Pole Picks combines audience ratings, critics, rating popularity and best-of lists into one score.",
+                "/how-we-score/", body)
+
+
+# Contact form topics: (value sent to Discord, label shown). Values stay stable so old messages still read right.
+CONTACT_TOPICS = (("missing", "A Christmas movie is missing"),
+                  ("wrong-info", "Wrong info or tag on a movie"),
+                  ("where-to-watch", "Where-to-watch is wrong"),
+                  ("bug", "Something on the site is broken"),
+                  ("idea", "An idea or feature request"),
+                  ("other", "Something else (press, rights, hello)"))
+
+
+def contact_form() -> str:
+    """A plain Netlify form: works with JavaScript off. Netlify finds it in the built HTML at deploy time
+    (data-netlify), keeps the messages in the site's private Forms inbox, filters spam, and the
+    submission-created function (netlify/functions) forwards each one to Brent's private Discord."""
+    opts = "".join(f'<option value="{v}">{e(label)}</option>' for v, label in CONTACT_TOPICS)
+    return f"""<form class="contact" name="contact" method="POST" action="/about/thanks/" data-netlify="true"
+ netlify-honeypot="company">
+<input type="hidden" name="form-name" value="contact">
+<p class="hp" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+<label for="cf-topic">What's it about?</label>
+<select id="cf-topic" name="topic" required><option value="">Choose one</option>{opts}</select>
+<label for="cf-movie">Which movie? <span class="opt">optional</span></label>
+<input id="cf-movie" name="movie" maxlength="200" placeholder="Title and year, or paste the movie's page link">
+<label for="cf-source">Link that backs it up <span class="opt">optional</span></label>
+<input id="cf-source" name="source" type="url" maxlength="500" inputmode="url" placeholder="https://">
+<label for="cf-message">Message</label>
+<textarea id="cf-message" name="message" required maxlength="3000" rows="5"
+ placeholder="What should we add, fix or know?"></textarea>
+<label for="cf-email">Your email <span class="opt">optional, only if you'd like a reply</span></label>
+<input id="cf-email" name="email" type="email" maxlength="200" autocomplete="email" placeholder="you@example.com">
+<input type="hidden" name="page" value="">
+<p class="muted small">Messages go to Brent's private inbox. We check every report before changing anything, so a fix
+can take a day or two. See <a href="/privacy/">Privacy</a>.</p>
+<button class="btn" type="submit">Send</button>
+</form>
+<script>(function(){{var q=new URLSearchParams(location.search),f=document.forms.contact;if(!f)return;
+var m=q.get("movie"),t=q.get("topic");if(m)f.movie.value=m.slice(0,200);
+if(t&&f.topic.querySelector('option[value="'+t.replace(/[^a-z-]/g,"")+'"]'))f.topic.value=t;
+f.page.value=(document.referrer||"").slice(0,300);}})();</script>"""
+
+
+def about_page() -> str:
+    body = f"""<main class="wrap prose">
+<h1>About North Pole Picks</h1>
+<p><b>North Pole Picks is a free guide to Christmas movies.</b> Every Christmas movie we can find, one score that
+answers "will I be glad I put this on?", and where to watch it in the US tonight. It's for anyone standing in front of
+five streaming apps on a December night trying to pick something.</p>
+<p>No ads, no cookies, no accounts, no affiliate links. It's an independent site, not affiliated with any studio,
+network or streaming service.</p>
+
+<h2>Where the info comes from</h2>
+<ul>
+<li><b>Movies, posters and ratings:</b> <a href="https://www.themoviedb.org">TMDB</a>, plus critics scores via
+<a href="https://www.wikidata.org">Wikidata</a>.</li>
+<li><b>Where to watch:</b> <a href="https://www.justwatch.com">JustWatch</a>, via TMDB.</li>
+<li><b>The Picks Score:</b> our own formula. <a href="/how-we-score/">Here's exactly how it works</a>.</li>
+</ul>
+<p>A script refreshes everything every morning in December and weekly the rest of the year. Each refresh writes an
+honest log of what changed, what failed and what needed a human.</p>
+
+<h2>What it gets wrong</h2>
+<p>Streaming catalogs change daily and the data behind them can lag, so always check the service before you settle
+in. Tags like "Hallmark" or "romance" start from rules and get hand-checked, and with thousands of movies some will
+still be off. When you spot one, the form below is the fastest way to get it fixed.</p>
+
+<h2>Who made it</h2>
+<p>Created by Brent Unkrich, an independent product builder in New York. More of his work is at
+<a href="https://bunkrich.com">bunkrich.com</a> and on TikTok at
+<a href="https://www.tiktok.com/@bunkrich" rel="noopener">@bunkrich</a>.</p>
+<p>It's a static site written in Python, built and hosted on Netlify, with the data refresh running on GitHub
+Actions. It was designed and developed with AI-assisted tools, mainly Claude, with human-led product decisions,
+testing and ongoing maintenance. Tag reviews have also used ChatGPT and Gemini as second opinions, and every proposed
+change is checked and logged before it goes live. The daily refresh itself is plain scripts: no AI writes the scores
+or the watch listings.</p>
+
+<h2 id="contact">Tell us something</h2>
+<p>Missing movie, wrong streaming info, a bug or an idea: send it here.</p>
+{contact_form()}
+</main>"""
+    return page("About North Pole Picks · Free Christmas Movie Guide",
+                "North Pole Picks is a free, ad-free guide to every Christmas movie: one score and where to watch it in "
+                "the US. Who made it, where the data comes from, and how to report a problem.",
                 "/about/", body)
+
+
+def thanks_page() -> str:
+    return page("Thanks · North Pole Picks", "Your message was sent.", "/about/thanks/", noindex=True, body=
+                '<main class="wrap prose"><h1>🎄 Got it, thank you!</h1><p>Your message is in. Every report gets '
+                'checked before anything on the site changes, so a fix can take a day or two.</p>'
+                '<p><a href="/">Back to the movies →</a></p></main>')
+
+
+def privacy_page() -> str:
+    body = """<main class="wrap prose">
+<h1>Privacy</h1>
+<p>Short version: no ads, no cookies, no accounts, and we don't sell or share anything.</p>
+<h2>Visit counts</h2>
+<p>We count visits with <a href="https://umami.is">Umami</a> and
+<a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>. Both are cookie-free and report
+anonymous totals (pages viewed, rough country, device type), not who you are. They are outside services, so your
+browser does talk to them.</p>
+<h2>The contact form</h2>
+<p>If you send a message, it's stored by our host, <a href="https://www.netlify.com">Netlify</a>, in the site's
+private forms inbox, and a copy is posted to a private Discord channel that only Brent can see. Netlify also checks
+messages for spam. Your email is optional and only used to reply to you. To have a message deleted, send another one
+asking.</p>
+<h2>Links out</h2>
+<p>Watch buttons link to streaming services, TMDB and JustWatch. Their own privacy policies apply once you're there.</p>
+<p class="muted">Last updated December 10, 2026. <a href="/about/">About North Pole Picks</a>.</p>
+</main>"""
+    return page("Privacy · North Pole Picks", "North Pole Picks has no ads, no cookies and no accounts. What the visit "
+                "counter and the contact form do with your information.", "/privacy/", body)
 
 
 def games_page(movies: list[dict]) -> str:
