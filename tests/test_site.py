@@ -179,7 +179,7 @@ class MoviePage(unittest.TestCase):
         html = site.page("t", "d", "/", "<main></main>")
         self.assertNotIn("courtesy of IMDb", html)
         self.assertNotIn("omdbapi", html)
-        self.assertNotIn("IMDb ratings", site.about_page())
+        self.assertNotIn("IMDb ratings", site.score_page())
 
     def test_imdb_credit_line_in_footer_once_licensed(self):
         with imdb_on():
@@ -398,7 +398,7 @@ class MovieSeo(unittest.TestCase):
             self.assertIn("Stream on Max", movie)
             evil_page = next((out / "movie").glob("script*")).joinpath("index.html").read_text()
             self.assertNotIn("</script><b>", evil_page)
-            self.assertIn('aria-current="page"', (out / "about" / "index.html").read_text())
+            self.assertIn('aria-current="page"', (out / "how-we-score" / "index.html").read_text())
             for f in ("site.webmanifest", "apple-touch-icon.png"):
                 self.assertTrue((out / f).exists(), f)
 

@@ -405,3 +405,12 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
 .hero+section.finder{margin-top:8px}
 .dd-body{max-height:min(70vh,560px);overflow-y:auto;overscroll-behavior:contain}
 @media(max-width:700px){.dd-body{max-height:none;overflow:visible}.hero+section.finder{margin-top:0}}
+
+/* About page contact form (Dec 10): plain Netlify form, works without JavaScript */
+.contact{display:grid;gap:6px;max-width:560px;margin-top:12px;padding:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2)}
+.contact label{font-weight:600;font-size:15px;margin-top:8px}
+.contact .opt{font-weight:400;color:var(--mut);font-size:13px}
+.contact input,.contact select,.contact textarea{font:inherit;font-size:16px;width:100%;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.contact textarea{resize:vertical;min-height:120px}
+.contact .btn{justify-self:start;margin-top:6px}
+.contact .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
