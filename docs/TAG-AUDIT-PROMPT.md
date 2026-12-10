@@ -111,7 +111,7 @@ or `unknown`. Flag it in `reason` if it's wrong.
 | hanukkah | Hanukkah & interfaith | Hanukkah or an interfaith Christmas/Hanukkah family is part of the story |
 | lgbtq | LGBTQ+ | A lead character is LGBTQ+, or a same-sex romance is central. A side character doesn't count |
 | black-leads | Black leads | The lead is Black; in a two-hander romance one Black lead is enough, even with a white co-lead (Brent, Dec 10) |
-| latino-leads | Latino leads | The lead (or both leads) is Latino/Latina |
+| latino-leads | Latino leads | The lead is Latino/Latina; in a two-hander romance one Latino lead is enough, even with a non-Latino co-lead (Brent, Dec 10) |
 
 ## What to look for (where real errors tend to hide)
 
