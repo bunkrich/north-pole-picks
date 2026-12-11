@@ -33,7 +33,7 @@ Status: **fixed here** (in this audit's PR; "built" means a rule from `phase8-fo
 
 | # | Finding | Severity | Root cause | Status |
 |---|---|---|---|---|
-| F-01 | Licensed data is still public: 8 commits in this repo's history and 6 `fetched-data` Actions artifacts | High | pipeline (artifact upload, history) | open: Brent's call. A test now blocks new artifact uploads |
+| F-01 | Licensed data is still public: 8 commits in this repo's history and 6 `fetched-data` Actions artifacts | High | pipeline (artifact upload, history) | fixed in part: the 6 artifacts were deleted on Dec 11 with Brent's OK, and a test blocks new artifact uploads. The 8 commits in history are still open (Brent's call) |
 | F-02 | The scheduled daily refresh has never fired on the new repo | High | pipeline (GitHub schedule) | fixed here in part: the TV airings run now starts a refresh when none has started in 20 hours. A backup inside GitHub, not an independent trigger |
 | F-22 | About half of 2024's TV premieres are missing, and 573 Wikidata Christmas films are not in the catalog | High | discovery: title search covers only 3 years | proposed (R11, R12) |
 | F-23 | Three of this season's premieres are not in the catalog (first counted as five; two were not missing) | High | discovery: TMDB entry missing or untagged | fixed here: added by title (`include_titles`); they appear after the next refresh if TMDB has them |

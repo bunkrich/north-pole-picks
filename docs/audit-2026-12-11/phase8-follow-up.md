@@ -157,15 +157,31 @@ as it is. Settling it needs someone to look in the apps, or a clearer source. An
 
 The third Dec 11 row of `data/cost-log.csv`, written by `tools/cost_row.py`: **$8.65** for this follow-up, which
 brings the session to $58.21 (the row also notes a harness total of $69.57 at its last checkpoint). API list
-prices, not Brent's bill. No checker model was used in the follow-up: the lookups were web searches and page reads
+prices, not Brent's bill. A fourth row covers the last part (the safety fix, the merge, the clean-up and the
+post-merge checks): **$20.31**, session total **$78.52** (harness total $90.02 at its last checkpoint). No checker model was used in the follow-up: the lookups were web searches and page reads
 in the lead session, and the counts are scripts.
+
+## After the merge (Dec 11, 16:41 UTC)
+
+Brent, in chat: "merge and remove what you need to".
+
+| Step | Result |
+|---|---|
+| Merge PR 42 | Squash-merged into `main` as `2d878a0` after all checks passed |
+| One last change before merging | The R1 check on the real catalog (`PremiereFollowsReleaseInTheCatalog`) now only warns during a refresh, like every other per-movie data check (Brent's Dec 9 safety-net rule). As first written it could have stopped a day's refresh over one odd new TMDB entry |
+| Delete the six `fetched-data` artifacts (F-01) | Deleted. Nine artifacts remain (run logs and TV schedule dumps); the audit did not flag those |
+| Live site | Checked right after the deploy: the home page, On TV, New and the matcher load; Mickey's Home Alone shows "Not enough ratings yet"; Elf still shows its Picks Score |
+| Refresh data | **Not run yet when this was written.** Until it runs, the corrections, R1, R6 and the three premieres are not on the site |
+| Licensed files in git history (F-01) | **Not touched.** "Remove" was read as the six artifacts named in the question. Rewriting history cannot be undone and needs its own clear OK |
+
+In the first refresh's run log, look for: `picked_titles_waiting` (premieres TMDB does not have yet),
+`premiere_wide_over_limited` (how many premieres R6 moved) and `data_drift` (a per-movie check that warned).
 
 ## Still open
 
 | What | Who |
 |---|---|
-| Merge PR 42, then run **Refresh data** once by hand | Brent |
-| Delete the six `fetched-data` artifacts (they expire Dec 16) | Brent |
+| Run **Refresh data** once (PR 42 is merged, the six artifacts are deleted) | Brent |
 | Question 3: which date counts when streaming comes a few days before TV. Decides Christmas by the Spoonful and A Rescue Dog for Christmas | Brent |
 | Question 5: the licensed files in git history | Brent |
 | R14, and the alert for a refresh that does not start | Brent, then build |
