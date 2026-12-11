@@ -1,0 +1,565 @@
+{
+ "_shape": "One item per fact: tmdb_id (the movie the item is about; null for a movie not in the catalog), type, value, source (URL), checked (date), links (TMDB ids of other movies the fact points to), note.",
+ "_about": "Deep-check findings whose cited source was opened and states the fact (Dec 11, 2026 audit, phase 4). Research by other AIs, sentences as they wrote them. Nothing on the site reads this file.",
+ "checked": "2026-12-11",
+ "items": [
+  {
+   "tmdb_id": 27531,
+   "type": "fun_fact",
+   "value": "Matt Berry wrote the music and collaborated with Richard Ayoade on the lyrics.",
+   "source": "https://en.wikipedia.org/wiki/AD/BC%3A_A_Rock_Opera",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 51210,
+   "type": "fun_fact",
+   "value": "Written by Greg Taylor, who also wrote the 1989 theatrical original Prancer, and features John Corbett and Jack Palance in supporting roles.",
+   "source": "https://en.wikipedia.org/wiki/Prancer_Returns",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 52752,
+   "type": "fun_fact",
+   "value": "Shot in Nova Scotia, Canada, the film's burning-school sequence was inspired by the real 1958 Our Lady of the Angels School fire in Chicago.",
+   "source": "https://en.wikipedia.org/wiki/Finding_John_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 55571,
+   "type": "fun_fact",
+   "value": "The special gives individual characters voices and drops the usual narration.",
+   "source": "https://en.wikipedia.org/wiki/Spot_%28franchise%29",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 55571,
+   "type": "fun_fact",
+   "value": "Unlike the regular Adventures of Spot episodes where a single narrator read the story over static mouths, this 30-minute special gave every character a distinct voice and animated lip movement.",
+   "source": "https://en.wikipedia.org/wiki/Spot_(franchise)",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 57493,
+   "type": "fun_fact",
+   "value": "Features three original songs ('You've Got Your Friends', 'Help is on the way', and 'Feel the Magic') with music by Matthew Gerrard.",
+   "source": "https://en.wikipedia.org/wiki/Bratz_Babyz",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 57854,
+   "type": "fun_fact",
+   "value": "Rob Lowe makes a special appearance reprising his role from CBS's 2002 original The Christmas Shoes, which drew nearly 17 million viewers.",
+   "source": "https://www.paramountpressexpress.com/cbs-sports/releases/?view=11041",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 72853,
+   "type": "fun_fact",
+   "value": "The Hallmark Channel adaptation casts Tori Spelling as the Scrooge-inspired lead alongside Gary Coleman as the Ghost of Christmas Past and William Shatner as the Ghost of Christmas Present.",
+   "source": "https://en.wikipedia.org/wiki/A_Carol_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 72853,
+   "type": "fun_fact",
+   "value": "Filming took place in Los Angeles in September 2003, with Tori Spelling noting that making a Christmas movie she could eventually show her children had been a longtime goal.",
+   "source": "https://en.wikipedia.org/wiki/A_Carol_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 79221,
+   "type": "fun_fact",
+   "value": "The crew had to shoot at Warsaw’s Arkadia mall at night.",
+   "source": "https://en.wikipedia.org/wiki/Letters_to_Santa_%28film%29",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 79221,
+   "type": "fun_fact",
+   "value": "Artificial snowmakers were needed during the January-to-March 2011 Warsaw shoot, and busy Christmas Eve scenes inside Warsaw's Arkadia mall had to be filmed overnight.",
+   "source": "https://en.wikipedia.org/wiki/Letters_to_Santa_(film)",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 79221,
+   "type": "fun_fact",
+   "value": "Love Actually producer Duncan Kenworthy praised the Polish film as funny and poignant, noting it gave him a craving for Christmas.",
+   "source": "https://en.wikipedia.org/wiki/Letters_to_Santa_(film)",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 80612,
+   "type": "fun_fact",
+   "value": "Sally Field directed, co-wrote, executive produced, and played a supporting role as Claire in this Walt Disney Television holiday drama.",
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Tree_(1996_film)",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 80612,
+   "type": "fun_fact",
+   "value": "Julie Harris stars as Sister Anthony opposite Andrew McCarthy as Rockefeller Center head gardener Richard Reilly.",
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Tree_(1996_film)",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 82616,
+   "type": "fun_fact",
+   "value": "Written and directed by Stephen Wallis, the comedy features an ensemble cast including Mickey Rooney, Ruta Lee, Andrew Keegan, Sam McMurray, and Marla Maples.",
+   "source": "https://www.rottentomatoes.com/m/a_christmas_too_many",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 83394,
+   "type": "fun_fact",
+   "value": "Actor Bruce Davison directed the film and also co-starred in it alongside Sherilyn Fenn, Rory Culkin, Hume Cronyn, and Adam Arkin.",
+   "source": "https://en.wikipedia.org/wiki/Off_Season_(2001_film)",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 99914,
+   "type": "fun_fact",
+   "value": "This was John Denver’s first acting role since Oh, God! (1977).",
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Gift",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 99914,
+   "type": "fun_fact",
+   "value": "This CBS TV movie marked singer John Denver's first acting role since Oh, God! (1977).",
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Gift",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 99914,
+   "type": "fun_fact",
+   "value": "Denver said he had turned down many scripts over the years—including the lead role in An Officer and a Gentleman—before picking this holiday drama to ease back into acting.",
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Gift",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 102022,
+   "type": "fun_fact",
+   "value": "Francis Ford Coppola produced the clay-animated adaptation.",
+   "source": "https://en.wikipedia.org/wiki/The_Junky%27s_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 105357,
+   "type": "fun_fact",
+   "value": "Released direct-to-video in 2004, it remains the final animated Felix the Cat film production to date.",
+   "source": "https://en.wikipedia.org/wiki/Felix_the_Cat_filmography",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 137231,
+   "type": "fun_fact",
+   "value": "It won a Gemini Award for best animated program or series.",
+   "source": "https://en.wikipedia.org/wiki/Babar_%28TV_series%29",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 143646,
+   "type": "fun_fact",
+   "value": "Its soundtrack album reached number 33 on Billboard's Best Bets for Christmas album chart in December 1970.",
+   "source": "https://en.wikipedia.org/wiki/The_Littlest_Angel",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 144082,
+   "type": "fun_fact",
+   "value": "Directed by Will Mackenzie with music by Mark Snow, the CBS holiday drama starred Barnard Hughes, Gerald McRaney, Wendy Crewson, and William Hickey.",
+   "source": "https://en.wikipedia.org/wiki/A_Hobo%27s_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 149229,
+   "type": "fun_fact",
+   "value": "Filmed in Winnipeg in March 2012 during unseasonably warm weather, forcing the crew to manufacture fake snow and make use of a leftover snow bank in a church parking lot.",
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Heart",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 209307,
+   "type": "fun_fact",
+   "value": "Lorenzo Music voices a moose rejected from Santa's reindeer team who helps the Glo Friends save Santa.",
+   "source": "https://en.wikipedia.org/wiki/The_Glo_Friends",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 235662,
+   "type": "fun_fact",
+   "value": "Co-stars Patricia Richardson as political matriarch Maggie Tannenhill alongside leads Katrina Law and Jordan Belfi.",
+   "source": "https://www.hallmarkchannel.com/snow-bride/about",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 239899,
+   "type": "fun_fact",
+   "value": "Serves as a prequel to the 2009 Hallmark Hall of Fame movie A Dog Named Christmas, depicting George McCray as a teenager played by Gage Munroe alongside James Brolin as his grandfather.",
+   "source": "https://en.wikipedia.org/wiki/A_Dog_Named_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 240723,
+   "type": "fun_fact",
+   "value": "Estranged sisters Kate and Melanie are portrayed by real-life sisters Carly and Britt McKillip.",
+   "source": "https://en.wikipedia.org/wiki/Coming_Home_for_Christmas_(film)",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 300695,
+   "type": "fun_fact",
+   "value": "Burt Reynolds voices the Carter family's dog, Buster, alongside live-action leads C. Thomas Howell and Jonathan Silverman.",
+   "source": "https://dove.org/review/10631-a-magic-christmas/",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 307115,
+   "type": "fun_fact",
+   "value": "Reginald VelJohnson plays probation officer Art, who assigns foster teen Jack (Vincent Giovagnoli) to community service at the animal rescue shelter.",
+   "source": "https://tv.apple.com/us/show/12-dog-days-till-christmas/umc.cmc.32zq3d8zr5bkjv9nt2327mfg2",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 371830,
+   "type": "fun_fact",
+   "value": "Co-writer Russell Howard made his acting debut in it.",
+   "source": "https://en.wikipedia.org/wiki/A_Gert_Lush_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 428014,
+   "type": "fun_fact",
+   "value": "Director Lim Dae-hyung made his feature debut with the black-and-white film.",
+   "source": "https://en.wikipedia.org/wiki/Merry_Christmas_Mr._Mo",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 428550,
+   "type": "fun_fact",
+   "value": "The team filmed a live Upright Citizens Brigade show specifically for Seeso.",
+   "source": "https://www.tvinsider.com/106019/andy-richter-interview-home-for-holidays-conan/",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 429743,
+   "type": "fun_fact",
+   "value": "Directed, produced, and co-written by Michael Feifer for MarVista Entertainment, starring Christy Carlson Romano, George Stults, and Julie Brown.",
+   "source": "https://www.rottentomatoes.com/m/christmas_with_the_andersons",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 431230,
+   "type": "fun_fact",
+   "value": "The Christmas special serves as the original cartoon’s series finale.",
+   "source": "https://en.wikipedia.org/wiki/Inspector_Gadget_Saves_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 431230,
+   "type": "fun_fact",
+   "value": "Served as the final television outing for the original 1983 Inspector Gadget series, with Don Adams providing Gadget's speaking voice and Maurice LaMarche handling his singing voice.",
+   "source": "https://en.wikipedia.org/wiki/Inspector_Gadget_Saves_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 431230,
+   "type": "fun_fact",
+   "value": "Frank Welker voiced four roles in the 22-minute special: Brain, Dr. Claw, M.A.D. Cat, and Santa Claus.",
+   "source": "https://en.wikipedia.org/wiki/Inspector_Gadget_Saves_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 487055,
+   "type": "fun_fact",
+   "value": "Produced by MarVista Entertainment and directed by John Stimpson, starring Jonna Walsh as Julie Pine and Nick Ballard as Rick Spruce.",
+   "source": "https://www.rottentomatoes.com/m/the_spruces_and_the_pines_2017",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 550028,
+   "type": "fun_fact",
+   "value": "Jerrika Hinton singled out the dance in the snow with Christian Vincent as her favorite scene.",
+   "source": "https://www.hallmarkchannel.com/home-and-family/friday-november-30th-2018",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 566389,
+   "type": "fun_fact",
+   "value": "This was Bounce’s first original movie.",
+   "source": "https://www.prnewswire.com/news-releases/first-ever-bounce-original-movie-a-stone-cold-christmas-starring-demetria-mckinney-saints--sinners-to-premiere-sun-nov-25-at-900-pm-et-300750530.html",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 606243,
+   "type": "fun_fact",
+   "value": "A Tello Films pitch competition helped bring the screenplay to production.",
+   "source": "https://en.wikipedia.org/wiki/Season_of_Love_%282019_film%29",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 666416,
+   "type": "fun_fact",
+   "value": "Tony-winning composer Richard Adler wrote this musical television adaptation expressly for actress and singer Sally Ann Howes, whom he had married in January 1958.",
+   "source": "https://en.wikipedia.org/wiki/Sally_Ann_Howes",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 708829,
+   "type": "fun_fact",
+   "value": "Frank Sinatra directed the holiday episode of his own television series.",
+   "source": "https://www.prnewswire.com/news-releases/celebrate-the-holidays-with-gettv-as-the-network-presents-frank-sinatra-and-bing-crosby-in-the-rare-1957-christmas-event-happy-holidays-with-bing-and-frank-premiering-sunday-november-30-at-10-pm-et-283347971.html",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 708829,
+   "type": "fun_fact",
+   "value": "Sinatra and Crosby's duets of 'The Christmas Song' and 'White Christmas' with the Nelson Riddle Orchestra from this broadcast were later released on CD on the 2004 Frank Sinatra Christmas Collection album.",
+   "source": "https://en.wikipedia.org/wiki/Frank_Sinatra_Christmas_Collection",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 727246,
+   "type": "fun_fact",
+   "value": "Because COVID-19 closed Italian cinemas in late 2020, it skipped theaters and debuted on Italian VOD platforms on December 13, 2020 before airing on Sky Cinema.",
+   "source": "https://en.wikipedia.org/wiki/In_vacanza_su_Marte",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 737791,
+   "type": "fun_fact",
+   "value": "Lead actor Alicia Witt wrote the story and the song “Christmas Will Never End.”",
+   "source": "https://www.tvinsider.com/954120/",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 744927,
+   "type": "fun_fact",
+   "value": "The central mystery kicks off when a 70-year-old letter to Santa and a rare coin fall out of a donated copy of Charles Dickens' A Christmas Carol.",
+   "source": "https://www.mylifetime.com/movies/a-crafty-christmas-romance",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 757771,
+   "type": "fun_fact",
+   "value": "Both leads, Lisa Durupt and Marcus Rosner, also served as executive producers.",
+   "source": "https://www.mylifetime.com/movies/christmas-with-a-crown",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 757771,
+   "type": "fun_fact",
+   "value": "The Edmonton-based cast and crew recruited members of their community for the production.",
+   "source": "https://www.prnewswire.com/news-releases/vision-films-releases-enchanted-new-fairytale-christmas-with-a-crown-301169648.html",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 757771,
+   "type": "fun_fact",
+   "value": "Lead actor Marcus Rosner filmed the movie in his hometown of Edmonton, Alberta, and recruited current students from his former high school theater department along with his first acting teacher.",
+   "source": "https://www.prnewswire.com/news-releases/vision-films-releases-enchanted-new-fairytale-christmas-with-a-crown-301169648.html",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 757771,
+   "type": "fun_fact",
+   "value": "The royal palace scenes were filmed on location at the European-style Ryan's Castle in Alberta.",
+   "source": "https://www.prnewswire.com/news-releases/vision-films-releases-enchanted-new-fairytale-christmas-with-a-crown-301169648.html",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 849452,
+   "type": "fun_fact",
+   "value": "Director Jessica Harmon also appears onscreen in a supporting role as Faith alongside leads Natalie Dreyfuss and Marshall Williams.",
+   "source": "https://tv.apple.com/us/movie/fixing-up-christmas/umc.cmc.eg6v28jze53ndgg85uaheq4r",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 947650,
+   "type": "fun_fact",
+   "value": "Won the Contrechamp Jury Award at the 2023 Annecy International Animation Film Festival and was inspired by director Filip Pošivač's earlier short film Shining Tony.",
+   "source": "https://en.wikipedia.org/wiki/Tony,_Shelly_and_the_Magic_Light",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1061850,
+   "type": "fun_fact",
+   "value": "The arrangements use Celtic influences reflecting the guest performers’ Irish heritage.",
+   "source": "https://tv.apple.com/us/movie/o-holy-night-christmas-with-the-tabernacle-choir/umc.cmc.2ivgop3ehmiralcqdbpp9rjdt",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 1128959,
+   "type": "fun_fact",
+   "value": "Actor Austin Nichols co-wrote the screenplay with director Shane Dax Taylor.",
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Classic",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1128959,
+   "type": "fun_fact",
+   "value": "Stars Malin Akerman, Ryan Hansen, and Amy Smart, with voice actor Carlos Alazraqui serving as narrator.",
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Classic",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1180383,
+   "type": "fun_fact",
+   "value": "Originally announced by Great American Family under the working title A Time Capsule Christmas before premiering as Christmas Keepsake.",
+   "source": "https://www.greatamericanfamily.com/2023/",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1271528,
+   "type": "fun_fact",
+   "value": "Filming took place over three to four weeks beginning in April 2024, with much of the movie shot at night on an Essex housing estate.",
+   "source": "https://en.wikipedia.org/wiki/Bad_Tidings",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1418422,
+   "type": "fun_fact",
+   "value": "Produced by Maverick Films and directed by Richard Switzer, who co-wrote the screenplay with Amy Irons.",
+   "source": "https://www.rottentomatoes.com/m/a_royal_christmas_manor",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1535456,
+   "type": "fun_fact",
+   "value": "Directed by Nicholas Humphries from an original teleplay by Riley Weston as part of Great American Media's 5th Anniversary Great American Christmas lineup.",
+   "source": "https://www.greatamericanfamily.com/2025/08/12/great-american-media-announces-christmas-in-midnight-clear-new-original-movie-starring-alicia-josipovic-and-jon-mclaren-streams-on-great-american-pure-flix-premieres-on-great-american-family-and-g/",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1788827,
+   "type": "fun_fact",
+   "value": "Released early on BBC iPlayer on November 27, 2026 ahead of its BBC Two broadcast on December 24, 2026.",
+   "source": "https://en.wikipedia.org/wiki/The_Bride%27s_Chamber",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  }
+ ]
+}

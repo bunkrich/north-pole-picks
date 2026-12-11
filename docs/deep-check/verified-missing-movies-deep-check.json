@@ -1,0 +1,77 @@
+{
+ "_shape": "One item per fact: tmdb_id (the movie the item is about; null for a movie not in the catalog), type, value, source (URL), checked (date), links (TMDB ids of other movies the fact points to), note.",
+ "_about": "Deep-check findings whose cited source was opened and states the fact (Dec 11, 2026 audit, phase 4). Research by other AIs, sentences as they wrote them. Nothing on the site reads this file.",
+ "checked": "2026-12-11",
+ "items": [
+  {
+   "tmdb_id": null,
+   "type": "missing_movie",
+   "value": {
+    "title": "Maggie's Christmas Miracle",
+    "year": 2017
+   },
+   "source": "https://en.wikipedia.org/wiki/Karen_Kingsbury",
+   "checked": "2026-12-11",
+   "links": [
+    366630
+   ],
+   "note": "Named by a deep check as related to the linked movie. TMDB id not looked up yet. Found by Gemini."
+  },
+  {
+   "tmdb_id": null,
+   "type": "missing_movie",
+   "value": {
+    "title": "A Christmas Murder Mystery",
+    "year": 2025
+   },
+   "source": "https://www.rottentomatoes.com/m/a_christmas_murder_mystery",
+   "checked": "2026-12-11",
+   "links": [
+    1786213
+   ],
+   "note": "Named by a deep check as related to the linked movie. TMDB id not looked up yet. Found by Gemini."
+  },
+  {
+   "tmdb_id": null,
+   "type": "missing_movie",
+   "value": {
+    "title": "Letters to Santa 4",
+    "year": 2021
+   },
+   "source": "https://en.wikipedia.org/wiki/Letters_to_Santa_4",
+   "checked": "2026-12-11",
+   "links": [
+    79221
+   ],
+   "note": "Named by a deep check as related to the linked movie. TMDB id not looked up yet. Found by Gemini."
+  },
+  {
+   "tmdb_id": null,
+   "type": "missing_movie",
+   "value": {
+    "title": "Forever Christmas",
+    "year": 2020
+   },
+   "source": "https://www.tvinsider.com/gallery/its-a-wonderful-lifetime-christmas-movies-2020-dates-cast/",
+   "checked": "2026-12-11",
+   "links": [
+    744927
+   ],
+   "note": "Named by a deep check as related to the linked movie. TMDB id not looked up yet. Found by Gemini."
+  },
+  {
+   "tmdb_id": null,
+   "type": "missing_movie",
+   "value": {
+    "title": "A Royal Christmas Holiday",
+    "year": 2023
+   },
+   "source": "https://www.greatamericanfamily.com/2023/",
+   "checked": "2026-12-11",
+   "links": [
+    1180383
+   ],
+   "note": "Named by a deep check as related to the linked movie. TMDB id not looked up yet. Found by Gemini."
+  }
+ ]
+}
