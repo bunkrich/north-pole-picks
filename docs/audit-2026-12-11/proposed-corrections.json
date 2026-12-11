@@ -129,7 +129,7 @@
     "how",
     "where"
    ],
-   "basis": "",
+   "basis": "Wikipedia against TMDB, agreed by Brent",
    "curation": {
     "section": "facts",
     "entry": {
@@ -155,8 +155,8 @@
    "severity": "high",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date, how, where. Not applied without Brent's OK.",
+   "status": "agreed",
+   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Why this one does: TMDB has the Disney+ date; Wikipedia gives the TV premiere a day earlier and the Disney+ date after it.",
    "blind_check": {
     "verdict": "agree",
     "source": "https://en.wikipedia.org/wiki/Mickey%27s_Home_Alone",
@@ -216,7 +216,7 @@
    "changes": [
     "where"
    ],
-   "basis": "",
+   "basis": "Wikipedia against TMDB, agreed by Brent",
    "curation": {
     "section": "facts",
     "entry": {
@@ -241,8 +241,8 @@
    "severity": "high",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on where. Not applied without Brent's OK.",
+   "status": "agreed",
+   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Why this one does: Wikidata's original broadcaster for this movie is Freeform, ABC Family's later name; TMDB says ABC.",
    "blind_check": {
     "verdict": "agree",
     "source": "https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist",
@@ -516,7 +516,7 @@
    "changes": [
     "where"
    ],
-   "basis": "",
+   "basis": "Wikipedia against TMDB, agreed by Brent",
    "curation": {
     "section": "facts",
     "entry": {
@@ -541,8 +541,8 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on where. Not applied without Brent's OK.",
+   "status": "agreed",
+   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Why this one does: The article names the ABC Family programming block it premiered in; TMDB says ABC.",
    "blind_check": {
     "verdict": "agree",
     "source": "https://en.wikipedia.org/wiki/Christmas_Do-Over",
@@ -564,7 +564,7 @@
    "changes": [
     "date"
    ],
-   "basis": "",
+   "basis": "Wikipedia against TMDB, agreed by Brent",
    "curation": {
     "section": "facts",
     "entry": {
@@ -589,8 +589,8 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date. Not applied without Brent's OK.",
+   "status": "agreed",
+   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Why this one does: A CBS Christmas TV movie: TMDB's March 23 is the same day in the wrong month.",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -3281,7 +3281,7 @@
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date, how. Not applied without Brent's OK.",
+   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Left as is: a one-week limited run, on Wikipedia's word alone, would also put it on the Theaters filter.",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -3319,7 +3319,7 @@
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
    "status": "needs Brent",
-   "note": "Goes with this movie's premiere correction (limited cinema run).",
+   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Left as is: goes with C-080.",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -3523,7 +3523,7 @@
    "changes": [
     "date"
    ],
-   "basis": "",
+   "basis": "Wikipedia against TMDB, agreed by Brent",
    "curation": {
     "section": "facts",
     "entry": {
@@ -3549,8 +3549,8 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date. Not applied without Brent's OK.",
+   "status": "agreed",
+   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Why this one does: TMDB's date is the 2007 festival screening; the article names the distributor and the US release date.",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -4002,6 +4002,56 @@
    "blind_check": {
     "verdict": "not in the blind sample"
    }
+  },
+  {
+   "id": "C-099",
+   "tmdb_id": 1773035,
+   "title": "Snow Globe Town",
+   "year": 2026,
+   "rank": null,
+   "field": "premiere",
+   "proposed": {
+    "date": "2026-12-12",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "changes": [
+    "where"
+   ],
+   "basis": "where: fills a blank; the network's own page",
+   "curation": {
+    "section": "facts",
+    "entry": {
+     "premiere": {
+      "date": "2026-12-12",
+      "how": "tv",
+      "where": "Hallmark Channel"
+     }
+    }
+   },
+   "evidence": [
+    {
+     "source": "https://www.hallmarkchannel.com/snow-globe-town",
+     "checked": "2026-12-11",
+     "says": "premieres Saturday December 12 8/7c, a Hallmark Channel original; on Hallmark+ the next day"
+    }
+   ],
+   "found_by": [
+    "QA note on the audit task in Brent HQ (Dec 11)"
+   ],
+   "root_cause": "source data: TMDB has no network for this premiere",
+   "severity": "high",
+   "confidence": "high",
+   "prevent": "F-06, rule R4: fill a missing network from a second source; pin the fact in curation.json",
+   "status": "agreed",
+   "note": "Agreed by Brent on Dec 11 2026 (question 1).",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   }
- ]
+ ],
+ "not_missing": {
+  "A Christmas Rescue": "In the catalog as A Rescue Dog for Christmas (TMDB 1774011): same stars (Trevor Donovan, Stephanie Bennett), same network and date. Great American Family's own 2026 page still uses the first title, so it is added as a search alias.",
+  "An Inseparable Christmas": "Listed by one schedule only, for the slot where Lifetime's own schedule has A Very Merry Detour. Lifetime's schedule has no movie by this title."
+ }
 }

@@ -3380,6 +3380,29 @@
   "thanksgiving": [],
   "hanukkah": []
  },
+ "include_titles": [
+  {
+   "title": "A Very Merry Detour",
+   "year": 2026,
+   "source": "https://www.mylifetime.com/articles/lifetime-holiday-movie-schedule-2026",
+   "why": "Lifetime premiere, Saturday December 12 2026 (Lifetime's own schedule, read Dec 11 2026). Not in the catalog; no TMDB id could be looked up. Dec 11 2026 audit, F-23; agreed by Brent Dec 11."
+  },
+  {
+   "title": "Letters From Christmas Past",
+   "aka": [
+    "Letters From My Christmas Past"
+   ],
+   "year": 2026,
+   "source": "https://www.mylifetime.com/articles/lifetime-holiday-movie-schedule-2026",
+   "why": "Lifetime premiere, Sunday December 13 2026 (Lifetime's own schedule, read Dec 11 2026); Rotten Tomatoes lists it as Letters From My Christmas Past. Dec 11 2026 audit, F-23; agreed by Brent Dec 11."
+  },
+  {
+   "title": "Another Disaster Holiday",
+   "year": 2026,
+   "source": "https://www.denofgeek.com/tv/christmas-movies-tv-specials-full-2026-schedule/",
+   "why": "Netflix, December 2026 (on two 2026 Christmas schedules, which give Dec 11 and Dec 18; JustWatch has a US page for it). Dec 11 2026 audit, F-23; agreed by Brent Dec 11."
+  }
+ ],
  "facts": {
   "_about": "Reviewed corrections for values TMDB has wrong (npp/pipeline.py apply_facts). Each needs a source. Fields: title (US title; the URL stays), year, release_date, certification, premiere {date, how, where}, release (theatrical/tv/streaming/video). A year change moves the URL: add the old one to site/_redirects.",
   "734265": {
@@ -5557,7 +5580,12 @@
   "27765": {
    "release": "theatrical",
    "source": "https://en.wikipedia.org/wiki/Where_God_Left_His_Shoes",
-   "why": "Where God Left His Shoes: limited release in the United States by IFC Films on December 12, 2008; premiered at Tribeca 2007 (Dec 11 2026 audit, C-088; found by ChatGPT (deep check 02))"
+   "why": "Where God Left His Shoes: limited release in the United States by IFC Films on December 12, 2008; premiered at Tribeca 2007 (Dec 11 2026 audit, C-088; found by ChatGPT (deep check 02)) | Where God Left His Shoes: given a limited release in the United States by IFC Films on December 12, 2008 (Dec 11 2026 audit, C-087; found by ChatGPT (deep check 02))",
+   "premiere": {
+    "date": "2008-12-12",
+    "how": "theaters",
+    "where": null
+   }
   },
   "44761": {
    "premiere": {
@@ -5601,6 +5629,52 @@
    "release": "theatrical",
    "source": "https://en.wikipedia.org/wiki/Reckless_(1995_film)",
    "why": "Reckless: premiered at Toronto festival Sept 13, 1995, before being released theatrically in the United States on November 17, 1995 (Dec 11 2026 audit, C-097; found by Claude (phase 1 sample))"
+  },
+  "1715686": {
+   "premiere": {
+    "date": "2026-11-26",
+    "how": "tv",
+    "where": "Disney Jr."
+   },
+   "release": "tv",
+   "source": "https://en.wikipedia.org/wiki/Mickey%27s_Home_Alone",
+   "why": "Mickey's Home Alone: special ... was released on Disney Jr. on November 26, 2026, and streamed on Disney+ the following day (Dec 11 2026 audit, C-003; found by Claude (phase 1 sample))"
+  },
+  "134375": {
+   "premiere": {
+    "date": "2012-11-25",
+    "how": "tv",
+    "where": "ABC Family"
+   },
+   "source": "https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist",
+   "why": "Home Alone: The Holiday Heist: premiered on ABC Family on November 25, 2012 (Dec 11 2026 audit, C-005; found by Claude (phase 1 sample))"
+  },
+  "26987": {
+   "premiere": {
+    "date": "2006-12-16",
+    "how": "tv",
+    "where": "ABC Family"
+   },
+   "source": "https://en.wikipedia.org/wiki/Christmas_Do-Over",
+   "why": "Christmas Do-Over: premiered on ABC Family on December 16, 2006 on their 25 Days of Christmas programming block (Dec 11 2026 audit, C-011; found by Claude (phase 1 sample))"
+  },
+  "55210": {
+   "premiere": {
+    "date": "2003-11-23",
+    "how": "tv",
+    "where": "CBS"
+   },
+   "source": "https://en.wikipedia.org/wiki/Fallen_Angel_(2003_film)",
+   "why": "Fallen Angel: Network CBS; released 2003-11-23 (November 23, 2003); Hallmark Hall of Fame TV film (Dec 11 2026 audit, C-012; found by Claude (phase 1 sample))"
+  },
+  "1773035": {
+   "premiere": {
+    "date": "2026-12-12",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "source": "https://www.hallmarkchannel.com/snow-globe-town",
+   "why": "Snow Globe Town: premieres Saturday December 12 8/7c, a Hallmark Channel original; on Hallmark+ the next day (Dec 11 2026 audit, C-099; found by QA note on the audit task in Brent HQ (Dec 11))"
   }
  },
  "aliases": {
@@ -5608,6 +5682,9 @@
   "46959": [
    "Deadly Games",
    "3615 code Père Noël"
+  ],
+  "1774011": [
+   "A Christmas Rescue"
   ]
  }
 }
