@@ -1,0 +1,189 @@
+{
+ "pin": {
+  "data_commit": "e7562b792ac4a86333fd34eaf0445526b7419e1f",
+  "movies": 3529,
+  "published_main": 3138
+ },
+ "fields": {
+  "premiere": {
+   "values": 2539,
+   "with_source": 173,
+   "with_date_checked": 173,
+   "source_pct": 6.8,
+   "date_pct": 6.8,
+   "implicit_source": "TMDB (derived for release)",
+   "note": "source/date exist only where a curation 'facts' entry pins the value; date is the curation-log row date"
+  },
+  "certification": {
+   "values": 1276,
+   "with_source": 44,
+   "with_date_checked": 44,
+   "source_pct": 3.4,
+   "date_pct": 3.4,
+   "implicit_source": "TMDB (derived for release)",
+   "note": "source/date exist only where a curation 'facts' entry pins the value; date is the curation-log row date"
+  },
+  "release": {
+   "values": 2474,
+   "with_source": 49,
+   "with_date_checked": 49,
+   "source_pct": 2.0,
+   "date_pct": 2.0,
+   "implicit_source": "TMDB (derived for release)",
+   "note": "source/date exist only where a curation 'facts' entry pins the value; date is the curation-log row date"
+  },
+  "year": {
+   "values": 3214,
+   "with_source": 20,
+   "with_date_checked": 20,
+   "source_pct": 0.6,
+   "date_pct": 0.6,
+   "implicit_source": "TMDB (derived for release)",
+   "note": "source/date exist only where a curation 'facts' entry pins the value; date is the curation-log row date"
+  },
+  "title": {
+   "values": 3214,
+   "with_source": 2,
+   "with_date_checked": 2,
+   "source_pct": 0.1,
+   "date_pct": 0.1,
+   "implicit_source": "TMDB (derived for release)",
+   "note": "source/date exist only where a curation 'facts' entry pins the value; date is the curation-log row date"
+  },
+  "broadcaster": {
+   "values": 333,
+   "with_source": 0,
+   "with_date_checked": 0,
+   "source_pct": 0.0,
+   "date_pct": 0.0,
+   "implicit_source": "Wikidata P449",
+   "note": "no per-value source, no check date"
+  },
+  "runtime": {
+   "values": 3153,
+   "with_source": 0,
+   "with_date_checked": 0,
+   "source_pct": 0.0,
+   "date_pct": 0.0,
+   "implicit_source": "TMDB",
+   "note": "no per-value source, no check date"
+  },
+  "cast": {
+   "values": 3112,
+   "with_source": 0,
+   "with_date_checked": 0,
+   "source_pct": 0.0,
+   "date_pct": 0.0,
+   "implicit_source": "TMDB",
+   "note": "no per-value source, no check date"
+  },
+  "director": {
+   "values": 3095,
+   "with_source": 0,
+   "with_date_checked": 0,
+   "source_pct": 0.0,
+   "date_pct": 0.0,
+   "implicit_source": "TMDB",
+   "note": "no per-value source, no check date"
+  },
+  "poster": {
+   "values": 3145,
+   "with_source": 0,
+   "with_date_checked": 0,
+   "source_pct": 0.0,
+   "date_pct": 0.0,
+   "implicit_source": "TMDB",
+   "note": "no per-value source, no check date"
+  },
+  "overview": {
+   "values": 3196,
+   "with_source": 0,
+   "with_date_checked": 0,
+   "source_pct": 0.0,
+   "date_pct": 0.0,
+   "implicit_source": "TMDB",
+   "note": "no per-value source, no check date"
+  },
+  "availability (where to watch)": {
+   "values": 2282,
+   "with_source": 2282,
+   "with_date_checked": 0,
+   "source_pct": 100.0,
+   "date_pct": 0.0,
+   "implicit_source": "JustWatch via TMDB",
+   "note": "source = the TMDB watch link; no per-movie check date (only the run time in runs.jsonl)"
+  },
+  "ratings": {
+   "values": 3201,
+   "with_source": 3201,
+   "with_date_checked": 0,
+   "source_pct": 100.0,
+   "date_pct": 0.0,
+   "implicit_source": null,
+   "note": "'via' names the source (TMDB has no tag); no check date"
+  },
+  "tags: rule-made": {
+   "values": 12170,
+   "with_source": 0,
+   "with_date_checked": 0,
+   "source_pct": 0.0,
+   "date_pct": 0.0,
+   "implicit_source": "npp/tags.py from TMDB genres, keywords, summary, network",
+   "note": "nothing records which rule (genre, keyword or summary pattern) produced a tag"
+  },
+  "tags: hand-added": {
+   "values": 748,
+   "with_source": 112,
+   "with_date_checked": 747,
+   "source_pct": 15.0,
+   "date_pct": 99.9,
+   "implicit_source": null,
+   "note": "source and date come from data/curation-log.csv rows; curation.json itself holds neither"
+  },
+  "tags: hand-removed": {
+   "values": 321,
+   "with_source": 37,
+   "with_date_checked": 321,
+   "source_pct": 11.5,
+   "date_pct": 100.0,
+   "implicit_source": null,
+   "note": "same; a removal is a '-tag' entry"
+  },
+  "research facts": {
+   "values": 2726,
+   "with_source": 2726,
+   "with_date_checked": 0,
+   "source_pct": 100.0,
+   "date_pct": 0.0,
+   "implicit_source": null,
+   "note": "per-item source URL; one file-level researched_at (2026-12-06), no per-item check date"
+  },
+  "research set_in": {
+   "values": 976,
+   "with_source": 976,
+   "with_date_checked": 0,
+   "source_pct": 100.0,
+   "date_pct": 0.0,
+   "implicit_source": null,
+   "note": "per-item source URL; one file-level researched_at (2026-12-06), no per-item check date"
+  },
+  "research filmed_in": {
+   "values": 1107,
+   "with_source": 1107,
+   "with_date_checked": 0,
+   "source_pct": 100.0,
+   "date_pct": 0.0,
+   "implicit_source": null,
+   "note": "per-item source URL; one file-level researched_at (2026-12-06), no per-item check date"
+  },
+  "research connections": {
+   "values": 942,
+   "with_source": 942,
+   "with_date_checked": 0,
+   "source_pct": 100.0,
+   "date_pct": 0.0,
+   "implicit_source": null,
+   "note": "per-item source URL; one file-level researched_at (2026-12-06), no per-item check date"
+  }
+ }
+}
