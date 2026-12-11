@@ -59,7 +59,7 @@ def az_index_page(groups: dict[str, list[dict]], links: str = "") -> str:
     rows = "".join(f'<li><a href="/movies/{k}/">{AZ_LABEL(k)}</a> <span class="muted">{len(v):,} movies</span></li>'
                    for k, v in groups.items())
     body = f"""<main>
-<section class="hero wrap">
+<section class="hero wrap t-clapper">
   <h1>Every Christmas movie, A–Z</h1>
   <p>All {total:,} Christmas movies on North Pole Picks by title, with their Picks Score and where they stream.
   Titles skip "The" and "A", so The Santa Clause is under S.</p>
@@ -81,7 +81,7 @@ def az_page(k: str, ms: list[dict], groups: dict[str, list[dict]]) -> str:
     head = f"Christmas movies starting with {label}" if k != "other" else "Christmas movies starting with a number or symbol"
     top = ", ".join(m["title"] for m in ms[:3])
     body = f"""<main>
-<section class="hero wrap">
+<section class="hero wrap t-clapper">
   <h1>{e(head)}</h1>
   <p>{len(ms):,} movies, A–Z, with their Picks Score and where they stream in the US.</p>
   {az_nav(groups, k)}

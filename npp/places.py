@@ -19,7 +19,7 @@ def place_page(slug: str, label: str, ms: list[dict], season: int, others: list[
     more = "".join(f'<a class="pill" href="/set-in/{s}/">{e(lab)} <span class="muted">{n}</span></a>'
                    for s, lab, n in others if s != slug)
     body = f"""<main>
-<section class="hero wrap">
+<section class="hero wrap t-snowman">
   <h1>{e(h1)}</h1>
   <p>{lede}</p>
 </section>
@@ -40,7 +40,7 @@ def places_index_page(places: list[tuple[str, str, int]]) -> str:
     items = "".join(f'<li><a href="/set-in/{s}/">{e(lab.removeprefix("the "))}</a> <span class="muted">{n} movies</span></li>'
                     for s, lab, n in places)
     body = f"""<main>
-<section class="hero wrap">
+<section class="hero wrap t-snowman">
   <h1>Christmas movies by where they're set</h1>
   <p>Find Christmas movies that take place in your city, state or country. Places with at least {research.PLACE_MIN} movies get a page.</p>
 </section>

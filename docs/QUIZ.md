@@ -11,8 +11,7 @@ explainable line by line. The full design thinking, with the screens and the dec
 |---|---|
 | `npp/quiz.py` | Question bank, per-movie tokens, `dist/quiz.json`, the `/match/` page, and a Python copy of the engine |
 | `site/match.js` | The quiz in the browser. Mirrors the Python engine line for line |
-| `site/match.css` | "Midnight Premiere" look, loaded on `/match/` only (dark only, Fraunces for questions) |
-| `site/fonts/fraunces.woff2` | Fraunces variable font, Latin, self-hosted (SIL Open Font License, `OFL.txt`) |
+| `site/match.css` | The quiz's "Sweater Weather" look, loaded on `/match/` only (colors, fabrics and fonts come from `site/style.css`) |
 | `tools/quiz_sim.py` | Plays the quiz 300 times with pretend viewers and prints how it does |
 | `tools/quiz_parity.py` | Plays 200 random paths through both engines and fails on any difference |
 

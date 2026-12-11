@@ -18,6 +18,27 @@ SSR_CARDS = 120
 
 STRIP_SOON = 4
 
+# The home hero's decoration: the toy pile (pictures in site/toys/, placed by style.css), the hanging ornament and the
+# Fair Isle band. All of it is hidden from screen readers. The tiny SVG filter makes the band sway (style.css turns it
+# off when the device asks for reduced motion).
+HERO_TOYS = ('<div class="hero-stage" aria-hidden="true"><i class="o3 o-cane hs-cane"></i><i class="o3 o-star hs-star"></i>'
+             '<i class="o3 o-santa hs-santa"></i><i class="o3 o-popcorn hs-pop"></i><i class="o3 o-gift hs-gift"></i></div>'
+             '<span class="hang" aria-hidden="true"><i class="o3 o-ornament"></i></span><div class="fiband" aria-hidden="true"></div>'
+             '<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="breeze" x="-4%" y="-12%" '
+             'width="108%" height="124%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.028" '
+             'numOctaves="1" seed="3" result="a"/><feTurbulence type="fractalNoise" baseFrequency="0.011 0.028" numOctaves="1" seed="11" '
+             'result="b"/><feComposite in="a" in2="b" operator="arithmetic" k1="0" k2="1" k3="0" k4="0" result="n"><animate '
+             'attributeName="k2" dur="6s" values="1;0;1" repeatCount="indefinite"/><animate attributeName="k3" dur="6s" values="0;1;0" '
+             'repeatCount="indefinite"/></feComposite><feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" '
+             'yChannelSelector="G"/></filter></svg>')
+
+# "Let it snow": 18 flakes inside the home hero, hidden until the switch (shown by app.js) is tapped. Each flake gets
+# its own place, drift, speed and size from its number, so the page is the same on every build.
+SNOW = ('<div class="snow" aria-hidden="true" hidden>' + "".join(
+    f'<i style="left:{(i * 6.1 + 2) % 100:.1f}%;--dx:{(-1 if i % 2 else 1) * (12 + i * 3)}px;'
+    f'animation-duration:{8 + (i * 1.7) % 7:.1f}s;animation-delay:-{(i * 1.3) % 9:.1f}s;scale:{.5 + (i % 4) * .22:.2f}"></i>'
+    for i in range(18)) + "</div>")
+
 
 def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
     """Home page row: the newest arrivals you can watch now, then what's premiering next."""
@@ -39,13 +60,15 @@ def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
 def index_page(movies: list[dict], updated: str, today: date | None = None) -> str:
     # Discovery first: the home page opens on what's popular; "Picks Score" is one of the sort options.
     main = [m for m in movies if not m.get("secretly")]
-    hero = f"""<h1>Every Christmas movie, ranked.</h1>
+    hero = f"""<div class="hero-copy"><h1>Every Christmas movie, ranked.</h1>
   <p>{len(main):,} movies, one Picks Score, and where to stream each one in the US. Updated {e(updated)}.</p>
-  <a class="cta" href="/match/" data-track="match-cta"><span class="cta-q">Not sure what to watch? </span><b>Take the Matchmaker quiz</b> ›</a>"""
+  <div class="hero-acts"><a class="cta" href="/match/" data-track="match-cta"><span class="cta-q">Not sure what to watch? </span><b>Take the Matchmaker quiz</b> ›</a>
+  <button class="snowtoggle" id="snow" type="button" aria-pressed="false" data-track="snow" hidden><i></i>Let it snow</button></div></div>
+  {HERO_TOYS}{SNOW}"""
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "North Pole Picks", "url": f"{BASE_URL}/",
                "description": "Every Christmas movie, one score, and where to watch it."}
     return browse_page(
-        movies, path="/", hero=hero, strip=new_strip(movies, today or seasons.today_us()), footer=browse_links(movies),
+        movies, path="/", hero=hero, hero_cls="home", strip=new_strip(movies, today or seasons.today_us()), footer=browse_links(movies),
         title="North Pole Picks: Best Christmas Movies + Where to Stream",
         desc=(f"All {len(main)} Christmas movies ranked by one score from audiences and critics, with where to stream "
               "each in the US: Netflix, Prime Video, Hulu, Disney+ and more."),
@@ -54,7 +77,7 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
 
 def browse_page(movies: list[dict], *, path: str, hero: str, title: str, desc: str, list_name: str,
                 strip: str = "", footer: str = "", data_src: str = "/movies.json", noun: str = "movies",
-                extra_ld: list[dict] | None = None) -> str:
+                extra_ld: list[dict] | None = None, hero_cls: str = "") -> str:
     """The search + filters + grid page: the home page, and each holiday's page (/thanksgiving/, /hanukkah/).
     Only the filters some movie on the page has are offered. app.js reads the catalog from data-src."""
     main = sorted((m for m in movies if not m.get("secretly")), key=hot, reverse=True)
@@ -65,7 +88,7 @@ def browse_page(movies: list[dict], *, path: str, hero: str, title: str, desc: s
                    'Argue amongst yourselves.</p>\n'
                    f'  <div class="grid" id="grid-secretly">{secret_cards}</div>\n</section>') if secret else ""
     body = f"""<main>
-<section class="hero wrap">
+<section class="hero wrap{f' {hero_cls}' if hero_cls else ''}">
   {hero}
 </section>
 {finder(movies, placeholder=f"Search {len(main):,} {noun}")}

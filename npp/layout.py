@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import re
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from html import escape
@@ -264,8 +265,10 @@ def with_year(m: dict) -> str:
     return f"{m['title']} ({m['year']})" if m.get("year") else m["title"]
 
 
-NAV = (("/on-tv/", '📺 <span class="lg">On TV now</span><span class="sm">On TV</span>', ""), ("/new/", "🆕 New", ""), ("/#browse", "Browse", ' class="nb"'), ("/drinking-games/", "🍻 Games", ' aria-label="Drinking games"'),
-       ("/how-we-score/", '<span class="lg">How we score</span><span class="sm">Scoring</span>', ""))
+_ni = lambda emoji: f'<span class="ni" aria-hidden="true">{emoji}</span> '   # the icon: beside the label, above it in the phone dock
+NAV = (("/on-tv/", _ni("📺") + '<span class="lg">On TV now</span><span class="sm">On TV</span>', ""), ("/new/", _ni("🆕") + "New", ""),
+       ("/#browse", _ni("🎬") + "Browse", ' class="nb"'), ("/drinking-games/", _ni("🍻") + "Games", ' aria-label="Drinking games"'),
+       ("/how-we-score/", _ni("⭐") + '<span class="lg">How we score</span><span class="sm">Scoring</span>', ""))
 
 
 def nav(path: str) -> str:
@@ -273,6 +276,18 @@ def nav(path: str) -> str:
     here = lambda href: path == "/" if href == "/#browse" else path.startswith(href)
     cur = ' aria-current="page"'
     return "".join(f'<a href="{href}"{extra}{cur if here(href) else ""}>{label}</a>' for href, label, extra in NAV)
+
+
+# Headings are "embroidered" in style.css (a striped fill clipped to the letters), which would turn an emoji into a
+# striped blob. Emoji in an <h1> or <h2> are wrapped so they keep their own colors.
+_HEADING = re.compile(r"(<h[12][^>]*>)(.*?)(</h[12]>)", re.S)
+_HEADING_TEXT = re.compile(r"(^|>)([^<]+)")
+_EMOJI = re.compile("((?:[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\u23E9-\u23FF][\uFE0F\u200D\U0001F3FB-\U0001F3FF]*)+)")
+
+
+def emoji_safe_headings(body: str) -> str:
+    wrap = lambda t: t.group(1) + _EMOJI.sub(r'<span class="emo">\1</span>', t.group(2))
+    return _HEADING.sub(lambda h: h.group(1) + _HEADING_TEXT.sub(wrap, h.group(2)) + h.group(3), body)
 
 
 def ld_json(data: dict) -> str:
@@ -302,12 +317,12 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 {'<meta name="robots" content="noindex">' if noindex else f'<link rel="canonical" href="{BASE_URL}{path}">'}
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{BASE_URL}{path}"><meta property="og:type" content="{og_type}">{og}
-<meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F4A30">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://image.tmdb.org">
+<link rel="preload" href="/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{asset("style.css")}">{head}
 {ld}
 </head>
@@ -317,7 +332,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
   <a class="brand" href="/">North Pole <b>Picks</b></a>
   <nav aria-label="Main">{nav(path)}</nav>
 </div></header>
-{body.replace('<main', '<main id="main"', 1)}
+{emoji_safe_headings(body).replace('<main', '<main id="main"', 1)}
 <footer class="foot"><div class="wrap">
   <p>North Pole Picks is a free guide to Christmas movies. No cookies, no ads.
   <a href="/movies/">Every movie, A–Z</a> · <a href="/new/">New this year</a> · <a href="/how-we-score/">How we score</a></p>

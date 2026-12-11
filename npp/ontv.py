@@ -123,7 +123,7 @@ def ontv_page(movies: list[dict], data: dict, today: date, research: dict | None
     unlisted = f" ({n_new} of them not in our guide yet)" if n_new else ""
     coverage = hallmark.coverage_note([a for a in rows if "research" in a["sources"]], hallmark.ONTV_CHANNELS)
     body = f"""<main class="ontv">
-<section class="hero wrap">
+<section class="hero wrap t-tv">
   <h1>Christmas movies on TV right now</h1>
   <p>What's on and coming up over the next two weeks: {len(rows)} airings of {n_movies} movies{unlisted},
   each with where to stream it if you'd rather not wait.{e(when)}</p>

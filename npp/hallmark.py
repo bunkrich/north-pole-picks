@@ -202,7 +202,7 @@ def hallmark_page(movies: list[dict], tv_now: dict, research: dict, today: date)
     on_ch = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
     coverage = coverage_note(rows)
     body = f"""<main class="ontv hm">
-<section class="hero wrap">
+<section class="hero wrap t-mug">
   <h1>Hallmark Christmas movies tonight &amp; this week</h1>
   <p>The Hallmark Christmas movie schedule for the next two weeks: {len(rows)} airings of {n_movies} movies on {e(on_ch)},
   day by day, each with where to stream it if you'd rather not wait.</p>

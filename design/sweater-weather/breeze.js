@@ -1,0 +1,17 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+  const errs=[]; p.on('pageerror',e=>errs.push(e.message));
+  await p.goto('file://' + __dirname + '/dist/index.html#home'); await p.waitForTimeout(1500);
+  const band = p.locator('.fiband');
+  console.log('filter:', await band.evaluate(e => getComputedStyle(e).filter), 'live:', await p.evaluate(()=>document.querySelector('.hero').className));
+  const clip = { x: 24, y: 470, width: 1392, height: 200 };
+  const a = await p.screenshot({ path: 'shots/bz-a.png', clip }); await p.waitForTimeout(3000);
+  const c = await p.screenshot({ path: 'shots/bz-b.png', clip });
+  console.log('frames differ:', !a.equals(c));
+  const fps = await p.evaluate(() => new Promise(r => { let n = 0; const t0 = performance.now(); (function f() { n++; performance.now() - t0 < 2000 ? requestAnimationFrame(f) : r(n / 2); })(); }));
+  console.log('rAF fps (software GPU, home hero visible):', fps);
+  await p.evaluate(() => scrollTo(0, 2400)); await p.waitForTimeout(800);
+  const card = p.locator('.pc').first(); await card.scrollIntoViewIfNeeded(); await card.hover(); await p.waitForTimeout(700);
+  await p.screenshot({ path: 'shots/bz-card.png' });
+  console.log('errors', errs);
+  await b.close(); })();

@@ -292,6 +292,5 @@ def match_page(data: str, targets: list[tuple[str, str, list[dict]]]) -> str:
     return site.page("Christmas Movie Matchmaker: find your movie in a few taps | North Pole Picks",
                      "Answer a few quick questions and get about five Christmas movies picked for you, with where to stream "
                      "them. Free, no sign-up.", "/match/", body,
-                     head=f'<link rel="stylesheet" href="{site.asset("match.css")}">'
-                          '<link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>',
+                     head=f'<link rel="stylesheet" href="{site.asset("match.css")}">',
                      scripts=f'<script src="{site.asset("match.js")}" defer></script>')

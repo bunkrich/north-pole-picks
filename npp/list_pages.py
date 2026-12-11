@@ -64,9 +64,30 @@ def list_targets(movies: list[dict]) -> list[tuple[str, str, list[dict]]]:
     return [t for t in out if len(t[2]) >= LIST_MIN]
 
 
+# Featured lists, shown as fabric tiles above the plain links: (vibe, label, toy in site/toys/, fabric class in style.css)
+FEATURED = (("hallmark", "Best Hallmark", "mug", "f-tartan"), ("comedy", "Comedies", "santa", "f-buffalo"),
+            ("romance", "Romance", "holly", "f-velvet"), ("animated", "Animated", "snowman", "f-quilt"),
+            ("classic", "Pre-1975 classics", "reel", "f-cord"), ("cozy", "Cozy", "stocking", "f-cable"),
+            ("kids", "For kids", "ginger", "f-gingham"), ("santa", "Santa", "hat", "f-fairisle"))
+# The toy on a list page's opening panel (style.css .t-<toy>); anything else gets the medal, a service the TV.
+LIST_TOYS = {v: toy for v, _label, toy, _fab in FEATURED} | {
+    "family": "tree", "musical": "bell", "theatrical": "ticket", "date-night": "holly", "magic": "star", "dogs": "stocking",
+    "snowed-in": "snowman", "carol": "bell", "tearjerker": "ornamentGreen", "lifetime": "mug", "gaf": "mug", "short": "clapper"}
+
+
+def list_toy(path: str) -> str:
+    slug = path.split("/")[2]
+    return "tv" if path.startswith("/streaming/") else LIST_TOYS.get(slug, "reel" if slug[:4].isdigit() else "medal")
+
+
 def browse_links(movies: list[dict]) -> str:
     """Plain links to every list page, so search engines (and people without JS) can reach them."""
     targets = list_targets(movies)
+    size = {p: len(ms) for p, _, ms in targets}
+    tiles = "".join(
+        f'<a class="tile {fab}" href="{vibe_path(v)}" data-track="open-tile"><i class="o3 o-{toy}" aria-hidden="true"></i>'
+        f'<b>{e(label)}</b><span>{size[vibe_path(v)]:,} movies</span></a>'
+        for v, label, toy, fab in FEATURED if vibe_path(v) in size)
     vibes = [(p, h) for p, h, _ in targets if p.startswith("/best/") and p.split("/")[2] in VIBE_LABELS]
     decades = [(p, p.split("/")[2]) for p, _, _ in targets if p.startswith("/best/") and p.split("/")[2] not in VIBE_LABELS]
     svcs = [(p, SERVICE_LABELS[p.split("/")[2]]) for p, _, _ in targets if p.startswith("/streaming/")]
@@ -78,6 +99,7 @@ def browse_links(movies: list[dict]) -> str:
         for cap, (_, tags) in zip(("Best by kind", "Best by mood and audience", "Best by story"), VIBE_ROWS)
         if have & set(tags))
     return ('<section class="wrap lists"><h2>Christmas movie lists</h2>'
+            + (f'<nav class="tiles" aria-label="Featured lists">{tiles}</nav>' if tiles else "") +
             f'<p class="muted small">Streaming on</p><nav class="pills wrapline" aria-label="By streaming service">'
             f'{"".join(link(p, t) for p, t in svcs)}</nav>'
             '<p class="muted small">On TV</p><nav class="pills wrapline" aria-label="On TV">'
@@ -131,7 +153,7 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
     grid_attrs = (f'data-src="/movies.json" data-order="{path}order.json" data-total="{len(ranked)}" '
                   f'data-svc-labels="{e(json.dumps(SERVICE_LABELS))}"')
     body = f"""<main>
-<section class="hero wrap">
+<section class="hero wrap t-{list_toy(path)}">
   <h1>{e(h1)}</h1>
   <p>{lede}{on_tv_link}</p>
 </section>
