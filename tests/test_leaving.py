@@ -128,7 +128,7 @@ class Pages(unittest.TestCase):
         self.assertEqual(site.leaving_section([], {}), "")
 
     def test_about_page_credits_the_api(self):
-        self.assertIn(leaving.CREDIT_NAME, site.about_page())
+        self.assertIn(leaving.CREDIT_NAME, site.score_page())
 
 
 if __name__ == "__main__":

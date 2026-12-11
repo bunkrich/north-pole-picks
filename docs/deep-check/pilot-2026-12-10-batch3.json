@@ -1,0 +1,1164 @@
+{
+ "movies": [
+  {
+   "rank": 1051,
+   "tmdb_id": 84422,
+   "title": "Don't Open Till Christmas",
+   "year": "1984",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A killer targets men dressed as Santa in London in the days before Christmas; the season and the Santa suits are the whole premise.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/Don%27t_Open_till_Christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [
+    {
+     "tag": "comedy",
+     "reason": "Every source found describes it as a straight horror film about a killer murdering Santa impersonators; none calls it a comedy. (One site files it under 'so bad it's funny', which is not the same thing.)",
+     "source": "https://en.wikipedia.org/wiki/Don%27t_Open_till_Christmas",
+     "confidence": "medium"
+    }
+   ],
+   "premiere": {
+    "date": "1984-12-07",
+    "where": "US cinemas (opened in New York City), distributed by 21st Century Film Corporation",
+    "how": "theatrical",
+    "source": "https://en.wikipedia.org/wiki/Don%27t_Open_till_Christmas"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "Don't Open 'Til Christmas",
+     "where": "spelling used by Allmovie",
+     "source": "https://www.allmovie.com/movie/dont-open-till-christmas-v14335"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "Not a film for children at all. The Santas here are ordinary men in costume who get murdered; no source discusses the 'is Santa real' question.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "R-rated horror: men in Santa suits are murdered one after another. Not suitable for children.",
+     "source": "https://tcm.com/tcmdb/title/73428/dont-open-till-christmas"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "The shoot was unusually troubled and dragged on for close to two years: director and star Edmund Purdom walked away, his replacement (writer Derek Ford) was let go after two days, and the film's editor, Ray Selfe, ended up finishing it.",
+     "source": "https://en.wikipedia.org/wiki/Don%27t_Open_till_Christmas"
+    },
+    {
+     "fact": "A large part of the script was rewritten mid-production by Alan Birkinshaw, and filming that wrapped in 1982 was followed by reshoots before the film was finally completed in 1984.",
+     "source": "https://tcm.com/tcmdb/title/73428/dont-open-till-christmas"
+    },
+    {
+     "fact": "It is a British production set in London, but our date is its US opening (New York, 7 December 1984).",
+     "source": "https://en.wikipedia.org/wiki/Don%27t_Open_till_Christmas"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere date and 'theatrical' are confirmed. Some databases give a different date (21 Dec 1984) and a UK date of 19 Dec 1984 was mentioned in search results without a clear source. Allmovie spells it Don't Open 'Til Christmas.",
+   "searches": 2
+  },
+  {
+   "rank": 1052,
+   "tmdb_id": 169587,
+   "title": "Trail of Robin Hood",
+   "year": "1950",
+   "christmas": {
+    "verdict": "yes",
+    "note": "The plot is about Christmas trees: Jack Holt sells them at cost so every family can have one and a commercial outfit tries to ruin him. Two of the three songs are Christmas songs, and TCM lists Christmas parties, decorations and a turkey dinner among its elements.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://catalog.afi.com/Film/26533-TRAIL-OF-ROBIN-HOOD?cxt=filmography"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "1950-12-15",
+    "where": "US cinemas (Republic Pictures)",
+    "how": "theatrical",
+    "source": "https://catalog.afi.com/Film/26533-TRAIL-OF-ROBIN-HOOD?cxt=filmography"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Despite the title, Robin Hood has nothing to do with it; the film never refers to him.",
+     "source": "https://en.wikipedia.org/wiki/Trail_of_Robin_Hood"
+    },
+    {
+     "fact": "Former action star Jack Holt plays himself as a retired actor growing Christmas trees, and a group of older cowboy stars turn up as guest stars to help him.",
+     "source": "https://en.wikipedia.org/wiki/Trail_of_Robin_Hood"
+    },
+    {
+     "fact": "It was shot in the San Bernardino Mountains and at Big Bear Lake, California, and was the last film Roy Rogers made in Republic's Trucolor process.",
+     "source": "https://en.wikipedia.org/wiki/Trail_of_Robin_Hood"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Songs credited by AFI: 'Get a Christmas Tree for Johnny', 'Ev'ry Day Is Christmas in the West' and 'Home Town Jubilee'. It's a singing-cowboy picture (one blog covers it in a 'Musical Monday' series: https://cometoverhollywood.com/2020/12/21/musical-monday-trail-of-robin-hood-1950/). I did not propose `musical` because it's a judgement call for the whole Roy Rogers/Gene Autry genre; worth a site-wide decision. No rating: predates the MPA system.",
+   "searches": 2
+  },
+  {
+   "rank": 1053,
+   "tmdb_id": 210071,
+   "title": "Mr. Willowby's Christmas Tree",
+   "year": "1995",
+   "christmas": {
+    "verdict": "yes",
+    "note": "The whole special follows one Christmas tree whose trimmed-off top passes from household to household.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/Mr._Willowby%27s_Christmas_Tree"
+   },
+   "tags_add": [
+    {
+     "tag": "musical",
+     "reason": "A Muppet TV special with original songs; the song 'The Perfect Tree' earned a Primetime Emmy nomination for music and lyrics. I could not open the page to confirm characters sing more than this one song, hence medium.",
+     "source": "https://en.wikipedia.org/wiki/Mr._Willowby%27s_Christmas_Tree",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "1995-12-06",
+    "where": "CBS (a Nabisco Family Theatre presentation)",
+    "how": "tv",
+    "source": "https://en.wikipedia.org/wiki/Mr._Willowby%27s_Christmas_Tree"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "book",
+    "what": "Mr. Willowby's Christmas Tree, picture book by Robert Barry (1963)",
+    "source": "https://en.wikipedia.org/wiki/Mr._Willowby%27s_Christmas_Tree"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Kermit the Frog narrates, and the animal characters are Muppets built for the special, acting alongside Robert Downey Jr., Stockard Channing and Leslie Nielsen.",
+     "source": "https://en.wikipedia.org/wiki/Mr._Willowby%27s_Christmas_Tree"
+    },
+    {
+     "fact": "It was directed by Jon Stone and written by Mitchell Kriegman, and aired under the Nabisco Family Theatre banner.",
+     "source": "https://en.wikipedia.org/wiki/Mr._Willowby%27s_Christmas_Tree"
+    },
+    {
+     "fact": "The 1963 book got a follow-up more than 60 years later: Mr. Willowby's Head Over Heels Christmas, published in October 2025 from a rediscovered manuscript and sketches by the author.",
+     "source": "https://www.penguinrandomhouse.com/books/734218/mr-willowbys-head-over-heels-christmas-by-robert-barry"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "DATA ERROR: our premiere.how says 'theaters' but this was a CBS TV special (our first_us_release = tv is right; the date is right). Question for the tag rules: does live Muppet puppetry count under `stop-motion` ('stop-motion or puppet animation')? I left it off.",
+   "searches": 2
+  },
+  {
+   "rank": 1054,
+   "tmdb_id": 239180,
+   "title": "Window Wonderland",
+   "year": "2013",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Two department-store window dressers compete over the Christmas window displays.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.tvinsider.com/show/window-wonderland"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2013-11-23",
+    "where": "Hallmark Channel (Countdown to Christmas)",
+    "how": "tv",
+    "source": "https://christmas-specials.fandom.com/wiki/Window_Wonderland"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It premiered during the fourth year of Hallmark's Countdown to Christmas event.",
+     "source": "https://christmas-specials.fandom.com/wiki/Window_Wonderland"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere confirmed. Our certification 'G' is almost certainly TV-G (a made-for-TV movie has no MPA rating), but I found no reliable source stating the TV rating. No filming location found.",
+   "searches": 1
+  },
+  {
+   "rank": 1055,
+   "tmdb_id": 474981,
+   "title": "Christmas in the Air",
+   "year": "2017",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A toy inventor has 12 days before Christmas to get his holiday toy line ready, with help from a professional organizer.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.hallmarkmystery.com/christmas-in-the-air"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2017-11-05",
+    "where": "Hallmark Movies & Mysteries",
+    "how": "tv",
+    "source": "https://www.hallmarkmystery.com/christmas-in-the-air"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "12 Days",
+     "where": "alternate / working title (poster database lists the film under this name)",
+     "source": "https://cinematerial.com/movies/12-days-i6605352/info"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The male lead is a widower raising two young children, so a mother's death is part of the backstory.",
+     "source": "https://www.hallmarkmystery.com/christmas-in-the-air"
+    }
+   ],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Our premiere confirmed. Our 'G' is presumably TV-G; not sourced.",
+   "searches": 1
+  },
+  {
+   "rank": 1056,
+   "tmdb_id": 483551,
+   "title": "A Joyous Christmas",
+   "year": "2017",
+   "christmas": {
+    "verdict": "yes",
+    "note": "An author comes home just before Christmas for a book event and reconnects with her brother and town.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.silverpetticoatreview.com/2017/12/04/a-joyous-christmas-hallmark-drama/"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": null,
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The heroine has lost both parents (backstory), and a stranger named Joy saves her life early on; reviews mention a late 'big reveal' about Joy.",
+     "source": "https://www.silverpetticoatreview.com/2017/12/04/a-joyous-christmas-hallmark-drama/"
+    }
+   ],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Little beyond listings. Nothing contradicted our premiere (26 Nov 2017, Hallmark Movies & Mysteries) but no source I could cite states it outright, so premiere is left null. Italian title is 'Un felice Natale'. Apple TV shows 2020, a later digital date.",
+   "searches": 2
+  },
+  {
+   "rank": 1057,
+   "tmdb_id": 550650,
+   "title": "A Twist of Christmas",
+   "year": "2018",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Two single parents mix up their Christmas toy purchases in a department store and have to rescue each other's Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.mylifetime.com/movies/a-twist-of-christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2018-12-01",
+    "where": "Lifetime",
+    "how": "tv",
+    "source": "https://thetvdb.plex.tv/series/lifetime-christmas-movies/episodes/7457850"
+   },
+   "certification": {
+    "rating": "TV-PG",
+    "source": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NzQ4MjU"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "based_on: an entertainment site looked into it and found it is not based on a book or play (https://www.romper.com/p/what-is-a-twist-of-christmas-based-on-lifetime-takes-inspiration-from-a-few-places-13195175), so null is the right answer, not a gap. Filmaffinity lists Canada as country; no filming city found.",
+   "searches": 2
+  },
+  {
+   "rank": 1058,
+   "tmdb_id": 627467,
+   "title": "A Sweet Christmas Romance",
+   "year": "2019",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A bakery owner gives her shop away through a contest to recreate her 12 Days of Christmas recipes.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://ibtimes.com/sweet-christmas-romance-lifetime-movie-premiere-cast-trailer-synopsis-2861948"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2019-11-10",
+    "where": "Lifetime (It's a Wonderful Lifetime), 8pm ET",
+    "how": "tv",
+    "source": "https://ibtimes.com/sweet-christmas-romance-lifetime-movie-premiere-cast-trailer-synopsis-2861948"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Our premiere confirmed. Written by Kim Izzo. Loretta Devine is a supporting player (the bakery owner), so no `black-leads`. Sources disagree on her character's name.",
+   "searches": 1
+  },
+  {
+   "rank": 1059,
+   "tmdb_id": 652776,
+   "title": "A Christmas Princess",
+   "year": "2019",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A prince in New York for his family's annual Christmas charity dinner hires a struggling chef.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://harltonempire.com/2019/12/01/ion-television-is-your-home-for-the-holidays-with-six-all-new-movie-premieres-for-2019/"
+   },
+   "tags_add": [
+    {
+     "tag": "black-leads",
+     "reason": "Lead actress Shein Mompremier (the chef, Jessica) is Black; under the two-hander rule one Black lead is enough. I could not find a page that states this in words, so it needs a quick eyeball of the poster before applying.",
+     "source": null,
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2019-12-01",
+    "where": "ION Television, 7/6c (opened ION's 2019 holiday season)",
+    "how": "tv",
+    "source": "https://harltonempire.com/2019/12/01/ion-television-is-your-home-for-the-holidays-with-six-all-new-movie-premieres-for-2019/"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It was the first of six new holiday movies ION premiered in December 2019, and celebrity chef Stuart O'Keeffe appears in it.",
+     "source": "https://harltonempire.com/2019/12/01/ion-television-is-your-home-for-the-holidays-with-six-all-new-movie-premieres-for-2019/"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Christmas Matchmakers",
+     "year": "2019",
+     "why": "ION Television 2019 holiday premiere (8 Dec 2019)",
+     "source": "https://thetvdb.plex.tv/series/ion-christmas-movies/seasons/official/2019"
+    },
+    {
+     "title": "Best Christmas Ball Ever!",
+     "year": "2019",
+     "why": "ION Television 2019 holiday premiere (14 Dec 2019)",
+     "source": "https://thetvdb.plex.tv/series/ion-christmas-movies/seasons/official/2019"
+    },
+    {
+     "title": "A Beauty & The Beast Christmas",
+     "year": "2019",
+     "why": "ION Television 2019 holiday premiere (15 Dec 2019)",
+     "source": "https://thetvdb.plex.tv/series/ion-christmas-movies/seasons/official/2019"
+    },
+    {
+     "title": "12 Pups of Christmas",
+     "year": "2019",
+     "why": "ION Television 2019 holiday premiere (21 Dec 2019)",
+     "source": "https://thetvdb.plex.tv/series/ion-christmas-movies/seasons/official/2019"
+    },
+    {
+     "title": "Christmas Crush",
+     "year": "2019",
+     "why": "ION Television 2019 holiday premiere (22 Dec 2019)",
+     "source": "https://thetvdb.plex.tv/series/ion-christmas-movies/seasons/official/2019"
+    }
+   ],
+   "notes": "Our premiere confirmed. Our certification 'NR': the only TV-PG I saw was on IMDb, which we can't use. Director Fred Olen Ray also wrote and produced.",
+   "searches": 2
+  },
+  {
+   "rank": 1060,
+   "tmdb_id": 656995,
+   "title": "The Heist Before Christmas",
+   "year": "2023",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Set on Christmas Eve around a boy who has given up on Christmas, a bank robber in a Santa suit and a man who says he is the real Santa.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.sky.com/watch/the-heist-before-christmas"
+   },
+   "tags_add": [
+    {
+     "tag": "crime",
+     "reason": "The story is built on a bank robbery (a robber on the run in a Santa suit); definition is 'crime or heist story'.",
+     "source": "https://www.sky.com/watch/the-heist-before-christmas",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": null,
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "Joy to the World",
+     "where": "working title during development",
+     "source": "https://comedy.co.uk/tv/joy-to-the-world"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "Timothy Spall's character insists he is the real Santa who fell out of his sleigh, and the boy doesn't believe in Christmas. No review I could read says how the film resolves it. Worth a manual check because the premise invites the question.",
+    "source": "https://theartsdesk.com/tv/heist-christmas-sky-max-review-santa-claus-wars"
+   },
+   "scary_moments": [
+    {
+     "note": "An armed bank robbery by a man dressed as Santa, and a child living in poverty; one reviewer called it bleak and another said its tone wobbles between family film and social drama.",
+     "source": "https://www.nationalworld.com/culture/film/the-heist-before-christmas-review-sky-max-festive-drama-bleak-reminder-4454400"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "It was filmed in Northern Ireland in spring 2023, with local reports of shooting in Monkstown and Turf Lodge, and had a red-carpet screening in Belfast before its TV debut.",
+     "source": "https://northernirelandscreen.co.uk/?p=19380"
+    },
+    {
+     "fact": "The two young leads, Bamber Todd and Joshua McLees, are both from Northern Ireland.",
+     "source": "https://uk.news.yahoo.com/heist-christmas-cast-plot-trailer-140331342.html"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "UK premiere: Sky Max / NOW, 24 December 2023 (https://en.wikipedia.org/wiki/The_Heist_Before_Christmas). I found NO US release: JustWatch's US page lists no streaming options (https://www.justwatch.com/us/movie/the-heist-before-christmas). So our 'unknown' is honest, and the site may be listing a film Americans can't watch. Our `kids` tag looks shaky given the reviews (bleak, anti-capitalist themes), but Sky sells it as a family Christmas film, so I left it.",
+   "searches": 4
+  },
+  {
+   "rank": 1061,
+   "tmdb_id": 874144,
+   "title": "The Christmas Contest",
+   "year": "2021",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Two exes compete in a televised Christmas contest for charity.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.ibtimes.com/christmas-contest-hallmark-movie-premiere-cast-trailer-synopsis-3344800"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2021-11-28",
+    "where": "Hallmark Channel (Countdown to Christmas), 8pm ET",
+    "how": "tv",
+    "source": "https://www.ibtimes.com/christmas-contest-hallmark-movie-premiere-cast-trailer-synopsis-3344800"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It reunited Fuller House co-stars Candace Cameron Bure and John Brotherton; Bure developed the film with Brotherton in mind for the ex-boyfriend role.",
+     "source": "https://www.yahoo.com/entertainment/candace-cameron-bure-reuniting-fuller-153954102.html"
+    },
+    {
+     "fact": "The story takes place in Denver, Colorado, but it was shot in the Vancouver area of British Columbia in September and early October 2021.",
+     "source": "https://thecinemaholic.com/where-was-hallmarks-the-christmas-contest-filmed"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere confirmed. One of Bure's last Hallmark Christmas movies before her 2022 move to Great American Family (my own background knowledge, not sourced here).",
+   "searches": 2
+  },
+  {
+   "rank": 1062,
+   "tmdb_id": 878111,
+   "title": "A Christmas Number One",
+   "year": "2021",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A music manager needs a Christmas number-one single; the song comes from a seriously ill teenager whose wish is tied to Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.commonsensemedia.org/movie-reviews/a-christmas-number-one"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": null,
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "A Christmas No. 1",
+     "where": "UK listings / home video spelling",
+     "source": "https://comedy.co.uk/film/a-christmas-number-one/shop/7792/a-christmas-no-1"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "A teenage character is seriously ill and may not live until Christmas. Parents' guide also flags drinking, strong language and sexual references; it is pitched at teens and adults, not young kids.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/a-christmas-number-one"
+    }
+   ],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "UK premiere: Sky Cinema and NOW, 10 December 2021 (https://comedy.co.uk/film/a-christmas-number-one). No US release date or US service found; JustWatch US shows it on disc only (https://www.justwatch.com/us/movie/a-christmas-number-one). `tearjerker` might fit (ill child at the centre) but I only have one line of evidence, so not proposed.",
+   "searches": 2
+  },
+  {
+   "rank": 1063,
+   "tmdb_id": 1017339,
+   "title": "Hotel for the Holidays",
+   "year": "2022",
+   "christmas": {
+    "verdict": "yes",
+    "note": "An ensemble story set in a New York hotel over the Christmas holidays.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/Hotel_for_the_Holidays"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2022-12-02",
+    "where": "Amazon Freevee",
+    "how": "streaming",
+    "source": "https://en.wikipedia.org/wiki/Hotel_for_the_Holidays"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It was Amazon Freevee's first original holiday movie, and it launched the same day in the US, UK and Germany.",
+     "source": "https://www.adweek.com/lostremote/amazon-freevee-to-present-its-first-original-holiday-film/"
+    },
+    {
+     "fact": "Rather than one couple, it follows several overlapping guest and staff stories in one hotel, a structure reviewers compared to Love Actually.",
+     "source": "https://lestat-randomthoughts.blogspot.com/2022/12/hotel-for-the-holidays-review.html"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "DATE CHECK: we have 1 Dec 2022; Wikipedia and the ET release-date story (https://etonline.com/node/193218) give 2 Dec 2022. `royal`: the heroine is torn between the hotel chef and a former prince who gave up his throne, so a royal romance is in the story, but I could not confirm who she ends up with; left as is. Our 'PG' certification is unsourced: one small review site says PG-13, nothing official found.",
+   "searches": 2
+  },
+  {
+   "rank": 1064,
+   "tmdb_id": 1020473,
+   "title": "Kirk Franklin's The Night Before Christmas",
+   "year": "2022",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A mother and daughter are snowed into a church on Christmas Eve with parishioners whose holiday concert was cancelled.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://mylifetime.com/movies/kirk-franklins-the-night-before-christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2022-12-10",
+    "where": "Lifetime, 8pm ET",
+    "how": "tv",
+    "source": "https://www.jesusfreakhideout.com/news/2022/10/13.KirkFranklinsTheNightBeforeChristmasonLifetimeDec10.asp"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "This was Kirk Franklin's second Christmas movie for Lifetime in two years, after 2021's A Gospel Christmas; the two share a producer and a gospel-music theme but not a story.",
+     "source": "https://www.nexttv.com/news/kirk-franklin-bringing-gospel-music-to-lifetimes-holiday-movie-fare"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Kirk Franklin's A Gospel Christmas",
+     "year": "2021",
+     "why": "Kirk Franklin's first Lifetime Christmas movie, the year before this one",
+     "source": "https://rollingout.com/2022/11/26/kirk-franklin-lands-2nd-lifetime-christmas-movie-starring-naturi-naughton"
+    }
+   ],
+   "notes": "Our premiere confirmed. Not a sequel (separate story from A Gospel Christmas), so no `sequel`. The stranded parishioners put on gospel music, so `musical` may fit, but I couldn't confirm characters sing as part of the story. Our 'G' is presumably TV-G; not sourced.",
+   "searches": 1
+  },
+  {
+   "rank": 1065,
+   "tmdb_id": 1045636,
+   "title": "The Action Pack Saves Christmas",
+   "year": "2022",
+   "christmas": {
+    "verdict": "yes",
+    "note": "The kid superheroes team up with Santa to stop a villain stealing Christmas cheer.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.netflix.com/title/81244169"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2022-11-28",
+    "where": "Netflix",
+    "how": "streaming",
+    "source": "https://en.wikipedia.com/wiki/Action_Pack_(TV_series)"
+   },
+   "certification": {
+    "rating": "TV-Y",
+    "source": "https://www.netflix.com/title/81244169"
+   },
+   "sequel": {
+    "follows": "Action Pack (Netflix series, 2022)",
+    "followed_by": [],
+    "source": "https://en.wikipedia.com/wiki/Action_Pack_(TV_series)"
+   },
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Santa is a real character who works alongside the heroes.",
+    "source": "https://www.netflix.com/title/81244169"
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "CERT FIX: we show 'G'; Netflix lists TV-Y. It is a holiday special spun off from the preschool series Action Pack, not a sequel to a movie, so I would not add `sequel`. Runtime is 25-28 min depending on source. A parents' guide exists at https://www.commonsensemedia.org/tv-reviews/action-pack-saves-christmas (not opened).",
+   "searches": 1
+  },
+  {
+   "rank": 1066,
+   "tmdb_id": 1142710,
+   "title": "Christmas in Notting Hill",
+   "year": "2023",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A football star comes home to Notting Hill for Christmas and falls for an American visitor.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://whattowatch.com/watching-guides/christmas-in-notting-hill-release-date-trailer-cast-plot-and-everything-we-know-about-the-hallmark-christmas-movie"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2023-11-25",
+    "where": "Hallmark Channel (Countdown to Christmas)",
+    "how": "tv",
+    "source": "https://whattowatch.com/watching-guides/christmas-in-notting-hill-release-date-trailer-cast-plot-and-everything-we-know-about-the-hallmark-christmas-movie"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "The script answers Ted Lasso's famous joke about Hallmark Christmas movies: the heroine gives a Ted-style speech and the footballer hero replies with a line about the mustache. Hallmark said the lines were added on purpose, in good fun.",
+     "source": "https://www.cinemablend.com/television/christmas-in-notting-hill-called-out-ted-lasso-comments-about-hallmark-movies"
+    },
+    {
+     "fact": "There's a nod to the 1999 film Notting Hill: the heroine's father is seen reading Horse & Hound, the magazine Hugh Grant's character pretends to write for.",
+     "source": "https://www.cinemablend.com/television/christmas-in-notting-hill-called-out-ted-lasso-comments-about-hallmark-movies"
+    },
+    {
+     "fact": "After its Hallmark run the movie reached Netflix, where it picked up a new wave of fans.",
+     "source": "https://cinemablend.com/streaming-news/one-of-best-2023-hallmark-movies-streaming-on-netflix-now-fans-are-obsessed"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere confirmed. Filming location is disputed online: some pages say London on location, others say largely Dublin (Ranelagh) with some Belfast (https://findthatlocation.com/blog/where-was-christmas-in-notting-hill-filmed-9-real-locations-in-london-dublin-and-belfast). Don't publish a location without a better source.",
+   "searches": 2
+  },
+  {
+   "rank": 1067,
+   "tmdb_id": 1187005,
+   "title": "Ladies of the '80s: A Divas Christmas",
+   "year": "2023",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Five soap stars reunite to film the final Christmas episode of their old show.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/Ladies_of_the_%2780s:_A_Divas_Christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2023-12-02",
+    "where": "Lifetime (It's a Wonderful Lifetime), 8pm",
+    "how": "tv",
+    "source": "https://uk.news.yahoo.com/ladies-80s-divas-christmas-release-210708651.html"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "The five leads are real 1980s TV icons playing soap divas: Loni Anderson, Morgan Fairchild, Linda Gray, Donna Mills and Nicollette Sheridan. Mills and Sheridan had shared a series before.",
+     "source": "https://en.wikipedia.org/wiki/Ladies_of_the_%2780s:_A_Divas_Christmas"
+    },
+    {
+     "fact": "It was shot in Los Angeles in summer 2023, and the cast talked up an on-screen food fight.",
+     "source": "https://ca.news.yahoo.com/lifetimes-ladies-80s-divas-christmas-175058532.html"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere confirmed. Our cast list has four of the five divas; Nicollette Sheridan is missing (TMDB billing order). Our 'PG' is presumably TV-PG; unsourced. The romance (producer and director, old college friends) is the B-plot, so `romance` is arguable but I left it.",
+   "searches": 2
+  },
+  {
+   "rank": 1068,
+   "tmdb_id": 1800250,
+   "title": "The Sweetest Christmas Date",
+   "year": "2026",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A chiropractor tries to find out who sent her an anonymous Christmas chocolate, with the help of a chocolatier.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.cineserie.com/movies/8823138/"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": null,
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "Un chocolatier à croquer pour Noël",
+     "where": "France (TF1 title; not a US/UK title, listed only as an identifier)",
+     "source": "https://www.cineserie.com/movies/8823138/"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Almost nothing online yet. The only page found is a French listing (Studio TF1 is a co-producer), which also gives away that the chocolatier is himself the anonymous sender. I found it on none of the 2026 US lineups I saw in results (UPtv, Hallmark, Lifetime), so a US premiere and network are unconfirmed; our first_us_release 'tv' is a guess at this point.",
+   "searches": 2
+  },
+  {
+   "rank": 1069,
+   "tmdb_id": 69016,
+   "title": "Eve's Christmas",
+   "year": "2004",
+   "christmas": {
+    "verdict": "yes",
+    "note": "On Christmas Eve a lonely New York executive wishes on a Christmas star and wakes up eight years earlier, days before the Christmas wedding she ran from.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://christmas-specials.fandom.com/wiki/Eve%27s_Christmas"
+   },
+   "tags_add": [
+    {
+     "tag": "romance",
+     "reason": "The story is about whether she goes through with marrying the fiance she left eight years ago; the romance is the central plot, not a side plot.",
+     "source": "https://christmas-specials.fandom.com/wiki/Eve%27s_Christmas",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2004-12-06",
+    "where": "Lifetime",
+    "how": "tv",
+    "source": "https://christmas-specials.fandom.com/wiki/Eve%27s_Christmas"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "Nothing frightening; for parents, the heroine starts the film in a relationship with her married boss.",
+     "source": "https://christmas-specials.fandom.com/wiki/Eve%27s_Christmas"
+    }
+   ],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Our premiere and `time-loop` confirmed (she goes back from 2004 to December 1996). German title 'Ein Engel für Eve' (https://www.kino.de/film/ein-engel-fuer-eve-2004/). Co-stars Sebastian Spence and Kavan Smith. A Canada/US co-production; filming city not confirmed. Our studio list includes 'Hallmark Media' although it premiered on Lifetime: a reminder that a Hallmark company credit is not a Hallmark premiere.",
+   "searches": 2
+  },
+  {
+   "rank": 1070,
+   "tmdb_id": 231385,
+   "title": "Holly's Holiday",
+   "year": "2012",
+   "christmas": {
+    "verdict": "yes",
+    "note": "An ad exec is smitten with a mannequin in a Christmas window display; most of the story plays out over the holidays.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://tcm.com/tcmdb/title/975371/hollys-holiday"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2012-12-08",
+    "where": "Lifetime",
+    "how": "tv",
+    "source": "https://thetvdb.com/series/lifetime-christmas-movies/episodes/7459620"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Both leads came from daytime soaps: Claire Coffee had been on General Hospital and Ryan McPartlin on Passions.",
+     "source": "https://www.soapoperanetwork.com/topic/hollys-holiday"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Christmas with Holly",
+     "year": "2012",
+     "why": "Hallmark Hall of Fame Christmas movie that turned up as a title look-alike",
+     "source": "https://Www.wikipedia.org/wiki/Christmas_with_Holly"
+    }
+   ],
+   "notes": "Our premiere confirmed. Viewer reviews say the 'perfect man' storyline turns out to be a dream and that he becomes controlling before the reveal; I could not confirm details from a citable page. Some databases date it 2011 (production year). Don't confuse with Christmas with Holly (2012, Hallmark Hall of Fame).",
+   "searches": 2
+  },
+  {
+   "rank": 1071,
+   "tmdb_id": 429043,
+   "title": "Santa Pac's Merry Berry Day",
+   "year": "2016",
+   "christmas": {
+    "verdict": "yes",
+    "note": "'Berry Day' is Pac-World's stand-in for Christmas, complete with Santa Pac and his 'round deer'; the villain tries to cancel it by capturing him.",
+    "wrong_match_or_duplicate": "Not a movie in its own right: it is two episodes of the TV series Pac-Man and the Ghostly Adventures ('Happy Holidays and a Merry Berry Day' and 'Santa Pac') packaged together under this title for digital stores.",
+    "source": "https://pacman.fandom.com/wiki/Happy_Holidays_and_a_Merry_Berry_Day"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2014-12-02",
+    "where": "Disney XD (first half aired as the series episode 'Happy Holidays and a Merry Berry Day'); the combined title appeared on digital services later",
+    "how": "tv",
+    "source": "https://pacman.fandom.com/wiki/Happy_Holidays_and_a_Merry_Berry_Day"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "Pac-Man and the Ghostly Adventures (TV series, 2013-2015)",
+    "followed_by": [],
+    "source": "https://www.wikipedia.com/wiki/Pac-World"
+   },
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Santa Pac is a real character who gets kidnapped and rescued.",
+    "source": "https://pacman.fandom.com/wiki/Santa_Pac"
+   },
+   "scary_moments": [
+    {
+     "note": "Pac misses his absent parents, and the villain kidnaps Santa Pac and takes him to the ghost-filled Netherworld; cartoon peril.",
+     "source": "https://thetvdb.com/series/pac-man-and-the-ghostly-adventures/episodes/5230550"
+    }
+   ],
+   "fun_facts": [],
+   "missing_movies": [
+    {
+     "title": "Christmas Comes to Pac-Land",
+     "year": "1982",
+     "why": "Earlier Pac-Man animated Christmas TV special (year from memory, check)",
+     "source": "https://Www.wikipedia.org/wiki/Christmas_Comes_to_Pac-Land"
+    }
+   ],
+   "notes": "first_us_release should be 'tv', not 'unknown'. Air date of the second episode ('Santa Pac') is inconsistent across databases (April 2015 vs December 2015). TMDB's 5 Dec 2016 date is the digital compilation. The Halloween episodes were repackaged the same way as 'Pac's Scary Halloween'. Disney XD's 2014 holiday schedule: https://nickandmore.com/2014/11/21/disney-xd-schedules-holiday-themed-premieres-week",
+   "searches": 2
+  },
+  {
+   "rank": 1072,
+   "tmdb_id": 474976,
+   "title": "With Love, Christmas",
+   "year": "2017",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Two ad execs clash over a Christmas commercial while she is his office Secret Santa.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.hallmarkmystery.com/with-love-christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2017-11-22",
+    "where": "Hallmark Channel (Countdown to Christmas, Thanksgiving Eve)",
+    "how": "tv",
+    "source": "https://thetvdb.com/series/hallmark-countdown-to-christmas/episodes/6312227"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Our premiere confirmed. The heroine's surname is spelled Welch in cast listings and Welsh in our overview. Sources disagree on the screenwriter. The producer's press kit is online: https://johnsonproductiongroup.com/images/2018cwd/Press-Kits-One-Sheets/WithLoveChristmas-PRESS_KIT.pdf (not opened). Our 'G' is presumably TV-G.",
+   "searches": 1
+  },
+  {
+   "rank": 1073,
+   "tmdb_id": 627478,
+   "title": "Grounded for Christmas",
+   "year": "2019",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Two pilots grounded by a winter storm end up at her family's tree-trimming party, where he poses as her boyfriend.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://mylifetime.com/movies/grounded-for-christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2019-12-08",
+    "where": "Lifetime, 8pm ET",
+    "how": "tv",
+    "source": "https://ibtimes.com/grounded-christmas-lifetime-movie-premiere-cast-trailer-synopsis-2879985"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Our premiere, `fake-dating` and `snowed-in` confirmed by the synopsis. Cheryl Ladd also appears in Eve's Christmas (2004) in this batch.",
+   "searches": 1
+  },
+  {
+   "rank": 1074,
+   "tmdb_id": 627489,
+   "title": "Christmas Scavenger Hunt",
+   "year": "2019",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A woman is paired with her ex for her hometown's annual Christmas scavenger hunt.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.ibtimes.com/christmas-scavenger-hunt-hallmark-movie-premiere-cast-trailer-air-date-2858368"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2019-11-03",
+    "where": "Hallmark Channel (Countdown to Christmas), 8pm ET",
+    "how": "tv",
+    "source": "https://www.ibtimes.com/christmas-scavenger-hunt-hallmark-movie-premiere-cast-trailer-air-date-2858368"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It was Kim Shaw's first Hallmark movie and Kevin McGarry's first Countdown to Christmas movie.",
+     "source": "https://www.ibtimes.com/christmas-scavenger-hunt-hallmark-movie-premiere-cast-trailer-air-date-2858368"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Rent-an-Elf",
+     "year": "2018",
+     "why": "ION Christmas movie starring Kim Shaw the year before",
+     "source": "https://www.ibtimes.com/christmas-scavenger-hunt-hallmark-movie-premiere-cast-trailer-air-date-2858368"
+    }
+   ],
+   "notes": "Our premiere confirmed. A fan review says it was shot in the Ottawa Valley, Ontario (single source, not used). Press kit: https://johnsonproductiongroup.com/images/2018cwd/Press-Kits-One-Sheets/Christmas_Scavenger_Hunt_Mini_PRESS_KIT.pdf (not opened). Our studio list is empty; it's a Johnson Production Group film, same as With Love, Christmas, and both were directed by Marita Grabiak.",
+   "searches": 1
+  },
+  {
+   "rank": 1075,
+   "tmdb_id": 746476,
+   "title": "Unlocking Christmas",
+   "year": "2020",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A mysterious key and a holiday riddle send two people on a Christmas puzzle hunt.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.hallmarkmystery.com/unlocking-christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2020-12-13",
+    "where": "Hallmark Movies & Mysteries (Miracles of Christmas), 10/9c",
+    "how": "tv",
+    "source": "https://www.hallmarkmystery.com/unlocking-christmas"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "short_story",
+    "what": "Fern Michaels' novella 'Christmas Homecoming', from the Kensington anthology A Season to Celebrate (also sold on its own as A Christmas Homecoming)",
+    "source": "https://www.powells.com/book/a-season-to-celebrate-9781420135749"
+   },
+   "alt_titles": [
+    {
+     "title": "The Key to Christmas",
+     "where": "working title (reported by a Hallmark news site; could not open the page to double-check)",
+     "source": "https://feelingthevibe.com/news/unlocking-christmas-cast-preview-photos-on-the-new-2020-hallmark-movie-starring-taylor-cole-steve-lund/amp"
+    },
+    {
+     "title": "Christmas Homecoming",
+     "where": "working title, same as the source novella",
+     "source": "https://feelingthevibe.com/news/unlocking-christmas-cast-preview-photos-on-the-new-2020-hallmark-movie-starring-taylor-cole-steve-lund/amp"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses this.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "In the novella the hero is a former Air Force pararescueman back home in Texas working at his family's Christmas tree farm.",
+     "source": "https://www.barnesandnoble.com/w/a-christmas-homecoming-fern-michaels/1146575984"
+    },
+    {
+     "fact": "It was reportedly filmed around Ottawa, Ontario, mostly in the small town of Almonte.",
+     "source": "https://heavy.com/entertainment/hallmark/unlocking-christmas-hallmark/"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our 'where' says just 'Hallmark'; it was Hallmark Movies & Mysteries. One listing gave Dec 12, but Dec 13, 2020 was the Sunday and matches Hallmark's own page. `mystery` might fit (riddle/puzzle plot) but it's a romance adventure, not a whodunit; left off. The heavy.com URL is trimmed from the AMP link shown in search results.",
+   "searches": 2
+  }
+ ],
+ "patterns": [
+  "TV movies carry MPA-style ratings in our data ('G', 'PG', 'NR') where the real rating is a TV one. Examples: Window Wonderland, Christmas in the Air, The Christmas Contest, With Love Christmas, Christmas in Notting Hill and Kirk Franklin's The Night Before Christmas all show 'G' (should be TV-G); Ladies of the '80s shows 'PG' (TV-PG); The Action Pack Saves Christmas shows 'G' but Netflix lists TV-Y. Safe rule: if first_us_release is tv/streaming and the cert is G/PG, show it as TV-G/TV-PG or re-check.",
+  "premiere.how can contradict first_us_release: Mr. Willowby's Christmas Tree has first_us_release 'tv' but premiere.how 'theaters' (it was a CBS special). Worth a test: how='theaters' with first_us_release != theatrical.",
+  "premiere.where is inconsistent for Hallmark: 'Hallmark' (Window Wonderland, Unlocking Christmas), 'Hallmark Channel', 'Hallmark Movies & Mysteries'. Unlocking Christmas was actually Hallmark Movies & Mysteries. The two channels have separate branded events (Countdown to Christmas vs Miracles of Christmas / Most Wonderful Movies of Christmas), which could be a data point.",
+  "UK Sky originals sit in the catalog with no US release: The Heist Before Christmas (Sky Max, 24 Dec 2023) and A Christmas Number One (Sky Cinema, 10 Dec 2021). JustWatch US shows no streaming for the first. A 'UK premiere' field (network + date) would be more honest than 'unknown', and these may need a 'not currently watchable in the US' note.",
+  "Episode compilations posing as movies: Santa Pac's Merry Berry Day is two TV-series episodes repackaged for digital stores (the same series has 'Pac's Scary Halloween'). Kids' franchise holiday 'specials' on TMDB with 40-50 minute runtimes and a late digital date are worth a check. Related: The Action Pack Saves Christmas is a series special; a 'spin-off of a TV series' field would be more accurate than `sequel`.",
+  "Working titles are easy wins for search: Christmas in the Air = '12 Days'; Unlocking Christmas = 'The Key to Christmas' / 'Christmas Homecoming'; The Heist Before Christmas = 'Joy to the World'.",
+  "'Based on a book' is under-recorded for Hallmark: Unlocking Christmas comes from a Fern Michaels novella. Fern Michaels, Debbie Macomber and similar authors have several adaptations; a based_on field would let the site link them.",
+  "Network lineups are a cheap way to find missing movies: one search on ION's 2019 slate returned five more titles (Christmas Matchmakers, Best Christmas Ball Ever!, A Beauty & The Beast Christmas, 12 Pups of Christmas, Christmas Crush). TheTVDB keeps per-network 'series' (ION Christmas Movies, Lifetime Christmas Movies, Hallmark Countdown to Christmas) with air dates, which is also the quickest premiere-date check.",
+  "Set-in vs filmed-in is a recurring viewer question and a ready-made fun fact: The Christmas Contest (set in Denver, shot in Vancouver), Unlocking Christmas (Almonte/Ottawa), Christmas in Notting Hill (London vs Dublin disputed). Location pages on fan sites disagree with each other, so this needs a good source per film.",
+  "Cast reunions are a strong hook and recur: Fuller House pair in The Christmas Contest; five 1980s soap stars in Ladies of the '80s; soap alumni in Holly's Holiday; Cheryl Ladd in both Eve's Christmas and Grounded for Christmas.",
+  "A studio credit is not an origin: Eve's Christmas lists 'Hallmark Media' among studios but premiered on Lifetime. Same producer/director pairs repeat (Johnson Production Group + Marita Grabiak made both With Love, Christmas and Christmas Scavenger Hunt), and producers post press kits online.",
+  "Singing-cowboy films (Trail of Robin Hood) have several songs performed on screen; the `musical` definition doesn't say whether they count. Same question for gospel-concert plots (Kirk Franklin's films). Also unclear: do live Muppets count as 'puppet animation' for `stop-motion`?",
+  "Santa-spoiler could almost never be answered from the open web for TV romances (Santa isn't in them). It is only meaningful for the handful with a Santa character; in this batch that was 4 of 25, and only the two preschool cartoons could be answered. Suggest only asking the question for movies tagged `santa`/`kids`/`family`."
+ ],
+ "summary": "25 movies checked with 44 web searches. IMPORTANT LIMIT: page fetches were blocked in this session (en.wikipedia.org and commonsensemedia.org failed to resolve; 8 fetches failed, then I stopped trying), so every fact comes from search-result text, and each source URL is a page that appeared in those results rather than one I read in full. Where a search answer drew on several pages I cited the most likely one; the notes say where that is shaky (Unlocking Christmas working titles, Christmas in Notting Hill location). Allowing those two hosts would make a rerun much stronger, especially for santa_spoiler and scary_moments. Coverage: good for about 9 (Don't Open Till Christmas, Trail of Robin Hood, Mr. Willowby's Christmas Tree, The Heist Before Christmas, Hotel for the Holidays, The Christmas Contest, Christmas in Notting Hill, Ladies of the '80s, Kirk Franklin's The Night Before Christmas); thin but usable for about 13 (network listing plus one or two articles); almost nothing for 3 (The Sweetest Christmas Date, A Joyous Christmas, Holly's Holiday). Our premiere dates held up very well: 18 confirmed, 1 off by a day (Hotel for the Holidays), 1 wrong 'how' (Mr. Willowby), 1 fillable (Santa Pac, TV 2014), 2 UK-only with no US release found, 1 unreleased/unknown, 1 not independently confirmed. Tag changes were few (5 proposals, all medium). The richest finds were not tag fixes but new fields: working titles, source books, series spin-offs, missing movies (9 candidates) and the TV-rating formatting problem. Hard parts: reliable TV ratings (mostly only on IMDb, which is off-limits); filming locations (fan sites contradict each other); plot endings and Santa questions (need a full review or parents' guide page)."
+}

@@ -1,0 +1,1328 @@
+{
+ "movies": [
+  {
+   "rank": 1001,
+   "tmdb_id": 428849,
+   "title": "A Firehouse Christmas",
+   "year": "2016",
+   "christmas": {
+    "verdict": "yes",
+    "note": "One of ION Television's five original holiday movies for 2016; the story plays out over the Christmas season.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.broadwayworld.com/bwwtv/article/ION-Television-Will-Brighten-Your-Holiday-Season-With-Fi"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2016-12-03",
+    "where": "ION Television",
+    "how": "tv",
+    "source": "https://www.broadwayworld.com/bwwtv/article/ION-Television-Will-Brighten-Your-Holiday-Season-With-Fi"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "A Christmas Hero",
+     "where": "alternate title (international listings, e.g. Apple TV Belgium)",
+     "source": "https://m.filmaffinity.com/en/film256468.html"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [
+    {
+     "title": "A Fireman for Christmas",
+     "year": null,
+     "why": "Appeared next to this movie in Apple TV results; a separate firefighter Christmas title. Year not confirmed.",
+     "source": "https://tv.apple.com/us/movie/umc.cmc.3t5b9yqu7ci4j1br7gaqkrnex"
+    }
+   ],
+   "notes": "Our premiere (ION, Dec 3 2016, 9/8c) is confirmed. Our certification 'G' is an MPA-style rating on a TV movie and I found no source for it. Possible fake-dating angle (the ex-wife wants to keep up the look of a happy marriage to sell her book) but no synopsis I saw says they actively pretend, so not proposed. TV Guide's blurb for this title describes different characters (Sean and Mary Kate), so its listing looks mixed up.",
+   "searches": 2
+  },
+  {
+   "rank": 1002,
+   "tmdb_id": 535812,
+   "title": "Christmas Joy",
+   "year": "2018",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Hallmark Countdown to Christmas premiere built around a town Christmas 'Cookie Crawl'.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.tvguide.com/news/2018-hallmark-christmas-movie-schedule"
+   },
+   "tags_add": [
+    {
+     "tag": "small-town",
+     "reason": "Joy goes home to the fictional small town of Crystal Falls, NC, and the town's Cookie Crawl is the plot.",
+     "source": "https://www.romper.com/p/where-is-the-hallmark-movie-christmas-joy-set-this-north-carolina-town-is-a-work-of-art-13050679",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2018-11-03",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://itsawonderfulmovie.blogspot.com/2018/09/Christmas-Joy-Hallmark-Channel-movie-Danielle-Panabaker-Matt-Long.html?hl=en&m=0"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "book",
+    "what": "The novel 'Christmas Joy' by Nancy Naigle",
+    "source": "https://broadwayworld.com/bwwtv/article/Danielle-Panabaker-and-Matt-Long-Star-in-CHRISTMAS-JOY-A-Hallmark-Channel-Original-Movie-20180424"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Crystal Falls, North Carolina, doesn't exist: the author says it's made up, and the town had a different name in her book.",
+     "source": "https://www.nancynaigle.com/post/fun-facts-christmas-joy"
+    },
+    {
+     "fact": "It was shot around Vancouver in April and May 2018, with Ladner Village in Delta, BC, playing Crystal Falls.",
+     "source": "https://heavy.com/entertainment/2018/11/where-hallmark-christmas-joy-filmed/"
+    },
+    {
+     "fact": "This was Danielle Panabaker's first Hallmark movie.",
+     "source": "https://ibtimes.com/why-danielle-panabaker-chose-christmas-joy-first-hallmark-movie-2014-2729353"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Hope at Christmas",
+     "year": "2018",
+     "why": "Another Hallmark Christmas movie adapted from a Nancy Naigle novel.",
+     "source": "https://thecinemaholic.com/hope-at-christmas-where-filmed"
+    }
+   ],
+   "notes": "Premiere date and network confirmed. The heavy.com link came back from search as an AMP URL with a broken '{{url}}' suffix; I trimmed that suffix.",
+   "searches": 2
+  },
+  {
+   "rank": 1003,
+   "tmdb_id": 542602,
+   "title": "Poinsettias for Christmas",
+   "year": "2018",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Part of Lifetime's 'It's a Wonderful Lifetime' 2018 lineup; a poinsettia farm has to deliver for the town Christmas parade.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://mylifetime.com/movies/poinsettias-for-christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2018-11-23",
+    "where": "Lifetime",
+    "how": "tv",
+    "source": "https://www.ibtimes.com/bethany-joy-lenzs-poinsettias-christmas-lifetime-movie-cast-trailer-release-date-2734751"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It reunites One Tree Hill castmates Bethany Joy Lenz and Sharon Lawrence, and Lifetime aired it the day after its bigger One Tree Hill reunion Christmas movie.",
+     "source": "https://www.ibtimes.com/bethany-joy-lenzs-poinsettias-christmas-lifetime-movie-cast-trailer-release-date-2734751"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Premiere confirmed. Our certification 'PG' is an MPA-style rating on a Lifetime TV movie; no source found. The 'other One Tree Hill reunion movie' is probably The Christmas Contract (2018), but the title wasn't in what I saw, so check before using. No reliable filming-location source found (the only page that gave one had obvious errors).",
+   "searches": 1
+  },
+  {
+   "rank": 1004,
+   "tmdb_id": 570556,
+   "title": "Buttons",
+   "year": "2018",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Released as a Christmas event film, later retitled 'A Christmas Tale'; orphans wishing for a home at Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/Buttons:_A_Christmas_Tale"
+   },
+   "tags_add": [
+    {
+     "tag": "musical",
+     "reason": "Billed as 'Buttons: A New Musical Film'; characters sing as part of the story.",
+     "source": "https://www.broadwayworld.com/bwwtv/article/BUTTONS-A-NEW-MUSICAL-FILM-Comes-to-Movie-Theaters-Nationwide-This-Holiday-Season-for-One-Night-20181129",
+     "confidence": "high"
+    },
+    {
+     "tag": "theatrical",
+     "reason": "First US release was a one-night Fathom Events cinema showing on Dec 8, 2018 (500+ theaters). first_us_release should be 'theatrical', not 'unknown'.",
+     "source": "https://www.boxofficemojo.com/release/rl2902885889/weekly",
+     "confidence": "high"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2018-12-08",
+    "where": "US cinemas, one night via Fathom Events",
+    "how": "theatrical",
+    "source": "https://www.broadwayworld.com/bwwtv/article/BUTTONS-A-NEW-MUSICAL-FILM-Comes-to-Movie-Theaters-Nationwide-This-Holiday-Season-for-One-Night-20181129"
+   },
+   "certification": {
+    "rating": "PG",
+    "source": "https://www.jesusfreakhideout.com/movies/ButtonsAChristmasTale.asp"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "Buttons: A New Musical Film",
+     "where": "original 2018 US cinema title",
+     "source": "https://www.benzinga.com/node/12514543"
+    },
+    {
+     "title": "Buttons: A Christmas Tale",
+     "where": "US home release (2019) and 2020 re-release title",
+     "source": "https://en.wikipedia.org/wiki/Buttons:_A_Christmas_Tale"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "Orphaned girls and child labor in a mill; a reviewer says it turns unexpectedly heavy and sad for a family musical. Rated PG for thematic elements.",
+     "source": "https://www.jesusfreakhideout.com/movies/ButtonsAChristmasTale.asp"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Kate Winslet and Robert Redford only narrate; Dick Van Dyke and Angela Lansbury are the on-screen star names.",
+     "source": "https://broadwayworld.com/article/Dick-Van-Dyke-and-Angela-Lansbury-Star-in-BUTTONS-A-NEW-MUSICAL-FILM-20181016"
+    },
+    {
+     "fact": "It came back to cinemas for a second one-night Fathom showing on Dec 17, 2020, under the 'A Christmas Tale' title.",
+     "source": "https://www.ccmmagazine.com/?p=43021"
+    },
+    {
+     "fact": "Director Tim Janis is a composer and wrote the film's music himself.",
+     "source": "https://www.hometheaterforum.com/community/threads/exclusive-htf-interview-writer-director-composer-tim-janis-buttons-a-christmas-tale.364761/"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our 'digital 2019-11-19' date matches what I found (digital Nov 19, 2019; DVD Dec 3, 2019). It is a period story (mill-era child labor), so `history` might fit; left out as a judgment call. Our top-billed cast (Winslet, Redford) are narrators with very small parts; the on-screen leads include Ioan Gruffudd and Jane Seymour.",
+   "searches": 2
+  },
+  {
+   "rank": 1005,
+   "tmdb_id": 639409,
+   "title": "Time for You to Come Home for Christmas",
+   "year": "2019",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Part of Hallmark Movies & Mysteries' Miracles of Christmas 2019.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.tvfanatic.com/2019/12/alison-sweeney-shares-christmas-traditions-while-discussing-hall/"
+   },
+   "tags_add": [
+    {
+     "tag": "sequel",
+     "reason": "Second film in Hallmark's 'Time ... to Come Home for Christmas' series; a follow-up to the 2018 movie with new characters (anthology-style, so medium).",
+     "source": "https://fictionhorizon.com/time-to-come-home-for-christmas-movies-in-order/",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2019-12-08",
+    "where": "Hallmark Movies & Mysteries",
+    "how": "tv",
+    "source": "https://www.mediavillage.com/article/Alison-Sweeney-on-Her-Second-Hallmark-Christmas-Movie/print/"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "Time for Me to Come Home for Christmas (2018)",
+    "followed_by": [
+     "Time for Us to Come Home for Christmas (2020)",
+     "Time for Them to Come Home for Christmas (2021)",
+     "Time for Him to Come Home for Christmas (2022)",
+     "Time for Her to Come Home for Christmas (2023)"
+    ],
+    "source": "https://fictionhorizon.com/time-to-come-home-for-christmas-movies-in-order/"
+   },
+   "based_on": {
+    "type": "song",
+    "what": "Blake Shelton's song 'Time for Me to Come Home' (the series grew out of the song and his mother Dorothy Shackleford's novel)",
+    "source": "https://monstersandcritics.com/tv/alison-sweeney-previews-new-hallmark-christmas-movie-produced-by-blake-shelton"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The lead is a recent widow travelling home with her son, so a parent's death is part of the backdrop.",
+     "source": "https://www.tvfanatic.com/2019/12/alison-sweeney-shares-christmas-traditions-while-discussing-hall/"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Blake Shelton executive produced it together with his mother, Dorothy Shackleford.",
+     "source": "https://monstersandcritics.com/tv/alison-sweeney-previews-new-hallmark-christmas-movie-produced-by-blake-shelton"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Time for Me to Come Home for Christmas",
+     "year": "2018",
+     "why": "First film in the same Hallmark series.",
+     "source": "https://fictionhorizon.com/time-to-come-home-for-christmas-movies-in-order/"
+    },
+    {
+     "title": "Time for Us to Come Home for Christmas",
+     "year": "2020",
+     "why": "Same series.",
+     "source": "https://fictionhorizon.com/time-to-come-home-for-christmas-movies-in-order/"
+    },
+    {
+     "title": "Time for Them to Come Home for Christmas",
+     "year": "2021",
+     "why": "Same series.",
+     "source": "https://fictionhorizon.com/time-to-come-home-for-christmas-movies-in-order/"
+    },
+    {
+     "title": "Time for Him to Come Home for Christmas",
+     "year": "2022",
+     "why": "Same series.",
+     "source": "https://fictionhorizon.com/time-to-come-home-for-christmas-movies-in-order/"
+    },
+    {
+     "title": "Time for Her to Come Home for Christmas",
+     "year": "2023",
+     "why": "Same series.",
+     "source": "https://fictionhorizon.com/time-to-come-home-for-christmas-movies-in-order/"
+    }
+   ],
+   "notes": "Premiere confirmed. The six films share a song and a title pattern, not characters, so whether `sequel` applies is a definition call for Brent.",
+   "searches": 2
+  },
+  {
+   "rank": 1006,
+   "tmdb_id": 1056182,
+   "title": "Christmas at the Holly Day Inn",
+   "year": "2023",
+   "christmas": {
+    "verdict": "yes",
+    "note": "British low-budget Christmas rom-com set at a family country inn.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://comedy.co.uk/film/christmas-at-the-holly-day-inn"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2023-11-07",
+    "where": "US digital / video on demand",
+    "how": "streaming",
+    "source": "https://www.movieinsider.com/m22182"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It's a British production; its UK distributor 101 Films put it out a day earlier, on Nov 6, 2023.",
+     "source": "https://101-films.com/news/96/christmas-at-the-holly-day-inn-releasing-6th-november"
+    },
+    {
+     "fact": "The Guardian's review treated it as a British micro-budget answer to American TV Christmas romances.",
+     "source": "https://www.inkl.com/news/christmas-at-the-holly-day-inn-review-festive-template-is-gift-that-keeps-on-giving"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our date (Nov 7, 2023) matches the US digital/VOD date. It was a paid digital release rather than a subscription-streaming premiere, so 'video' may describe it better than 'streaming'. `date-night` is a stretch for a micro-budget VOD title but I didn't propose removing it. No TV airing (Channel 5, GAF) found. Listed runtimes vary (88 vs 94 min).",
+   "searches": 2
+  },
+  {
+   "rank": 1007,
+   "tmdb_id": 1298476,
+   "title": "Operation Nutcracker",
+   "year": "2024",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A missing antique nutcracker ahead of a family Christmas charity auction.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://whattowatch.com/watching-guides/operation-nutcracker-release-date-trailer-cast-and-everything-we-know-about-the-hallmark-christmas-movie"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2024-07-01",
+    "where": "Hallmark Movies Now (now Hallmark+)",
+    "how": "streaming",
+    "source": "https://www.tvfanatic.com/2024/05/hallmark-reveals-its-2024-christmas-in-july-programming/"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It debuted on Hallmark's streaming service for Christmas in July, then got its Hallmark Channel premiere on Oct 25, 2024, in Countdown to Christmas.",
+     "source": "https://whattowatch.com/watching-guides/operation-nutcracker-release-date-trailer-cast-and-everything-we-know-about-the-hallmark-christmas-movie"
+    },
+    {
+     "fact": "It was filmed in Hamilton, Ontario, including the Art Gallery of Hamilton and the Dutch Mill Country Market in Flamborough.",
+     "source": "https://heavy.com/?p=5182233"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere record is right, but first_us_release says 'tv' while the premiere was streaming (Hallmark Movies Now, Jul 1, 2024); TV came on Oct 25, 2024. `hallmark` tag is right either way.",
+   "searches": 2
+  },
+  {
+   "rank": 1008,
+   "tmdb_id": 1800082,
+   "title": "A Richer Christmas",
+   "year": "2026",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A wealthy family loses everything before the holidays; listed as a holiday movie on Peacock.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.peacocktv.com/watch-online/movies/a-richer-christmas/8b207b44-800d-35f9-b558-f18ea3a3d305"
+   },
+   "tags_add": [
+    {
+     "tag": "black-leads",
+     "reason": "Lead Tobias Truvillion (and co-star Karlie Redd) are Black actors; this is general knowledge about the cast, not something a page I saw states.",
+     "source": null,
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": null,
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Very little online. The only solid find is a Peacock listing (cast matches; its studio line reads 'Starz Add On'), so Starz may be where it lives. I could not confirm our premiere date (2026-11-01), the platform, or the PG-13 certification. first_us_release says 'tv' while premiere.how says 'streaming'. Don't confuse with 'A Rich Christmas' (dir. Victoria Rowell), a different film.",
+   "searches": 3
+  },
+  {
+   "rank": 1009,
+   "tmdb_id": 137475,
+   "title": "3 Holiday Tails",
+   "year": "2011",
+   "christmas": {
+    "verdict": "yes",
+    "note": "This is 'A Golden Christmas 2: The Second Tail' under its other title.",
+    "wrong_match_or_duplicate": "Same film as 'A Golden Christmas 2: The Second Tail' (2011). If the site also has an entry under that title, it's a duplicate.",
+    "source": "https://en.wikipedia.org/wiki/A_Golden_Christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2011-12-04",
+    "where": "ION Television",
+    "how": "tv",
+    "source": "https://thetvdb.com/series/ion-christmas-movies/seasons/official/2011"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "A Golden Christmas (2009)",
+    "followed_by": [
+     "Home for Christmas: A Golden Christmas 3 (2012)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/A_Golden_Christmas"
+   },
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "A Golden Christmas 2: The Second Tail",
+     "where": "US TV and DVD title",
+     "source": "https://en.wikipedia.org/wiki/A_Golden_Christmas"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [
+    {
+     "title": "A Golden Christmas 3 (Home for Christmas: A Golden Christmas 3)",
+     "year": "2012",
+     "why": "Third film in the ION golden-retriever Christmas series; ION premiere in late Nov 2012 (sources say Nov 23 or Nov 25).",
+     "source": "https://christmas-specials.fandom.com/wiki/A_Golden_Christmas_3"
+    }
+   ],
+   "notes": "Date conflict: we have ION on 2011-11-15; TheTVDB's ION listing says Dec 4, 2011, and Wikipedia calls the film direct-to-DVD. Our Nov 15 date may be the DVD date attached to the wrong outlet; I couldn't find a sourced DVD date, so first release (video vs tv) is unresolved. Our studio 'Lifetime' looks wrong for an ION/Gaiam title. `sequel` tag is right. The third film is reportedly titled 'Love for Christmas' in the UK (fan wiki only).",
+   "searches": 2
+  },
+  {
+   "rank": 1010,
+   "tmdb_id": 146393,
+   "title": "It Happened One Christmas",
+   "year": "1977",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Christmas Eve 1944 remake of It's a Wonderful Life.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/It_Happened_One_Christmas"
+   },
+   "tags_add": [
+    {
+     "tag": "drama",
+     "reason": "Wikipedia classes it as a fantasy-comedy-drama; the story turns on a suicidal lead.",
+     "source": "https://en.wikipedia.org/wiki/It_Happened_One_Christmas",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "1977-12-11",
+    "where": "ABC (ABC Sunday Night Movie)",
+    "how": "tv",
+    "source": "https://en.wikipedia.org/wiki/It_Happened_One_Christmas"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "film",
+    "what": "A gender-swapped remake of the film It's a Wonderful Life (1946) (not one of the listed types; the original film's own source story wasn't confirmed in what I saw)",
+    "source": "https://tcm.com/tcmdb/title/465091/it-happened-one-christmas"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The heroine is despairing and considers suicide on Christmas Eve before a guardian angel steps in, the same dark stretch as the original.",
+     "source": "https://en.wikipedia.org/wiki/It_Happened_One_Christmas"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "The roles are flipped: Marlo Thomas plays the George Bailey part, Wayne Rogers the Donna Reed part and Cloris Leachman the angel, with Orson Welles as Mr. Potter.",
+     "source": "https://tcm.com/tcmdb/title/465091/it-happened-one-christmas"
+    },
+    {
+     "fact": "Frank Capra, who made the original, called the remake plagiarism because so much dialogue and so many shots were reused.",
+     "source": "https://www.wellesnet.com/phpbb2/viewtopic.php?p=18318"
+    },
+    {
+     "fact": "It was a big hit on first airing and ABC reran it the next two years, yet it is rarely shown now and had no DVD release as of 2017.",
+     "source": "https://en.wikipedia.org/wiki/It_Happened_One_Christmas"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Premiere confirmed. `cozy` sits oddly with a suicidal lead, but the original has the same arc, so I left it. Marlo Thomas also produced (Star Tribune). Listed runtimes vary (100-110 min).",
+   "searches": 2
+  },
+  {
+   "rank": 1011,
+   "tmdb_id": 238304,
+   "title": "Catch a Christmas Star",
+   "year": "2013",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Hallmark Countdown to Christmas 2013 movie.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/Catch_a_Christmas_Star"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2013-11-17",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://en.wikipedia.org/wiki/Catch_a_Christmas_Star"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The dad is a widower, so the kids' mother has died before the story starts.",
+     "source": "https://en.wikipedia.org/wiki/Catch_a_Christmas_Star"
+    }
+   ],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Premiere confirmed. The lead plays a pop star, but I found nothing saying whether she sings in-story, so no `musical`. Our certification 'G' not sourced.",
+   "searches": 1
+  },
+  {
+   "rank": 1012,
+   "tmdb_id": 367536,
+   "title": "A Gift Wrapped Christmas",
+   "year": "2015",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A personal shopper makes it her Christmas mission to get a workaholic dad into the spirit.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.tvinsider.com/show/a-gift-wrapped-christmas/"
+   },
+   "tags_add": [
+    {
+     "tag": "romance",
+     "reason": "The story pairs personal shopper Gwen with her client Charlie; reviews focus on the two leads' chemistry.",
+     "source": "https://www.rottentomatoes.com/m/a_gift_wrapped_christmas",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": null,
+    "where": "Lifetime",
+    "how": "tv",
+    "source": "https://tcm.com/tcmdb/title/2080401/a-gift-wrapped-christmas"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Our premiere.how 'theaters' is wrong: this is a Lifetime TV movie. I could not independently confirm the Nov 28, 2015 date (only TMDB-derived pages show it), so date is null here. Same writer (Barbara Kymlicka) as A Snow Capped Christmas in this batch.",
+   "searches": 1
+  },
+  {
+   "rank": 1013,
+   "tmdb_id": 369875,
+   "title": "A Christmas Eve Miracle",
+   "year": "2015",
+   "christmas": {
+    "verdict": "yes",
+    "note": "An 'It's a Wonderful Life'-style wish on a Christmas ski-lodge holiday.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://dove.org/review/11580-a-christmas-eve-miracle/"
+   },
+   "tags_add": [
+    {
+     "tag": "santa",
+     "reason": "A Kris Kringle figure is the one who shows the mother what life without her family would be, so a Santa figure drives the story.",
+     "source": "https://dove.org/review/11580-a-christmas-eve-miracle/",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2015-11-24",
+    "where": "DVD (Sony Pictures Home Entertainment)",
+    "how": "video",
+    "source": "https://3rd-strike.com/a-christmas-eve-miracle-dvd-movie-review"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Kris Kringle appears as a real, magical figure in the story (from the synopsis only; I couldn't open a full parents' guide).",
+    "source": "https://dove.org/review/11580-a-christmas-eve-miracle/"
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Jon Voight voices Jerry, the family dog, and parts of the film are shot from the dog's point of view.",
+     "source": "https://3rd-strike.com/a-christmas-eve-miracle-dvd-movie-review"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere (video, Nov 24, 2015) is confirmed. A talking-dog voice by Jon Voight suggests `dogs`, but a review says the dog adds little to the story, so not proposed. Runtime listed as 76-80 min.",
+   "searches": 1
+  },
+  {
+   "rank": 1014,
+   "tmdb_id": 413990,
+   "title": "Pottersville",
+   "year": "2017",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Wikipedia and Rotten Tomatoes class it as a Christmas/holiday comedy, though the plot is a Bigfoot hoax in a struggling town.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.wikiwand.com/en/articles/Pottersville_(film)"
+   },
+   "tags_add": [
+    {
+     "tag": "theatrical",
+     "reason": "First US release was a limited cinema run on Nov 10, 2017, before DVD and streaming. first_us_release should be 'theatrical', not 'streaming'.",
+     "source": "https://admin.the-numbers.com/movie/Pottersville",
+     "confidence": "medium"
+    },
+    {
+     "tag": "small-town",
+     "reason": "The whole story is about a hard-up small town cashing in on Bigfoot sightings.",
+     "source": "https://www.slashfilm.com/2047764/michael-shannon-starred-quirky-christmas-movie-confused-audiences-pottersville",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2017-11-10",
+    "where": "US cinemas (limited); premiered at the Hamilton Movie Theater in Hamilton, NY",
+    "how": "theatrical",
+    "source": "https://colgate.edu/news/stories/pottersville-returns-hamilton-november-premiere"
+   },
+   "certification": {
+    "rating": "PG-13",
+    "source": "https://rottentomatoes.com/m/pottersville"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "Nothing frightening flagged; the parents' guide points to swearing and drinking and suggests age 13+.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/pottersville"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "It was shot in January 2016 in Hamilton, New York, and the town's own cinema hosted the premiere.",
+     "source": "https://colgate.edu/news/stories/pottersville-returns-hamilton-november-premiere"
+    },
+    {
+     "fact": "Netflix picked up the streaming rights; the deal was reported during the 2017 Cannes market.",
+     "source": "https://www.thewrap.com/michael-shannon-bigfoot-dramedy-pottersville-headed-netflix-streaming-rights-exclusive"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our date (Nov 10, 2017) is right but the 'how' is not: sources describe a limited theatrical release that day. One result says Netflix streaming began Dec 15, 2017 (not confirmed, and it would not make this a Netflix original under our rule).",
+   "searches": 2
+  },
+  {
+   "rank": 1015,
+   "tmdb_id": 426473,
+   "title": "A Snow Capped Christmas",
+   "year": "2016",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Canadian made-for-TV Christmas romance.",
+    "wrong_match_or_duplicate": "Title-collision risk: its US title 'Falling for Christmas' is also the title of Netflix's 2022 Lindsay Lohan movie (the Netflix film is from general knowledge, not a page I saw).",
+    "source": "https://wikipedia.com/wiki/A_Snow_Capped_Christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2016-11-26",
+    "where": "UPtv (Up Network)",
+    "how": "tv",
+    "source": "https://wikipedia.com/wiki/A_Snow_Capped_Christmas"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "Falling for Christmas",
+     "where": "US title",
+     "source": "https://allmovie.com/movie/falling-for-christmas-am184521"
+    },
+    {
+     "title": "Snowcapped Christmas",
+     "where": "original / press-kit title",
+     "source": "https://johnsonproductiongroup.com/images/2018cwd/Press-Kits-One-Sheets/Snowcapped_Christmas_PRESS_KIT.pdf"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It aired first in Canada (W Network, Nov 6, 2016), three weeks before its US premiere.",
+     "source": "https://wikipedia.com/wiki/A_Snow_Capped_Christmas"
+    },
+    {
+     "fact": "Filming ran Feb 1 to Mar 5, 2016, at Manning Park and Maple Ridge in British Columbia.",
+     "source": "https://wikipedia.com/wiki/A_Snow_Capped_Christmas"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our US premiere is confirmed. Our 'broadcaster' field holds the Canadian channel (W Network) while 'premiere.where' holds the US one. Lisa Whelchel is in the cast. Same director as Poinsettias for Christmas (Christie Will Wolf).",
+   "searches": 1
+  },
+  {
+   "rank": 1016,
+   "tmdb_id": 548558,
+   "title": "Dolly Parton... Christmas at Home",
+   "year": "1990",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Christmas TV special: Dolly sings holiday songs with family at home in Tennessee.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/Home_for_Christmas_(Dolly_Parton_album)"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "1990-12-21",
+    "where": "ABC",
+    "how": "tv",
+    "source": "https://en.wikipedia.org/wiki/Home_for_Christmas_(Dolly_Parton_album)"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "Dolly Parton: Home for Christmas",
+     "where": "the name Dolly's own site and TCM use for the special",
+     "source": "https://dollyparton.com/tag/home-for-christmas"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "The special was made to promote her album Home for Christmas, her second Christmas record after the 1984 one with Kenny Rogers, and shows her recording it.",
+     "source": "https://en.wikipedia.org/wiki/Home_for_Christmas_(Dolly_Parton_album)"
+    },
+    {
+     "fact": "She sings with her sisters and other family at the Tennessee home place; Rolling Stone later picked out the sisters' number as a flashback clip.",
+     "source": "https://www.rollingstone.com/music/music-country/flashback-see-dolly-parton-and-sisters-hairspray-heavy-holiday-song-38564/"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Fills our empty premiere.where (ABC). Our overview names the album 'Home for the Holidays'; sources call it 'Home for Christmas'. I found nothing showing a Santa figure drives this special, so the `santa` tag looks doubtful, but I couldn't confirm Santa is absent, so I didn't propose removing it.",
+   "searches": 1
+  },
+  {
+   "rank": 1017,
+   "tmdb_id": 744941,
+   "title": "Dear Christmas",
+   "year": "2020",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Part of Lifetime's 'It's a Wonderful Lifetime' 2020 slate.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://ibtimes.com/dear-christmas-lifetime-movie-premiere-trailer-synopsis-cast-3088622"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2020-11-27",
+    "where": "Lifetime",
+    "how": "tv",
+    "source": "https://ibtimes.com/dear-christmas-lifetime-movie-premiere-trailer-synopsis-cast-3088622"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It was filmed around Lake Tahoe and Reno, Nevada.",
+     "source": "https://thecinemaholic.com/dear-christmas-filming-locations-and-cast-details"
+    },
+    {
+     "fact": "Melissa Joan Hart's mother, Paula Hart, produced it; it was one of three Lifetime Christmas movies Hart worked on during the 2020 pandemic.",
+     "source": "https://mediavillage.com/article/melissa-joan-hart-on-making-three-christmas-movies-during-the-pandemic-for-lifetime/amp"
+    },
+    {
+     "fact": "The script was co-written by a SUNY Oswego faculty member.",
+     "source": "https://oswego.edu/news/story/faculty-member%E2%80%99s-holiday-film-%E2%80%98dear-christmas%E2%80%99-debut-lifetime-nov-27"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Premiere confirmed. Jason Priestley plays a local firefighter. The filming location rests on one article.",
+   "searches": 2
+  },
+  {
+   "rank": 1018,
+   "tmdb_id": 746056,
+   "title": "A Glenbrooke Christmas",
+   "year": "2020",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Heiress spends Christmas incognito in the small town of Glenbrooke.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://entertainmentnow.com/hallmark/a-glenbrooke-christmas-hallmark/"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2020-12-12",
+    "where": "Hallmark Movies & Mysteries",
+    "how": "tv",
+    "source": "https://entertainmentnow.com/hallmark/a-glenbrooke-christmas-hallmark/"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "book",
+    "what": "Robin Jones Gunn's Glenbrooke book series (one site says loosely on the novel 'Secrets'; not confirmed elsewhere)",
+    "source": "https://tvshowsace.com/?p=127755"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Autumn Reeser and Antonio Cupo had already been paired in Hallmark's Love at the Thanksgiving Day Parade.",
+     "source": "https://tvshowsace.com/?p=127755"
+    },
+    {
+     "fact": "Glenbrooke is in Colorado in the movie, but it was filmed in the Vancouver area.",
+     "source": "https://entertainmentnow.com/hallmark/a-glenbrooke-christmas-hallmark/"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Finding Father Christmas",
+     "year": null,
+     "why": "Hallmark Christmas movie series from the same author (Robin Jones Gunn); years not confirmed here.",
+     "source": "https://tvshowsace.com/?p=127755"
+    },
+    {
+     "title": "Love at the Thanksgiving Day Parade",
+     "year": null,
+     "why": "For the Thanksgiving section: Hallmark movie with the same two leads; year not confirmed here.",
+     "source": "https://tvshowsace.com/?p=127755"
+    }
+   ],
+   "notes": "Fills our empty premiere.where (Hallmark Movies & Mysteries). Male lead is a fire chief. Our certification 'G' not sourced.",
+   "searches": 2
+  },
+  {
+   "rank": 1019,
+   "tmdb_id": 1028539,
+   "title": "Long Lost Christmas",
+   "year": "2022",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Part of Hallmark Movies & Mysteries' Miracles of Christmas 2022.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.hallmarkmystery.com/long-lost-christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2022-11-19",
+    "where": "Hallmark Movies & Mysteries",
+    "how": "tv",
+    "source": "https://tvshowsace.com/2022/11/11/hallmarks-long-lost-christmas-stars-taylor-cole-benjamin-ayres"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "book",
+    "what": "Joan Kilby's novel 'Long Lost Christmas'",
+    "source": "https://www.sportskeeda.com/pop-culture/long-lost-christmas-hmm-meet-taylor-cole-benjamin-ayres-others"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The lead's father has recently died (her mother is newly widowed), so grief is part of the setup.",
+     "source": "https://www.hallmarkmystery.com/long-lost-christmas"
+    }
+   ],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Correction: we list the premiere on Hallmark Channel; it premiered on Hallmark Movies & Mysteries (Sat Nov 19, 2022, 10pm ET). Date is right and the `hallmark` tag still holds. Our certification 'G' not sourced.",
+   "searches": 1
+  },
+  {
+   "rank": 1020,
+   "tmdb_id": 1032581,
+   "title": "Crown Prince of Christmas",
+   "year": "2022",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Great American Family 2022 Christmas slate.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.tvfanatic.com/2022/10/great-american-family-unveils-holiday-slate/"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2022-12-10",
+    "where": "Great American Family",
+    "how": "tv",
+    "source": "https://www.filmbuffaloniagara.com/?p=5843"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "A Prince for the Holidays",
+     "where": "working title",
+     "source": "https://www.tvfanatic.com/2022/10/great-american-family-unveils-holiday-slate/"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Although the family lives in New Jersey in the story, it was filmed entirely in Western New York in September 2022.",
+     "source": "https://www.filmbuffaloniagara.com/?p=5843"
+    },
+    {
+     "fact": "Rotten Tomatoes credits The Asylum as the production company, alongside Great American Family.",
+     "source": "https://static.rottentomatoes.com/m/crown_prince_of_christmas"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our date (Sat Dec 10, 2022) is backed by the film office and Rotten Tomatoes; one outlet (Sportskeeda) said Sunday Dec 11. `fake-dating` and `royal` both fit the synopsis. Our certification 'G' not sourced.",
+   "searches": 2
+  },
+  {
+   "rank": 1021,
+   "tmdb_id": 1046852,
+   "title": "Mariah Carey: Merry Christmas to All!",
+   "year": "2022",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Christmas concert special taped at Madison Square Garden.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.nexttv.com/news/cbs-lines-up-mariah-christmas-special-for-december-20"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2022-12-20",
+    "where": "CBS (also streamed on Paramount+)",
+    "how": "tv",
+    "source": "https://www.nexttv.com/news/cbs-lines-up-mariah-christmas-special-for-december-20"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "The two-hour special was taped on Dec 13, 2022, a week before it aired.",
+     "source": "https://uk.news.yahoo.com/mariah-carey-special-brings-christmas-004347893.html"
+    },
+    {
+     "fact": "Mariah sings a duet with her daughter Monroe during the show.",
+     "source": "https://uk.news.yahoo.com/inside-mariah-careys-christmas-concert-150000645.html"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Premiere confirmed. Our certification 'PG' is an MPA-style rating on a network TV special; I found no source for a rating. Our runtime (86) is the special without ads; it filled a two-hour slot.",
+   "searches": 1
+  },
+  {
+   "rank": 1022,
+   "tmdb_id": 1215281,
+   "title": "Naughty",
+   "year": "2027",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Unreleased Santa Claus comedy: a mother needs Santa to testify in her custody case.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://au.variety.com/2026/film/news/jennifer-aniston-peter-dinklage-olivia-wilde-santa-claus-naughty-38958/"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2027-11-05",
+    "where": "US cinemas, wide (Universal); scheduled",
+    "how": "theatrical",
+    "source": "https://www.the-numbers.com/movie/Naughty-(2027)"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "Not released. The premise treats Santa as a real person who can be found (Peter Dinklage plays him), but nothing more is known.",
+    "source": "https://www.joblo.com/peter-dinklange-to-play-santa-claus/"
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Peter Dinklage plays Santa Claus opposite Jennifer Aniston's single mom.",
+     "source": "https://www.joblo.com/peter-dinklange-to-play-santa-claus/"
+    },
+    {
+     "fact": "The script is by Jimmy Warden, who wrote Cocaine Bear, and Margot Robbie's company LuckyChap is producing.",
+     "source": "https://ca.news.yahoo.com/universal-lands-hot-christmas-comedy-190000719.html"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our scheduled date (Nov 5, 2027, theatrical) is confirmed. Casting was announced in late July 2026. No rating yet. Tags can't be checked until release.",
+   "searches": 1
+  },
+  {
+   "rank": 1023,
+   "tmdb_id": 1491739,
+   "title": "Christmas in Chicago",
+   "year": "2026",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Independent Chicago-made Christmas rom-com about a city-wide ornament hunt to save a toy store.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.thefilmcatalogue.com/films/christmas-in-chicago"
+   },
+   "tags_add": [
+    {
+     "tag": "black-leads",
+     "reason": "Lead Jennifer Freeman is a Black actress; general knowledge about the cast, not stated on a page I saw.",
+     "source": null,
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [
+    {
+     "tag": "lifetime",
+     "reason": "Looks like a keyword false alarm from the studio name 'Three Lifetimes Media'. Everything I found describes an independent film sold by Odin's Eye Entertainment with local Chicago screenings; nothing mentions a Lifetime premiere.",
+     "source": "https://www.thefilmcatalogue.com/films/christmas-in-chicago",
+     "confidence": "medium"
+    }
+   ],
+   "premiere": null,
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Chicago's Lincoln Square neighborhood plays the fictional 'Garrett Park', and the film was shot entirely in Chicago with local actors and businesses.",
+     "source": "https://lincolnsquare.org/news/details/in-new-holiday-rom-com-christmas-in-chicago-lincoln-square-is-the-star"
+    },
+    {
+     "fact": "Local screenings came with a real ornament scavenger hunt, echoing the movie's plot.",
+     "source": "https://www.lincolnsquare.org/news/details/lincoln-square-set-rom-com-christmas-in-chicago-to-host-local-screenings-scavenger-hunt"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "I could not confirm our premiere (2026-09-08, streaming) or any platform; premiere left null. Local coverage (Block Club Chicago, Dec 2025) says Lincoln Square residents saw it at screenings the December before, so it was shown publicly well before 2026; a US first-release type is unresolved (local cinema screenings might even count as theatrical). The Film Catalogue lists 109 minutes (ours: 103). first_us_release says 'tv' while premiere.how says 'streaming'. A Chicago Sun-Times/WBEZ holiday rom-com roundup from Dec 8, 2026 turned up in results and may say where it streams.",
+   "searches": 3
+  },
+  {
+   "rank": 1024,
+   "tmdb_id": 51848,
+   "title": "A Golden Christmas",
+   "year": "2009",
+   "christmas": {
+    "verdict": "yes",
+    "note": "ION Television's first original TV movie, a Christmas romance with a golden retriever.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/A_Golden_Christmas"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2009-12-13",
+    "where": "ION Television",
+    "how": "tv",
+    "source": "https://en.wikipedia.org/wiki/A_Golden_Christmas"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": null,
+    "followed_by": [
+     "A Golden Christmas 2: The Second Tail (2011), also known as 3 Holiday Tails",
+     "Home for Christmas: A Golden Christmas 3 (2012)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/A_Golden_Christmas"
+   },
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "This was the first original TV movie ION Television ever premiered.",
+     "source": "https://en.wikipedia.org/wiki/A_Golden_Christmas"
+    },
+    {
+     "fact": "It started a three-film golden-retriever series; the follow-ups tell new couples' stories rather than continuing this one.",
+     "source": "https://itsastampede.com/2022/08/29/how-many-a-golden-christmas-movies-are-there"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "A Golden Christmas 3 (Home for Christmas: A Golden Christmas 3)",
+     "year": "2012",
+     "why": "Third film in this series.",
+     "source": "https://christmas-specials.fandom.com/wiki/A_Golden_Christmas_3"
+    }
+   ],
+   "notes": "Premiere confirmed. The site's entry for the second film is under '3 Holiday Tails' (rank 1009); showing the series link between the two would help viewers.",
+   "searches": 1
+  },
+  {
+   "rank": 1025,
+   "tmdb_id": 74424,
+   "title": "On Strike for Christmas",
+   "year": "2010",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A mother goes on strike from doing all the Christmas work.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.seven24films.com/tv-movies/on-strike-for-christmas"
+   },
+   "tags_add": [
+    {
+     "tag": "comedy",
+     "reason": "Listed as a comedy-drama; the premise is played for laughs.",
+     "source": "https://www.cinemaclock.com/movies/on-strike-for-christmas-2010",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2010-12-05",
+    "where": "Lifetime Movie Network (LMN)",
+    "how": "tv",
+    "source": "https://tvtango.com/movie/on_strike_for_christmas"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "book",
+    "what": "Sheila Roberts' novel 'On Strike for Christmas' (2007)",
+    "source": "https://www.hachette.co.uk/titles/sheila-roberts/on-strike-for-christmas/9780349407364/"
+   },
+   "alt_titles": [
+    {
+     "title": "On Strike for the Holidays",
+     "where": "title used in TCM's database",
+     "source": "https://tcm.com/tcmdb/title/823717/on-strike-for-the-holidays"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It was shot in Vancouver in three weeks, Sept 7 to 28, 2010.",
+     "source": "https://tcm.com/tcmdb/title/823717/on-strike-for-the-holidays"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Date confirmed, but two sources say the premiere was on Lifetime Movie Network (LMN), the sister channel, not Lifetime itself. Whether LMN premieres get the `lifetime` tag is a definition question.",
+   "searches": 2
+  }
+ ],
+ "patterns": [
+  "Cinema releases we miss: one-night event releases and limited runs aren't recorded as theatrical. Buttons (2018) was a Fathom Events one-night cinema release (ours: 'unknown'); Pottersville (2017) had a limited cinema release (ours: 'streaming').",
+  "premiere.how and first_us_release disagree or are wrong on several rows: A Gift Wrapped Christmas is a Lifetime TV movie with how='theaters'; Operation Nutcracker, A Richer Christmas and Christmas in Chicago have first_us_release='tv' but how='streaming'.",
+  "Sister channels get blurred: Long Lost Christmas premiered on Hallmark Movies & Mysteries (we say Hallmark Channel); On Strike for Christmas premiered on Lifetime Movie Network (we say Lifetime). Question for Brent: does an LMN premiere count for the `lifetime` tag?",
+  "Studio-name keyword false alarms: Christmas in Chicago is tagged `lifetime` apparently because its production company is 'Three Lifetimes Media'. 3 Holiday Tails (an ION movie) lists 'Lifetime' as its studio.",
+  "MPA-style certifications (G, PG, PG-13) sit on TV movies and specials that would carry TV ratings: A Firehouse Christmas, Poinsettias for Christmas, Catch a Christmas Star, A Glenbrooke Christmas, Long Lost Christmas, Crown Prince of Christmas, Mariah Carey: Merry Christmas to All!. I couldn't source any of them; they may come from another country's rating.",
+  "Retitles are common on ION/UPtv/indie movies and cause duplicate or collision risk: 3 Holiday Tails = A Golden Christmas 2: The Second Tail; A Snow Capped Christmas = Falling for Christmas (US) = Snowcapped Christmas; A Firehouse Christmas = A Christmas Hero; Buttons has three titles. An 'also known as' field would help search.",
+  "Possible new data point, 'based on a book': 4 of 25 are novel adaptations (Christmas Joy, A Glenbrooke Christmas, Long Lost Christmas, On Strike for Christmas) and one comes from a song (Time for You to Come Home for Christmas).",
+  "Possible new data point, 'where it was filmed' vs 'where it's set': this was the easiest fun fact to source ('where was X filmed' articles exist for most Hallmark/Lifetime/GAF titles). Examples: Christmas Joy (set NC, shot near Vancouver), Crown Prince of Christmas (set NJ, shot in Western New York), Operation Nutcracker (Hamilton, Ontario), Dear Christmas (Lake Tahoe/Reno).",
+  "Series links are missing: the Golden Christmas trilogy (ranks 1024 and 1009 are both in this batch) and Hallmark's six 'Time for ... to Come Home for Christmas' films. A 'part of a series' field would cover anthology-style follow-ups that don't cleanly fit `sequel`.",
+  "Recurring tropes that could be tags or lists: firefighter love interest (A Firehouse Christmas, Dear Christmas, A Glenbrooke Christmas); figure skater meets hockey player (A Firehouse Christmas and A Snow Capped Christmas, both 2016); widowed lead or parent (Time for You to Come Home for Christmas, Catch a Christmas Star, Long Lost Christmas); career woman goes home to save the family business (Christmas Joy, Poinsettias for Christmas, Christmas at the Holly Day Inn, Christmas in Chicago).",
+  "'It's a Wonderful Life' lineage: It Happened One Christmas is a straight remake, and A Christmas Eve Miracle reuses the 'see life without your family' wish. A 'Wonderful Life retelling' tag (like `carol`) might be worth considering.",
+  "ION and UPtv originals have no origin tag (A Firehouse Christmas, A Golden Christmas, 3 Holiday Tails, A Snow Capped Christmas); viewers who browse by network can't find them.",
+  "Unreleased or barely released titles (A Richer Christmas, Christmas in Chicago, Naughty) have premiere dates in our data that I could not verify anywhere; they may be placeholders.",
+  "Small errors in our overviews exist too: the Dolly Parton special's overview names the companion album 'Home for the Holidays' (sources: 'Home for Christmas').",
+  "Santa-spoiler and scary-moment questions are rarely answerable from search results for TV romances; they need a parents' guide page, and most of these movies don't have one. Most are romances where Santa likely doesn't come up at all, so 'not applicable' might be a more useful default than 'unclear'."
+ ],
+ "summary": "25 movies checked with 42 web searches. Good coverage (premiere confirmed plus extra facts) for about 19; thin for 6 (A Richer Christmas, Christmas in Chicago, A Firehouse Christmas, Catch a Christmas Star, A Gift Wrapped Christmas, Christmas at the Holly Day Inn). Big limitation: page fetches were blocked in this session (every host failed to resolve: en.wikipedia.org, wikiwand.com, broadwayworld.com, lincolnsquare.org, nbcchicago.com, peacocktv.com, thetvdb.com, dove.org; 9 failed fetches), so every fact here comes from search-result summaries and the source URLs are pages seen in search results, not pages I opened. That is why certifications, santa_spoiler and scary_moments are mostly empty, and why facts should be spot-checked before publishing. One heavy.com URL was trimmed from a broken AMP link (noted on Christmas Joy). Two `black-leads` proposals rest on general knowledge of the actors, with no source URL, and are marked medium. Other difficulties: retitled movies (3 Holiday Tails), same-name collisions, sources disagreeing by a day (Crown Prince of Christmas, Holly Day Inn UK vs US), and 2026 titles with almost no coverage."
+}

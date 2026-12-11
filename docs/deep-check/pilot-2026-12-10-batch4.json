@@ -1,0 +1,1518 @@
+{
+ "movies": [
+  {
+   "rank": 1076,
+   "tmdb_id": 878670,
+   "title": "Christmas in the Wilds",
+   "year": "2021",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A new couple's first Christmas together goes wrong when a blizzard separates them in the wilderness.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://tv.apple.com/us/movie/umc.cmc.2492ifha3m9infagv0nng9m3a"
+   },
+   "tags_add": [
+    {
+     "tag": "sequel",
+     "reason": "Follow-up to Romance in the Wilds (2021) with the same leads and characters (Buck and Jessica).",
+     "source": "https://moviesanddrinks.com/2023/12/09/christmas-in-the-wilds-2021-cable-tv-movie-review/",
+     "confidence": "high"
+    },
+    {
+     "tag": "snowed-in",
+     "reason": "Synopses say a blizzard separates/strands the couple and the survival story follows from it. Not confirmed from a full plot summary, so medium.",
+     "source": "https://sportskeeda.com/pop-culture/christmas-wilds-cast-list-kaitlyn-leeb-victor-zinck-jr-others-star-uptv-s-holiday-film",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2021-11-25",
+    "where": "Fox Nation (announced as a Fox Nation exclusive debut for Nov 25, 2021; produced by Brain Power Studio with INSP Films and Fox Nation). Our record says UPtv; UPtv did air it, but I found no dated UPtv premiere, and Plex/Rotten Tomatoes list Nov 2, 2021 instead. Needs a human check.",
+    "how": "streaming",
+    "source": "https://press.foxnews.com/2021/10/fox-nation-to-offer-two-new-exclusive-holiday-movies-on-november-25th-as-part-of-the-platforms-all-american-christmas"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "Romance in the Wilds (2021)",
+    "followed_by": [],
+    "source": "https://moviesanddrinks.com/2023/12/09/christmas-in-the-wilds-2021-cable-tv-movie-review/"
+   },
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "Wilderness survival peril: the couple is separated in a blizzard and has to fight to survive (per synopsis; details of injuries/animals not confirmed).",
+     "source": "https://tv.apple.com/us/movie/umc.cmc.2492ifha3m9infagv0nng9m3a"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "It was one of two films Fox Nation bought to launch original holiday movies in 2021; the other was its own predecessor, Romance in the Wilds, so viewers got the couple's meeting and their first Christmas in the same season.",
+     "source": "https://www.thewrap.com/fox-nation-christmas-movies-exclusive"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Christmas in the Rockies",
+     "year": "2020",
+     "why": "Listed on Fox Nation's holiday movie pages alongside this film.",
+     "source": "https://nation.foxnews.com/christmas-in-the-rockies_2020/"
+    },
+    {
+     "title": "Christmas in Wolf Creek",
+     "year": null,
+     "why": "Fox Nation holiday movie page turned up in the same search.",
+     "source": "https://nation.foxnews.com/christmas-in-wolf-creek-nation"
+    }
+   ],
+   "notes": "first_us_release may be 'streaming' rather than 'tv' if the Fox Nation debut came first. Our certification 'G' is not backed by any source I saw. Romance in the Wilds itself is not a Christmas movie.",
+   "searches": 3
+  },
+  {
+   "rank": 1077,
+   "tmdb_id": 903090,
+   "title": "Thugaboo: A Miracle on D-roc's Street",
+   "year": "2006",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Christmas special: the kids try to bring Christmas to a less fortunate boy and his family.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://tvtropes.org/pmwiki/pmwiki.php/WesternAnimation/Thugaboo"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2006-12-21",
+    "where": "Nicktoons Network (holiday lineup preview lists it for Thursday Dec 21 at 7 p.m.; Dec 21 was a Thursday in 2006)",
+    "how": "tv",
+    "source": "https://dev.animationmagazine.net/?p=7857"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "Thugaboo: Sneaker Madness (2006)",
+    "followed_by": [],
+    "source": "https://en.wikipedia.org/wiki/The_Boo_Crew"
+   },
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "A Boo Crew Christmas: A Miracle on D-Roc Street",
+     "where": "later retitle (the franchise was renamed The Boo Crew)",
+     "source": "https://en.wikipedia.org/wiki/The_Boo_Crew"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "D-Roc starts out not believing in Santa, but the ending shows Santa's sleigh in the sky, so the special lands on 'he's real'. Parents should know a lead character voices doubt for most of it.",
+    "source": "https://tvtropes.org/pmwiki/pmwiki.php/WesternAnimation/Thugaboo"
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Created by Shawn and Marlon Wayans, who also voice several of the kids; David Alan Grier voices both the school principal and 'The Man Upstairs'.",
+     "source": "https://en.wikipedia.org/wiki/The_Boo_Crew"
+    },
+    {
+     "fact": "It is the second of only two Thugaboo specials; the first, Sneaker Madness, aired on Nicktoons in August 2006.",
+     "source": "https://en.wikipedia.org/wiki/The_Boo_Crew"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere 'where' is empty: fill with Nicktoons Network. `sequel` tag is arguable (second special in a two-special series), left out. Set in 'Boo York'.",
+   "searches": 2
+  },
+  {
+   "rank": 1078,
+   "tmdb_id": 1127953,
+   "title": "Reporting for Christmas",
+   "year": "2023",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A Chicago TV producer is sent to cover a Christmas toy maker over the holidays.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://abc7chicago.com/post/reporting-for-christmas-movie-chicago-hulu/14009158/"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2023-11-01",
+    "where": "Hulu (local trade press says Nov 1, 2023; ours says Nov 2)",
+    "how": "streaming",
+    "source": "https://reelchicago.com/article/jack-c-newells-reporting-for-christmas-premieres-on-hulu-nov-1/"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Shot with a local cast and crew in Chicago and its northwest suburbs, including Long Grove, Mundelein and Woodstock, the same town square that played Punxsutawney in Groundhog Day.",
+     "source": "https://www.shawlocal.com/northwest-herald/2023/11/01/beyond-groundhog-day-new-hulu-movie-reporting-for-christmas-also-filmed-in-woodstock/"
+    },
+    {
+     "fact": "NBC Chicago's 'Chicago Today' host Cortney Hall has a role in it.",
+     "source": "https://nbcchicago.com/entertainment/chicago-today/chicago-today-host-cortney-hall-shines-in-hulus-reporting-for-christmas/3309821/?amp=1"
+    },
+    {
+     "fact": "It reached Hulu's Top 10 shortly after release, which the Chicago film trade site reported as a win for a locally made indie.",
+     "source": "https://reelchicago.com/article/chicago-made-holiday-film-cracks-hulu-top-10/"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Lead actress name: our data has Amara Zaragoza; most press credits her as Tamara Feldman (same person, she changed her name; https://en.wikipedia.org/wiki/Tamara_Feldman). Site search should match both names. Her character is Mary Romero, but I found no source on the actress's heritage, so no latino-leads proposal. No rating found.",
+   "searches": 3
+  },
+  {
+   "rank": 1079,
+   "tmdb_id": 1180663,
+   "title": "Never Been Chris'd",
+   "year": "2023",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Two best friends come home for the holidays and both reconnect with their high-school crush; part of Hallmark's Countdown to Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.whattowatch.com/watching-guides/never-been-chrisd-release-date-trailer-cast-plot-and-everything-we-know-about-the-tyler-hynes-movie"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2023-11-04",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://www.whattowatch.com/watching-guides/never-been-chrisd-release-date-trailer-cast-plot-and-everything-we-know-about-the-tyler-hynes-movie"
+   },
+   "certification": {
+    "rating": "TV-G",
+    "source": "https://www.rottentomatoes.com/m/never_been_chrisd/"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Filmed in and around Winnipeg, Manitoba, in May and June 2023, so the Christmas scenes were shot in late spring.",
+     "source": "https://thecinemaholic.com/hallmarks-never-been-chrisd-filming-cast/"
+    },
+    {
+     "fact": "The title riffs on Never Been Kissed, and reviewers noted the movie leans on 1990s/2000s pop-culture nostalgia.",
+     "source": "https://tvfanatic.com/2023/11/hallmarks-never-been-chrisd-puts-tyler-hynes-and-pop-culture-nos/"
+    },
+    {
+     "fact": "It was co-lead Pascal Lamothe-Kipnes's first Hallmark movie.",
+     "source": "https://cinemablend.com/television/hallmarks-never-been-chrisd-a-lot-right-one-problem"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our certification says 'G'; the sourced rating is TV-G (see patterns). Reviews stress the female friendship as much as the romance; tags look right.",
+   "searches": 2
+  },
+  {
+   "rank": 1080,
+   "tmdb_id": 1547885,
+   "title": "Christmas on Duty",
+   "year": "2025",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Two rival Marines must get the base's Christmas presents delivered after a snowstorm blocks them.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.aol.com/articles/hallmark-christmas-duty-military-holiday-140533984.html"
+   },
+   "tags_add": [],
+   "tags_remove": [
+    {
+     "tag": "snowed-in",
+     "reason": "The snowstorm stops the presents reaching the base; sources don't describe the leads themselves being stranded. Looks like a keyword match on 'snowstorm'. Medium because I couldn't read a full plot summary.",
+     "source": "https://www.aol.com/articles/hallmark-christmas-duty-military-holiday-140533984.html",
+     "confidence": "medium"
+    }
+   ],
+   "premiere": {
+    "date": "2025-11-01",
+    "where": "Hallmark Channel (8 p.m. ET; on Hallmark+ the next day)",
+    "how": "tv",
+    "source": "https://www.aol.com/articles/hallmark-christmas-duty-military-holiday-140533984.html"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Set at the Marine base in Quantico, Virginia, but shot in Utah; American Legion Post 112 in South Salt Lake served as one of the locations.",
+     "source": "https://www.legion.org/information-center/news/community/2025/october/utah-post-featured-in-hallmark-christmas-movie"
+    },
+    {
+     "fact": "Hawaii-raised Janel Parrish said she enjoyed getting real winter weather on the Utah shoot.",
+     "source": "https://komonews.com/news/entertainment/pretty-little-liars-star-janel-parrish-on-possible-reunion-and-new-hallmark-role"
+    },
+    {
+     "fact": "It was Parker Young's first Hallmark movie.",
+     "source": "https://www.tvinsider.com/swooon/1240865/christmas-on-duty-parker-young-janel-parrish-hallmark-movie-lacey-chabert-interview/"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Military.com ran a feature on it (https://365.military.com/feature/2025/11/03/hallmark-meets-marines-unwrapping-christmas-duty.html). A 'military / veterans' theme could be a useful tag (see patterns). No rating found.",
+   "searches": 2
+  },
+  {
+   "rank": 1081,
+   "tmdb_id": 1564004,
+   "title": "Rodeo Christmas Romance",
+   "year": "2025",
+   "christmas": {
+    "verdict": "yes",
+    "note": "An equestrian ranch-sits over Christmas and falls for a veteran.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.aol.com/articles/cowboys-mistletoe-giddyup-sneak-peek-143000069.html"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2025-12-13",
+    "where": "Lifetime (8 p.m. ET)",
+    "how": "tv",
+    "source": "https://www.aol.com/articles/cowboys-mistletoe-giddyup-sneak-peek-143000069.html"
+   },
+   "certification": {
+    "rating": "TV-PG",
+    "source": "https://www.directv.com/guide/movies/Rodeo-Christmas-Romance-2240ef29-a9a8-29b3-e79e-136665aa2beb"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "An injured horse is part of the story (she is nursing it over Christmas).",
+     "source": "https://www.aol.com/articles/cowboys-mistletoe-giddyup-sneak-peek-143000069.html"
+    }
+   ],
+   "fun_facts": [],
+   "missing_movies": [
+    {
+     "title": "Christmas in Big Sky Country",
+     "year": "2025",
+     "why": "UPtv Christmas romance promoted alongside this one.",
+     "source": "https://www.aol.com/articles/snowy-romance-ahead-uptv-christmas-141200732.html"
+    },
+    {
+     "title": "A Cowboy Christmas Romance",
+     "year": null,
+     "why": "Lifetime cowboy Christmas romance that came up in the same search.",
+     "source": "https://www.yahoo.com/lifestyle/lifetime-puts-sexy-twist-feel-172200716.html"
+    },
+    {
+     "title": "Christmas in Alaska",
+     "year": "2025",
+     "why": "Lifetime Christmas movie (rival writers snowed in).",
+     "source": "https://www.aol.com/articles/exclusive-first-look-rival-writers-113500365.html"
+    },
+    {
+     "title": "Jingle All the Way to Love",
+     "year": "2025",
+     "why": "Lifetime Christmas movie, Dec 5 premiere.",
+     "source": "https://www.aol.com/articles/inside-lifetime-jingle-way-love-154906217.html"
+    },
+    {
+     "title": "Merry Missed Connection",
+     "year": "2025",
+     "why": "Lifetime holiday movie (swapped diaries).",
+     "source": "https://www.aol.com/articles/two-swapped-diaries-change-everything-194457373.html"
+    }
+   ],
+   "notes": "Lead to verify, not recorded as fact: one search result said it is based on the novel 'Catching a Christmas Cowboy' by Leah Vale, but I couldn't pin down which page said so. A 2025 trade blog noted cable holiday movies 'going country' that year (https://mediaconfidential.blogspot.com/2025/10/cable-holiday-movies-are-going-country.html). Tags look right.",
+   "searches": 2
+  },
+  {
+   "rank": 1082,
+   "tmdb_id": 1789826,
+   "title": "Merry Christmas, Ms. Christmas",
+   "year": "2026",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Verdict rests on our own overview only (Christmas-party planner); nothing found online.",
+    "wrong_match_or_duplicate": null,
+    "source": null
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": null,
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [
+    {
+     "title": "Christmas in Midnight Clear",
+     "year": "2025",
+     "why": "Great American Family Christmas movie starring the same lead (Alicia Josipovic); surfaced while searching.",
+     "source": "https://www.aol.com/articles/watch-85-christmas-movies-170113126.html"
+    }
+   ],
+   "notes": "Three searches found no press, listing or schedule entry for this title, its director or its cast. It may be unreleased or a retitle of something else. Our overview ends in 'Read all', i.e. it was copied from a truncated listing: worth cleaning. Everything left null.",
+   "searches": 3
+  },
+  {
+   "rank": 1083,
+   "tmdb_id": 79579,
+   "title": "An Elf's Story",
+   "year": "2011",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Elf on the Shelf special: a scout elf is sent to restore a boy's belief in Christmas magic.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.elfontheshelf.com/elfs-story"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2011-11-25",
+    "where": "CBS (8:30 p.m. ET; repeated Dec 9 and Dec 14, 2011). Ours says 'theaters', which is wrong: it was a network TV special. A charity screening was held at Atlanta's Fox Theatre on Nov 20, 2011.",
+    "how": "tv",
+    "source": "https://www.broadwayworld.com/bwwtv/article/CBS-to-Present-Holiday-Season-Animated-Special-The-Elf-on-the-Shelf-1125-20111124"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "book",
+    "what": "The Elf on the Shelf (2005) by Carol Aebersold and Chanda Bell",
+    "source": "https://www.ajc.com/arts-entertainment/2025/10/2011-flashback-marietta-elf-on-the-shelf-creators-get-cbs-animated-special"
+   },
+   "alt_titles": [
+    {
+     "title": "The Elf on the Shelf: An Elf's Story",
+     "where": "US broadcast / streaming title",
+     "source": "https://www.commonsensemedia.org/movie-reviews/the-elf-on-the-shelf-an-elfs-story"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Santa and the elves are real in the story, but the whole plot is a nine-year-old openly questioning whether Santa is real before he comes round. Could prompt questions from a believing child.",
+    "source": "https://www.elfontheshelf.com/elfs-story"
+   },
+   "scary_moments": [
+    {
+     "note": "Nothing frightening found. The upsetting beat is the boy touching the elf, which makes the elf lose his magic and leave the family.",
+     "source": "https://www.elfontheshelf.com/elfs-story"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "The Elf on the Shelf company is based in the Atlanta suburbs, and the special was made locally too: produced by Atlanta's Big Canoe Entertainment and animated by Trick 3D.",
+     "source": "https://www.ajc.com/arts-entertainment/2025/10/2011-flashback-marietta-elf-on-the-shelf-creators-get-cbs-animated-special"
+    },
+    {
+     "fact": "Before the CBS premiere the creators screened it at Atlanta's Fox Theatre as a fundraiser for Children's Healthcare of Atlanta.",
+     "source": "https://www.ajc.com/arts-entertainment/2025/10/2011-flashback-marietta-elf-on-the-shelf-creators-get-cbs-animated-special"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Elf Pets: Santa's St. Bernards Save Christmas",
+     "year": null,
+     "why": "Animated Christmas special from the same Elf on the Shelf company.",
+     "source": "https://www.commonsensemedia.org/tv-reviews/elf-pets-santas-st-bernards-save-christmas"
+    },
+    {
+     "title": "Elf Pets: Santa's Reindeer Rescue",
+     "year": null,
+     "why": "Same franchise, Christmas special.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/elf-pets-santas-reindeer-rescue"
+    },
+    {
+     "title": "Elf Pets: A Fox Cub's Christmas Tale",
+     "year": null,
+     "why": "Same franchise, Christmas special.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/elf-pets-a-fox-cubs-tale"
+    },
+    {
+     "title": "Elf: Buddy's Musical Christmas",
+     "year": null,
+     "why": "Animated TV special based on Elf; surfaced in the same search.",
+     "source": "https://www.commonsensemedia.org/tv-reviews/elf-buddys-musical-christmas"
+    }
+   ],
+   "notes": "first_us_release should be 'tv' (ours: unknown). Common Sense Media lists it as not rated, so our 'G' has no source; left null. The characters sing at least one song (a blog review mentions the sisters' Christmas song), so `musical` may apply, but I couldn't confirm enough to propose it. Our overview has a typo ('loses is scout elf').",
+   "searches": 3
+  },
+  {
+   "rank": 1084,
+   "tmdb_id": 116265,
+   "title": "Second Star to the Left",
+   "year": "2001",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Three pets set out to deliver a Christmas present that Santa dropped.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://thetvdb.com/movies/second-star-to-the-left"
+   },
+   "tags_add": [],
+   "tags_remove": [
+    {
+     "tag": "international",
+     "reason": "It is a British, English-language BBC production voiced by Hugh Laurie, Barbara Windsor and Mark Williams; our language field says 'de' (German), which is wrong, so the Non-English tag is a data error.",
+     "source": "https://en.everybodywiki.com/Second_Star_To_The_Left",
+     "confidence": "high"
+    }
+   ],
+   "premiere": {
+    "date": "2003-10-07",
+    "where": "US: MGM Home Entertainment VHS/DVD (the only US release I found). It first aired in the UK on the BBC on Dec 24, 2001.",
+    "how": "video",
+    "source": "https://www.dvdtalk.com/reviews/review/7939"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "Second Star to the Left: A Christmas Tale",
+     "where": "US home video title",
+     "source": "https://videolibrarian.com/reviews/childrens/second-star-to-the-left-a-christmas-tale"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Santa is a real character who loses a present from his sleigh.",
+    "source": "https://en.everybodywiki.com/Second_Star_To_The_Left"
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "The three pets are voiced by well-known British names: Hugh Laurie is Archie the rabbit, Barbara Windsor is Babs the hamster and Mark Williams is Duke the guinea pig.",
+     "source": "https://en.everybodywiki.com/Second_Star_To_The_Left"
+    },
+    {
+     "fact": "Written by Jimmy Hibbert and directed by Graham Ralph, it was made for the BBC's Christmas Eve 2001 schedule.",
+     "source": "https://thetvdb.com/movies/second-star-to-the-left"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "first_us_release should be 'video' (ours: unknown), assuming no earlier US broadcast; I found none. Fix original language to English.",
+   "searches": 2
+  },
+  {
+   "rank": 1085,
+   "tmdb_id": 138624,
+   "title": "Gift of the Magi",
+   "year": "2010",
+   "christmas": {
+    "verdict": "yes",
+    "note": "O. Henry's Christmas-gift story: struggling newlyweds each secretly sacrifice to buy the other a present.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.broadwayworld.com/bwwtv/article/Webber-Sokoloff-Set-for-Gift-of-the-Magi-1215-20101214"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2010-12-15",
+    "where": "Hallmark Channel. Hallmark's announcement says Wednesday Dec 15, 2010; ours says Dec 16, and a Philadelphia Inquirer listing is dated Dec 16 (https://www.inquirer.com/philly/entertainment/20101216_Movie___Gift_of_the_Magi_.html). Conflict worth a human look.",
+    "how": "tv",
+    "source": "https://www.broadwayworld.com/bwwtv/article/Webber-Sokoloff-Set-for-Gift-of-the-Magi-1215-20101214"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "short_story",
+    "what": "'The Gift of the Magi' by O. Henry",
+    "source": "https://watch.afi.com/movie/gift-of-the-magi"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "A supporting character is a widower raising a son alone (a parent's death is in the backstory).",
+     "source": "https://www.dvdtalk.com/reviews/53641/gift-of-the-magi/"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "To fill a feature runtime the script adds a second love story that isn't in O. Henry's tale, involving a widowed friend raising a young son.",
+     "source": "https://www.dvdtalk.com/reviews/53641/gift-of-the-magi/"
+    },
+    {
+     "fact": "Though set in a New England town called Dillingham, it was produced by Ireland's Parallel Films with a largely Irish supporting cast.",
+     "source": "https://www.broadwayworld.com/bwwtv/article/Webber-Sokoloff-Set-for-Gift-of-the-Magi-1215-20101214"
+    },
+    {
+     "fact": "In this version Jim is restoring a vintage 1955 Chevy Bel Air convertible, a modern-ish stand-in for the treasured possession in the story.",
+     "source": "https://www.dvdtalk.com/reviews/53641/gift-of-the-magi/"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Filming in Ireland is implied by the production company and cast but no source states it outright, so it is worded cautiously. The Bel Air detail comes from a search summary; whether it replaces the watch is my reading, verify before publishing. `small-town` could apply (Dillingham) but not proposed.",
+   "searches": 2
+  },
+  {
+   "rank": 1086,
+   "tmdb_id": 145132,
+   "title": "A Heartland Christmas",
+   "year": "2010",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Feature-length Christmas special of the Canadian series Heartland: the family rescues horses trapped by an avalanche the week before Christmas.",
+    "wrong_match_or_duplicate": "Not a wrong match, but this is a TV-series special: TMDB also lists it under Heartland (TV) season 0 specials (https://themoviedb.org/tv/14929-heartland/season/0).",
+    "source": "https://CWTV.COM/shows/a-heartland-christmas-special/"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": null,
+    "where": "US first airing not found. It premiered in Canada on CBC on Dec 12, 2010 (some databases say Dec 10).",
+    "how": "tv",
+    "source": "https://amp.cbc.ca/television/heartland/it-s-time-for-the-annual-re-watch-of-a-heartland-christmas-1.5836528"
+   },
+   "certification": {
+    "rating": "TV-PG",
+    "source": "https://www.directv.com/guide/movies/A-Heartland-Christmas-c32d5f54-a269-5b83-bc33-b21a85e5418b"
+   },
+   "sequel": {
+    "follows": "Heartland (TV series, 2007-), between episodes of season 4",
+    "followed_by": [],
+    "source": "https://www.wikipedia.org/wiki/List_of_Heartland_episodes"
+   },
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "A Heartland Christmas Special",
+     "where": "US streaming title (The CW, Prime Video, Apple TV)",
+     "source": "https://CWTV.COM/shows/a-heartland-christmas-special/"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "Animal peril: starving, abandoned horses trapped by an avalanche, and a risky mountain rescue. A town divided by a long-ago tragedy is part of the story.",
+     "source": "https://CWTV.COM/shows/a-heartland-christmas-special/"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "About 1.4 million Canadians watched the special, and CBC's Heartland blog treats an annual rewatch as a fan tradition.",
+     "source": "https://thecanadianencyclopedia.ca/index.php/en/article/heartland"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Ratings conflict: DirecTV says TV-PG, The CW's page says PG, AllMovie says G. `western` fits (ranch). Viewers who don't know the series may want a 'part of a TV series' flag (see patterns). Lead to verify, not recorded: the Heartland series is said to be based on Lauren Brooke's novels (my own knowledge, no source seen).",
+   "searches": 3
+  },
+  {
+   "rank": 1087,
+   "tmdb_id": 147763,
+   "title": "The Dog Who Saved the Holidays",
+   "year": "2012",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Home Alone-style Christmas caper: the family dog and a new puppy stop burglars while the family is at church for the holidays.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.commonsensemedia.org/movie-reviews/the-dog-who-saved-the-holidays"
+   },
+   "tags_add": [
+    {
+     "tag": "crime",
+     "reason": "Burglars breaking into the house are the plot (definition: crime or heist story). Medium: it is a kids' slapstick comedy first.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/the-dog-who-saved-the-holidays",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2012-12-04",
+    "where": "Straight to DVD (Anchor Bay). Unlike the first two films it did not premiere on ABC Family. Ours says how='theaters' and first_us_release='tv'; both look wrong.",
+    "how": "video",
+    "source": "https://en.wikipedia.com/wiki/The_Dog_Who_Saved_Christmas"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "The Dog Who Saved Christmas (2009), The Dog Who Saved Christmas Vacation (2010), The Dog Who Saved Halloween (2011)",
+    "followed_by": [
+     "The Dog Who Saved Easter (year not confirmed)"
+    ],
+    "source": "https://en.wikipedia.com/wiki/The_Dog_Who_Saved_Christmas"
+   },
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source addressed it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "Two bumbling thieves break into the family home; played as slapstick. Reviewers flag a lot of toilet humour. The dog runs away from home at one point.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/the-dog-who-saved-the-holidays"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Zeus the dog changes voice here: Joey Lawrence takes over from Mario Lopez, who voiced him in the first film.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/the-dog-who-saved-the-holidays"
+    },
+    {
+     "fact": "The first movie premiered on ABC Family in November 2009 during its Countdown to 25 Days of Christmas; by this entry the series had moved to straight-to-DVD.",
+     "source": "https://en.wikipedia.com/wiki/The_Dog_Who_Saved_Christmas"
+    },
+    {
+     "fact": "Unusually for a Christmas movie it is set in sunny Southern California rather than snow.",
+     "source": "https://www.rottentomatoes.com/m/the_dog_who_saved_the_holidays"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "The Dog Who Saved Christmas Vacation",
+     "year": "2010",
+     "why": "Christmas sequel in the same series (ABC Family).",
+     "source": "https://www.commonsensemedia.org/movie-reviews/the-dog-who-saved-christmas-vacation"
+    },
+    {
+     "title": "The Dog Who Saved Christmas",
+     "year": "2009",
+     "why": "First film in the series.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/the-dog-who-saved-christmas"
+    },
+    {
+     "title": "Shelby: The Dog Who Saved Christmas",
+     "year": null,
+     "why": "Unrelated dog Christmas movie from the same search.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/shelby-the-dog-who-saved-christmas"
+    },
+    {
+     "title": "Alone for Christmas",
+     "year": null,
+     "why": "Dog Home Alone-style Christmas movie from the same search.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/alone-for-christmas"
+    },
+    {
+     "title": "Chilly Christmas",
+     "year": null,
+     "why": "Dog Christmas movie from the same search.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/chilly-christmas"
+    },
+    {
+     "title": "A Belle for Christmas",
+     "year": null,
+     "why": "Dog Christmas movie from the same search.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/a-belle-for-christmas"
+    },
+    {
+     "title": "Adventures of Bailey: Christmas Hero",
+     "year": null,
+     "why": "Dog Christmas movie from the same search.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/adventures-of-bailey-christmas-hero"
+    },
+    {
+     "title": "Dog Patrol: Operation Santa Paws",
+     "year": null,
+     "why": "Dog Christmas movie from the same search.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/dog-patrol-operation-santa-paws"
+    }
+   ],
+   "notes": "Wikipedia calls it the 'third sequel', i.e. the fourth film. The PG certification we hold was not confirmed by any source I saw for this entry (the first film is PG per Common Sense Media).",
+   "searches": 2
+  },
+  {
+   "rank": 1088,
+   "tmdb_id": 148888,
+   "title": "The Case for Christmas",
+   "year": "2011",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A lawyer defends Santa Claus when a businessman sues him; Christmas itself is at stake.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://dove.org/review/10619-the-case-for-christmas/"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2011-11-19",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://broadwayworld.com/bwwtv/article/Dean-Cain-and-Rachel-Blanchard-Lead-The-Case-for-Christmas-On-Hallmark-20111118"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "The story treats Kris Kringle as the real Santa (he talks about his reindeer flying). But the trial puts 'is he really Santa?' in open court, so doubt is voiced on screen.",
+    "source": "https://dove.org/review/10619-the-case-for-christmas/"
+   },
+   "scary_moments": [
+    {
+     "note": "The lead is a single father still grieving his late wife (mother's death in the backstory).",
+     "source": "https://broadwayworld.com/bwwtv/article/Dean-Cain-and-Rachel-Blanchard-Lead-The-Case-for-Christmas-On-Hallmark-20111118"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Reviewers compare it to Miracle on 34th Street, with the twist that Santa is the defendant in a civil suit for emotional distress rather than a sanity hearing.",
+     "source": "https://dove.org/review/10619-the-case-for-christmas/"
+    },
+    {
+     "fact": "Dean Cain has made so many Christmas movies that Den of Geek published an 'almost definitive' guide to them.",
+     "source": "https://www.denofgeek.com/us/movies/christmas/251003/dean-cain-s-christmas-movies-an-almost-definitive-guide"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Dean Cain appears in two movies in this batch of 25 (this and The Dog Who Saved the Holidays). Dove gives it an all-ages approval, which fits TV-G, but I saw no explicit TV rating; our 'G' unconfirmed. The Den of Geek guide is a good checklist source for missing Dean Cain Christmas movies (titles only).",
+   "searches": 2
+  },
+  {
+   "rank": 1089,
+   "tmdb_id": 220980,
+   "title": "Christmas Comes Home to Canaan",
+   "year": "2011",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Sequel set in late-1960s Texas; a widowed father invites his son's rehabilitation doctor to the farm for Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://broadwayworld.com/bwwtv/article/Billy-Ray-Cyrus-Stars-in-Christmas-Returns-to-Canaan-A-Hallmark-Channel-Original-Movie-20110727"
+   },
+   "tags_add": [
+    {
+     "tag": "sequel",
+     "reason": "Hallmark announced it as the follow-up to Christmas in Canaan (2009), with Billy Ray Cyrus back as Daniel Burton.",
+     "source": "https://broadwayworld.com/bwwtv/article/Billy-Ray-Cyrus-Stars-in-Christmas-Returns-to-Canaan-A-Hallmark-Channel-Original-Movie-20110727",
+     "confidence": "high"
+    },
+    {
+     "tag": "romance",
+     "reason": "The plot centers on Daniel falling for his son's rehab doctor.",
+     "source": "https://theboot.com/christmas-comes-home-to-canaan-movie-billy-ray-cyrus/",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2011-12-17",
+    "where": "Hallmark Channel (AllMovie agrees with our Dec 17; The Boot's preview said Dec 23, probably a repeat or an error)",
+    "how": "tv",
+    "source": "https://www.allmovie.com/movie/christmas-comes-home-to-canaan-v569363/releases"
+   },
+   "certification": {
+    "rating": "TV-G",
+    "source": "https://www.rottentomatoes.com/m/christmas_comes_home_to_canaan/"
+   },
+   "sequel": {
+    "follows": "Christmas in Canaan (2009)",
+    "followed_by": [],
+    "source": "https://broadwayworld.com/bwwtv/article/Billy-Ray-Cyrus-Stars-in-Christmas-Returns-to-Canaan-A-Hallmark-Channel-Original-Movie-20110727"
+   },
+   "based_on": {
+    "type": "book",
+    "what": "Characters from the novel Christmas in Canaan by Kenny Rogers and Donald Davenport (the first film adapts the book; this is a sequel to it)",
+    "source": "https://en.wikipedia.org/wiki/Christmas_in_Canaan"
+   },
+   "alt_titles": [
+    {
+     "title": "Christmas Returns to Canaan",
+     "where": "working / announced title",
+     "source": "https://broadwayworld.com/bwwtv/article/Billy-Ray-Cyrus-Stars-in-Christmas-Returns-to-Canaan-A-Hallmark-Channel-Original-Movie-20110727"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "A boy has been seriously injured and undergoes experimental surgery and slow rehabilitation to walk again; the father is a widower.",
+     "source": "https://broadwayworld.com/bwwtv/article/Billy-Ray-Cyrus-Stars-in-Christmas-Returns-to-Canaan-A-Hallmark-Channel-Original-Movie-20110727"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "The Canaan story began as a novel co-written by country star Kenny Rogers, and both films star another country singer, Billy Ray Cyrus.",
+     "source": "https://en.wikipedia.org/wiki/Christmas_in_Canaan"
+    },
+    {
+     "fact": "Hallmark first announced it under the title Christmas Returns to Canaan before settling on the final name.",
+     "source": "https://broadwayworld.com/bwwtv/article/Billy-Ray-Cyrus-Stars-in-Christmas-Returns-to-Canaan-A-Hallmark-Channel-Original-Movie-20110727"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Christmas in Canaan",
+     "year": "2009",
+     "why": "The first film; Hallmark Channel, premiered Dec 12, 2009.",
+     "source": "https://en.wikipedia.org/wiki/Christmas_in_Canaan"
+    }
+   ],
+   "notes": "Netflix listed it TV-PG while Rotten Tomatoes says TV-G. Late-1960s setting could justify `history` (period story) but I left it out as borderline.",
+   "searches": 2
+  },
+  {
+   "rank": 1090,
+   "tmdb_id": 239285,
+   "title": "My Angel",
+   "year": "2011",
+   "christmas": {
+    "verdict": "yes",
+    "note": "British family film: a boy hunts for an angel's halo to save his injured mother in time for Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/My_Angel_(2011_film)"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2013-11-19",
+    "where": "US: DVD from BBC Home Entertainment. Ours has the right date but how='theaters'; it was a home-video release.",
+    "how": "video",
+    "source": "https://en.wikipedia.org/wiki/My_Angel_(2011_film)"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "Christmas Angel",
+     "where": "UK DVD retitle (Nov 4, 2013); also how Rotten Tomatoes lists it",
+     "source": "https://en.wikipedia.org/wiki/My_Angel_(2011_film)"
+    },
+    {
+     "title": "Halo Boy",
+     "where": "alternate UK title in some listings",
+     "source": "https://www.thefilmcatalogue.com/films/my-angel"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source addressed Santa; the story is about angels.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The boys' mother is badly hurt in a car accident and is gravely ill for the film; the two brothers are left to fend for themselves and run out of food and electricity.",
+     "source": "https://en.wikipedia.org/wiki/My_Angel_(2011_film)"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Made for under £2 million and shot in Northwood, north-west London, yet it attracted Timothy Spall, Brenda Blethyn, Celia Imrie and Mel Smith.",
+     "source": "https://en.wikipedia.org/wiki/My_Angel_(2011_film)"
+    },
+    {
+     "fact": "It swept prizes at the Monaco International Film Festival, including best film and acting awards for Spall and Blethyn.",
+     "source": "https://en.wikipedia.org/wiki/My_Angel_(2011_film)"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "first_us_release should be 'video' (ours: unknown). The lead is newcomer Joseph Phillips, who isn't in our top-billed cast. Year: festival premiere 2011, US release 2013. The UK retitle 'Christmas Angel' collides with several other films of that name: wrong-match risk for where-to-watch data.",
+   "searches": 1
+  },
+  {
+   "rank": 1091,
+   "tmdb_id": 372449,
+   "title": "Bob's Broken Sleigh",
+   "year": "2015",
+   "christmas": {
+    "verdict": "yes",
+    "note": "An elf without magic has to get Santa's crashed sleigh home before Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://christmas-specials.fandom.com/wiki/Bob%27s_Broken_Sleigh"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2015-12-11",
+    "where": "Disney Channel (and Family Channel in Canada), per a fan wiki; not confirmed from a network source. Ours says Dec 1, 2015 and how='theaters'; it is a TV special.",
+    "how": "tv",
+    "source": "https://christmas-specials.fandom.com/wiki/Bob%27s_Broken_Sleigh"
+   },
+   "certification": {
+    "rating": "TV-Y7",
+    "source": "https://www.netflix.com/title/80090672"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Santa is a real character and the plot is about his sleigh.",
+    "source": "https://christmas-specials.fandom.com/wiki/Bob%27s_Broken_Sleigh"
+   },
+   "scary_moments": [
+    {
+     "note": "Villain is an 'evil puffin' who ambushes the hero and crashes the sleigh, leaving him stranded in a forest; cartoon peril.",
+     "source": "https://christmas-specials.fandom.com/wiki/Bob%27s_Broken_Sleigh"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "A Canadian production with a surprisingly starry voice cast: Bruce Greenwood is the villainous puffin Fishface and Victor Garber is a talking fish called Fluffy.",
+     "source": "https://christmas-specials.fandom.com/wiki/Bob%27s_Broken_Sleigh"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "first_us_release should be 'tv' (ours: unknown). Apple TV shows PG-13, which is clearly a listing error; Netflix's TV-Y7 is plausible. `adventure` might fit but depends on TMDB genres.",
+   "searches": 2
+  },
+  {
+   "rank": 1092,
+   "tmdb_id": 421626,
+   "title": "Sleigh Bells Ring",
+   "year": "2016",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A single mum runs her town's Christmas parade and finds an old sleigh that seems to have a mind of its own.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://rissiwrites.com/2016/12/sleigh-bells-ring-2016-small-town.html"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2016-12-18",
+    "where": "Hallmark Channel (Countdown to Christmas)",
+    "how": "tv",
+    "source": "https://www.thetvdb.com/series/hallmark-countdown-to-christmas/episodes/5858522"
+   },
+   "certification": {
+    "rating": "TV-G",
+    "source": "https://www.rottentomatoes.com/m/sleigh_bells_ring"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "The sleigh has a hint of magic, but no source says whether Santa appears or is discussed.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "The 'magic' here is a prop: an antique sleigh the heroine picks up for the parade keeps nudging her back toward an old flame.",
+     "source": "https://tv.apple.com/us/movie/sleigh-bells-ring/umc.cmc.60ufjrnwb91ukcf4nkqv4as7x"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our studios list is empty; a Johnson Production Group press kit exists for it (https://johnsonproductiongroup.com/images/2018cwd/Press-Kits-One-Sheets/SleighBellsRingPRESS_KIT.pdf), so that is the likely production company. Brendon Zub (lead of The Christmas Calendar, also in this batch) is in the supporting cast. Synopses say 'old flame', and our overview says 'recently divorced'.",
+   "searches": 2
+  },
+  {
+   "rank": 1093,
+   "tmdb_id": 480614,
+   "title": "A Gift to Remember",
+   "year": "2017",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A bookshop worker knocks a stranger off his feet with her bike before Christmas and helps him recover his memory; Countdown to Christmas title.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://itsawonderfulmovie.blogspot.com/2017/10/a-gift-to-remember-hallmark-channel.html?m=0"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2017-11-19",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://thetvdb.com/series/hallmark-countdown-to-christmas/episodes/6313088"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": null,
+    "followed_by": [
+     "Cherished Memories: A Gift to Remember 2 (2019)"
+    ],
+    "source": "https://ibtimes.com/gift-remember-2-hallmark-movie-premiere-cherished-memories-cast-trailer-air-date-2871049"
+   },
+   "based_on": {
+    "type": "book",
+    "what": "The novel A Gift to Remember by Melissa Hill",
+    "source": "https://www.topherpayne.com/a-gift-to-remember"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "A man is hit by a bicycle and loses his memory; mild.",
+     "source": "https://ibtimes.com/hallmark-channel-gift-remember-premiere-meet-cast-watch-trailer-2615142"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Co-written by Atlanta playwright Topher Payne, who came back with director Kevin Fair and both leads for the 2019 sequel.",
+     "source": "https://wabe.org/?p=52857"
+    },
+    {
+     "fact": "The sequel picks the couple up a year later, at their first Christmas together.",
+     "source": "https://www.topherpayne.com/cherished-memories-gift-to-remember"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Cherished Memories: A Gift to Remember 2",
+     "year": "2019",
+     "why": "Christmas sequel, Hallmark.",
+     "source": "https://ibtimes.com/gift-remember-2-hallmark-movie-premiere-cherished-memories-cast-trailer-air-date-2871049"
+    }
+   ],
+   "notes": "Hallmark's own page for it lives on the Hallmark Mystery site (https://www.hallmarkmystery.com/a-gift-to-remember), but 2017 sources say it premiered on Hallmark Channel. Lead Ali Liebert is openly gay but the character's romance is with a man, so no lgbtq tag.",
+   "searches": 1
+  },
+  {
+   "rank": 1094,
+   "tmdb_id": 483558,
+   "title": "Sharing Christmas",
+   "year": "2017",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A Christmas-shop owner fights a developer who wants her building.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://ibtimes.com/hallmark-channel-sharing-christmas-premiere-meet-cast-watch-trailer-2625327"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2017-12-10",
+    "where": "Hallmark Channel (Countdown to Christmas)",
+    "how": "tv",
+    "source": "https://thetvdb.com/series/hallmark-countdown-to-christmas/episodes/6313121"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Grammy-nominated saxophonist Dave Koz appears as himself.",
+     "source": "https://ibtimes.com/hallmark-channel-sharing-christmas-premiere-meet-cast-watch-trailer-2625327"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Little beyond listings online. Rating and filming location not found; our 'G' unconfirmed.",
+   "searches": 1
+  },
+  {
+   "rank": 1095,
+   "tmdb_id": 488262,
+   "title": "The Christmas Calendar",
+   "year": "2017",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A small-town baker gets a handmade advent-style Christmas calendar from a secret admirer.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.ibtimes.com/christmas-calendar-movie-premiere-meet-cast-watch-trailer-2616389"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2017-11-19",
+    "where": "UPtv (7 p.m. ET)",
+    "how": "tv",
+    "source": "https://www.ibtimes.com/christmas-calendar-movie-premiere-meet-cast-watch-trailer-2616389"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The heroine's grandmother has died before the story starts.",
+     "source": "https://www.timescolonist.com/entertainment/big-picture-christmas-movie-being-filmed-on-fort-street-4645752"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Shot in Victoria, British Columbia, in early 2017; a former cheese shop on Fort Street was dressed as Emily's bakery.",
+     "source": "https://www.timescolonist.com/entertainment/big-picture-christmas-movie-being-filmed-on-fort-street-4645752"
+    },
+    {
+     "fact": "Laura Bell Bundy plays the baker; in the story she is a big-city lawyer who came home to run her late grandmother's bakery.",
+     "source": "https://www.timescolonist.com/entertainment/big-picture-christmas-movie-being-filmed-on-fort-street-4645752"
+    },
+    {
+     "fact": "It was made for Canada's Global TV as well as UPtv, and was co-star Brendon Zub's first UP movie after a run of Hallmark ones.",
+     "source": "https://www.timescolonist.com/entertainment/big-picture-christmas-movie-being-filmed-on-fort-street-4645752"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "'Original Elle Woods' is my own knowledge of Bundy (Legally Blonde on Broadway), not from the article: verify or cut. Tags look right. No rating found.",
+   "searches": 2
+  },
+  {
+   "rank": 1096,
+   "tmdb_id": 495151,
+   "title": "Doctor Who: Twice Upon a Time",
+   "year": "2017",
+   "christmas": {
+    "verdict": "marginal",
+    "note": "It is the 2017 Doctor Who Christmas special, an episode of the TV series. Christmas only arrives at the end, when the Doctor drops a WWI captain back at the start of the 1914 Christmas truce; the rest is a regeneration story.",
+    "wrong_match_or_duplicate": "TV episode, not a standalone movie (Doctor Who's thirteenth Christmas special). Flag for the 'is this a movie?' rule rather than a wrong match.",
+    "source": "https://tardis.wiki/wiki/Christmas_truce"
+   },
+   "tags_add": [
+    {
+     "tag": "history",
+     "reason": "A First World War captain and the 1914 Christmas truce are the heart of the story (definition: war or historical period story). Medium: it is sci-fi first.",
+     "source": "https://tardis.wiki/wiki/Christmas_truce",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2017-12-25",
+    "where": "BBC America (9/8c), same day as BBC One in the UK. Fathom Events then showed it in about 400 US cinemas for one night on Dec 27, 2017, so it is not a theatrical first release.",
+    "how": "tv",
+    "source": "https://www.ibtimes.com/doctor-who-christmas-special-2017-when-where-watch-holiday-episode-2632704"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "Doctor Who series 10 finale 'The Doctor Falls' (2017); previous Christmas special: The Return of Doctor Mysterio (2016)",
+    "followed_by": [
+     "Doctor Who series 11 (2018)"
+    ],
+    "source": "https://en.wikipedia.com/wiki/Twice_Upon_a_Time_(Doctor_Who)"
+   },
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "Twice Upon a Time",
+     "where": "episode title without the series prefix",
+     "source": "https://en.wikipedia.com/wiki/Twice_Upon_a_Time_(Doctor_Who)"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Santa isn't part of the story.",
+    "source": "https://en.wikipedia.com/wiki/Twice_Upon_a_Time_(Doctor_Who)"
+   },
+   "scary_moments": [
+    {
+     "note": "Opens on a WWI battlefield with two soldiers holding each other at gunpoint and a man who knows he is about to die; ghostly glass figures; the Doctor 'dies' and regenerates at the end. No sourced parents' guide found.",
+     "source": "https://tardis.wiki/wiki/Christmas_truce"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "It is Peter Capaldi's last episode as the Twelfth Doctor and introduces Jodie Whittaker as the Thirteenth.",
+     "source": "https://en.wikipedia.com/wiki/Twice_Upon_a_Time_(Doctor_Who)"
+    },
+    {
+     "fact": "David Bradley plays the First Doctor, picking up from the closing moments of the 1966 serial The Tenth Planet.",
+     "source": "https://en.wikipedia.com/wiki/Twice_Upon_a_Time_(Doctor_Who)"
+    },
+    {
+     "fact": "The real 1914 truce was unofficial and patchy: in many sectors Christmas Day was just another day of fighting.",
+     "source": "https://www.denofgeek.com/us/tv/doctor-who/269864/doctor-who-geeky-spots-references-in-twice-upon-a-time"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Doctor Who: The Return of Doctor Mysterio",
+     "year": "2016",
+     "why": "Previous Doctor Who Christmas special; if this one is listed, the other Christmas specials (2005-2017) are the same kind of thing.",
+     "source": "https://en.wikipedia.com/wiki/Twice_Upon_a_Time_(Doctor_Who)"
+    }
+   ],
+   "notes": "first_us_release should be 'tv' (ours: unknown). `time-loop` is right under the definition (time travel). TV-PG appears only on IMDb, which we can't use, so certification is null. It set a ratings record for BBC America (https://advanced-television.com/2018/01/05/doctor-who-xmas-ratings-record-for-bbc-america/).",
+   "searches": 3
+  },
+  {
+   "rank": 1097,
+   "tmdb_id": 550649,
+   "title": "Santa's Boots",
+   "year": "2018",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A woman works as Santa's helper at her family's failing department store and falls for the man hired to play Santa.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.mylifetime.com/movies/santas-boots"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2018-12-08",
+    "where": "Lifetime",
+    "how": "tv",
+    "source": "https://playbill.com/article/loretta-devine-megan-hilty-marissa-jaret-winokur-to-star-in-lifetimes-2018-holiday-movies"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "Nick is a hired store Santa; no source says whether the film hints he is the real one or addresses belief.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Megan Hilty described it as a Cinderella story with the roles flipped: she is the 'prince' searching for the owner of a lost boot.",
+     "source": "https://www.mylifetime.com/movies/santas-boots/exclusives/megan-hilty-interview"
+    },
+    {
+     "fact": "Despite starring a Broadway and Smash singer, the movie gives Hilty very little singing, which disappointed some fans.",
+     "source": "https://gizmostory.com/lifetimes-santas-boots-what-you-should-know-before-watching-it-this-christmas/"
+    },
+    {
+     "fact": "June Squibb is in the supporting cast.",
+     "source": "https://ibtimes.com/santas-boots-lifetime-movie-premiere-cast-trailer-synopsis-2740268"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "'Oscar nominee' for June Squibb is my own knowledge (Nebraska), not from the cited page. Tags look right; `santa` fits the broad rule (store Santa drives the story). Filming location and rating not found.",
+   "searches": 2
+  },
+  {
+   "rank": 1098,
+   "tmdb_id": 565926,
+   "title": "A Christmas in Royal Fashion",
+   "year": "2018",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A prince hosts a Christmas fashion show and falls for an American assistant.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://nexttv.com/news/ion-to-feature-six-new-holiday-movies"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2018-12-16",
+    "where": "ION Television (one of six new ION holiday movies in 2018)",
+    "how": "tv",
+    "source": "https://nexttv.com/news/ion-to-feature-six-new-holiday-movies"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Director Fred Olen Ray shot most of his ION Christmas movies in Buffalo, New York; this one was made in Los Angeles instead.",
+     "source": "https://tucson.com/entertainment/movies/article_7c31594d-7d23-569e-91b6-679c24067580.html"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "ION's other five 2018 originals",
+     "year": "2018",
+     "why": "The NextTV piece lists six new ION holiday movies for 2018; worth checking all six are on the site (I could not read the titles).",
+     "source": "https://nexttv.com/news/ion-to-feature-six-new-holiday-movies"
+    }
+   ],
+   "notes": "Cindy Busby also appears in A Heartland Christmas in this batch. No rating found. ION has no origin tag; if ION originals are numerous an 'ion' origin could be worth considering.",
+   "searches": 2
+  },
+  {
+   "rank": 1099,
+   "tmdb_id": 737764,
+   "title": "A Christmas Tree Grows in Colorado",
+   "year": "2020",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A town official needs a firefighter's spruce for the town Christmas celebration.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.ibtimes.com/christmas-tree-grows-colorado-hallmark-movie-premiere-trailer-synopsis-cast-3085008"
+   },
+   "tags_add": [
+    {
+     "tag": "black-leads",
+     "reason": "Both romantic leads, Rochelle Aytes and Mark Taylor, are Black actors. The cited article is about Aytes joining Hallmark; I did not see a line stating ethnicity, so check the cast photos.",
+     "source": "https://www.mediavillage.com/article/rochelle-aytes-joins-the-hallmark-family-in-a-christmas-tree-grows-in-colorado/print/",
+     "confidence": "high"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2020-11-24",
+    "where": "Hallmark Channel (Tuesday, 8 p.m. ET, Countdown to Christmas)",
+    "how": "tv",
+    "source": "https://www.ibtimes.com/christmas-tree-grows-colorado-hallmark-movie-premiere-trailer-synopsis-cast-3085008"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Despite the title, it was filmed in British Columbia, in Vancouver and the small town of Hope.",
+     "source": "https://heavy.com/entertainment/hallmark/a-christmas-tree-grows-in-colorado-where-filmed/"
+    },
+    {
+     "fact": "It was the first Hallmark movie for both leads, Rochelle Aytes and Mark Taylor.",
+     "source": "https://www.mediavillage.com/article/rochelle-aytes-joins-the-hallmark-family-in-a-christmas-tree-grows-in-colorado/print/"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "A Tuesday premiere is unusual for Hallmark (Thanksgiving week). `small-town` may fit (town Christmas celebration) but not proposed. The heavy.com URL in search results was an AMP link with a broken suffix; I trimmed it to the article path, so check it resolves.",
+   "searches": 1
+  },
+  {
+   "rank": 1100,
+   "tmdb_id": 746049,
+   "title": "Time for Us to Come Home for Christmas",
+   "year": "2020",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Five strangers are mysteriously invited to an inn for Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.justjared.com/2020/12/02/blake-sheltons-song-inspired-this-hallmark-christmas-movie/"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2020-12-05",
+    "where": "Hallmark Movies & Mysteries",
+    "how": "tv",
+    "source": "https://www.justjared.com/2020/12/02/blake-sheltons-song-inspired-this-hallmark-christmas-movie/"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "Time for You to Come Home for Christmas (2019), after Time for Me to Come Home for Christmas (2018)",
+    "followed_by": [
+     "Time for Them to Come Home for Christmas (2021)",
+     "Time for Him to Come Home for Christmas (2022)",
+     "Time for Her to Come Home for Christmas (2023)"
+    ],
+    "source": "https://www.wideopencountry.com/blake-shelton-hallmark-movies"
+   },
+   "based_on": {
+    "type": "song",
+    "what": "Blake Shelton's 2012 Christmas song 'Time for Me to Come Home', written with his mother Dorothy Shackleford, who later turned it into a 2013 novel; the film series grew from those",
+    "source": "https://www.yahoo.com/lifestyle/hallmark-christmas-movies-were-inspired-120000138.html"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Blake Shelton is an executive producer of the whole 'Time for ... to Come Home for Christmas' series, which started from a song he wrote with his mum for his 2012 album Cheers, It's Christmas.",
+     "source": "https://countrynow.com/how-blake-sheltons-mom-helped-him-write-a-song-and-build-a-hallmark-christmas-movie-franchise/"
+    },
+    {
+     "fact": "This is the third of six films (2018 to 2023); each swaps the pronoun in the title and tells a new story with a new cast.",
+     "source": "https://www.wideopencountry.com/blake-shelton-hallmark-movies"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Time for Me to Come Home for Christmas",
+     "year": "2018",
+     "why": "First in the series.",
+     "source": "https://ibtimes.com/time-me-come-home-christmas-hallmark-premiere-cast-trailer-2740245"
+    },
+    {
+     "title": "Time for You to Come Home for Christmas",
+     "year": "2019",
+     "why": "Second in the series.",
+     "source": "https://www.wideopencountry.com/blake-shelton-hallmark-movies"
+    },
+    {
+     "title": "Time for Them to Come Home for Christmas",
+     "year": "2021",
+     "why": "Fourth in the series.",
+     "source": "https://www.tvshowsace.com/2021/11/24/hallmark-time-for-them-to-come-home-for-christmas-blake-shelton/"
+    },
+    {
+     "title": "Time for Him to Come Home for Christmas",
+     "year": "2022",
+     "why": "Fifth in the series.",
+     "source": "https://www.theringer.com/movies/2022/12/8/23498831/time-for-him-to-come-home-for-christmas-review-hallmark-streaming"
+    },
+    {
+     "title": "Time for Her to Come Home for Christmas",
+     "year": "2023",
+     "why": "Sixth in the series.",
+     "source": "https://tasteofcountry.com/blake-shelton-hallmark-christmas-movie-2023/"
+    }
+   ],
+   "notes": "`sequel` is a judgement call: it's the third film of a branded series but an anthology with standalone stories, so I did not propose it; Brent should decide the rule for anthology franchises. Sources describe a 'hint of mystery' (who invited the guests) but not enough for `mystery`. No rating found.",
+   "searches": 2
+  }
+ ],
+ "patterns": [
+  "Certification 'G' on made-for-TV movies: six of our entries (Christmas in the Wilds, Never Been Chris'd, The Case for Christmas, Christmas Comes Home to Canaan, Sharing Christmas, An Elf's Story) hold 'G', but G is an MPA theatrical rating these never received. Where a source exists it says TV-G (Never Been Chris'd, Canaan). Looks like TMDB's US certification being stored without the 'TV-' prefix. Listings also disagree with each other (A Heartland Christmas: TV-PG / PG / G; Canaan: TV-G / TV-PG; Bob's Broken Sleigh: TV-Y7 on Netflix, PG-13 on Apple TV).",
+  "premiere.how = 'theaters' is wrong on all four movies that have it in this batch: An Elf's Story (CBS TV special), The Dog Who Saved the Holidays (straight to DVD), My Angel (US DVD), Bob's Broken Sleigh (TV special); none had a US cinema run. It looks like TMDB's generic release type being read as theatrical. The same four have first_us_release 'unknown' or wrong.",
+  "first_us_release 'unknown' was resolvable in every case I could research: An Elf's Story = tv (CBS), Second Star to the Left = video (MGM DVD 2003), My Angel = video (BBC Home Entertainment DVD 2013), Bob's Broken Sleigh = tv, Doctor Who: Twice Upon a Time = tv (BBC America).",
+  "Missing `sequel` tags on TV follow-ups whose titles don't say so: Christmas in the Wilds (follows Romance in the Wilds), Christmas Comes Home to Canaan (follows Christmas in Canaan). Open question for anthology series like Blake Shelton's 'Time for ... to Come Home for Christmas' (six films): sequel or not? A 'series' data point (series name + order) would serve viewers better than a yes/no tag.",
+  "Small premiere-date drift of one day between our data and press: Reporting for Christmas (Nov 1 vs our Nov 2), Gift of the Magi (Dec 15 vs our Dec 16), Bob's Broken Sleigh (Dec 11 vs our Dec 1). Probably time-zone or database quirks; press releases and trade listings are the better source.",
+  "TV-series specials sit in the catalog as movies: A Heartland Christmas (Heartland) and Doctor Who: Twice Upon a Time. They need series knowledge to follow. A 'part of a TV series' flag, or a rule on whether they belong, would help; if they stay, sibling specials (other Doctor Who Christmas specials) are 'missing' by the same logic.",
+  "Wrong original language drives a wrong tag: Second Star to the Left has lang 'de' and therefore `international`, but it is a British English-language BBC film. Worth scanning for other English-cast titles with a non-English language code.",
+  "Actor name variants: Reporting for Christmas credits Amara Zaragoza in our data while nearly all press says Tamara Feldman (same person). Cast search should handle aliases.",
+  "Retitles create wrong-match risk: My Angel was reissued as 'Christmas Angel' (a title shared by several films); A Heartland Christmas streams as 'A Heartland Christmas Special'; Canaan was announced as 'Christmas Returns to Canaan'. An alt_titles field would help search and where-to-watch matching.",
+  "Set there, shot elsewhere is a reliable fun fact: Colorado -> Vancouver/Hope BC; Quantico -> Utah; New England -> Irish production; small-town bakery -> Victoria BC; Christmas scenes shot in May/June in Winnipeg. A 'filmed in' field (place + season) would be cheap to collect from local news (Times Colonist, Block Club Chicago, Shaw Local, legion.org) which were the best sources in this batch.",
+  "Recurring tropes seen: dead-parent backstory in family TV movies (The Case for Christmas, Canaan, Gift of the Magi subplot, The Christmas Calendar's grandmother), saving a family business or shop (Santa's Boots, Sharing Christmas, The Christmas Calendar), military/veteran leads (Christmas on Duty, Rodeo Christmas Romance). 'Military & veterans' could be a useful tag; 'widowed parent' is a parent-relevant note.",
+  "Same faces recur within 25 movies: Dean Cain twice, Janel Parrish twice, Cindy Busby twice, Brendon Zub twice. 'More Christmas movies with this actor' would be a natural feature, and actor-specific guides (e.g. Den of Geek's Dean Cain list) are a way to find missing titles.",
+  "Santa-belief nuance: several kids' specials end with Santa real but spend the runtime on a child who doubts (An Elf's Story, Thugaboo) or put Santa's identity on trial (The Case for Christmas). A three-way value (no doubt raised / doubt raised but resolved / says he isn't real) would be more useful to parents than yes/no.",
+  "Network lineup articles are an efficient source of missing movies and exact premiere dates: NextTV's ION 2018 list, TheWrap/TV Insider Lifetime 2025 schedules, Fox Nation's press releases, AOL/Parade 'all new Christmas movies' roundups. Fox Nation originals (2021 onward) may be under-covered and have no origin tag."
+ ],
+ "summary": "25 movies checked with 50 web searches (plus 5 failed page fetches). IMPORTANT LIMIT: page fetching was blocked in this session (every WebFetch host failed DNS: press.foxnews.com, en.wikipedia.org, blockclubchicago.org, moviesanddrinks.com, www.whattowatch.com would need allowing), so nothing here comes from a page I opened. Every source URL is one that appeared in search results, and the facts come from the search tool's summaries of those results. Treat each fact as 'search-result level': the URL is real, but the exact fact-to-URL pairing should be spot-checked before publishing, especially fun facts. Coverage: good for about 14 (recent Hallmark/Lifetime titles, An Elf's Story, Doctor Who, My Angel, The Dog Who Saved the Holidays, Reporting for Christmas, the Blake Shelton series); thin for about 10 (Sharing Christmas, Sleigh Bells Ring, Santa's Boots, A Christmas in Royal Fashion, Second Star to the Left, Bob's Broken Sleigh, Thugaboo, Gift of the Magi, Rodeo Christmas Romance, A Heartland Christmas US airing); nothing at all for Merry Christmas, Ms. Christmas (2026). Hard parts: US TV ratings are rarely stated outside IMDb (not allowed) and streaming listings contradict each other; santa_spoiler and scary_moments need a parents' guide or full plot summary, which exist for only a handful of these, so most are 'unclear'/empty; first US airing of Canadian and British productions is hard to pin down; premiere dates differ by a day between sources. Most useful findings: 2 missing sequel tags, 1 missing black-leads, 1 wrong international tag (bad language code), 4 wrong 'theaters' premiere types, 5 'unknown' first_us_release values resolved, Fox Nation rather than UPtv as the likely first home of Christmas in the Wilds, and about 30 candidate missing movies."
+}

@@ -1,0 +1,109 @@
+{
+ "checked": "2026-12-11",
+ "wikidata": {
+  "christmas_films_with_tmdb_id": 1594,
+  "in catalog, published": 993,
+  "missing": 573,
+  "in catalog, not published": 24,
+  "in catalog under another TMDB id (same title and year)": 4,
+  "missing, title has a Christmas word (the pipeline's own word list)": 204,
+  "missing, no English title on Wikidata (left off the list)": 53,
+  "missing_by_decade": {
+   "1980s": 41,
+   "1990s": 68,
+   "2000s": 142,
+   "2010s": 114,
+   "2020s": 35,
+   "before 1980": 153,
+   "no year": 20
+  }
+ },
+ "hallmark_holiday_premieres_by_year": {
+  "2020": {
+   "in catalog": 32,
+   "missing": 7,
+   "other holiday section or excluded on purpose": 1
+  },
+  "2021": {
+   "in catalog": 36,
+   "other holiday section or excluded on purpose": 1,
+   "missing": 2
+  },
+  "2022": {
+   "in catalog": 42,
+   "other holiday section or excluded on purpose": 1
+  },
+  "2023": {
+   "in catalog": 40,
+   "missing": 1,
+   "other holiday section or excluded on purpose": 1
+  },
+  "2024": {
+   "missing": 21,
+   "in catalog": 20,
+   "other holiday section or excluded on purpose": 1
+  },
+  "2025": {
+   "in catalog": 24
+  },
+  "2026": {
+   "missing": 2,
+   "in catalog": 35,
+   "other holiday section or excluded on purpose": 1
+  }
+ },
+ "catalog_movies_with_a_discovery_keyword_by_year": {
+  "2018": {
+   "movies": 159,
+   "with_a_discovery_keyword": 159
+  },
+  "2019": {
+   "movies": 149,
+   "with_a_discovery_keyword": 149
+  },
+  "2020": {
+   "movies": 176,
+   "with_a_discovery_keyword": 176
+  },
+  "2021": {
+   "movies": 200,
+   "with_a_discovery_keyword": 199
+  },
+  "2022": {
+   "movies": 229,
+   "with_a_discovery_keyword": 227
+  },
+  "2023": {
+   "movies": 206,
+   "with_a_discovery_keyword": 206
+  },
+  "2024": {
+   "movies": 135,
+   "with_a_discovery_keyword": 134
+  },
+  "2025": {
+   "movies": 257,
+   "with_a_discovery_keyword": 120
+  },
+  "2026": {
+   "movies": 258,
+   "with_a_discovery_keyword": 140
+  },
+  "2027": {
+   "movies": 6,
+   "with_a_discovery_keyword": 4
+  }
+ },
+ "schedule_premieres_2026_missing": [
+  "A Very Merry Detour",
+  "Letters From Christmas Past",
+  "An Inseparable Christmas",
+  "A Christmas Rescue",
+  "Another Disaster Holiday"
+ ],
+ "missing_list": {
+  "file": "docs/deep-check/verified-missing-movies.json",
+  "items": 557,
+  "with_tmdb_id": 527
+ }
+}

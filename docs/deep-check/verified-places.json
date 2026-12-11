@@ -1,0 +1,481 @@
+{
+ "_shape": "One item per fact: tmdb_id (the movie the item is about; null for a movie not in the catalog), type, value, source (URL), checked (date), links (TMDB ids of other movies the fact points to), note.",
+ "_about": "Deep-check findings whose cited source was opened and states the fact (Dec 11, 2026 audit, phase 4). Research by other AIs, sentences as they wrote them. Nothing on the site reads this file.",
+ "checked": "2026-12-11",
+ "items": [
+  {
+   "tmdb_id": 27765,
+   "type": "set_in",
+   "value": {
+    "place": "New York City, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://tv.apple.com/us/movie/where-god-left-his-shoes/umc.cmc.nloi6o1h9j0tgbna96k7z6bm",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 51210,
+   "type": "filmed_in",
+   "value": {
+    "place": "Uxbridge, Ontario, Canada"
+   },
+   "source": "https://en.wikipedia.org/wiki/Uxbridge,_Ontario",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 51210,
+   "type": "set_in",
+   "value": {
+    "place": "Three Oaks, Michigan",
+    "real_or_fictional": "real"
+   },
+   "source": "https://en.wikipedia.org/wiki/Prancer_Returns",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 52752,
+   "type": "filmed_in",
+   "value": {
+    "place": "Nova Scotia, Canada"
+   },
+   "source": "https://en.wikipedia.org/wiki/Finding_John_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 52752,
+   "type": "set_in",
+   "value": {
+    "place": "Bay City",
+    "real_or_fictional": "fictional"
+   },
+   "source": "https://en.wikipedia.org/wiki/Finding_John_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 57854,
+   "type": "filmed_in",
+   "value": {
+    "place": "Edmonton, Alberta, Canada"
+   },
+   "source": "https://en.wikipedia.org/wiki/Category:Films_shot_in_Edmonton",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 72853,
+   "type": "filmed_in",
+   "value": {
+    "place": "Los Angeles, California, United States"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Carol_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 79221,
+   "type": "filmed_in",
+   "value": {
+    "place": "Warsaw, Poland"
+   },
+   "source": "https://en.wikipedia.org/wiki/Letters_to_Santa_%28film%29",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 79221,
+   "type": "set_in",
+   "value": {
+    "place": "Warsaw, Poland",
+    "real_or_fictional": "real"
+   },
+   "source": "https://en.wikipedia.org/wiki/Letters_to_Santa_4",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 80376,
+   "type": "filmed_in",
+   "value": {
+    "place": "Vancouver, British Columbia, Canada"
+   },
+   "source": "https://en.wikipedia.org/wiki/Once_Upon_a_Christmas_%28film%29",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 80612,
+   "type": "filmed_in",
+   "value": {
+    "place": "Pittsburgh, Pennsylvania, United States"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Tree_(1996_film)",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 83394,
+   "type": "set_in",
+   "value": {
+    "place": "Florida, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://www.rottentomatoes.com/m/off_season",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 99914,
+   "type": "set_in",
+   "value": {
+    "place": "Colorado, United States",
+    "real_or_fictional": "real"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Gift",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 144082,
+   "type": "filmed_in",
+   "value": {
+    "place": "Salt Lake City, Utah, USA"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Hobo%27s_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 144082,
+   "type": "filmed_in",
+   "value": {
+    "place": "Salt Lake City, Utah, United States"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Hobo%27s_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 144082,
+   "type": "set_in",
+   "value": {
+    "place": "Salt Lake City, Utah, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Hobo%27s_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 144082,
+   "type": "set_in",
+   "value": {
+    "place": "Salt Lake City, Utah, United States",
+    "real_or_fictional": "real"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Hobo%27s_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 149229,
+   "type": "filmed_in",
+   "value": {
+    "place": "Winnipeg, Manitoba, Canada"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Heart",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 149229,
+   "type": "set_in",
+   "value": {
+    "place": "Cleveland, Ohio",
+    "real_or_fictional": "real"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Heart",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 209307,
+   "type": "set_in",
+   "value": {
+    "place": "Glo Land and the North Pole",
+    "real_or_fictional": "fictional"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Glo_Friends",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 239346,
+   "type": "filmed_in",
+   "value": {
+    "place": "The Venetian, Las Vegas, Nevada, USA (musical performances)"
+   },
+   "source": "https://en.wikipedia.org/wiki/Kelly_Clarkson%27s_Cautionary_Christmas_Music_Tale",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 266183,
+   "type": "set_in",
+   "value": {
+    "place": "New England, United States",
+    "real_or_fictional": "real"
+   },
+   "source": "https://en.wikipedia.org/wiki/Silent_Night,_Lonely_Night",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 366630,
+   "type": "set_in",
+   "value": {
+    "place": "Franklin, Tennessee, United States",
+    "real_or_fictional": "real"
+   },
+   "source": "https://dove.org/review/11690-karen-kingsburys-the-bridge/",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 423628,
+   "type": "set_in",
+   "value": {
+    "place": "Grundy, Virginia, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://tv.apple.com/us/movie/believe/umc.cmc.6sqaaglb28yrdk6cizq062f1q",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 727246,
+   "type": "set_in",
+   "value": {
+    "place": "Mars",
+    "real_or_fictional": "real"
+   },
+   "source": "https://en.wikipedia.org/wiki/In_vacanza_su_Marte",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 737763,
+   "type": "set_in",
+   "value": {
+    "place": "Alaska, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://tv.apple.com/us/movie/jingle-bell-bride/umc.cmc.tmv36z7opolaxlq2jmpqkdwh",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 744937,
+   "type": "set_in",
+   "value": {
+    "place": "Alaska, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://www.mylifetime.com/movies/the-christmas-edition",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 757771,
+   "type": "filmed_in",
+   "value": {
+    "place": "Edmonton, Alberta, Canada"
+   },
+   "source": "https://www.prnewswire.com/news-releases/vision-films-releases-enchanted-new-fairytale-christmas-with-a-crown-301169648.html",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 874246,
+   "type": "set_in",
+   "value": {
+    "place": "San Diego, California, and Ohio, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://www.tvinsider.com/gallery/gac-family-christmas-movies-2021-schedule-cast-photos/",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 881239,
+   "type": "set_in",
+   "value": {
+    "place": "Santa Fe, New Mexico, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://en.wikipedia.org/wiki/Holiday_in_Santa_Fe",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 1028558,
+   "type": "set_in",
+   "value": {
+    "place": "Louisiana, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://tv.apple.com/us/movie/my-southern-family-christmas/umc.cmc.j9udf8qkw9ixzz7gq7psa0qp",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 1061850,
+   "type": "filmed_in",
+   "value": {
+    "place": "Conference Center, Salt Lake City, Utah, USA"
+   },
+   "source": "https://tv.apple.com/us/movie/o-holy-night-christmas-with-the-tabernacle-choir/umc.cmc.2ivgop3ehmiralcqdbpp9rjdt",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 1180842,
+   "type": "set_in",
+   "value": {
+    "place": "Yuletide Springs"
+   },
+   "source": "https://www.hallmarkchannel.com/everything-christmas/about-everything-christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 1271528,
+   "type": "filmed_in",
+   "value": {
+    "place": "Stapleford Abbots, Essex, England"
+   },
+   "source": "https://en.wikipedia.org/wiki/Bad_Tidings",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1271528,
+   "type": "filmed_in",
+   "value": {
+    "place": "Sky Elstree Film Studios, Hertfordshire, England"
+   },
+   "source": "https://en.wikipedia.org/wiki/Bad_Tidings",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1271528,
+   "type": "filmed_in",
+   "value": {
+    "place": "Romford, Greater London, England"
+   },
+   "source": "https://en.wikipedia.org/wiki/Bad_Tidings",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1394389,
+   "type": "set_in",
+   "value": {
+    "place": "Lake Placid, New York, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://tv.apple.com/us/movie/a-jar-full-of-christmas/umc.cmc.3pmg0vun64g83gxgoajfll6nx",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 1394389,
+   "type": "set_in",
+   "value": {
+    "place": "Lake Placid, New York",
+    "real_or_fictional": "real"
+   },
+   "source": "https://www.rottentomatoes.com/m/a_jar_full_of_christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1567245,
+   "type": "set_in",
+   "value": {
+    "place": "Nashville, Tennessee, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://www.mylifetime.com/movies/thank-god-christmas-at-the-keller-ranch",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 1727172,
+   "type": "set_in",
+   "value": {
+    "place": "Manhattan and upstate New York, USA",
+    "real_or_fictional": "real"
+   },
+   "source": "https://tv.apple.com/us/movie/the-royal-christmas-mix-up/umc.cmc.6qp5oq2ffdup68yt4f1dd57tt",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 1788827,
+   "type": "filmed_in",
+   "value": {
+    "place": "Ingatestone Hall, Essex, England"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Bride%27s_Chamber",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  }
+ ]
+}

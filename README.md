@@ -59,6 +59,16 @@ top 25 and every classic stays in the top 18. The benchmark runs in CI and after
 
 ## Theaters and streaming changes
 
+- **How it premiered.** TMDB's release types are often wrong for TV movies, so the premiere line follows our
+  corrected release tag (`tags.align_premiere`, Dec 11, 2026): a TV special TMDB files under cinemas says TV.
+  TMDB's own answer is kept as `tmdb_how`. When TMDB lists a premiere night or a limited run before the wide
+  cinema release, the premiere is the wide date and the earlier one is kept as `limited` (`catalog._premiere`).
+  A premiere pinned in `curation.json` "facts" always wins.
+- **Two debuts.** Some TV movies stream a few days before they air (Great American Pure Flix, then Great
+  American Family), or air first and stream the next day (Hallmark Channel, then Hallmark+). The first US date is
+  the premiere; the second is `premiere.then` (`date`, `how`, `where`) and shows as a second line on the movie
+  page. It is hand-entered in `curation.json` "facts" from the network's own page, never guessed
+  (`tools/audit/streaming_first.py` reads Great American's lineup page).
 - **In theaters.** A movie whose US premiere is theatrical (TMDB release type 2/3) shows *In theaters now*
   for up to 75 days, until its US digital release (type 4) or until any US service streams, rents or sells it.
   `/new/` has no-JavaScript filter chips (Theaters / TV / Streaming) built from radio buttons and CSS `:has()`.
@@ -96,6 +106,11 @@ changed (score or where-to-watch), how many have IMDb ratings, whether IMDb's da
 answered (`imdb`, `wikidata`: `ok` or `failed: why`), how many saved ratings from a source we no longer
 use were dropped (`unlicensed_dropped`), and live API requests. It's the project's honest operating history.
 
+**If the schedule doesn't fire.** GitHub's schedule for the refresh never fired after the repo was re-created on
+Dec 8, 2026. As a backup, each **Refresh TV airings** run ends by checking when the data refresh last started and
+starts one if none has in 20 hours (8 days outside December): [`tools/refresh_nudge.py`](tools/refresh_nudge.py).
+A failed run doesn't count as a start. It is a backup inside GitHub, not an independent trigger.
+
 ## What counts as a Christmas movie
 
 [`data/curation.json`](data/curation.json) holds the rules: the TMDB keywords that qualify a movie,
@@ -118,6 +133,12 @@ year's releases, and looks up the TV schedule's unmatched titles (`data/airings_
 title. A hit still needs a Christmas word in its title or plot summary. TMDB leaves runtime empty until a
 movie airs, so an empty runtime is accepted for this year's and next year's releases only. The run log
 counts them (`new_releases_added`).
+
+**Hand-picked by title (Dec 11, 2026).** A premiere that is on a network's own schedule but not in the catalog
+can be named in `curation.json` under `include_titles` (title, year, an optional second title, a source and a
+reason) when its TMDB id isn't known. Each refresh looks the title up on TMDB by exact title and year and treats
+a match like a hand-picked include. Titles TMDB doesn't have yet are listed in the run log
+(`picked_titles_waiting`) and tried again on the next refresh.
 
 ## More like this and drinking games
 
@@ -167,6 +188,11 @@ Two labels, one rule each, on every card (server-rendered and `site/app.js`) and
 - **Not scored yet** (under the title): no Picks Score, because our licensed sources don't have enough ratings
   (`seasons.unscored`). An older movie can be unscored; it is never called New. Before Dec 8 one "New" tag meant
   both, so 2021 movies with few ratings were tagged New on `/new/2021/`.
+
+A third label is for the score itself (Dec 11, 2026). **Not enough ratings yet** replaces the Picks Score number on
+the movie page, in the matcher and on TV listings when the score rests on fewer than 25 TMDB votes and no critics
+score (`seasons.few_ratings`, `score.SHOW_MIN_VOTES`). Such a score is mostly the catalog average, so it said
+about 30 for every one of them. The stored score and the ranking don't change.
 
 **Finding them.** TMDB keywords a new TV movie days or weeks late, so each refresh also searches titles for
 Christmas words (`pipeline.NEW_RELEASE_WORDS`). A hit still needs a Christmas word in its title or summary, and

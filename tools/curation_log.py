@@ -95,8 +95,19 @@ def diff(old: dict, new: dict, names: dict[str, str]) -> list[dict]:
             row(sec, k, "added", "", why.get(k, ""))
         for k in sorted(o - n):
             row(sec, k, "removed")
+    # include_titles: hand-picked movies named by title (no TMDB id known yet); one row per title
+    o = {x["title"]: x for x in old.get("include_titles") or []}
+    n = {x["title"]: x for x in new.get("include_titles") or []}
+    for k in sorted(set(o) | set(n)):
+        if o.get(k) != n.get(k):
+            val = n.get(k) or o[k]
+            rows.append({"section": "include_titles", "tmdb_id": "", "title": f'{k} ({val.get("year") or "?"})',
+                         "change": "added" if k not in o else "removed" if k not in n else "changed",
+                         "detail": _short({"aka": val["aka"]}) if val.get("aka") else "",
+                         "reason": _short(val.get("why", "")), "source": val.get("source", "")})
     for sec in sorted(set(old) | set(new)):
-        if sec not in ID_SECTIONS + LIST_SECTIONS and not sec.startswith("_") and old.get(sec) != new.get(sec):
+        if (sec not in ID_SECTIONS + LIST_SECTIONS + ("include_titles",) and not sec.startswith("_")
+                and old.get(sec) != new.get(sec)):
             row(sec, "", "changed", "section-level setting changed")
     return rows
 

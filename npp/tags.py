@@ -208,7 +208,7 @@ KID_UNSAFE_CERTS = {"PG-13", "R", "NC-17", "TV-14", "TV-MA"}
 
 def _networks(r: dict) -> str:
     p = r.get("premiere") or {}
-    parts = [p.get("where") or "" if p.get("how") in ("tv", "streaming") else ""]
+    parts = [p.get("where") or "" if raw_how(r) in ("tv", "streaming") else ""]
     parts += r.get("broadcaster") or []
     return " | ".join(x for x in parts if x).lower()
 
@@ -290,7 +290,7 @@ def _is_carol(r: dict, K: set[str], G: set[str], ov_text: str) -> bool:
 def origins(r: dict, old: set[str]) -> set[str]:
     net, studios = _networks(r), [s.lower() for s in (r.get("studios") or [])]
     # TMDB files some TV movies' premieres as theatrical; a "TV Movie" never really premiered in theaters
-    how = (r.get("premiere") or {}).get("how") if "TV Movie" not in (r.get("genres") or []) else "tv"
+    how = raw_how(r) if "TV Movie" not in (r.get("genres") or []) else "tv"
     found = {tag for key, tag in NETWORK_ORIGIN if re.search(rf"\b{key}\b", net)}
     if found:
         return found if len(found) == 1 else {sorted(found, key=ORIGIN.index)[0]}
@@ -321,6 +321,47 @@ RELEASE_LABELS = {"theatrical": "Released in theaters", "tv": "Made for TV",
                   "streaming": "Straight to streaming or digital", "video": "Straight to video"}
 
 
+def raw_how(r: dict) -> str | None:
+    """TMDB's own premiere type, before align_premiere() corrected it (rules that judge TMDB's claim read this)."""
+    p = r.get("premiere") or {}
+    return p.get("tmdb_how") or p.get("how")
+
+
+# Premiere notes that name a streaming service, not a TV channel. Wider than STREAMING_PLATFORMS on purpose: that
+# list also decides the release type, and a Hallmark+ original is still filed with the Hallmark TV movies.
+STREAMING_NOTE = re.compile(r"hallmark\+|hallmark movies now|gfam\+|frndly|\b(streaming|digital|vod|internet|online)\b", re.I)
+
+
+def align_premiere(r: dict, pinned: bool = False) -> None:
+    """How the premiere happened follows the corrected release type (rule R1, Dec 11 2026 audit, finding F-05).
+
+    release_type() is corrected by rules and by hand; premiere.how was TMDB's raw type, so 298 published movies
+    said two things at once (Home Alone 4: "made for TV" and a premiere "in theaters"). After this:
+    - a cinema date on a movie that is TV, video or streaming takes that type;
+    - a cinema date we could not confirm (release unknown) has no type, so nothing says "in theaters";
+    - a "digital" date on a TV movie is a TV premiere, unless it names a streaming service (Hallmark+, Pure Flix):
+      that really was a streaming debut.
+    A disc date stays "video": the date belongs to the disc. A premiere pinned in curation facts is left alone.
+    TMDB's type is kept as premiere.tmdb_how when it was changed, so a re-score gives the same answer.
+    """
+    p = r.get("premiere")
+    if not p or pinned:
+        return
+    raw, rel = raw_how(r), r.get("release")
+    how = raw
+    if raw == "theaters" and rel != "theatrical":
+        how = rel
+    elif (raw == "streaming" and rel == "tv" and not _is_streaming_platform(p.get("where"))
+          and not STREAMING_NOTE.search(p.get("where") or "")):
+        how = "tv"
+    p["how"] = how
+    if how != raw:
+        p["tmdb_how"] = raw
+        p.pop("digital", None)   # "left theaters for digital" only means something for a cinema release
+    else:
+        p.pop("tmdb_how", None)
+
+
 def release_type(r: dict, vibes: set[str] | None = None) -> str | None:
     """How the movie first reached US viewers: "theatrical", "tv", "streaming", "video", or None (unknown).
 
@@ -332,7 +373,7 @@ def release_type(r: dict, vibes: set[str] | None = None) -> str | None:
     """
     vibes = vibes if vibes is not None else set(r.get("vibes") or [])
     p = r.get("premiere") or {}
-    how, where = p.get("how"), p.get("where")
+    how, where = raw_how(r), p.get("where")
     if vibes & {"hallmark", "lifetime", "gaf"}:
         return "tv"
     if how == "streaming" and not seasons.late_premiere(r) and ("netflix-original" in vibes or _is_streaming_platform(where)):

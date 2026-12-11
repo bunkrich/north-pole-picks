@@ -21,7 +21,7 @@ HOW_FILTERS = [("all", "All"), ("theaters", "🎟️ Theaters"), ("tv", "📺 TV
 
 def how_filter(movies: list[dict]) -> str:
     """No-JavaScript filter chips for release lists: radio buttons + CSS (:has) hide the other cards."""
-    present = {(m.get("premiere") or {}).get("how") for m in movies}
+    present = {(m.get("premiere") or {}).get("how") for m in movies} | {(seasons.then_debut(m) or {}).get("how") for m in movies}
     opts = [(k, label) for k, label in HOW_FILTERS if k == "all" or k in present]
     if len(opts) < 3:   # "All" plus one kind isn't a choice
         return ""

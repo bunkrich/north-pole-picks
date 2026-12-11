@@ -103,8 +103,9 @@ def match(names: list[str], idx: dict[str, list[dict]], year: int | None = None,
                 return cands[0], False
             net = (network or "").lower()
             def fit(m: dict) -> tuple:
-                where = ((m.get("premiere") or {}).get("where") or "").lower()
-                same_net = bool(net and where and (where in net or net in where))
+                p = m.get("premiere") or {}
+                wheres = [w.lower() for w in (p.get("where"), (p.get("then") or {}).get("where")) if w]
+                same_net = bool(net and any(w in net or net in w for w in wheres))
                 close = -abs((m.get("year") or 0) - year) if year else 0
                 return (same_net, close, m.get("popularity") or 0)
             best = max(cands, key=fit)
@@ -161,16 +162,17 @@ def from_tmdb(movies: list[dict], days: list[date]) -> list[dict]:
     """TV premieres on our list in the window: date and network only (time TBC)."""
     out = []
     for m in movies:
-        p = m.get("premiere") or {}
-        if p.get("how") != "tv" or not p.get("where") or not p.get("date"):
-            continue
-        try:
-            d = date.fromisoformat(p["date"][:10])
-        except ValueError:
-            continue
-        if d in days:
-            start = datetime(d.year, d.month, d.day, 20, 0, tzinfo=ET)   # placeholder slot; shown as "time TBC"
-            out.append(airing(m, p["where"], start, m.get("runtime") or 90, "tmdb", tbc=True, premiere=True))
+        first = m.get("premiere") or {}
+        for p in (first, first.get("then") or {}):   # "then": the TV debut of a movie that streamed first
+            if p.get("how") != "tv" or not p.get("where") or not p.get("date"):
+                continue
+            try:
+                d = date.fromisoformat(p["date"][:10])
+            except ValueError:
+                continue
+            if d in days:
+                start = datetime(d.year, d.month, d.day, 20, 0, tzinfo=ET)   # placeholder slot; shown as "time TBC"
+                out.append(airing(m, p["where"], start, m.get("runtime") or 90, "tmdb", tbc=True, premiere=True))
     return out
 
 

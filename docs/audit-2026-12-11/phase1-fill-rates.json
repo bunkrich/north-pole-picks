@@ -1,0 +1,1711 @@
+{
+ "pin": {
+  "data_commit": "e7562b792ac4a86333fd34eaf0445526b7419e1f",
+  "movies": 3529,
+  "published_main": 3138
+ },
+ "group_sizes": {
+  "1-100": 100,
+  "101-300": 200,
+  "301-1000": 700,
+  "1001-1500": 500,
+  "1501-2500": 1000,
+  "2501+": 638,
+  "secretly": 76,
+  "unpublished": 315
+ },
+ "fields": {
+  "premiere": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 193,
+    "of": 200,
+    "pct": 96.5
+   },
+   "301-1000": {
+    "filled": 655,
+    "of": 700,
+    "pct": 93.6
+   },
+   "1001-1500": {
+    "filled": 446,
+    "of": 500,
+    "pct": 89.2
+   },
+   "1501-2500": {
+    "filled": 730,
+    "of": 1000,
+    "pct": 73.0
+   },
+   "2501+": {
+    "filled": 343,
+    "of": 638,
+    "pct": 53.8
+   },
+   "secretly": {
+    "filled": 72,
+    "of": 76,
+    "pct": 94.7
+   },
+   "unpublished": {
+    "filled": 147,
+    "of": 315,
+    "pct": 46.7
+   },
+   "published": {
+    "filled": 2539,
+    "of": 3214,
+    "pct": 79.0
+   }
+  },
+  "premiere.date": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 193,
+    "of": 200,
+    "pct": 96.5
+   },
+   "301-1000": {
+    "filled": 655,
+    "of": 700,
+    "pct": 93.6
+   },
+   "1001-1500": {
+    "filled": 446,
+    "of": 500,
+    "pct": 89.2
+   },
+   "1501-2500": {
+    "filled": 730,
+    "of": 1000,
+    "pct": 73.0
+   },
+   "2501+": {
+    "filled": 343,
+    "of": 638,
+    "pct": 53.8
+   },
+   "secretly": {
+    "filled": 72,
+    "of": 76,
+    "pct": 94.7
+   },
+   "unpublished": {
+    "filled": 147,
+    "of": 315,
+    "pct": 46.7
+   },
+   "published": {
+    "filled": 2539,
+    "of": 3214,
+    "pct": 79.0
+   }
+  },
+  "release (first US release type)": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 194,
+    "of": 200,
+    "pct": 97.0
+   },
+   "301-1000": {
+    "filled": 656,
+    "of": 700,
+    "pct": 93.7
+   },
+   "1001-1500": {
+    "filled": 438,
+    "of": 500,
+    "pct": 87.6
+   },
+   "1501-2500": {
+    "filled": 706,
+    "of": 1000,
+    "pct": 70.6
+   },
+   "2501+": {
+    "filled": 308,
+    "of": 638,
+    "pct": 48.3
+   },
+   "secretly": {
+    "filled": 72,
+    "of": 76,
+    "pct": 94.7
+   },
+   "unpublished": {
+    "filled": 154,
+    "of": 315,
+    "pct": 48.9
+   },
+   "published": {
+    "filled": 2474,
+    "of": 3214,
+    "pct": 77.0
+   }
+  },
+  "certification": {
+   "1-100": {
+    "filled": 89,
+    "of": 100,
+    "pct": 89.0
+   },
+   "101-300": {
+    "filled": 148,
+    "of": 200,
+    "pct": 74.0
+   },
+   "301-1000": {
+    "filled": 281,
+    "of": 700,
+    "pct": 40.1
+   },
+   "1001-1500": {
+    "filled": 169,
+    "of": 500,
+    "pct": 33.8
+   },
+   "1501-2500": {
+    "filled": 232,
+    "of": 1000,
+    "pct": 23.2
+   },
+   "2501+": {
+    "filled": 71,
+    "of": 638,
+    "pct": 11.1
+   },
+   "secretly": {
+    "filled": 59,
+    "of": 76,
+    "pct": 77.6
+   },
+   "unpublished": {
+    "filled": 51,
+    "of": 315,
+    "pct": 16.2
+   },
+   "published": {
+    "filled": 1049,
+    "of": 3214,
+    "pct": 32.6
+   }
+  },
+  "runtime": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 199,
+    "of": 200,
+    "pct": 99.5
+   },
+   "301-1000": {
+    "filled": 692,
+    "of": 700,
+    "pct": 98.9
+   },
+   "1001-1500": {
+    "filled": 495,
+    "of": 500,
+    "pct": 99.0
+   },
+   "1501-2500": {
+    "filled": 974,
+    "of": 1000,
+    "pct": 97.4
+   },
+   "2501+": {
+    "filled": 617,
+    "of": 638,
+    "pct": 96.7
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 311,
+    "of": 315,
+    "pct": 98.7
+   },
+   "published": {
+    "filled": 3153,
+    "of": 3214,
+    "pct": 98.1
+   }
+  },
+  "cast": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 200,
+    "of": 200,
+    "pct": 100.0
+   },
+   "301-1000": {
+    "filled": 700,
+    "of": 700,
+    "pct": 100.0
+   },
+   "1001-1500": {
+    "filled": 499,
+    "of": 500,
+    "pct": 99.8
+   },
+   "1501-2500": {
+    "filled": 991,
+    "of": 1000,
+    "pct": 99.1
+   },
+   "2501+": {
+    "filled": 546,
+    "of": 638,
+    "pct": 85.6
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 290,
+    "of": 315,
+    "pct": 92.1
+   },
+   "published": {
+    "filled": 3112,
+    "of": 3214,
+    "pct": 96.8
+   }
+  },
+  "director": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 200,
+    "of": 200,
+    "pct": 100.0
+   },
+   "301-1000": {
+    "filled": 698,
+    "of": 700,
+    "pct": 99.7
+   },
+   "1001-1500": {
+    "filled": 494,
+    "of": 500,
+    "pct": 98.8
+   },
+   "1501-2500": {
+    "filled": 968,
+    "of": 1000,
+    "pct": 96.8
+   },
+   "2501+": {
+    "filled": 559,
+    "of": 638,
+    "pct": 87.6
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 299,
+    "of": 315,
+    "pct": 94.9
+   },
+   "published": {
+    "filled": 3095,
+    "of": 3214,
+    "pct": 96.3
+   }
+  },
+  "poster": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 200,
+    "of": 200,
+    "pct": 100.0
+   },
+   "301-1000": {
+    "filled": 698,
+    "of": 700,
+    "pct": 99.7
+   },
+   "1001-1500": {
+    "filled": 498,
+    "of": 500,
+    "pct": 99.6
+   },
+   "1501-2500": {
+    "filled": 991,
+    "of": 1000,
+    "pct": 99.1
+   },
+   "2501+": {
+    "filled": 582,
+    "of": 638,
+    "pct": 91.2
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 290,
+    "of": 315,
+    "pct": 92.1
+   },
+   "published": {
+    "filled": 3145,
+    "of": 3214,
+    "pct": 97.9
+   }
+  },
+  "availability (any US option)": {
+   "1-100": {
+    "filled": 96,
+    "of": 100,
+    "pct": 96.0
+   },
+   "101-300": {
+    "filled": 191,
+    "of": 200,
+    "pct": 95.5
+   },
+   "301-1000": {
+    "filled": 649,
+    "of": 700,
+    "pct": 92.7
+   },
+   "1001-1500": {
+    "filled": 421,
+    "of": 500,
+    "pct": 84.2
+   },
+   "1501-2500": {
+    "filled": 618,
+    "of": 1000,
+    "pct": 61.8
+   },
+   "2501+": {
+    "filled": 237,
+    "of": 638,
+    "pct": 37.1
+   },
+   "secretly": {
+    "filled": 70,
+    "of": 76,
+    "pct": 92.1
+   },
+   "unpublished": {
+    "filled": 131,
+    "of": 315,
+    "pct": 41.6
+   },
+   "published": {
+    "filled": 2282,
+    "of": 3214,
+    "pct": 71.0
+   }
+  },
+  "availability (subscription/free/ads)": {
+   "1-100": {
+    "filled": 95,
+    "of": 100,
+    "pct": 95.0
+   },
+   "101-300": {
+    "filled": 172,
+    "of": 200,
+    "pct": 86.0
+   },
+   "301-1000": {
+    "filled": 618,
+    "of": 700,
+    "pct": 88.3
+   },
+   "1001-1500": {
+    "filled": 397,
+    "of": 500,
+    "pct": 79.4
+   },
+   "1501-2500": {
+    "filled": 584,
+    "of": 1000,
+    "pct": 58.4
+   },
+   "2501+": {
+    "filled": 211,
+    "of": 638,
+    "pct": 33.1
+   },
+   "secretly": {
+    "filled": 56,
+    "of": 76,
+    "pct": 73.7
+   },
+   "unpublished": {
+    "filled": 112,
+    "of": 315,
+    "pct": 35.6
+   },
+   "published": {
+    "filled": 2133,
+    "of": 3214,
+    "pct": 66.4
+   }
+  },
+  "year": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 200,
+    "of": 200,
+    "pct": 100.0
+   },
+   "301-1000": {
+    "filled": 700,
+    "of": 700,
+    "pct": 100.0
+   },
+   "1001-1500": {
+    "filled": 500,
+    "of": 500,
+    "pct": 100.0
+   },
+   "1501-2500": {
+    "filled": 1000,
+    "of": 1000,
+    "pct": 100.0
+   },
+   "2501+": {
+    "filled": 638,
+    "of": 638,
+    "pct": 100.0
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 294,
+    "of": 315,
+    "pct": 93.3
+   },
+   "published": {
+    "filled": 3214,
+    "of": 3214,
+    "pct": 100.0
+   }
+  },
+  "overview": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 200,
+    "of": 200,
+    "pct": 100.0
+   },
+   "301-1000": {
+    "filled": 700,
+    "of": 700,
+    "pct": 100.0
+   },
+   "1001-1500": {
+    "filled": 500,
+    "of": 500,
+    "pct": 100.0
+   },
+   "1501-2500": {
+    "filled": 992,
+    "of": 1000,
+    "pct": 99.2
+   },
+   "2501+": {
+    "filled": 628,
+    "of": 638,
+    "pct": 98.4
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 297,
+    "of": 315,
+    "pct": 94.3
+   },
+   "published": {
+    "filled": 3196,
+    "of": 3214,
+    "pct": 99.4
+   }
+  },
+  "imdb_id": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 200,
+    "of": 200,
+    "pct": 100.0
+   },
+   "301-1000": {
+    "filled": 700,
+    "of": 700,
+    "pct": 100.0
+   },
+   "1001-1500": {
+    "filled": 499,
+    "of": 500,
+    "pct": 99.8
+   },
+   "1501-2500": {
+    "filled": 943,
+    "of": 1000,
+    "pct": 94.3
+   },
+   "2501+": {
+    "filled": 449,
+    "of": 638,
+    "pct": 70.4
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 268,
+    "of": 315,
+    "pct": 85.1
+   },
+   "published": {
+    "filled": 2967,
+    "of": 3214,
+    "pct": 92.3
+   }
+  },
+  "extra: backdrop": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 200,
+    "of": 200,
+    "pct": 100.0
+   },
+   "301-1000": {
+    "filled": 694,
+    "of": 700,
+    "pct": 99.1
+   },
+   "1001-1500": {
+    "filled": 480,
+    "of": 500,
+    "pct": 96.0
+   },
+   "1501-2500": {
+    "filled": 842,
+    "of": 1000,
+    "pct": 84.2
+   },
+   "2501+": {
+    "filled": 365,
+    "of": 638,
+    "pct": 57.2
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 236,
+    "of": 315,
+    "pct": 74.9
+   },
+   "published": {
+    "filled": 2757,
+    "of": 3214,
+    "pct": 85.8
+   }
+  },
+  "extra: trailer": {
+   "1-100": {
+    "filled": 97,
+    "of": 100,
+    "pct": 97.0
+   },
+   "101-300": {
+    "filled": 182,
+    "of": 200,
+    "pct": 91.0
+   },
+   "301-1000": {
+    "filled": 560,
+    "of": 700,
+    "pct": 80.0
+   },
+   "1001-1500": {
+    "filled": 343,
+    "of": 500,
+    "pct": 68.6
+   },
+   "1501-2500": {
+    "filled": 478,
+    "of": 1000,
+    "pct": 47.8
+   },
+   "2501+": {
+    "filled": 174,
+    "of": 638,
+    "pct": 27.3
+   },
+   "secretly": {
+    "filled": 73,
+    "of": 76,
+    "pct": 96.1
+   },
+   "unpublished": {
+    "filled": 141,
+    "of": 315,
+    "pct": 44.8
+   },
+   "published": {
+    "filled": 1907,
+    "of": 3214,
+    "pct": 59.3
+   }
+  },
+  "extra: tagline": {
+   "1-100": {
+    "filled": 86,
+    "of": 100,
+    "pct": 86.0
+   },
+   "101-300": {
+    "filled": 132,
+    "of": 200,
+    "pct": 66.0
+   },
+   "301-1000": {
+    "filled": 213,
+    "of": 700,
+    "pct": 30.4
+   },
+   "1001-1500": {
+    "filled": 149,
+    "of": 500,
+    "pct": 29.8
+   },
+   "1501-2500": {
+    "filled": 276,
+    "of": 1000,
+    "pct": 27.6
+   },
+   "2501+": {
+    "filled": 170,
+    "of": 638,
+    "pct": 26.6
+   },
+   "secretly": {
+    "filled": 71,
+    "of": 76,
+    "pct": 93.4
+   },
+   "unpublished": {
+    "filled": 132,
+    "of": 315,
+    "pct": 41.9
+   },
+   "published": {
+    "filled": 1097,
+    "of": 3214,
+    "pct": 34.1
+   }
+  },
+  "extra: keywords": {
+   "1-100": {
+    "filled": 99,
+    "of": 100,
+    "pct": 99.0
+   },
+   "101-300": {
+    "filled": 194,
+    "of": 200,
+    "pct": 97.0
+   },
+   "301-1000": {
+    "filled": 679,
+    "of": 700,
+    "pct": 97.0
+   },
+   "1001-1500": {
+    "filled": 477,
+    "of": 500,
+    "pct": 95.4
+   },
+   "1501-2500": {
+    "filled": 927,
+    "of": 1000,
+    "pct": 92.7
+   },
+   "2501+": {
+    "filled": 541,
+    "of": 638,
+    "pct": 84.8
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 313,
+    "of": 315,
+    "pct": 99.4
+   },
+   "published": {
+    "filled": 2993,
+    "of": 3214,
+    "pct": 93.1
+   }
+  },
+  "extra: studios": {
+   "1-100": {
+    "filled": 100,
+    "of": 100,
+    "pct": 100.0
+   },
+   "101-300": {
+    "filled": 197,
+    "of": 200,
+    "pct": 98.5
+   },
+   "301-1000": {
+    "filled": 657,
+    "of": 700,
+    "pct": 93.9
+   },
+   "1001-1500": {
+    "filled": 448,
+    "of": 500,
+    "pct": 89.6
+   },
+   "1501-2500": {
+    "filled": 839,
+    "of": 1000,
+    "pct": 83.9
+   },
+   "2501+": {
+    "filled": 458,
+    "of": 638,
+    "pct": 71.8
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 279,
+    "of": 315,
+    "pct": 88.6
+   },
+   "published": {
+    "filled": 2775,
+    "of": 3214,
+    "pct": 86.3
+   }
+  },
+  "extra: advisories": {
+   "1-100": {
+    "filled": 0,
+    "of": 100,
+    "pct": 0.0
+   },
+   "101-300": {
+    "filled": 0,
+    "of": 200,
+    "pct": 0.0
+   },
+   "301-1000": {
+    "filled": 0,
+    "of": 700,
+    "pct": 0.0
+   },
+   "1001-1500": {
+    "filled": 0,
+    "of": 500,
+    "pct": 0.0
+   },
+   "1501-2500": {
+    "filled": 0,
+    "of": 1000,
+    "pct": 0.0
+   },
+   "2501+": {
+    "filled": 0,
+    "of": 638,
+    "pct": 0.0
+   },
+   "secretly": {
+    "filled": 0,
+    "of": 76,
+    "pct": 0.0
+   },
+   "unpublished": {
+    "filled": 0,
+    "of": 315,
+    "pct": 0.0
+   },
+   "published": {
+    "filled": 0,
+    "of": 3214,
+    "pct": 0.0
+   }
+  },
+  "extra: rating tmdb (any votes)": {
+   "1-100": {
+    "filled": 99,
+    "of": 100,
+    "pct": 99.0
+   },
+   "101-300": {
+    "filled": 199,
+    "of": 200,
+    "pct": 99.5
+   },
+   "301-1000": {
+    "filled": 686,
+    "of": 700,
+    "pct": 98.0
+   },
+   "1001-1500": {
+    "filled": 482,
+    "of": 500,
+    "pct": 96.4
+   },
+   "1501-2500": {
+    "filled": 873,
+    "of": 1000,
+    "pct": 87.3
+   },
+   "2501+": {
+    "filled": 330,
+    "of": 638,
+    "pct": 51.7
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 237,
+    "of": 315,
+    "pct": 75.2
+   },
+   "published": {
+    "filled": 2745,
+    "of": 3214,
+    "pct": 85.4
+   }
+  },
+  "extra: rating tmdb (25+ votes, shown on cards)": {
+   "1-100": {
+    "filled": 90,
+    "of": 100,
+    "pct": 90.0
+   },
+   "101-300": {
+    "filled": 172,
+    "of": 200,
+    "pct": 86.0
+   },
+   "301-1000": {
+    "filled": 503,
+    "of": 700,
+    "pct": 71.9
+   },
+   "1001-1500": {
+    "filled": 222,
+    "of": 500,
+    "pct": 44.4
+   },
+   "1501-2500": {
+    "filled": 148,
+    "of": 1000,
+    "pct": 14.8
+   },
+   "2501+": {
+    "filled": 11,
+    "of": 638,
+    "pct": 1.7
+   },
+   "secretly": {
+    "filled": 72,
+    "of": 76,
+    "pct": 94.7
+   },
+   "unpublished": {
+    "filled": 105,
+    "of": 315,
+    "pct": 33.3
+   },
+   "published": {
+    "filled": 1218,
+    "of": 3214,
+    "pct": 37.9
+   }
+  },
+  "extra: critics rt": {
+   "1-100": {
+    "filled": 68,
+    "of": 100,
+    "pct": 68.0
+   },
+   "101-300": {
+    "filled": 89,
+    "of": 200,
+    "pct": 44.5
+   },
+   "301-1000": {
+    "filled": 51,
+    "of": 700,
+    "pct": 7.3
+   },
+   "1001-1500": {
+    "filled": 9,
+    "of": 500,
+    "pct": 1.8
+   },
+   "1501-2500": {
+    "filled": 10,
+    "of": 1000,
+    "pct": 1.0
+   },
+   "2501+": {
+    "filled": 1,
+    "of": 638,
+    "pct": 0.2
+   },
+   "secretly": {
+    "filled": 69,
+    "of": 76,
+    "pct": 90.8
+   },
+   "unpublished": {
+    "filled": 46,
+    "of": 315,
+    "pct": 14.6
+   },
+   "published": {
+    "filled": 297,
+    "of": 3214,
+    "pct": 9.2
+   }
+  },
+  "extra: critics metacritic": {
+   "1-100": {
+    "filled": 59,
+    "of": 100,
+    "pct": 59.0
+   },
+   "101-300": {
+    "filled": 36,
+    "of": 200,
+    "pct": 18.0
+   },
+   "301-1000": {
+    "filled": 11,
+    "of": 700,
+    "pct": 1.6
+   },
+   "1001-1500": {
+    "filled": 1,
+    "of": 500,
+    "pct": 0.2
+   },
+   "1501-2500": {
+    "filled": 1,
+    "of": 1000,
+    "pct": 0.1
+   },
+   "2501+": {
+    "filled": 0,
+    "of": 638,
+    "pct": 0.0
+   },
+   "secretly": {
+    "filled": 51,
+    "of": 76,
+    "pct": 67.1
+   },
+   "unpublished": {
+    "filled": 14,
+    "of": 315,
+    "pct": 4.4
+   },
+   "published": {
+    "filled": 159,
+    "of": 3214,
+    "pct": 4.9
+   }
+  },
+  "extra: picks score": {
+   "1-100": {
+    "filled": 99,
+    "of": 100,
+    "pct": 99.0
+   },
+   "101-300": {
+    "filled": 199,
+    "of": 200,
+    "pct": 99.5
+   },
+   "301-1000": {
+    "filled": 686,
+    "of": 700,
+    "pct": 98.0
+   },
+   "1001-1500": {
+    "filled": 482,
+    "of": 500,
+    "pct": 96.4
+   },
+   "1501-2500": {
+    "filled": 873,
+    "of": 1000,
+    "pct": 87.3
+   },
+   "2501+": {
+    "filled": 330,
+    "of": 638,
+    "pct": 51.7
+   },
+   "secretly": {
+    "filled": 76,
+    "of": 76,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 236,
+    "of": 315,
+    "pct": 74.9
+   },
+   "published": {
+    "filled": 2745,
+    "of": 3214,
+    "pct": 85.4
+   }
+  },
+  "extra: on a best-of list": {
+   "1-100": {
+    "filled": 57,
+    "of": 100,
+    "pct": 57.0
+   },
+   "101-300": {
+    "filled": 63,
+    "of": 200,
+    "pct": 31.5
+   },
+   "301-1000": {
+    "filled": 18,
+    "of": 700,
+    "pct": 2.6
+   },
+   "1001-1500": {
+    "filled": 7,
+    "of": 500,
+    "pct": 1.4
+   },
+   "1501-2500": {
+    "filled": 5,
+    "of": 1000,
+    "pct": 0.5
+   },
+   "2501+": {
+    "filled": 1,
+    "of": 638,
+    "pct": 0.2
+   },
+   "secretly": {
+    "filled": 45,
+    "of": 76,
+    "pct": 59.2
+   },
+   "unpublished": {
+    "filled": 0,
+    "of": 315,
+    "pct": 0.0
+   },
+   "published": {
+    "filled": 196,
+    "of": 3214,
+    "pct": 6.1
+   }
+  },
+  "extra: research set_in": {
+   "1-100": {
+    "filled": 76,
+    "of": 100,
+    "pct": 76.0
+   },
+   "101-300": {
+    "filled": 135,
+    "of": 200,
+    "pct": 67.5
+   },
+   "301-1000": {
+    "filled": 247,
+    "of": 700,
+    "pct": 35.3
+   },
+   "1001-1500": {
+    "filled": 128,
+    "of": 500,
+    "pct": 25.6
+   },
+   "1501-2500": {
+    "filled": 207,
+    "of": 1000,
+    "pct": 20.7
+   },
+   "2501+": {
+    "filled": 55,
+    "of": 638,
+    "pct": 8.6
+   },
+   "secretly": {
+    "filled": 66,
+    "of": 76,
+    "pct": 86.8
+   },
+   "unpublished": {
+    "filled": 0,
+    "of": 315,
+    "pct": 0.0
+   },
+   "published": {
+    "filled": 914,
+    "of": 3214,
+    "pct": 28.4
+   }
+  },
+  "extra: research filmed_in": {
+   "1-100": {
+    "filled": 66,
+    "of": 100,
+    "pct": 66.0
+   },
+   "101-300": {
+    "filled": 97,
+    "of": 200,
+    "pct": 48.5
+   },
+   "301-1000": {
+    "filled": 195,
+    "of": 700,
+    "pct": 27.9
+   },
+   "1001-1500": {
+    "filled": 108,
+    "of": 500,
+    "pct": 21.6
+   },
+   "1501-2500": {
+    "filled": 152,
+    "of": 1000,
+    "pct": 15.2
+   },
+   "2501+": {
+    "filled": 50,
+    "of": 638,
+    "pct": 7.8
+   },
+   "secretly": {
+    "filled": 58,
+    "of": 76,
+    "pct": 76.3
+   },
+   "unpublished": {
+    "filled": 0,
+    "of": 315,
+    "pct": 0.0
+   },
+   "published": {
+    "filled": 726,
+    "of": 3214,
+    "pct": 22.6
+   }
+  },
+  "extra: research facts": {
+   "1-100": {
+    "filled": 93,
+    "of": 100,
+    "pct": 93.0
+   },
+   "101-300": {
+    "filled": 165,
+    "of": 200,
+    "pct": 82.5
+   },
+   "301-1000": {
+    "filled": 380,
+    "of": 700,
+    "pct": 54.3
+   },
+   "1001-1500": {
+    "filled": 246,
+    "of": 500,
+    "pct": 49.2
+   },
+   "1501-2500": {
+    "filled": 512,
+    "of": 1000,
+    "pct": 51.2
+   },
+   "2501+": {
+    "filled": 181,
+    "of": 638,
+    "pct": 28.4
+   },
+   "secretly": {
+    "filled": 69,
+    "of": 76,
+    "pct": 90.8
+   },
+   "unpublished": {
+    "filled": 2,
+    "of": 315,
+    "pct": 0.6
+   },
+   "published": {
+    "filled": 1646,
+    "of": 3214,
+    "pct": 51.2
+   }
+  },
+  "extra: research connections/links": {
+   "1-100": {
+    "filled": 67,
+    "of": 100,
+    "pct": 67.0
+   },
+   "101-300": {
+    "filled": 108,
+    "of": 200,
+    "pct": 54.0
+   },
+   "301-1000": {
+    "filled": 201,
+    "of": 700,
+    "pct": 28.7
+   },
+   "1001-1500": {
+    "filled": 103,
+    "of": 500,
+    "pct": 20.6
+   },
+   "1501-2500": {
+    "filled": 165,
+    "of": 1000,
+    "pct": 16.5
+   },
+   "2501+": {
+    "filled": 33,
+    "of": 638,
+    "pct": 5.2
+   },
+   "secretly": {
+    "filled": 44,
+    "of": 76,
+    "pct": 57.9
+   },
+   "unpublished": {
+    "filled": 1,
+    "of": 315,
+    "pct": 0.3
+   },
+   "published": {
+    "filled": 721,
+    "of": 3214,
+    "pct": 22.4
+   }
+  },
+  "extra: research awards": {
+   "1-100": {
+    "filled": 21,
+    "of": 100,
+    "pct": 21.0
+   },
+   "101-300": {
+    "filled": 15,
+    "of": 200,
+    "pct": 7.5
+   },
+   "301-1000": {
+    "filled": 8,
+    "of": 700,
+    "pct": 1.1
+   },
+   "1001-1500": {
+    "filled": 7,
+    "of": 500,
+    "pct": 1.4
+   },
+   "1501-2500": {
+    "filled": 10,
+    "of": 1000,
+    "pct": 1.0
+   },
+   "2501+": {
+    "filled": 3,
+    "of": 638,
+    "pct": 0.5
+   },
+   "secretly": {
+    "filled": 35,
+    "of": 76,
+    "pct": 46.1
+   },
+   "unpublished": {
+    "filled": 0,
+    "of": 315,
+    "pct": 0.0
+   },
+   "published": {
+    "filled": 99,
+    "of": 3214,
+    "pct": 3.1
+   }
+  },
+  "extra: research box office": {
+   "1-100": {
+    "filled": 26,
+    "of": 100,
+    "pct": 26.0
+   },
+   "101-300": {
+    "filled": 5,
+    "of": 200,
+    "pct": 2.5
+   },
+   "301-1000": {
+    "filled": 2,
+    "of": 700,
+    "pct": 0.3
+   },
+   "1001-1500": {
+    "filled": 1,
+    "of": 500,
+    "pct": 0.2
+   },
+   "1501-2500": {
+    "filled": 0,
+    "of": 1000,
+    "pct": 0.0
+   },
+   "2501+": {
+    "filled": 0,
+    "of": 638,
+    "pct": 0.0
+   },
+   "secretly": {
+    "filled": 28,
+    "of": 76,
+    "pct": 36.8
+   },
+   "unpublished": {
+    "filled": 0,
+    "of": 315,
+    "pct": 0.0
+   },
+   "published": {
+    "filled": 62,
+    "of": 3214,
+    "pct": 1.9
+   }
+  },
+  "extra: wikipedia pageviews": {
+   "1-100": {
+    "filled": 87,
+    "of": 100,
+    "pct": 87.0
+   },
+   "101-300": {
+    "filled": 157,
+    "of": 200,
+    "pct": 78.5
+   },
+   "301-1000": {
+    "filled": 262,
+    "of": 700,
+    "pct": 37.4
+   },
+   "1001-1500": {
+    "filled": 121,
+    "of": 500,
+    "pct": 24.2
+   },
+   "1501-2500": {
+    "filled": 178,
+    "of": 1000,
+    "pct": 17.8
+   },
+   "2501+": {
+    "filled": 36,
+    "of": 638,
+    "pct": 5.6
+   },
+   "secretly": {
+    "filled": 68,
+    "of": 76,
+    "pct": 89.5
+   },
+   "unpublished": {
+    "filled": 0,
+    "of": 315,
+    "pct": 0.0
+   },
+   "published": {
+    "filled": 909,
+    "of": 3214,
+    "pct": 28.3
+   }
+  },
+  "extra: home_premiere (non-US TV movies)": {
+   "1-100": {
+    "filled": 0,
+    "of": 0,
+    "pct": null
+   },
+   "101-300": {
+    "filled": 0,
+    "of": 3,
+    "pct": 0.0
+   },
+   "301-1000": {
+    "filled": 0,
+    "of": 19,
+    "pct": 0.0
+   },
+   "1001-1500": {
+    "filled": 0,
+    "of": 22,
+    "pct": 0.0
+   },
+   "1501-2500": {
+    "filled": 6,
+    "of": 135,
+    "pct": 4.4
+   },
+   "2501+": {
+    "filled": 1,
+    "of": 160,
+    "pct": 0.6
+   },
+   "secretly": {
+    "filled": 0,
+    "of": 1,
+    "pct": 0.0
+   },
+   "unpublished": {
+    "filled": 0,
+    "of": 104,
+    "pct": 0.0
+   },
+   "published": {
+    "filled": 7,
+    "of": 340,
+    "pct": 2.1
+   }
+  },
+  "broadcaster (TV movies only)": {
+   "1-100": {
+    "filled": 9,
+    "of": 13,
+    "pct": 69.2
+   },
+   "101-300": {
+    "filled": 25,
+    "of": 60,
+    "pct": 41.7
+   },
+   "301-1000": {
+    "filled": 155,
+    "of": 516,
+    "pct": 30.0
+   },
+   "1001-1500": {
+    "filled": 69,
+    "of": 379,
+    "pct": 18.2
+   },
+   "1501-2500": {
+    "filled": 49,
+    "of": 513,
+    "pct": 9.6
+   },
+   "2501+": {
+    "filled": 5,
+    "of": 128,
+    "pct": 3.9
+   },
+   "secretly": {
+    "filled": 1,
+    "of": 1,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 9,
+    "of": 52,
+    "pct": 17.3
+   },
+   "published": {
+    "filled": 313,
+    "of": 1610,
+    "pct": 19.4
+   }
+  },
+  "network known (premiere.where or broadcaster; TV movies only)": {
+   "1-100": {
+    "filled": 11,
+    "of": 13,
+    "pct": 84.6
+   },
+   "101-300": {
+    "filled": 51,
+    "of": 60,
+    "pct": 85.0
+   },
+   "301-1000": {
+    "filled": 461,
+    "of": 516,
+    "pct": 89.3
+   },
+   "1001-1500": {
+    "filled": 323,
+    "of": 379,
+    "pct": 85.2
+   },
+   "1501-2500": {
+    "filled": 362,
+    "of": 513,
+    "pct": 70.6
+   },
+   "2501+": {
+    "filled": 46,
+    "of": 128,
+    "pct": 35.9
+   },
+   "secretly": {
+    "filled": 1,
+    "of": 1,
+    "pct": 100.0
+   },
+   "unpublished": {
+    "filled": 18,
+    "of": 52,
+    "pct": 34.6
+   },
+   "published": {
+    "filled": 1255,
+    "of": 1610,
+    "pct": 78.0
+   }
+  },
+  "premiere.where (tv/streaming premieres only)": {
+   "1-100": {
+    "filled": 28,
+    "of": 32,
+    "pct": 87.5
+   },
+   "101-300": {
+    "filled": 90,
+    "of": 109,
+    "pct": 82.6
+   },
+   "301-1000": {
+    "filled": 464,
+    "of": 533,
+    "pct": 87.1
+   },
+   "1001-1500": {
+    "filled": 325,
+    "of": 376,
+    "pct": 86.4
+   },
+   "1501-2500": {
+    "filled": 375,
+    "of": 565,
+    "pct": 66.4
+   },
+   "2501+": {
+    "filled": 63,
+    "of": 203,
+    "pct": 31.0
+   },
+   "secretly": {
+    "filled": 2,
+    "of": 3,
+    "pct": 66.7
+   },
+   "unpublished": {
+    "filled": 17,
+    "of": 38,
+    "pct": 44.7
+   },
+   "published": {
+    "filled": 1347,
+    "of": 1821,
+    "pct": 74.0
+   }
+  }
+ }
+}

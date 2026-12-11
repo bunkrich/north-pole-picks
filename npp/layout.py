@@ -265,7 +265,7 @@ def with_year(m: dict) -> str:
 
 
 NAV = (("/on-tv/", '📺 <span class="lg">On TV now</span><span class="sm">On TV</span>', ""), ("/new/", "🆕 New", ""), ("/#browse", "Browse", ' class="nb"'), ("/drinking-games/", "🍻 Games", ' aria-label="Drinking games"'),
-       ("/about/", '<span class="lg">How we score</span><span class="sm">Scoring</span>', ""))
+       ("/how-we-score/", '<span class="lg">How we score</span><span class="sm">Scoring</span>', ""))
 
 
 def nav(path: str) -> str:
@@ -320,7 +320,8 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 {body.replace('<main', '<main id="main"', 1)}
 <footer class="foot"><div class="wrap">
   <p>North Pole Picks is a free guide to Christmas movies. No cookies, no ads.
-  <a href="/movies/">Every movie, A–Z</a> · <a href="/new/">New this year</a> · <a href="/about/">How we score</a></p>
+  <a href="/movies/">Every movie, A–Z</a> · <a href="/new/">New this year</a> · <a href="/how-we-score/">How we score</a></p>
+  <p><a href="/about/">About</a> · <a href="/about/#contact">Contact / report a problem</a> · <a href="/privacy/">Privacy</a></p>
   <p class="credits"><a class="tmdb" href="https://www.themoviedb.org" aria-label="The Movie Database (TMDB)"><img
   src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg"
   width="120" height="16" alt="TMDB" loading="lazy"></a>
@@ -339,6 +340,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 
 # -- pages --------------------------------------------------------------------------------------
 UNSCORED_LABEL = "Not scored yet"   # same words in site/app.js and site/match.js
+FEW_RATINGS_LABEL = "Not enough ratings yet"   # a score exists but rests on a handful of votes; same words in site/match.js
 
 
 def next_on_tv(airings: list[dict], now: datetime) -> dict[str, str]:
@@ -381,7 +383,8 @@ def card(m: dict, track: str = "open-movie", meta: str | None = None,
     if today is not None:
         if seasons.in_theaters(m, today) == "now":
             on = '<span class="on th">🎟️ In theaters now</span>'
-        how = f' data-how="{e((m.get("premiere") or {}).get("how") or "other")}"'
+        hows = [(m.get("premiere") or {}).get("how") or "other", (seasons.then_debut(m) or {}).get("how")]
+        how = f' data-how="{e(" ".join(dict.fromkeys(h for h in hows if h)))}"'   # two debuts: both filter chips
     badge = ('<span class="score new" title="New this season">New</span>' if m.get("is_new") else
              '<span class="score pick" title="Top pick: one of the best-scored Christmas movies" aria-label="Top pick">🎄</span>' if m.get("top_pick") else "")
     stars = (f'<p class="stars">{e(rating)}</p>' if (rating := card_rating(m)) else

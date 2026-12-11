@@ -1,0 +1,121 @@
+band,rank,tmdb_id,title,year,first_us_release,our_tags
+1-100,14,672,Harry Potter and the Chamber of Secrets,2002,theatrical,adventure;magic;sequel;theatrical
+1-100,17,845781,Red One,2024,theatrical,action;adventure;comedy;magic;santa;theatrical
+1-100,19,10719,Elf,2003,theatrical,comedy;cozy;family;kids;magic;santa;theatrical
+1-100,27,10437,The Muppet Christmas Carol,1992,theatrical,carol;comedy;drama;family;kids;magic;musical;theatrical
+1-100,28,17979,A Christmas Carol,2009,theatrical,animated;carol;drama;family;kids;magic;theatrical
+1-100,38,9647,Scrooged,1988,theatrical,carol;comedy;drama;magic;theatrical
+1-100,44,850,A Christmas Story,1983,theatrical,comedy;cozy;family;theatrical
+1-100,46,287903,Krampus,2015,theatrical,comedy;horror;magic;snowed-in;spooky;theatrical
+1-100,52,5994,The Family Man,2000,theatrical,comedy;date-night;drama;magic;romance;theatrical
+1-100,53,1022964,Candy Cane Lane,2023,streaming,black-leads;comedy;family;kids;magic
+1-100,56,13673,Christmas with the Kranks,2004,theatrical,comedy;family;theatrical
+1-100,62,1715686,Mickey's Home Alone,2026,streaming,animated;comedy;family;kids;short
+1-100,64,12193,Four Christmases,2008,theatrical,comedy;date-night;drama;romance;theatrical
+1-100,78,134375,Home Alone: The Holiday Heist,2012,tv,comedy;crime;family;kids;sequel
+1-100,81,9043,The Family Stone,2005,theatrical,comedy;date-night;drama;romance;tearjerker;theatrical
+1-100,83,1602653,A Grand Biltmore Christmas,2026,tv,cozy;hallmark;magic;romance;sequel;time-loop
+1-100,84,622855,Jingle Jangle: A Christmas Journey,2020,theatrical,black-leads;family;kids;magic;musical;netflix-original;theatrical
+1-100,92,460793,Olaf's Frozen Adventure,2017,theatrical,adventure;animated;comedy;family;kids;magic;musical;short;theatrical
+1-100,94,9745,Jack Frost,1998,theatrical,comedy;drama;family;kids;magic;tearjerker;theatrical
+1-100,95,79218,Ice Age: A Mammoth Christmas,2011,tv,animated;comedy;family;kids;santa;short
+101-300,113,1001865,Scrooge: A Christmas Carol,2022,theatrical,animated;carol;family;kids;magic;musical;netflix-original;theatrical
+101-300,120,10033,Just Friends,2005,theatrical,comedy;date-night;romance;small-town;theatrical
+101-300,137,556803,The Princess Switch,2018,streaming,comedy;date-night;netflix-original;romance;royal;swap
+101-300,142,360603,Crown for Christmas,2015,tv,cozy;hallmark;romance;royal
+101-300,145,785545,Shaun the Sheep: The Flight Before Christmas,2021,streaming,animated;comedy;family;kids;netflix-original;short;stop-motion
+101-300,153,602211,Fatman,2020,theatrical,action;comedy;crime;grown-ups;magic;santa;theatrical
+101-300,167,1550797,Prep & Landing: The Snowball Protocol,2025,tv,animated;comedy;family;kids;magic;santa;sequel;short
+101-300,168,79113,A Princess for Christmas,2011,tv,comedy;cozy;drama;family;hallmark;romance;royal
+101-300,175,1064137,A Biltmore Christmas,2023,tv,cozy;hallmark;magic;romance;time-loop
+101-300,176,1399914,The Simpsons: O C'mon All Ye Faithful,2024,streaming,animated;comedy;santa
+101-300,178,13397,The Year Without a Santa Claus,1974,tv,animated;classic;family;kids;magic;musical;santa;stop-motion
+101-300,190,1290287,Hot Frosty,2024,streaming,comedy;cozy;date-night;magic;netflix-original;romance
+101-300,191,662546,Godmothered,2020,streaming,comedy;family;kids;magic
+101-300,258,1773368,A Danish Christmas,2026,tv,cozy;hallmark;romance
+101-300,264,28769,A Christmas Carol,2004,tv,carol;drama;magic;musical
+101-300,271,13380,One Magic Christmas,1985,theatrical,family;kids;magic;theatrical
+101-300,281,1386749,Merry Missed Connection,2026,tv,lifetime;romance
+101-300,287,250535,Get Santa,2014,theatrical,comedy;family;kids;santa;theatrical
+101-300,293,474982,The Christmas Train,2017,tv,cozy;drama;family;hallmark;romance
+101-300,294,936059,The Naughty Nine,2023,tv,adventure;comedy;crime;family;kids;santa
+301-1000,380,987919,A Christmas Mystery,2022,streaming,comedy;cozy;drama;family;kids;mystery;santa;small-town
+301-1000,395,1684294,"Three Generations, One Christmas",2026,tv,comedy;cozy;drama;family;gaf
+301-1000,516,1776668,A Sweet Christmas Anniversary,2026,tv,comedy;cozy;gaf;romance;royal;sequel
+301-1000,544,1604431,Christmas at the Zoo,2026,streaming,date-night;drama;romance
+301-1000,545,877690,Debbie Macomber's A Mrs. Miracle Christmas,2021,tv,cozy;drama;hallmark;romance;sequel
+301-1000,577,26539,Frosty's Winter Wonderland,1976,tv,animated;family;kids;musical;sequel;short
+301-1000,607,878401,Angel Falls Christmas,2021,tv,comedy;cozy;gaf;romance
+301-1000,641,1290568,Margie Claus,2027,theatrical,adventure;animated;comedy;kids;magic;musical;santa;theatrical
+301-1000,644,13399,Robbie the Reindeer: Hooves of Fire,1999,tv,animated;comedy;family;kids;santa;short;stop-motion
+301-1000,675,555277,Small Town Christmas,2018,tv,cozy;drama;hallmark;romance;small-town
+301-1000,692,874196,The Christmas House 2: Deck Those Halls,2021,tv,cozy;drama;hallmark;lgbtq;romance;sequel
+301-1000,713,554294,Hometown Christmas,2018,tv,cozy;faith;lifetime;romance;small-town
+301-1000,748,307022,The Tree That Saved Christmas,2014,tv,cozy;drama;romance
+301-1000,787,295720,Saturday Night Live: Christmas,1999,tv,comedy;concert
+301-1000,792,35830,The Most Wonderful Time of the Year,2008,tv,cozy;drama;hallmark;romance
+301-1000,793,278818,Sesame Street: Elmo Saves Christmas,1996,tv,adventure;comedy;family;kids;magic;musical;santa;time-loop
+301-1000,794,358876,Christmas in Palm Springs,2014,tv,comedy
+301-1000,800,866665,Sister Swap: A Hometown Holiday,2021,tv,comedy;cozy;hallmark;romance;small-town;swap
+301-1000,843,49245,Yogi Bear's All-Star Comedy Christmas Caper,1982,tv,adventure;animated;comedy;kids;santa;short
+301-1000,947,428849,A Firehouse Christmas,2016,tv,comedy;drama;romance
+1001-1500,1005,550650,A Twist of Christmas,2018,tv,family;lifetime;romance
+1001-1500,1097,734274,The Christmas Ball,2020,tv,comedy;drama;lifetime;romance
+1001-1500,1105,51836,Snow 2: Brain Freeze,2008,tv,comedy;family;kids;santa;sequel
+1001-1500,1113,746061,A Christmas Carousel,2020,tv,cozy;hallmark;romance;royal
+1001-1500,1145,631402,A Christmas Miracle,2019,tv,black-leads;cozy;hallmark;romance
+1001-1500,1158,213901,Fir Crazy,2013,tv,comedy;cozy;hallmark;romance
+1001-1500,1174,1499744,A Chuck E. Cheese Christmas,2025,streaming,animated;comedy;cozy;family;kids;magic;santa
+1001-1500,1182,1042984,Christmas Full of Grace,2022,streaming,comedy;date-night;fake-dating;grown-ups;international;latino-leads;netflix-original;romance
+1001-1500,1203,72140,A Grandpa for Christmas,2007,tv,comedy;cozy;drama;hallmark
+1001-1500,1210,756727,Heart of the Holidays,2020,tv,cozy;hallmark;romance;small-town
+1001-1500,1232,1116698,The Heiress of Christmas,2023,tv,comedy;romance
+1001-1500,1237,6296,Who Killed Santa Claus?,1941,theatrical,classic;crime;international;mystery;santa;theatrical
+1001-1500,1296,28535,Crazy for Christmas,2005,tv,drama;lifetime;romance
+1001-1500,1317,26987,Christmas Do-Over,2006,tv,comedy;family;magic;time-loop
+1001-1500,1340,363484,Angel of Christmas,2015,tv,cozy;family;hallmark;romance
+1001-1500,1375,879227,An Ice Wine Christmas,2021,tv,comedy;cozy;lifetime;romance;small-town
+1001-1500,1406,55210,Fallen Angel,2003,tv,cozy;drama;hallmark;romance
+1001-1500,1477,51398,Crackers,1998,unknown,comedy
+1001-1500,1481,99914,The Christmas Gift,1986,tv,drama;family;santa
+1001-1500,1490,597785,Deathcember,2019,unknown,grown-ups;horror;spooky
+1501-2500,1580,1061850,O Holy Night: Christmas with The Tabernacle Choir,2022,tv,concert
+1501-2500,1592,744937,The Christmas Edition,2020,tv,cozy;lifetime;romance;small-town
+1501-2500,1657,58372,Reckless,1995,unknown,comedy;drama;magic
+1501-2500,1670,195405,The Cheaters,1945,theatrical,classic;comedy;drama;theatrical
+1501-2500,1736,30351,All She Wants for Christmas,2006,tv,comedy;drama;lifetime;romance
+1501-2500,1787,674933,The Return of the Yuletide Kid,2019,video,comedy;drama
+1501-2500,1788,828595,The Good Witch of Christmas,2022,streaming,comedy;family;kids;magic;santa;sequel
+1501-2500,1806,563730,Christmas Camp,2018,tv,cozy;hallmark;romance
+1501-2500,1936,29822,In Bed with Santa,1999,unknown,comedy;international
+1501-2500,1977,1025180,The Art of Christmas,2022,tv,comedy;cozy;drama;gaf;romance
+1501-2500,2081,975288,Scentsational Christmas,2022,tv,comedy;lifetime;romance
+1501-2500,2133,1824823,Zwei an Weihnachten,2026,tv,drama;international;romance
+1501-2500,2158,586402,Christmas with the Mormon Tabernacle Choir and Orchestra at Temple Square featuring Renee Fleming and Claire Bloom,2006,video,concert;family
+1501-2500,2166,1574379,Never Alone for Christmas: Memphis,2025,streaming,date-night;drama;romance
+1501-2500,2217,567666,"Oh Deer, It's Christmas",2018,streaming,animated;family;kids;santa;swap
+1501-2500,2230,355924,A Christmas Reunion,1994,tv,drama;magic
+1501-2500,2238,874210,Christmas with Felicity,2021,tv,comedy;cozy;drama;romance;small-town
+1501-2500,2279,327626,The Light Before Christmas,2007,unknown,animated;kids;short;stop-motion
+1501-2500,2327,1558574,The Secret Santa Project,2025,unknown,comedy;drama
+1501-2500,2333,472449,Marry Us for Christmas,2014,tv,comedy;sequel;wedding
+2501+,2506,269982,Wings of Christmas,2013,unknown,date-night;international;romance
+2501+,2532,1263411,Santa and the Night He Disappeared,2024,unknown,action;comedy;crime;international;santa;short
+2501+,2562,1054696,Un like de Navidad,2022,unknown,comedy;family;international;latino-leads;santa
+2501+,2701,1830825,"The Bride from America, or New Year’s Movie 2",2026,unknown,comedy;family;international;romance;sequel;wedding
+2501+,2724,1127890,The Christmas Spirit,1956,tv,classic;drama;family;short
+2501+,2728,1589280,31 Minutes: One Hot Christmas | Making Of,2025,unknown,documentary;international;short
+2501+,2731,510030,Solstice,1994,tv,drama;family;lifetime
+2501+,2733,563388,Fall City,2018,streaming,cozy;date-night;drama;romance;small-town
+2501+,2750,998597,A Christmas Wish,2021,streaming,drama;family;kids
+2501+,2760,1064507,Kerstappels,2022,tv,drama;family;international
+2501+,2774,724959,The Adventures of Candy Claus,1987,tv,animated;family;kids;magic;musical;santa;short
+2501+,2834,994367,Jeremy's Tree,1983,tv,animated;international;kids;santa;short
+2501+,2908,443607,Red Lodge,2013,unknown,comedy;date-night;drama;lgbtq;romance
+2501+,2920,336810,Eggs and Soldiers,2015,unknown,drama;short
+2501+,3032,453991,The Alpha-Bots Christmas,2004,tv,animated;kids;santa;scifi;short
+2501+,3033,542571,The Passion of Scrooge,2018,streaming,carol;concert
+2501+,3039,1831469,Christmas Cover-Up,2026,theatrical,comedy;crime;drama;santa;theatrical
+2501+,3069,920440,The True Story of Santa Claus,2020,tv,documentary;history;international;santa
+2501+,3113,772239,Smelf the Elf Holiday Special,2020,tv,animated;comedy;family;kids;short
+2501+,3121,1795616,"Christmas Tales, Volume 1",2011,video,animated;family;kids

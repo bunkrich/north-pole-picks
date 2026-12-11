@@ -1,0 +1,357 @@
+{
+ "_shape": "One item per fact: tmdb_id (the movie the item is about; null for a movie not in the catalog), type, value, source (URL), checked (date), links (TMDB ids of other movies the fact points to), note.",
+ "_about": "Deep-check findings whose cited source was opened and states the fact (Dec 11, 2026 audit, phase 4). Research by other AIs, sentences as they wrote them. Nothing on the site reads this file.",
+ "checked": "2026-12-11",
+ "items": [
+  {
+   "tmdb_id": 26536,
+   "type": "sequel",
+   "value": {
+    "follows": "The Little Drummer Boy (1968)"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Little_Drummer_Boy_%28TV_special%29",
+   "checked": "2026-12-11",
+   "links": [
+    18846
+   ],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 28871,
+   "type": "based_on",
+   "value": {
+    "type": "short_story",
+    "what": "Maeve Binchy’s story published as “The Hard Core” and “How About You”"
+   },
+   "source": "https://en.wikipedia.org/wiki/How_About_You_%28film%29",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 28871,
+   "type": "based_on",
+   "value": {
+    "type": "short_story",
+    "what": "\"How About You\" (also published as \"The Hard Core\") from This Year It Will Be Different (1996) by Maeve Binchy"
+   },
+   "source": "https://en.wikipedia.org/wiki/How_About_You_(film)",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 44761,
+   "type": "based_on",
+   "value": {
+    "type": "true_story",
+    "what": "Alfred Carlton Gilbert’s wartime advocacy for toy making"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Man_Who_Saved_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 51210,
+   "type": "sequel",
+   "value": {
+    "follows": "Prancer (1989)"
+   },
+   "source": "https://en.wikipedia.org/wiki/Prancer_Returns",
+   "checked": "2026-12-11",
+   "links": [
+    24951
+   ],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 51505,
+   "type": "sequel",
+   "value": {
+    "follows": "The Christmas Blessing (2005)",
+    "followed_by": [
+     "The Christmas Secret (2014)"
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Hope",
+   "checked": "2026-12-11",
+   "links": [
+    57854,
+    310972
+   ],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 52752,
+   "type": "sequel",
+   "value": {
+    "follows": "A Town Without Christmas (2001)",
+    "followed_by": [
+     "When Angels Come to Town (2004)"
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Finding_John_Christmas",
+   "checked": "2026-12-11",
+   "links": [
+    13755,
+    205868
+   ],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 57493,
+   "type": "franchise",
+   "value": {
+    "name": "Bratz Babyz",
+    "number": 3,
+    "of": 3
+   },
+   "source": "https://en.wikipedia.org/wiki/Bratz_Babyz",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 57854,
+   "type": "based_on",
+   "value": {
+    "type": "book",
+    "what": "The Christmas Blessing by Donna VanLiere"
+   },
+   "source": "https://www.paramountpressexpress.com/cbs-sports/releases/?view=11041",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 57854,
+   "type": "sequel",
+   "value": {
+    "follows": "The Christmas Shoes (2002)",
+    "followed_by": [
+     "The Christmas Hope (2009)"
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Blessing",
+   "checked": "2026-12-11",
+   "links": [
+    30768,
+    51505
+   ],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 63597,
+   "type": "sequel",
+   "value": {
+    "follows": "Christmas Lights (2004)"
+   },
+   "source": "https://en.wikipedia.org/wiki/Christmas_Lights_(film)",
+   "checked": "2026-12-11",
+   "links": [
+    76591
+   ],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 72853,
+   "type": "based_on",
+   "value": {
+    "type": "book",
+    "what": "A Christmas Carol by Charles Dickens"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Carol_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 72853,
+   "type": "based_on",
+   "value": {
+    "type": "book",
+    "what": "A Christmas Carol (1843 novella) by Charles Dickens"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Carol_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 79221,
+   "type": "sequel",
+   "value": {
+    "followed_by": [
+     "Letters to Santa 2 (2015)"
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Letters_to_Santa_%28film%29",
+   "checked": "2026-12-11",
+   "links": [
+    370291
+   ],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 80376,
+   "type": "sequel",
+   "value": {
+    "followed_by": [
+     "Twice Upon a Christmas (2001)"
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Once_Upon_a_Christmas_%28film%29",
+   "checked": "2026-12-11",
+   "links": [
+    96114
+   ],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 80589,
+   "type": "based_on",
+   "value": {
+    "type": "book",
+    "what": "Hallmark’s interactive Jingle All the Way storybook and companion plush toy"
+   },
+   "source": "https://en.wikipedia.org/wiki/Jingle_All_the_Way_%282011_film%29",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 80589,
+   "type": "sequel",
+   "value": {
+    "followed_by": [
+     "Jingle and Bell’s Christmas Star (2012)"
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Jingle_All_the_Way_%282011_film%29",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Some named movies are not in the catalog (or not by title and year). Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 80612,
+   "type": "based_on",
+   "value": {
+    "type": "book",
+    "what": "The Christmas Tree by Julie Salamon and Jill Weber"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Christmas_Tree_(1996_film)",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 102022,
+   "type": "based_on",
+   "value": {
+    "type": "short_story",
+    "what": "The Junky’s Christmas by William S. Burroughs"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Junky%27s_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 143646,
+   "type": "based_on",
+   "value": {
+    "type": "book",
+    "what": "The Littlest Angel by Charles Tazewell"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Littlest_Angel",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 143646,
+   "type": "based_on",
+   "value": {
+    "type": "book",
+    "what": "The Littlest Angel (1946 children's book, adapted from a 1939 radio play) by Charles Tazewell"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Littlest_Angel",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 239346,
+   "type": "based_on",
+   "value": {
+    "type": "book",
+    "what": "A Christmas Carol by Charles Dickens (loose adaptation)"
+   },
+   "source": "https://en.wikipedia.org/wiki/Kelly_Clarkson%27s_Cautionary_Christmas_Music_Tale",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 239899,
+   "type": "based_on",
+   "value": {
+    "type": "book",
+    "what": "Christmas with Tucker by Greg Kincaid"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Dog_Named_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 366630,
+   "type": "franchise",
+   "value": {
+    "name": "Karen Kingsbury's The Bridge",
+    "number": 1,
+    "of": 2
+   },
+   "source": "https://en.wikipedia.org/wiki/Karen_Kingsbury",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 566389,
+   "type": "based_on",
+   "value": {
+    "type": "book",
+    "what": "A Christmas Carol by Charles Dickens"
+   },
+   "source": "https://www.prnewswire.com/news-releases/first-ever-bounce-original-movie-a-stone-cold-christmas-starring-demetria-mckinney-saints--sinners-to-premiere-sun-nov-25-at-900-pm-et-300750530.html",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 1788827,
+   "type": "based_on",
+   "value": {
+    "type": "short_story",
+    "what": "\"The Ghost in the Bride's Chamber\" (1858) by Charles Dickens and Wilkie Collins"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Bride%27s_Chamber",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1788827,
+   "type": "franchise",
+   "value": {
+    "name": "A Ghost Story for Christmas"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Bride%27s_Chamber",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  }
+ ]
+}

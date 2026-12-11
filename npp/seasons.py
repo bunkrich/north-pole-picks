@@ -18,6 +18,8 @@ from __future__ import annotations
 
 from datetime import date, datetime, timedelta, timezone
 
+from . import score
+
 SEASON_STARTS = 7        # month the new Christmas season begins
 ARCHIVE_YEARS = 5        # past seasons kept as /new/<year>/ pages (a rolling window)
 MIN_ARCHIVE = 8          # a past season needs this many movies to get its own page
@@ -106,7 +108,28 @@ def premiere_sentence(m: dict, today: date) -> str:
     verb = "Premieres" if d >= today else "Premiered"
     how = {"tv": "on TV", "streaming": "on streaming", "theaters": "in theaters", "video": "on video"}.get(p.get("how"), "")
     where = f"on {p['where']}" if p.get("where") else how
-    return f"{verb} {d:%b} {d.day}, {d.year}{' ' + where if where else ''}."
+    return f"{verb} {d:%b} {d.day}, {d.year}{' ' + where if where else ''}".rstrip(".") + "."   # "on Disney Jr." has its own
+
+
+def then_debut(m: dict) -> dict | None:
+    """The second US debut, when a movie reached streaming and TV a few days apart: {"date", "how", "where"}.
+    Hand-entered from the network's own page (curation facts, premiere "then"); TMDB keeps one debut only."""
+    t = (m.get("premiere") or {}).get("then")
+    return t if isinstance(t, dict) and t.get("how") in ("tv", "streaming") and t.get("where") and t.get("date") else None
+
+
+def then_sentence(m: dict) -> str:
+    """'TV premiere Dec 6, 2026 on Great American Family.' or 'Streaming from Dec 13, 2026 on Hallmark+.'
+    Reads the same before and after the day. '' when the movie has one debut."""
+    t = then_debut(m)
+    if not t:
+        return ""
+    try:
+        d = date.fromisoformat(t["date"][:10])
+    except ValueError:
+        return ""
+    lead = "TV premiere" if t["how"] == "tv" else "Streaming from"
+    return f"{lead} {d:%b} {d.day}, {d.year} on {t['where']}".rstrip(".") + "."
 
 
 def us_relevant(m: dict) -> bool:
@@ -176,3 +199,9 @@ def is_new(m: dict, today: date) -> bool:
 def unscored(m: dict) -> bool:
     """No Picks Score: not enough ratings from our licensed sources. Labelled "Not scored yet" everywhere."""
     return (m.get("score") or {}).get("picks") is None
+
+
+def few_ratings(m: dict) -> bool:
+    """It has a Picks Score, but too few ratings behind it to print the number (score.enough_ratings).
+    Labelled "Not enough ratings yet" wherever the number would have been."""
+    return not unscored(m) and not score.enough_ratings(m.get("ratings"))

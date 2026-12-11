@@ -4,9 +4,10 @@ from __future__ import annotations
 from datetime import date
 
 from . import research, seasons
+from . import score as score_mod
 from . import tags as tags_mod
 from .layout import (
-    BASE_URL, IMG, LEAVING_CREDIT, PUBLIC_RATINGS, RATING_LABELS, SERVICE_LABELS, UNSCORED_LABEL, VIBE_LABELS,
+    BASE_URL, FEW_RATINGS_LABEL, IMG, LEAVING_CREDIT, PUBLIC_RATINGS, RATING_LABELS, SERVICE_LABELS, UNSCORED_LABEL, VIBE_LABELS,
     VOTE_SOURCES, advisory_line, card, card_rating, clip, e, group_plans, imdb_on, meta_line, movie_title,
     other_service, page, poster, public_ratings, rating_text, services, short_date, streams, theater_row, thin,
     vibe_path, with_year,
@@ -87,6 +88,14 @@ def rank_box(m: dict, ranks: list[tuple[str, str, int, int]] | None) -> str:
     items = "".join(f'<li><b>#{n:,}</b> of {t:,} · ' + (f'<a href="{e(path)}">{e(label)}</a>' if path else e(label)) + '</li>'
                     for path, label, n, t in ranks)
     return f'<section class="wrap ranks"><h2>Where {e(m["title"])} ranks</h2><ul class="rk">{items}</ul></section>'
+
+
+def report_link(m: dict, topic: str) -> str:
+    """Link to the About page's contact form with this movie and topic filled in (by a tiny script; with
+    JavaScript off the form still works and the reader types the title)."""
+    from urllib.parse import urlencode
+    movie = f'{m["title"]} ({m["year"]}) {BASE_URL}/movie/{m["id"]}/' if m.get("year") else f'{m["title"]} {BASE_URL}/movie/{m["id"]}/'
+    return e("/about/?" + urlencode({"topic": topic, "movie": movie}) + "#contact")
 
 
 def _host(url: str) -> str:
@@ -193,7 +202,7 @@ def research_box(m: dict, x: dict | None, places: dict[str, str], tv_checked: st
     return (f'<section class="wrap bts" id="behind-the-scenes"><h2>Behind the scenes</h2>{"".join(blocks)}'
             f'<details class="srcl"><summary>Sources ({len(srcs)})</summary><ol>{refs}</ol>'
             '<p class="muted small">Facts are written in our own words from the pages listed. Spot something wrong? '
-            '<a href="/about/">Tell us</a>.</p></details></section>')
+            f'<a href="{report_link(m, "wrong-info")}">Tell us</a>.</p></details></section>')
 
 
 def critics_outlets(ratings: dict) -> int:
@@ -211,7 +220,7 @@ def home_premiere_sentence(m: dict) -> str:
         d = date.fromisoformat(h["date"])
         when = f" {d:%b} {d.day}, {d.year}"
     verb = "First streamed" if h.get("how") == "streaming" else "First aired"
-    return f"{verb}{when} on {h['where']}" + (f" ({h['country']})" if h.get("country") else "") + "."
+    return (f"{verb}{when} on {h['where']}" + (f" ({h['country']})" if h.get("country") else "")).rstrip(".") + "."
 
 
 def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None,
@@ -229,7 +238,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
               and (k != "imdb" or imdb_on())]
     also = ", ".join(hidden[:-1]) + " and " + hidden[-1] if len(hidden) > 1 else "".join(hidden)
     note = (f'<p class="muted small">The Picks Score also draws on {also}. ' if also else '<p class="muted small">') + \
-        '<a href="/about/">How we score</a></p>'
+        '<a href="/how-we-score/">How we score</a></p>'
     # The Critics sub-score is shown only when it blends two outlets: with Rotten Tomatoes alone it would
     # just be the Tomatometer under another name. It still counts toward the Picks Score either way.
     shown = {"audience", "crowd"} | ({"critics"} if critics_outlets(r) >= 2 else set())
@@ -250,16 +259,20 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     # The Picks Score sits lower down, with how it was worked out: the site is for finding a movie.
     ratebox = (f'<div class="ratebox"><ul class="sub">{srcs}{lists_li}</ul>{pick_tag}</div>'
                if srcs or lists_li or pick_tag else noscore if s.get("picks") is None else "")
-    scorebox = (f'<div class="scorebox"><h2>Picks Score <b class="pnum">{s["picks"]}</b></h2>'
+    votes = (r.get("tmdb") or {}).get("votes") or 0
+    fewbox = (f'<div class="scorebox"><h2>Picks Score</h2><p class="muted noscore"><span class="badge">{FEW_RATINGS_LABEL}</span> '
+              f'Only {votes:,} {"person has" if votes == 1 else "people have"} rated it on TMDB so far. We show a Picks Score '
+              f'once {score_mod.SHOW_MIN_VOTES} have. <a href="/how-we-score/">How it works</a></p></div>')
+    scorebox = (noscore if s.get("picks") is None else fewbox if seasons.few_ratings(m) else
+                f'<div class="scorebox"><h2>Picks Score <b class="pnum">{s["picks"]}</b></h2>'
                 f'<ul class="sub">{sub}</ul>'
-                f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/about/">how it works</a></p></div>'
-                if s.get("picks") is not None else noscore)
+                f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/how-we-score/">how it works</a></p></div>')
     # Hallmark / Lifetime / GAF: their Picks Scores are nearly all alike, so say where it stands on its own shelf
     shelf = next(((path, n, t) for path, _label, n, t in (ranks or []) if path in SHELF_PATHS), None)
     shelf_line = (f'<p class="shelf"><b>#{shelf[1]:,}</b> of {shelf[2]:,} {e(VIBE_LABELS[shelf[0].split("/")[2]])} movies, '
                   f'compared with each other · <a href="{e(shelf[0])}">see the list</a></p>' if shelf else "")
     only = ('<p class="muted aonly"><span class="badge">Audience-only</span> No critics score yet, so this one is '
-            'based on audience ratings alone.</p>' if s.get("audience_only") else "")
+            'based on audience ratings alone.</p>' if s.get("audience_only") and not seasons.few_ratings(m) else "")
     row = lambda label, items: provider_row(label, items, p.get("link"), m["id"])
     watch = (row("Stream with a subscription", p.get("flatrate", [])) + row("Free", p.get("free", []) + p.get("ads", []))
              + row("Rent", p.get("rent", [])) + row("Buy", p.get("buy", [])))
@@ -274,6 +287,8 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     if p.get("link"):
         watch += (f'<p class="muted"><a href="{e(p["link"])}" rel="noopener" data-track="where-to-watch" '
                   f'data-movie="{e(m["id"])}">Check watch options via TMDB / JustWatch</a></p>')
+    watch += (f'<p class="muted small">Listing wrong? <a href="{report_link(m, "where-to-watch")}" '
+              f'data-track="report" data-movie="{e(m["id"])}">Report it</a>.</p>')
     trailer = (f'<a class="btn ghost" href="https://www.youtube.com/watch?v={e(m["trailer"])}" rel="noopener" '
                f'data-track="trailer" data-movie="{e(m["id"])}">▶ Watch trailer</a>'
                if m.get("trailer") else "")
@@ -294,7 +309,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     <h1>{e(m["title"])}</h1>
     <p class="meta">{e(meta_line(m))}{" · " + e(", ".join(m["genres"][:3])) if m["genres"] else ""}</p>
     {f'<p class="tagline">{e(m["tagline"])}</p>' if m.get("tagline") else ""}
-    {f'<p class="premiere"><a href="/new/">🆕</a> {e(prem)}</p>' if not m.get("home_premiere") and (prem := seasons.premiere_sentence(m, today or seasons.today_us())) else ""}
+    {f'<p class="premiere"><a href="/new/">🆕</a> {e(prem)}{"<br>" + e(then) if (then := seasons.then_sentence(m)) else ""}</p>' if not m.get("home_premiere") and (prem := seasons.premiere_sentence(m, today or seasons.today_us())) else ""}
   </div>
   <div class="mv-score">{ratebox}</div>
   <div class="mv-body">
