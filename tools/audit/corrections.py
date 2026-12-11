@@ -4,6 +4,7 @@
     python tools/audit/corrections.py sample                  ids the blind check must cover (high, top 300, 10% of the rest)
     python tools/audit/corrections.py verdicts <result.json>  record the blind checker's verdicts in the file
     python tools/audit/corrections.py apply                   write the agreed corrections into data/curation.json
+    python tools/audit/corrections.py log-sources <PR>        add reason and source to this PR's tag rows in the change log
 
 A correction is a confirmed claim that changes what the site shows: a premiere (date, how, where), a tag, a US
 rating, a year, or whether a title belongs in the catalog. "Confirmed" means a checker read the claim against a
@@ -183,7 +184,10 @@ def build(work: Path) -> None:
                 clash = opposite in (cur["vibes"].get(str(tid)) or []) or any(f["proposed"] == opposite for f in fs)
                 cause = "tag rules: hand-only tag, no rule can see it" if tag.lstrip("-") in HAND_ONLY else \
                     "tag rules: a rule fired wrongly" if tag.startswith("-") else "tag rules: a rule missed it"
-                entry(mine, field, tag, [tag], {"section": "vibes", "entry": tag}, cause,
+                # "It opened in US cinemas" is a sourced fact (release), which adds the tag by rule; other tags are overrides.
+                where = {"section": "facts", "entry": {"release": "theatrical"}} if tag == "theatrical" else \
+                    {"section": "vibes", "entry": tag}
+                entry(mine, field, tag, [tag], where, cause,
                       "conflict" if clash else "proposed",
                       "An existing override or another AI says the opposite." if clash else mine[0].get("reason", ""),
                       "fits the tag's written definition")
@@ -296,6 +300,31 @@ def apply() -> None:
     print("applied", n)
 
 
+def log_sources(pr: str) -> None:
+    """Fill the reason and source on this PR's tag rows in data/curation-log.csv (tools/curation_log.py leaves them
+    blank for tag overrides, which is how 837 of 978 logged tag changes came to have no source)."""
+    import csv
+    log = common.ROOT / "data" / "curation-log.csv"
+    by = defaultdict(list)
+    for c in json.loads(FILE.read_text())["corrections"]:
+        if c["status"] == "agreed" and (c.get("curation") or {}).get("section") == "vibes":
+            by[str(c["tmdb_id"])].append(c)
+    with log.open(newline="") as f:
+        rows = list(csv.DictReader(f))
+    n = 0
+    for r in rows:
+        if r["pr"] == pr and r["section"] == "vibes" and not r["reason"] and r["tmdb_id"] in by:
+            cs = by[r["tmdb_id"]]
+            r["reason"] = "; ".join(f"{c['proposed']}: {c['evidence'][0]['says']} ({c['id']})" for c in cs)[:240]
+            r["source"] = cs[0]["evidence"][0]["source"]
+            n += 1
+    with log.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    print("sourced", n, "tag rows")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "build":
@@ -306,3 +335,5 @@ if __name__ == "__main__":
         verdicts(Path(sys.argv[2]))
     elif cmd == "apply":
         apply()
+    elif cmd == "log-sources":
+        log_sources(sys.argv[2])

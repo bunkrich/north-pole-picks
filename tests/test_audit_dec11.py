@@ -76,5 +76,41 @@ class VerifiedExtras(unittest.TestCase):
                 self.assertNotRegex(host, r"imdb\.com|omdbapi\.com|fandom\.com|wikia\.", f"{path.name}: {item['source']}")
 
 
+class Corrections(unittest.TestCase):
+    """docs/audit-2026-12-11/proposed-corrections.json: what was agreed is in curation.json with its source, and
+    nothing waiting for Brent, in conflict or dropped was applied by the script."""
+
+    def setUp(self):
+        self.rows = json.loads((ROOT / "docs" / "audit-2026-12-11" / "proposed-corrections.json").read_text())["corrections"]
+        self.cur = json.loads((ROOT / "data" / "curation.json").read_text())
+
+    def test_every_row_has_evidence_and_a_known_status(self):
+        for c in self.rows:
+            with self.subTest(c["id"]):
+                self.assertIn(c["status"], {"proposed", "agreed", "dropped", "conflict", "needs Brent"})
+                self.assertTrue(c["evidence"] and all(e["source"].startswith("https://") and e["checked"] for e in c["evidence"]))
+                self.assertNotRegex(" ".join(e["source"] for e in c["evidence"]), r"imdb\.com|omdbapi\.com|fandom\.com|wikia\.")
+
+    def test_agreed_rows_are_in_curation_with_a_source(self):
+        for c in self.rows:
+            if c["status"] != "agreed":
+                continue
+            where, new = c["curation"]["section"], c["curation"]["entry"]
+            with self.subTest(c["id"]):
+                if where == "facts":
+                    fact = self.cur["facts"][str(c["tmdb_id"])]
+                    self.assertTrue(fact.get("source"))
+                    for k, v in new.items():
+                        self.assertEqual(fact[k], v)
+                else:
+                    self.assertIn(new, self.cur["vibes"][str(c["tmdb_id"])])
+
+    def test_a_pinned_premiere_names_a_network_only_for_tv_and_streaming(self):
+        for c in self.rows:
+            p = c["proposed"] if c["field"] == "premiere" and c["status"] == "agreed" else None
+            if p and p["how"] in ("theaters", "video"):
+                self.assertIsNone(p["where"], c["id"])
+
+
 if __name__ == "__main__":
     unittest.main()

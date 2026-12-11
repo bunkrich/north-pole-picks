@@ -51,8 +51,13 @@
    "severity": "high",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/The_Family_Man",
+    "says": "Wikipedia infobox and text: theatrically released in the US by Universal on December 22, 2000."
+   }
   },
   {
    "id": "C-002",
@@ -99,8 +104,13 @@
    "severity": "high",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/Candy_Cane_Lane_(film)",
+    "says": "Released by Amazon MGM on Prime Video December 1, 2023."
+   }
   },
   {
    "id": "C-003",
@@ -146,7 +156,12 @@
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date, how, where. Not applied without Brent's OK."
+   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date, how, where. Not applied without Brent's OK.",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/Mickey%27s_Home_Alone",
+    "says": "Redirects to Home Alone franchise article: Mickey's Home Alone released on Disney Jr. November 26, 2026, Disney+ next day."
+   }
   },
   {
    "id": "C-004",
@@ -178,8 +193,13 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Plot is built on a fog-cancelled flight that strands the couple at the airport, then shapes the day (definition: cancelled flight)."
+   "status": "agreed",
+   "note": "Plot is built on a fog-cancelled flight that strands the couple at the airport, then shapes the day (definition: cancelled flight).",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/Four_Christmases",
+    "says": "Dense fog grounds the airport, cancelling their Fiji flight; this forces the four-family Christmas day. Fits cancelled-flight definition."
+   }
   },
   {
    "id": "C-005",
@@ -222,7 +242,12 @@
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on where. Not applied without Brent's OK."
+   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on where. Not applied without Brent's OK.",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist",
+    "says": "Premiered on ABC Family November 25, 2012 (Countdown to 25 Days of Christmas)."
+   }
   },
   {
    "id": "C-006",
@@ -269,8 +294,13 @@
    "severity": "high",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/The_Family_Stone",
+    "says": "Released theatrically in the US by 20th Century Fox on December 16, 2005."
+   }
   },
   {
    "id": "C-007",
@@ -312,8 +342,13 @@
    "severity": "high",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://www.hallmarkchannel.com/a-grand-biltmore-christmas",
+    "says": "Hallmark Channel page lists first showtime Saturday December 5, 8/7c; also streaming on Hallmark+. Premiere-only-on-TV not independently shown."
+   }
   },
   {
    "id": "C-008",
@@ -356,8 +391,13 @@
    "severity": "high",
    "confidence": "medium",
    "prevent": "F-05, rule R1: premiere.how should follow the corrected first-release type",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas",
+    "says": "Animated TV special premiered on Fox in the US on November 24, 2011."
+   }
   },
   {
    "id": "C-009",
@@ -401,8 +441,13 @@
    "severity": "high",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/A_Princess_for_Christmas",
+    "says": "TV film premiered December 3, 2011 on Hallmark Channel."
+   }
   },
   {
    "id": "C-010",
@@ -450,8 +495,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-011",
@@ -494,7 +542,12 @@
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on where. Not applied without Brent's OK."
+   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on where. Not applied without Brent's OK.",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/Christmas_Do-Over",
+    "says": "Premiered on ABC Family December 16, 2006 in its 25 Days of Christmas block."
+   }
   },
   {
    "id": "C-012",
@@ -537,7 +590,10 @@
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date. Not applied without Brent's OK."
+   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date. Not applied without Brent's OK.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-013",
@@ -569,8 +625,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Listed as a Romance and Comedy on Apple TV."
+   "status": "agreed",
+   "note": "Listed as a Romance and Comedy on Apple TV.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-014",
@@ -620,8 +679,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-05, rule R1: premiere.how should follow the corrected first-release type",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-015",
@@ -655,8 +717,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-016",
@@ -688,8 +753,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Set in Heaven with God and angels, culminating in the Nativity and the creation of the Star of Bethlehem."
+   "status": "agreed",
+   "note": "Set in Heaven with God and angels, culminating in the Nativity and the creation of the Star of Bethlehem.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-017",
@@ -721,8 +789,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The reunion takes place in Salt Lake City."
+   "status": "agreed",
+   "note": "The reunion takes place in Salt Lake City.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-018",
@@ -752,7 +823,10 @@
    "confidence": "medium",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
    "status": "needs Brent",
-   "note": "Christmas brings two lonely travelers to the same inn. Their affair drives the drama."
+   "note": "Christmas brings two lonely travelers to the same inn. Their affair drives the drama.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-019",
@@ -790,8 +864,11 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The developing affair is the central relationship."
+   "status": "agreed",
+   "note": "The developing affair is the central relationship.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-020",
@@ -825,8 +902,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-021",
@@ -903,8 +983,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Categorized as Comedy alongside Kids & Family and Holiday on Rotten Tomatoes."
+   "status": "agreed",
+   "note": "Categorized as Comedy alongside Kids & Family and Holiday on Rotten Tomatoes.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-023",
@@ -947,8 +1030,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-024",
@@ -986,8 +1072,11 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The students’ love for each other and the pressure to separate drive the story."
+   "status": "agreed",
+   "note": "The students’ love for each other and the pressure to separate drive the story.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-025",
@@ -1019,8 +1108,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Listed as a romantic drama."
+   "status": "agreed",
+   "note": "Listed as a romantic drama.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-026",
@@ -1054,8 +1146,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-027",
@@ -1087,8 +1182,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Saving Lake Placid’s church brings three old friends together."
+   "status": "agreed",
+   "note": "Saving Lake Placid’s church brings three old friends together.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-028",
@@ -1118,7 +1216,12 @@
    "confidence": "medium",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
    "status": "needs Brent",
-   "note": "An injury three weeks before Christmas brings Wes to the ranch. His recovery and romance drive the story."
+   "note": "An injury three weeks before Christmas brings Wes to the ranch. His recovery and romance drive the story.",
+   "blind_check": {
+    "verdict": "cannot confirm",
+    "source": "https://tv.apple.com/us/show/thank-god-christmas-at-keller-ranch/umc.cmc.3bg3f17gm6dlcg7hak9zxufj3",
+    "says": "Apple page: hockey player injured three weeks before Christmas, ranch romance; says nothing on how large Christmas is. Title and listing suggest Christmas is central."
+   }
   },
   {
    "id": "C-029",
@@ -1156,8 +1259,11 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "CBS describes the search for an estranged former firefighter as a holiday drama."
+   "status": "agreed",
+   "note": "CBS describes the search for an estranged former firefighter as a holiday drama.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-030",
@@ -1199,8 +1305,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-031",
@@ -1232,8 +1341,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Set in a small mystical Colorado town whose community belief in Santa Claus drives the story."
+   "status": "agreed",
+   "note": "Set in a small mystical Colorado town whose community belief in Santa Claus drives the story.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-032",
@@ -1268,7 +1380,10 @@
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "needs Brent",
-   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies."
+   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-033",
@@ -1300,8 +1415,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The listing classifies the family rivalry as a drama."
+   "status": "agreed",
+   "note": "The listing classifies the family rivalry as a drama.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-034",
@@ -1376,8 +1494,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The exes agree to pretend they are still together for holiday gatherings."
+   "status": "agreed",
+   "note": "The exes agree to pretend they are still together for holiday gatherings.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-036",
@@ -1409,8 +1530,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The dispute that drives the plot begins when the family returns to its village."
+   "status": "agreed",
+   "note": "The dispute that drives the plot begins when the family returns to its village.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-037",
@@ -1442,8 +1566,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Fabio's planned wedding to his wealthy fiancée Bea on Mars (to bypass his still-legal marriage on Earth) drives the main plot."
+   "status": "agreed",
+   "note": "Fabio's planned wedding to his wealthy fiancée Bea on Mars (to bypass his still-legal marriage on Earth) drives the main plot.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-038",
@@ -1489,8 +1616,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-039",
@@ -1557,8 +1687,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-041",
@@ -1590,8 +1723,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Gentle, Dove-approved holiday romance centered on classic movie nostalgia and small-town Christmas traditions."
+   "status": "agreed",
+   "note": "Gentle, Dove-approved holiday romance centered on classic movie nostalgia and small-town Christmas traditions.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-042",
@@ -1629,8 +1765,11 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The assignment and the theater owner’s connection to the film depend on its small-town setting."
+   "status": "agreed",
+   "note": "The assignment and the theater owner’s connection to the film depend on its small-town setting.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-043",
@@ -1662,8 +1801,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Heartwarming CBS holiday romance filled with small-town Yuletide decor and gentle rom-com charm."
+   "status": "agreed",
+   "note": "Heartwarming CBS holiday romance filled with small-town Yuletide decor and gentle rom-com charm.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-044",
@@ -1695,8 +1837,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "A freak snowstorm strands the protagonist in Cranberry Falls, driving the central romance and plot."
+   "status": "agreed",
+   "note": "A freak snowstorm strands the protagonist in Cranberry Falls, driving the central romance and plot.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-045",
@@ -1728,8 +1873,13 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Title false alarm ('Bride's Chamber'); the plot centers on a cruel guardian who marries his ward to seize her fortune and psychologically drives her to death, not a wedding event."
+   "status": "agreed",
+   "note": "Title false alarm ('Bride's Chamber'); the plot centers on a cruel guardian who marries his ward to seize her fortune and psychologically drives her to death, not a wedding event.",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/The_Bride%27s_Chamber",
+    "says": "30-minute Dickens ghost story; Hardman marries Ellen only in backstory; no wedding event is central. Wedding tag does not fit."
+   }
   },
   {
    "id": "C-046",
@@ -1780,7 +1930,10 @@
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "conflict",
-   "note": "Sources disagree: date: 2008-11-04 or 2008-11-05"
+   "note": "Sources disagree: date: 2008-11-04 or 2008-11-05",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-047",
@@ -1813,8 +1966,11 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The film is the third Bratz Babyz installment."
+   "status": "agreed",
+   "note": "The film is the third Bratz Babyz installment.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-048",
@@ -1881,8 +2037,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "British comedy-drama listed under Drama and Comedy on Apple TV."
+   "status": "agreed",
+   "note": "British comedy-drama listed under Drama and Comedy on Apple TV.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-050",
@@ -1916,8 +2075,13 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://tv.apple.com/us/movie/dot--spots-magical-christmas-adventure/umc.cmc.ph2xnzpkludcupk3p8bawoz0",
+    "says": "Apple TV page for the 1996 22-minute animated special lists Rated TV-G."
+   }
   },
   {
    "id": "C-051",
@@ -1951,8 +2115,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-052",
@@ -1994,8 +2161,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-053",
@@ -2025,7 +2195,10 @@
    "confidence": "medium",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
    "status": "needs Brent",
-   "note": "Set just before the Christmas holidays as a glowing 11-year-old boy and his new neighbor investigate wisps of darkness draining light from their apartment building; Christmas is seasonal atmosphere rather than the central plot."
+   "note": "Set just before the Christmas holidays as a glowing 11-year-old boy and his new neighbor investigate wisps of darkness draining light from their apartment building; Christmas is seasonal atmosphere rather than the central plot.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-054",
@@ -2092,8 +2265,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-056",
@@ -2127,8 +2303,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-057",
@@ -2166,8 +2345,11 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Bereavement and memories of two boys’ mothers anchor the story."
+   "status": "agreed",
+   "note": "Bereavement and memories of two boys’ mothers anchor the story.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-058",
@@ -2201,8 +2383,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-059",
@@ -2236,8 +2421,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-060",
@@ -2279,8 +2467,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-061",
@@ -2314,8 +2505,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-062",
@@ -2349,8 +2543,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-063",
@@ -2384,8 +2581,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-064",
@@ -2423,8 +2623,11 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The developer’s bid to transform Midnight Clear puts her at odds with its pastor and community."
+   "status": "agreed",
+   "note": "The developer’s bid to transform Midnight Clear puts her at odds with its pastor and community.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-065",
@@ -2458,8 +2661,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-066",
@@ -2493,8 +2699,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-067",
@@ -2540,8 +2749,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-068",
@@ -2574,8 +2786,13 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Bounce commissioned and premiered this TV romance."
+   "status": "agreed",
+   "note": "Bounce commissioned and premiered this TV romance.",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://www.prnewswire.com/news-releases/first-ever-bounce-original-movie-a-stone-cold-christmas-starring-demetria-mckinney-saints--sinners-to-premiere-sun-nov-25-at-900-pm-et-300750530.html",
+    "says": "Bounce TV original movie, a Christmas Carol twist with a love-of-her-life thread; made-for-TV romances are excluded from date-night."
+   }
   },
   {
    "id": "C-069",
@@ -2607,8 +2824,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Listed under Holiday, Drama, and Romance on Rotten Tomatoes."
+   "status": "agreed",
+   "note": "Listed under Holiday, Drama, and Romance on Rotten Tomatoes.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-070",
@@ -2648,8 +2868,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-071",
@@ -2699,8 +2922,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-05, rule R1: premiere.how should follow the corrected first-release type",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-072",
@@ -2732,8 +2958,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Nativity story centered on ringing silver bells to announce the birth of Jesus."
+   "status": "agreed",
+   "note": "Nativity story centered on ringing silver bells to announce the birth of Jesus.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-073",
@@ -2777,8 +3006,11 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-05, rule R1: premiere.how should follow the corrected first-release type",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-074",
@@ -2811,8 +3043,11 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The sequel is classified as fantasy drama."
+   "status": "agreed",
+   "note": "The sequel is classified as fantasy drama.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-075",
@@ -2846,8 +3081,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-076",
@@ -2879,8 +3117,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Made-for-TV prequel to the 2009 Hallmark Hall of Fame movie A Dog Named Christmas (companion/prequel follow-ups count as sequel)."
+   "status": "agreed",
+   "note": "Made-for-TV prequel to the 2009 Hallmark Hall of Fame movie A Dog Named Christmas (companion/prequel follow-ups count as sequel).",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-077",
@@ -2916,7 +3157,10 @@
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "needs Brent",
-   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies."
+   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-078",
@@ -2951,7 +3195,10 @@
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "needs Brent",
-   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies."
+   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-079",
@@ -2983,8 +3230,13 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Categorized as Holiday, Drama, and Comedy on Rotten Tomatoes."
+   "status": "agreed",
+   "note": "Categorized as Holiday, Drama, and Comedy on Rotten Tomatoes.",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://www.rottentomatoes.com/m/christmas_with_the_andersons",
+    "says": "Rotten Tomatoes lists genres Holiday, Drama, Comedy, TV-PG; dramedies count as drama."
+   }
   },
   {
    "id": "C-080",
@@ -3029,7 +3281,10 @@
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date, how. Not applied without Brent's OK."
+   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date, how. Not applied without Brent's OK.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-081",
@@ -3044,8 +3299,10 @@
    ],
    "basis": "fits the tag's written definition",
    "curation": {
-    "section": "vibes",
-    "entry": "theatrical"
+    "section": "facts",
+    "entry": {
+     "release": "theatrical"
+    }
    },
    "evidence": [
     {
@@ -3062,7 +3319,10 @@
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
    "status": "needs Brent",
-   "note": "Goes with this movie's premiere correction (limited cinema run)."
+   "note": "Goes with this movie's premiere correction (limited cinema run).",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-082",
@@ -3094,8 +3354,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The distributor describes the storm and shelter story as a drama."
+   "status": "agreed",
+   "note": "The distributor describes the storm and shelter story as a drama.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-083",
@@ -3127,8 +3390,13 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The Muppets perform a scripted Christmas musical."
+   "status": "agreed",
+   "note": "The Muppets perform a scripted Christmas musical.",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/The_Great_Santa_Claus_Switch",
+    "says": "Described as a musical Christmas special with Muppets; lists songs such as We're Happy Little Christmas Elves."
+   }
   },
   {
    "id": "C-084",
@@ -3160,8 +3428,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The one-off is a comedy-drama."
+   "status": "agreed",
+   "note": "The one-off is a comedy-drama.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-085",
@@ -3176,8 +3447,10 @@
    ],
    "basis": "fits the tag's written definition",
    "curation": {
-    "section": "vibes",
-    "entry": "theatrical"
+    "section": "facts",
+    "entry": {
+     "release": "theatrical"
+    }
    },
    "evidence": [
     {
@@ -3193,8 +3466,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The US release opened in cinemas."
+   "status": "agreed",
+   "note": "The US release opened in cinemas.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-086",
@@ -3226,8 +3502,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The town and its residents’ pageant drive the story."
+   "status": "agreed",
+   "note": "The town and its residents’ pageant drive the story.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-087",
@@ -3271,7 +3550,10 @@
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
    "status": "needs Brent",
-   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date. Not applied without Brent's OK."
+   "note": "Source order: licensed data ranks above Wikipedia, and they disagree on date. Not applied without Brent's OK.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-088",
@@ -3286,8 +3568,10 @@
    ],
    "basis": "fits the tag's written definition",
    "curation": {
-    "section": "vibes",
-    "entry": "theatrical"
+    "section": "facts",
+    "entry": {
+     "release": "theatrical"
+    }
    },
    "evidence": [
     {
@@ -3303,8 +3587,13 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "IFC gave the film a limited US release after Tribeca."
+   "status": "agreed",
+   "note": "IFC gave the film a limited US release after Tribeca.",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/Where_God_Left_His_Shoes",
+    "says": "Premiered at Tribeca 2007 (festival); limited US release by IFC Films December 12, 2008, which counts as theaters."
+   }
   },
   {
    "id": "C-089",
@@ -3347,8 +3636,13 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-05, rule R1: premiere.how should follow the corrected first-release type",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "agree",
+    "source": "https://en.wikipedia.org/wiki/The_Man_Who_Saved_Christmas",
+    "says": "Film first broadcast on CBS television, December 15, 2002."
+   }
   },
   {
    "id": "C-090",
@@ -3380,8 +3674,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The story centers on US toy manufacturing during World War I."
+   "status": "agreed",
+   "note": "The story centers on US toy manufacturing during World War I.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-091",
@@ -3424,8 +3721,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-05, rule R1: premiere.how should follow the corrected first-release type",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-092",
@@ -3457,8 +3757,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The dog first separates and then tries to reunite the two single parents."
+   "status": "agreed",
+   "note": "The dog first separates and then tries to reunite the two single parents.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-093",
@@ -3502,8 +3805,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-05, rule R1: premiere.how should follow the corrected first-release type",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-094",
@@ -3535,8 +3841,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "Ben’s goal is to get his mother and the neighbor together."
+   "status": "agreed",
+   "note": "Ben’s goal is to get his mother and the neighbor together.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-095",
@@ -3568,8 +3877,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "The neighbor’s suspected Santa identity drives the matchmaking."
+   "status": "agreed",
+   "note": "The neighbor’s suspected Santa identity drives the matchmaking.",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-096",
@@ -3611,8 +3923,11 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "proposed",
-   "note": ""
+   "status": "agreed",
+   "note": "",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-097",
@@ -3627,8 +3942,10 @@
    ],
    "basis": "fits the tag's written definition",
    "curation": {
-    "section": "vibes",
-    "entry": "theatrical"
+    "section": "facts",
+    "entry": {
+     "release": "theatrical"
+    }
    },
    "evidence": [
     {
@@ -3644,8 +3961,11 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "proposed",
-   "note": "First US release was theatrical Nov 17 1995 (TIFF Sept 1995 before); our first_us_release says unknown"
+   "status": "agreed",
+   "note": "First US release was theatrical Nov 17 1995 (TIFF Sept 1995 before); our first_us_release says unknown",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   },
   {
    "id": "C-098",
@@ -3678,7 +3998,10 @@
    "confidence": "high",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
    "status": "needs Brent",
-   "note": "One of 12 non-movie titles in F-19; excluding is Brent's call (rule R9)."
+   "note": "One of 12 non-movie titles in F-19; excluding is Brent's call (rule R9).",
+   "blind_check": {
+    "verdict": "not in the blind sample"
+   }
   }
  ]
 }

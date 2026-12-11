@@ -62,6 +62,9 @@ Share = of the claims whose page was opened.
 
 So the deep check covers 160 movies so far, 100 of them by two AIs.
 
+**Not covered here:** the pilot's four result files in `docs/deep-check/` (ranks 1001 to 1100, 100 movies).
+This phase reconciled the Brent HQ sub-pages. The same scripts can do the pilot files in a later pass.
+
 ## Findings
 
 ### F-27. More than half the deep check claims could not be checked in this session (Medium)

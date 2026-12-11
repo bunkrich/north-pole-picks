@@ -520,7 +520,8 @@
   ],
   "51210": [
    "-theatrical",
-   "sequel"
+   "sequel",
+   "drama"
   ],
   "14813": [
    "theatrical"
@@ -1188,7 +1189,8 @@
    "sequel"
   ],
   "57854": [
-   "sequel"
+   "sequel",
+   "tearjerker"
   ],
   "51505": [
    "sequel",
@@ -1819,7 +1821,8 @@
    "-cozy"
   ],
   "144082": [
-   "-cozy"
+   "-cozy",
+   "-small-town"
   ],
   "917792": [
    "-cozy",
@@ -2145,7 +2148,9 @@
    "black-leads"
   ],
   "566389": [
-   "carol"
+   "carol",
+   "-date-night",
+   "drama"
   ],
   "1031460": [
    "-royal"
@@ -2233,10 +2238,12 @@
    "swap"
   ],
   "210061": [
-   "swap"
+   "swap",
+   "musical"
   ],
   "727246": [
-   "-time-loop"
+   "-time-loop",
+   "wedding"
   ],
   "1185538": [
    "-time-loop"
@@ -2269,7 +2276,8 @@
   ],
   "145018": [
    "snowed-in",
-   "faith"
+   "faith",
+   "drama"
   ],
   "760556": [
    "snowed-in"
@@ -2406,7 +2414,8 @@
    "sequel"
   ],
   "52752": [
-   "sequel"
+   "sequel",
+   "drama"
   ],
   "205868": [
    "sequel"
@@ -3274,6 +3283,87 @@
   ],
   "1046852": [
    "black-leads"
+  ],
+  "12193": [
+   "snowed-in"
+  ],
+  "1727172": [
+   "comedy"
+  ],
+  "143646": [
+   "faith"
+  ],
+  "266183": [
+   "romance"
+  ],
+  "307115": [
+   "comedy"
+  ],
+  "366630": [
+   "romance"
+  ],
+  "737791": [
+   "drama"
+  ],
+  "1394389": [
+   "small-town"
+  ],
+  "99914": [
+   "small-town"
+  ],
+  "300695": [
+   "drama"
+  ],
+  "422792": [
+   "fake-dating"
+  ],
+  "613335": [
+   "small-town"
+  ],
+  "880595": [
+   "cozy",
+   "small-town"
+  ],
+  "971511": [
+   "cozy",
+   "snowed-in"
+  ],
+  "1788827": [
+   "-wedding"
+  ],
+  "57493": [
+   "sequel"
+  ],
+  "63597": [
+   "drama"
+  ],
+  "1535456": [
+   "small-town"
+  ],
+  "26536": [
+   "faith"
+  ],
+  "239899": [
+   "sequel"
+  ],
+  "429743": [
+   "drama"
+  ],
+  "371830": [
+   "drama"
+  ],
+  "168090": [
+   "small-town"
+  ],
+  "44761": [
+   "history"
+  ],
+  "79007": [
+   "romance"
+  ],
+  "144903": [
+   "romance",
+   "santa"
   ]
  },
  "thanksgiving": {
@@ -3830,7 +3920,8 @@
     "where": "UPtv"
    },
    "source": "https://www.aol.com/articles/christmas-time-complete-2025-holiday-172500711.html",
-   "why": "A Royal Christmas Manor: premieres on UPtv 2025-11-09 per the network schedule (Dec 8 2026 network research, batch 4); TMDB had no network"
+   "why": "A Royal Christmas Manor: premieres on UPtv 2025-11-09 per the network schedule (Dec 8 2026 network research, batch 4); TMDB had no network | A Royal Christmas Manor: A Royal Christmas Manor TV-PG 2025 1h 24m Romance; Rating TV-PG (Dec 11 2026 audit, C-055; found by Gemini (deep check 01)) Source for this part: https://www.rottentomatoes.com/m/a_royal_christmas_manor",
+   "certification": "TV-PG"
   },
   "1474878": {
    "premiere": {
@@ -5236,6 +5327,280 @@
    "release": "theatrical",
    "source": "https://www.broadwayworld.com/article/Dick-Van-Dyke-and-Angela-Lansbury-Star-in-BUTTONS-A-NEW-MUSICAL-FILM-20181016",
    "why": "Buttons: first US release was a Fathom Events screening in 500+ theaters Dec 8 2018; Brent Dec 10 2026: one-night Fathom runs count as theatrical"
+  },
+  "5994": {
+   "premiere": {
+    "date": "2000-12-22",
+    "how": "theaters",
+    "where": null
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Family_Man",
+   "why": "The Family Man: theatrically released in the United States on December 22, 2000, by Universal Pictures (Dec 11 2026 audit, C-001; found by Claude (phase 1 sample))"
+  },
+  "1022964": {
+   "premiere": {
+    "date": "2023-12-01",
+    "how": "streaming",
+    "where": "Prime Video"
+   },
+   "source": "https://en.wikipedia.org/wiki/Candy_Cane_Lane_(film)",
+   "why": "Candy Cane Lane: released on December 1, 2023 by Amazon MGM Studios on their streaming service Prime Video (Dec 11 2026 audit, C-002; found by Claude (phase 1 sample))"
+  },
+  "9043": {
+   "premiere": {
+    "date": "2005-12-16",
+    "how": "theaters",
+    "where": null
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Family_Stone",
+   "why": "The Family Stone: released theatrically in the United States by 20th Century Fox on December 16, 2005 (Dec 11 2026 audit, C-006; found by Claude (phase 1 sample))"
+  },
+  "1602653": {
+   "premiere": {
+    "date": "2026-12-05",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "source": "https://www.hallmarkchannel.com/a-grand-biltmore-christmas",
+   "why": "A Grand Biltmore Christmas: Hallmark Channel page for the film lists showtimes Saturday December 5 8/7c, Dec 11, Dec 15, Dec 26 (Dec 11 2026 audit, C-007; found by Claude (phase 1 sample))"
+  },
+  "79218": {
+   "premiere": {
+    "date": "2011-11-24",
+    "how": "tv",
+    "where": "FOX"
+   },
+   "source": "https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas",
+   "why": "Ice Age: A Mammoth Christmas: premiered on November 24, 2011 on Fox in the United States (Dec 11 2026 audit, C-008; found by Claude (phase 1 sample))"
+  },
+  "79113": {
+   "premiere": {
+    "date": "2011-12-03",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Princess_for_Christmas",
+   "why": "A Princess for Christmas: Network Hallmark Channel; Release December 3, 2011; 2011 American television comedy drama film (Dec 11 2026 audit, C-009; found by Claude (phase 1 sample))"
+  },
+  "278818": {
+   "premiere": {
+    "date": "1996-12-02",
+    "how": "tv",
+    "where": "PBS"
+   },
+   "source": "https://en.wikipedia.org/wiki/Elmo_Saves_Christmas",
+   "why": "Sesame Street: Elmo Saves Christmas: television special which was released on PBS on December 2, 1996 (Dec 11 2026 audit, C-010; found by Claude (phase 1 sample))"
+  },
+  "49045": {
+   "premiere": {
+    "date": "1983-11-12",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "release": "tv",
+   "source": "https://en.wikipedia.org/wiki/List_of_The_Smurfs_%281981_TV_series%29_episodes",
+   "why": "The Smurfs: Baby's First Christmas: Baby's First Christmas ... OriginalAirDate 1983|11|12 (Smurfs TV series episode list) (Dec 11 2026 audit, C-014; found by ChatGPT (deep check 01), Gemini (deep check 01))"
+  },
+  "72853": {
+   "certification": "TV-PG",
+   "source": "https://www.rottentomatoes.com/m/a_carol_christmas",
+   "why": "A Carol Christmas: RT page for A Carol Christmas shows TV-PG (Dec 11 2026 audit, C-015; found by Gemini (deep check 01))"
+  },
+  "307115": {
+   "certification": "TV-G",
+   "source": "https://www.rottentomatoes.com/m/12_dog_days_till_christmas",
+   "why": "12 Dog Days Till Christmas: RT page for 12 Dog Days Till Christmas: Rating TV-G (Dec 11 2026 audit, C-020; found by Gemini (deep check 01))"
+  },
+  "366630": {
+   "premiere": {
+    "date": "2015-12-06",
+    "how": "tv",
+    "where": "Hallmark Channel"
+   },
+   "source": "https://www.hallmarkchannel.com/christmas/karen-kingsburys-the-bridge",
+   "why": "The Bridge: Karen Kingsbury's The Bridge Premieres Sunday, December 6 (Hallmark Channel, Countdown to Christmas 2015) (Dec 11 2026 audit, C-023; found by ChatGPT (deep check 01), Gemini (deep check 01))"
+  },
+  "832128": {
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/a-christmas-dance-reunion",
+   "why": "A Christmas Dance Reunion: Lifetime page shows 'tv-pg' for A Christmas Dance Reunion, 2021 (Dec 11 2026 audit, C-026; found by Gemini (deep check 01))"
+  },
+  "83394": {
+   "premiere": {
+    "date": "2001-12-16",
+    "how": "tv",
+    "where": "Showtime"
+   },
+   "source": "https://en.wikipedia.org/wiki/Off_Season_(2001_film)",
+   "why": "Off Season: The film premiered on Showtime on December 16, 2001; television film (Dec 11 2026 audit, C-030; found by Gemini (deep check 01))"
+  },
+  "757771": {
+   "premiere": {
+    "date": "2020-12-01",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://www.prnewswire.com/news-releases/vision-films-releases-enchanted-new-fairytale-christmas-with-a-crown-301169648.html",
+   "why": "Christmas with a Crown: DVD and VOD release of Christmas With A Crown on December 1, 2020 ... available in the US and Canada (Dec 11 2026 audit, C-038; found by ChatGPT (deep check 01), Gemini (deep check 01))"
+  },
+  "880595": {
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/christmas-movie-magic",
+   "why": "Christmas Movie Magic: tv-pg 2021 (Dec 11 2026 audit, C-040; found by Gemini (deep check 01))"
+  },
+  "114019": {
+   "certification": "TV-G",
+   "source": "https://tv.apple.com/us/movie/dot--spots-magical-christmas-adventure/umc.cmc.ph2xnzpkludcupk3p8bawoz0",
+   "why": "Dot & Spot's Magical Christmas Adventure: Released 1996 Run Time 22 min Rated TV-G (Dec 11 2026 audit, C-050; found by ChatGPT (deep check 01))"
+  },
+  "426484": {
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/heaven-sent",
+   "why": "Heaven Sent: tv-pg 2016 Drama, Romance, Fantasy, Holiday (Lifetime page for Heaven Sent) (Dec 11 2026 audit, C-051; found by Gemini (deep check 01))"
+  },
+  "431230": {
+   "premiere": {
+    "date": "1992-12-04",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "source": "https://en.wikipedia.org/wiki/Inspector_Gadget_Saves_Christmas",
+   "why": "Inspector Gadget Saves Christmas: aired on NBC on December 4, 1992 (differs: where, ours null vs NBC) (Dec 11 2026 audit, C-052; found by Gemini (deep check 01))"
+  },
+  "57854": {
+   "certification": "TV-PG",
+   "source": "https://www.rottentomatoes.com/m/the_christmas_blessing",
+   "why": "The Christmas Blessing: The Christmas Blessing RT page: contentRating TV-PG (2005-12-18, Neil Patrick Harris, Rebecca Gayheart) (Dec 11 2026 audit, C-056; found by Gemini (deep check 01))"
+  },
+  "308979": {
+   "certification": "TV-MA",
+   "source": "https://tv.apple.com/us/episode/chrimbus-special/umc.cmc.55jveae0q13s80awz5k4dwm9n?showId=umc.cmc.18vbsr85twsg1ane938wcmhuh",
+   "why": "Tim and Eric Awesome Show, Great Job! Chrimbus Special: Rated TV-MA (Apple TV page for Chrimbus Special, S5 E101, Dec 5, 2010) (Dec 11 2026 audit, C-058; found by Gemini (deep check 01))"
+  },
+  "428550": {
+   "certification": "TV-MA",
+   "source": "https://www.tvinsider.com/show/andy-richters-home-for-the-holidays/",
+   "why": "Andy Richter's Home for the Holidays: Page shows TVMA for the 2016 Seeso special (Dec 11 2026 audit, C-059; found by Gemini (deep check 01)) | Andy Richter's Home for the Holidays: Andy Richter's Home for the Holidays, Premiere, Tuesday, Dec. 20, Seeso; where it airs (Seeso) (Dec 11 2026 audit, C-060; found by ChatGPT (deep check 01)) Source for this part: https://www.tvinsider.com/106019/andy-richter-interview-home-for-holidays-conan/",
+   "premiere": {
+    "date": "2016-12-20",
+    "how": "streaming",
+    "where": "Seeso"
+   }
+  },
+  "881239": {
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/holiday-in-santa-fe",
+   "why": "Holiday in Santa Fe: tv-pg 2021 (Lifetime Holiday in Santa Fe page) (Dec 11 2026 audit, C-061; found by Gemini (deep check 01))"
+  },
+  "1017494": {
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/a-christmas-to-treasure",
+   "why": "A Christmas to Treasure: tv-pg 2022 (Lifetime A Christmas to Treasure page) (Dec 11 2026 audit, C-062; found by Gemini (deep check 01))"
+  },
+  "1128959": {
+   "certification": "TV-14",
+   "source": "https://tv.apple.com/us/movie/the-christmas-classic/umc.cmc.p2u13u7d1uj8hjum1e0895r7",
+   "why": "The Christmas Classic: Rated TV-14 (Dec 11 2026 audit, C-063; found by ChatGPT (deep check 01))"
+  },
+  "550028": {
+   "certification": "TV-G",
+   "source": "https://www.rottentomatoes.com/m/a_majestic_christmas",
+   "why": "A Majestic Christmas: Rotten Tomatoes A Majestic Christmas: Rating TV-G (Dec 11 2026 audit, C-065; found by Gemini (deep check 01))"
+  },
+  "566389": {
+   "certification": "PG",
+   "source": "https://www.rottentomatoes.com/m/a_stone_cold_christmas",
+   "why": "A Stone Cold Christmas: Rotten Tomatoes A Stone Cold Christmas 2018 PG, Rating PG (Dec 11 2026 audit, C-066; found by Gemini (deep check 01)) | A Stone Cold Christmas: Bounce ... will premiere ... A Stone Cold Christmas, on Sunday, November 25 at 9:00 p.m. ET (release dated Nov 14, 2018) (Dec 11 2026 audit, C-067; found by ChatGPT (deep check 01), Gemini (deep check 01)) Source for this part: https://www.prnewswire.com/news-releases/first-ever-bounce-original-movie-a-stone-cold-christmas-starring-demetria-mckinney-saints--sinners-to-premiere-sun-nov-25-at-900-pm-et-300750530.html",
+   "premiere": {
+    "date": "2018-11-25",
+    "how": "tv",
+    "where": "Bounce"
+   },
+   "release": "tv"
+  },
+  "1799521": {
+   "certification": "TV-PG",
+   "source": "https://www.mylifetime.com/movies/mending-hearts-for-christmas",
+   "why": "Mending Hearts for Christmas: Lifetime page for Mending Hearts for Christmas shows 'tv-pg' and 2026. (Dec 11 2026 audit, C-070; found by ChatGPT (deep check 01), Gemini (deep check 01))"
+  },
+  "26536": {
+   "premiere": {
+    "date": "1976-12-13",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "release": "tv",
+   "source": "https://en.wikipedia.org/wiki/The_Little_Drummer_Boy_%28TV_special%29",
+   "why": "The Little Drummer Boy: Book II: In 1976 ... The Little Drummer Boy, Book II ... premiered on December 13, 1976, on NBC (Dec 11 2026 audit, C-071; found by ChatGPT (deep check 01), Gemini (deep check 01))"
+  },
+  "51210": {
+   "premiere": {
+    "date": "2001-11-20",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Prancer_Returns",
+   "why": "Prancer Returns: Release date November 20, 2001; direct-to-video sequel; distributed USA Home Entertainment (VHS) (Dec 11 2026 audit, C-073; found by ChatGPT (deep check 01), Gemini (deep check 01))"
+  },
+  "149229": {
+   "certification": "TV-G",
+   "source": "https://www.rottentomatoes.com/m/the_christmas_heart",
+   "why": "The Christmas Heart: contentRating TV-G; Rating TV-G (Dec 11 2026 audit, C-075; found by ChatGPT (deep check 01))"
+  },
+  "423628": {
+   "release": "theatrical",
+   "source": "https://en.wikipedia.org/wiki/Believe_%282016_film%29",
+   "why": "Believe: It was released theatrically by Freestyle Releasing and Smith Global Media on December 2, 2016 (638 theaters) (Dec 11 2026 audit, C-085; found by ChatGPT (deep check 02))"
+  },
+  "27765": {
+   "release": "theatrical",
+   "source": "https://en.wikipedia.org/wiki/Where_God_Left_His_Shoes",
+   "why": "Where God Left His Shoes: limited release in the United States by IFC Films on December 12, 2008; premiered at Tribeca 2007 (Dec 11 2026 audit, C-088; found by ChatGPT (deep check 02))"
+  },
+  "44761": {
+   "premiere": {
+    "date": "2002-12-15",
+    "how": "tv",
+    "where": "CBS"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Man_Who_Saved_Christmas",
+   "why": "The Man Who Saved Christmas: First broadcast on CBS television in 2002 (December 15, 2002) (Dec 11 2026 audit, C-089; found by ChatGPT (deep check 02))"
+  },
+  "79007": {
+   "premiere": {
+    "date": "2011-12-01",
+    "how": "video",
+    "where": null
+   },
+   "release": "video",
+   "source": "https://en.wikipedia.org/wiki/Cinnamon_%282011_film%29",
+   "why": "My Dog's Christmas Miracle: released only on video (Dec 11 2026 audit, C-091; found by ChatGPT (deep check 02))"
+  },
+  "137231": {
+   "premiere": {
+    "date": "1986-12-05",
+    "how": "tv",
+    "where": "HBO"
+   },
+   "release": "tv",
+   "source": "https://en.wikipedia.org/wiki/Babar_%28TV_series%29",
+   "why": "Babar and Father Christmas: It first aired on HBO in the United States on December 5, 1986 (Dec 11 2026 audit, C-093; found by ChatGPT (deep check 02))"
+  },
+  "48873": {
+   "premiere": {
+    "date": "1993-12-18",
+    "how": "tv",
+    "where": "ABC"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Flintstone_Family_Christmas",
+   "why": "Flintstone Family Christmas: aired on ABC on December 18, 1993 (Dec 11 2026 audit, C-096; found by ChatGPT (deep check 02))"
+  },
+  "58372": {
+   "release": "theatrical",
+   "source": "https://en.wikipedia.org/wiki/Reckless_(1995_film)",
+   "why": "Reckless: premiered at Toronto festival Sept 13, 1995, before being released theatrically in the United States on November 17, 1995 (Dec 11 2026 audit, C-097; found by Claude (phase 1 sample))"
   }
  },
  "aliases": {
