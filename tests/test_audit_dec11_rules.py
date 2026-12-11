@@ -14,7 +14,7 @@ from pathlib import Path
 from unittest import mock
 
 from npp import catalog, info_pages, pipeline, quiz, score, seasons, site, tags
-from tests.helpers import fixture
+from tests.helpers import drift_tolerant, fixture
 from tools import refresh_nudge
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -123,7 +123,11 @@ class PremiereFollowsRelease(unittest.TestCase):
         self.assertEqual((old["release"], old["premiere"]), ("theatrical", {"date": "1999-12-10", "how": "theaters", "where": None}))
 
 
+@drift_tolerant
 class PremiereFollowsReleaseInTheCatalog(unittest.TestCase):
+    """The rule on the real catalog. A per-movie data check: it fails in PR CI, and only warns during a refresh
+    (one odd new TMDB entry must not stop the day's data). Each test makes one assertion so the warning works."""
+
     @classmethod
     def setUpClass(cls):
         path = ROOT / "data" / "movies.json"
@@ -135,24 +139,24 @@ class PremiereFollowsReleaseInTheCatalog(unittest.TestCase):
 
     def test_no_published_movie_says_two_things_about_how_it_premiered(self):
         pinned = {k for k, v in self.cur["facts"].items() if isinstance(v, dict) and "premiere" in v}
+        odd = []
         for r in self.records:
             p = r.get("premiere") or {}
             if not r.get("featured") or not p.get("how") or str(r["tmdb_id"]) in pinned:
                 continue
             want = {"theatrical": "theaters"}.get(r["release"], r["release"])
-            if p["how"] == want:
-                continue
-            with self.subTest(r["title"]):
-                # the only disagreements left are the ones the rule leaves alone on purpose
-                self.assertTrue(p["how"] == "video"                                   # a disc date
-                                or (p["how"] == "streaming" and (r["release"] is None   # a late digital re-release
-                                                                 or p.get("where"))),   # or a named streaming service
-                                (p, r["release"]))
+            # the only disagreements left are the ones the rule leaves alone on purpose
+            if not (p["how"] == want
+                    or p["how"] == "video"                                   # a disc date
+                    or (p["how"] == "streaming" and (r["release"] is None    # a late digital re-release
+                                                     or p.get("where")))):   # or a named streaming service
+                odd.append(f"{r['title']} ({r.get('year')}): premiered {p['how']}, release {r['release']}")
+        self.assertEqual(odd, [])
 
     def test_no_tv_special_is_in_theaters(self):
-        for r in self.records:
-            if r.get("featured") and seasons.in_theaters(r, date(2026, 12, 11)):
-                self.assertEqual(r["release"], "theatrical", r["title"])
+        odd = [r["title"] for r in self.records
+               if r.get("featured") and seasons.in_theaters(r, date(2026, 12, 11)) and r["release"] != "theatrical"]
+        self.assertEqual(odd, [])
 
 
 class WideOverLimited(unittest.TestCase):
