@@ -1,0 +1,157 @@
+rank,tmdb_id,title,year,change,proposed_by,n_ais,status,note
+1004,570556,Buttons,2018,+musical,ChatGPT; Gemini,2,applied,
+1004,570556,Buttons,2018,+theatrical,ChatGPT; Gemini,2,applied,Brent's Dec 10 answer
+1004,570556,Buttons,2018,release,ChatGPT; Gemini,2,applied,Brent's Dec 10 answer
+1005,639409,Time for You to Come Home for Christmas,2019,+sequel,Gemini,1,applied,Brent's Dec 10 answer
+1007,1298476,Operation Nutcracker,2024,release,ChatGPT; Gemini,2,held,💜 Hallmark+ premiere: the site's rule files every Hallmark movie as TV; streaming would need a code change
+1008,1800082,A Richer Christmas,2026,+black-leads,Gemini,1,held,Source is a YouTube trailer; 2026 cast not verified
+1012,367536,A Gift Wrapped Christmas,2015,+romance,ChatGPT; Gemini,2,held,Both AIs said medium and TMDB doesn't list Romance
+1014,413990,Pottersville,2017,+theatrical,ChatGPT; Claude; Gemini,3,applied,
+1014,413990,Pottersville,2017,+small-town,Claude,1,applied,
+1014,413990,Pottersville,2017,release,ChatGPT; Claude; Gemini,3,applied,
+1016,548558,Dolly Parton... Christmas at Home,1990,-santa,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1026,81307,The Christmas Secret,2000,+santa,Claude,1,applied,
+1026,81307,The Christmas Secret,2000,-kids,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1031,313093,The Christmas Switch,2014,-kids,Gemini,1,rejected,"Reason describes a different movie; TMDB says Santa body-swaps, a family/kids film"
+1033,654580,A Family Reunion Christmas,2019,+black-leads,Claude; Gemini,2,applied,
+1033,654580,A Family Reunion Christmas,2019,release,Claude; Gemini,2,applied,
+1035,1035932,A Miracle Before Christmas,2022,+black-leads,ChatGPT; Gemini,2,applied,
+1046,1026561,Reindeer in Here,2022,-snowed-in,ChatGPT; Claude; Gemini,3,applied,
+1046,1026561,Reindeer in Here,2022,release,ChatGPT; Claude; Gemini,3,applied,
+1053,210071,Mr. Willowby's Christmas Tree,1995,+musical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1059,652776,A Christmas Princess,2019,+black-leads,ChatGPT; Gemini,2,applied,
+1060,656995,The Heist Before Christmas,2023,+crime,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1076,878670,Christmas in the Wilds,2021,+sequel,ChatGPT,1,applied,
+1078,1127953,Reporting for Christmas,2023,+latino-leads,Gemini,1,rejected,Source is a list of Mexican Americans; the named actress isn't confirmed in the film
+1083,79579,An Elf's Story,2011,release,Gemini,1,held,"Single-source release fix, not verified yet"
+1084,116265,Second Star to the Left,2001,+dogs,ChatGPT; Gemini,2,applied,
+1084,116265,Second Star to the Left,2001,-international,ChatGPT; Gemini,2,applied,
+1086,145132,A Heartland Christmas,2010,+hallmark,ChatGPT,1,rejected,"Heartland airs on UPtv in the US, not Hallmark"
+1089,220980,Christmas Comes Home to Canaan,2011,+sequel,ChatGPT; Claude; Gemini,3,applied,
+1091,372449,Bob's Broken Sleigh,2015,release,Gemini,1,held,"Single-source release fix, not verified yet"
+1096,495151,Doctor Who: Twice Upon a Time,2017,release,Gemini,1,applied,
+1099,737764,A Christmas Tree Grows in Colorado,2020,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1100,746049,Time for Us to Come Home for Christmas,2020,+sequel,Gemini,1,applied,Brent's Dec 10 answer
+1104,983224,Campfire Christmas,2022,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1110,142303,Switchmas,2012,+kids,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1110,142303,Switchmas,2012,release,Gemini,1,held,"Single-source release fix, not verified yet"
+1114,525020,Christmas Harmony,2018,+romance,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1115,552011,Jingle Belle,2018,+black-leads,ChatGPT; Gemini,2,applied,
+1116,626276,Christmas Reservations,2019,+latino-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1124,1547913,A Keller Christmas Vacation,2025,+romance,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1125,1547920,The Snow Must Go On,2025,+black-leads,Gemini,1,held,Heritage claim not verified
+1125,1547920,The Snow Must Go On,2025,+latino-leads,Gemini,1,held,Heritage claim not verified
+1131,306449,How Murray Saved Christmas,2014,+musical,ChatGPT; Gemini,2,applied,
+1131,306449,How Murray Saved Christmas,2014,release,Gemini,1,applied,
+1138,26312,Buster & Chauncey's Silent Night,1998,+musical,ChatGPT; Gemini,2,applied,
+1138,26312,Buster & Chauncey's Silent Night,1998,release,Gemini,1,held,"Single-source release fix, not verified yet"
+1140,249033,A Country Christmas,2013,+kids,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1140,249033,A Country Christmas,2013,release,Gemini,1,held,"Single-source release fix, not verified yet"
+1143,478157,Nativity Rocks!,2018,+musical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1150,1003487,Single and Ready to Jingle,2022,-carol,Gemini,1,applied,
+1155,87313,Love's Christmas Journey,2011,+sequel,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1158,365762,Angels in the Snow,2015,+snowed-in,Gemini,1,applied,
+1160,551603,My Christmas Inn,2018,+black-leads,ChatGPT; Gemini,2,applied,
+1161,631705,Christmas Jars,2019,+theatrical,Gemini,1,applied,Brent's Dec 10 answer
+1161,631705,Christmas Jars,2019,release,Gemini,1,applied,Brent's Dec 10 answer
+1175,559176,A Legendary Christmas with John & Chrissy,2018,+black-leads,Claude,1,applied,Brent's Dec 10 answer
+1179,881087,My Favorite Christmas Melody,2021,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1181,1185776,Glisten and the Merry Mission,2023,+theatrical,ChatGPT; Gemini,2,applied,
+1181,1185776,Glisten and the Merry Mission,2023,release,ChatGPT; Gemini,2,applied,
+1182,1189733,Holiday in the Vineyards,2023,+latino-leads,ChatGPT; Gemini,2,applied,
+1182,1189733,Holiday in the Vineyards,2023,+comedy,ChatGPT,1,held,Only one AI proposed it and it isn't verified yet
+1183,1201640,How the Gringo Stole Christmas,2023,+theatrical,ChatGPT; Gemini,2,applied,
+1183,1201640,How the Gringo Stole Christmas,2023,release,ChatGPT; Gemini,2,applied,
+1187,125878,The Town Santa Forgot,1993,release,Gemini,1,applied,
+1193,474978,Enchanted Christmas,2017,+latino-leads,ChatGPT; Gemini,2,applied,
+1194,631402,A Christmas Miracle,2019,+black-leads,ChatGPT; Gemini,2,applied,
+1195,737777,Deliver by Christmas,2020,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1196,866660,A Christmas Treasure,2021,+black-leads,ChatGPT; Gemini,2,applied,
+1210,402883,How to Marry a Billionaire: A Christmas Tale,2000,+black-leads,Gemini,1,held,"Three-man ensemble; one co-lead, not verified"
+1210,402883,How to Marry a Billionaire: A Christmas Tale,2000,+romance,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1211,423516,Pettson and Findus: The Best Christmas Ever,2016,+sequel,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1212,423891,Sound of Christmas,2016,+romance,ChatGPT; Gemini,2,applied,
+1229,421629,"Love Always, Santa",2016,-santa,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1239,764316,Dashing in December,2020,-date-night,ChatGPT; Claude; Gemini,3,applied,
+1239,764316,Dashing in December,2020,+latino-leads,ChatGPT; Gemini,2,applied,
+1242,890116,Merry Christmas,2024,+theatrical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1242,890116,Merry Christmas,2024,release,Gemini,1,held,"Single-source release fix, not verified yet"
+1248,1517824,Christmas Everyday,2025,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1253,236417,A Golden Christmas 3,2012,-carol,ChatGPT; Gemini,2,applied,
+1258,866669,Sister Swap: Christmas in the City,2021,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1258,866669,Sister Swap: Christmas in the City,2021,+sequel,Gemini,1,applied,Brent's Dec 10 answer
+1261,1028538,Five More Minutes: Moments Like These,2022,+sequel,Gemini,1,applied,Brent's Dec 10 answer
+1268,240357,Dear Secret Santa,2013,+black-leads,Claude; Gemini,2,applied,
+1269,306685,Christmas Eve on Sesame Street,1978,+musical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1270,550096,The Truth About Christmas,2018,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1280,1180706,Friends & Family Christmas,2023,+latino-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1298,145327,Undercover Christmas,2003,+romance,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1300,235494,A Country Christmas Story,2013,+black-leads,ChatGPT; Gemini,2,applied,
+1303,421633,Hearts of Christmas,2016,+romance,ChatGPT; Gemini,2,applied,
+1304,428119,The Rooftop Christmas Tree,2016,+true-story,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1308,1180651,Under the Christmas Sky,2023,+black-leads,Gemini,1,held,Heritage claim not verified
+1309,1585709,The Boulet Brothers' Holiday of Horrors,2025,release,Gemini,1,applied,
+1310,13699,The Happy Elf,2005,+santa,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1310,13699,The Happy Elf,2005,release,Gemini,1,applied,
+1314,227655,So This Is Christmas,2013,release,Gemini,1,held,"Single-source release fix, not verified yet"
+1316,299591,The Christmas Parade,2014,+romance,ChatGPT; Gemini,2,applied,
+1321,1037372,Christmas in the Caribbean,2022,+theatrical,ChatGPT,1,held,Only one AI proposed it and it isn't verified yet
+1321,1037372,Christmas in the Caribbean,2022,release,ChatGPT,1,held,"Single-source release fix, not verified yet"
+1327,42443,Christmas Vacation '90,1990,-theatrical,Gemini,1,applied,
+1327,42443,Christmas Vacation '90,1990,release,Gemini,1,applied,
+1329,367537,The Christmas Gift,2015,+black-leads,Gemini,1,held,"Cast listings put Rick Fox, not Sterling Sulieman, second; romantic lead not confirmed"
+1330,428058,A Puppy for Christmas,2016,+romance,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1331,431763,A Special Sesame Street Christmas,1978,+musical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1332,653765,A Nasty Piece of Work,2019,+horror,ChatGPT,1,applied,Claude's call when Brent asked: TMDB lists Horror; Into the Dark is a Blumhouse horror series
+1332,653765,A Nasty Piece of Work,2019,-thriller,ChatGPT,1,applied,Claude's call when Brent asked: TMDB lists Horror; Into the Dark is a Blumhouse horror series
+1335,879111,Dancing Through the Snow,2021,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1342,52925,Recipe for a Perfect Christmas,2005,+latino-leads,Gemini,1,rejected,Bobby Cannavale plays the mother's love interest; Carly Pope leads
+1343,72858,Will You Merry Me?,2008,+romance,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1345,149032,The Mistle-Tones,2012,+musical,ChatGPT; Claude; Gemini,3,applied,
+1345,149032,The Mistle-Tones,2012,+black-leads,ChatGPT; Claude; Gemini,3,applied,
+1349,366242,Christmas in the Smokies,2015,+romance,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1351,369055,The Christmas Note,2015,+latino-leads,Gemini,1,held,Heritage claim not verified
+1356,1027431,Christmas Bedtime Stories,2022,+tearjerker,ChatGPT,1,held,Only one AI proposed it and it isn't verified yet
+1357,1028223,Inventing the Christmas Prince,2022,+black-leads,ChatGPT; Gemini,2,applied,
+1357,1028223,Inventing the Christmas Prince,2022,-royal,ChatGPT; Gemini,2,applied,
+1362,74352,The Night Before the Night Before Christmas,2010,+black-leads,Gemini,1,held,💜 Definition: biracial lead (Jennifer Beals); not verified she leads
+1362,74352,The Night Before the Night Before Christmas,2010,-kids,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1365,413817,The Rapsittie Street Kids: Believe in Santa,2002,+musical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1369,1361154,Christmas On Call,2024,+black-leads,ChatGPT; Gemini,2,applied,
+1378,169510,The Christmas Pageant,2011,+romance,ChatGPT; Gemini,2,applied,
+1381,332325,Good King Wenceslas,1994,-romance,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1381,332325,Good King Wenceslas,1994,-royal,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1386,903954,Beebo Saves Christmas,2021,+musical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1387,1157181,12 Dares of Christmas,2023,+latino-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1388,1191560,How to Ruin the Holidays,2023,release,Gemini,1,held,"Single-source release fix, not verified yet"
+1390,1791250,Baby Shark Christmas Special: The Santa Contest,2026,+musical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1392,245934,A Christmas Carol,2000,+time-loop,ChatGPT,1,applied,
+1417,879227,An Ice Wine Christmas,2021,+latino-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1425,28275,Jingle Bells,1999,+musical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1425,28275,Jingle Bells,1999,release,Gemini,1,held,"Single-source release fix, not verified yet"
+1426,79818,A Christmas Memory,1997,+hallmark,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1427,79987,Christmas Lodge,2011,+faith,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1433,550033,A Gingerbread Romance,2018,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1438,874238,The Santa Stakeout,2021,+black-leads,Claude; Gemini,2,applied,
+1438,874238,The Santa Stakeout,2021,+fake-dating,Gemini,1,applied,
+1438,874238,The Santa Stakeout,2021,+santa,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1441,1034130,Christmas Party Crashers,2022,+black-leads,ChatGPT; Gemini,2,applied,
+1442,1037099,All I Didn't Want for Christmas,2022,+black-leads,ChatGPT; Gemini,2,applied,
+1443,1180746,Christmas with a Kiss,2023,+black-leads,ChatGPT; Gemini,2,applied,
+1444,1237082,31 Minutes: One Hot Christmas,2025,+musical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1451,149762,A Chance of Snow,1998,+romance,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1455,488969,Miss Me This Christmas,2017,+romance,ChatGPT; Gemini,2,applied,
+1456,746467,USS Christmas,2020,-date-night,ChatGPT; Claude; Gemini,3,applied,
+1457,1028549,The Gift of Peace,2022,+faith,ChatGPT,1,applied,
+1461,1549609,Exes of Christmas Past,2025,+date-night,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1461,1549609,Exes of Christmas Past,2025,release,Gemini,1,held,"Single-source release fix, not verified yet"
+1464,245840,Christmas on Division Street,1991,+true-story,Gemini,1,applied,
+1465,626282,A Very Vintage Christmas,2019,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1467,746042,The Christmas House,2020,+latino-leads,Gemini,1,held,"Ana Ayora is the partner in one of two romances, not clearly a lead"
+1468,879229,A Picture Perfect Holiday,2021,+black-leads,ChatGPT; Gemini,2,applied,
+1472,1359241,Unwrapping Christmas: Tina's Miracle,2024,release,ChatGPT,1,held,💜 Same Hallmark+ question as Operation Nutcracker
+1476,149187,Ms. Scrooge,1997,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1479,307172,Santa Hunters,2014,+black-leads,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1488,653881,Spookley and the Christmas Kittens,2019,+musical,Gemini,1,held,Only one AI proposed it and it isn't verified yet
+1021,1046852,Mariah Carey: Merry Christmas to All!,2022,+black-leads,Claude,1,applied,Brent's Dec 10 answer (a concert host counts as the lead)
+1431,374211,Mariah Carey's Merriest Christmas,2015,+black-leads,Claude,1,applied,Brent's Dec 10 answer (a concert host counts as the lead)
