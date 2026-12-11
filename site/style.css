@@ -428,10 +428,10 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 .muted a,.prose a,.foot a{text-underline-offset:3px}
 ::selection{background:var(--gold);color:#3A2600}
 
-/* embroidery: headings are satin-stitched. Emoji inside a heading are wrapped in .emo (layout.page) so they keep their colors */
-:where(main:not(.match)) :is(h1,h2){color:var(--thread-a)}
+/* embroidery: headings are satin-stitched. Emoji inside a heading are wrapped in .emo (layout.page) so they keep their colors; /me sets its heading by script, so it stays plain */
+:where(main:not(.match,.me)) :is(h1,h2){color:var(--thread-a)}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
-  :where(main:not(.match)) :is(h1,h2){background:repeating-linear-gradient(98deg,var(--thread-a) 0 1.3px,var(--thread-b) 1.3px 2.7px);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 var(--thread-edge)) drop-shadow(0 3px 3px rgba(0,0,0,.3))}
+  :where(main:not(.match,.me)) :is(h1,h2){background:repeating-linear-gradient(98deg,var(--thread-a) 0 1.3px,var(--thread-b) 1.3px 2.7px);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 var(--thread-edge)) drop-shadow(0 3px 3px rgba(0,0,0,.3))}
   :where(main) :is(h1,h2) .emo{-webkit-text-fill-color:initial}
 }
 @media(forced-colors:active){:where(main) :is(h1,h2){background:none;-webkit-text-fill-color:currentColor;filter:none}}
