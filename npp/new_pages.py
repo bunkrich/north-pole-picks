@@ -76,7 +76,7 @@ def new_page(movies: list[dict], today: date, archive: list[int], moves: list[di
     empty = "" if upcoming or out else f'<section class="wrap"><p class="muted">No {season} Christmas movies announced yet. Check back soon.</p></section>'
     total = len(upcoming) + len(out)
     body = f"""<main>
-<section class="hero wrap">
+<section class="hero wrap t-gift">
   <h1>🆕 New Christmas movies {season}</h1>
   <p>Every new Christmas movie this season, from Hallmark, Lifetime and Netflix to theaters: {total} so far,
   {len(upcoming)} still to come. Each one shows when it premieres and where to stream it.</p>
@@ -98,7 +98,7 @@ def season_page(movies: list[dict], season: int, current: int, archive: list[int
     ranked = seasons.best_of(movies, season)
     grid = "".join(card(m, "open-new-archive") for m in ranked)
     body = f"""<main>
-<section class="hero wrap">
+<section class="hero wrap t-gift">
   <h1>Best new Christmas movies of {season}</h1>
   <p>All {len(ranked)} Christmas movies that premiered in {season}, ranked by Picks Score. Movies that say <b>{UNSCORED_LABEL}</b>
   don't have enough ratings for a Picks Score yet, so they're listed after the rest.</p>

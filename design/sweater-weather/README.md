@@ -1,8 +1,8 @@
 # Sweater Weather (design prototype source)
 
-A design exploration for North Pole Picks from Dec 11, 2026: the site as a box of Christmas fabrics with 3D clay toys on top. **This is not the live site and nothing here is used by the build.** `npp/`, `site/` and Netlify do not read this folder.
+The design source for North Pole Picks' "Sweater Weather" look (Dec 11, 2026): the site as a box of Christmas fabrics with 3D clay toys on top. This folder is the workshop: the standalone prototype, the code that draws the fabrics and the 3D models the toys are rendered from. **Nothing here is read by the build.** `npp/`, `site/` and Netlify do not read this folder.
 
-Status: exploration only. Brent liked the direction; no decision has been made to build it for real.
+Status: Brent chose this direction on Dec 11, 2026. The real site's version lives in `site/style.css` (which carries the fabric tiles), `site/toys/` (copies of `obj/*.webp`) and `site/fonts/`. If you re-render a toy or redraw a fabric here, copy the result over by hand.
 
 ## What is here
 
@@ -41,4 +41,5 @@ node rm.js             # reduced motion, should report 0 running animations
 - Never tested on a real iPhone. The hero ripple (an animated SVG filter) is the part most likely to be heavy there.
 - Never tested with real posters; the prototype falls back to fabric title plates.
 - Color contrast, screen readers and Lighthouse are not measured.
-- The prototype puts the Picks Score on cards. The live site shows the TMDB star rating on cards (decided Dec 7, 2026). That is an open question, not a decision.
+- The prototype puts the Picks Score on cards. The real site keeps the TMDB star rating on cards (decided Dec 7, 2026, confirmed Dec 11); the prototype was not changed to match.
+- The prototype's extras that the real site does not have yet: the three sweater colors, the "Let it snow" switch, "Unwrap a pick", the Wrapped advent page and the cloth ripple on card hover.

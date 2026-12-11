@@ -260,7 +260,7 @@ def holiday_pages(movies: list[dict], by_id: dict[str, dict], out: Path, updated
         d = out / key
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(browse_page(
-            ms, path=h.path, hero=hero, footer=footer, data_src=f"{h.path}movies.json", noun=f"{h.label} movies",
+            ms, path=h.path, hero=hero, hero_cls=f"h-{key}", footer=footer, data_src=f"{h.path}movies.json", noun=f"{h.label} movies",
             title=f"{h.label} Movies: Where to Stream Every One · North Pole Picks",
             desc=f"All {len(ms)} {h.label} movies with where to stream each one in the US. Search and filter by service, mood and more.",
             list_name=f"{h.label} movies"))

@@ -190,7 +190,7 @@ asking.</p>
 def games_page(movies: list[dict]) -> str:
     grid = "".join(card(m, "open-game") for m in movies)
     body = f"""<main class="wrap">
-<section class="hero"><h1>🍻 Christmas movie drinking games</h1>
+<section class="hero t-popcorn"><h1>🍻 Christmas movie drinking games</h1>
 <p>A simple set of rules for {len(movies)} Christmas favorites. Pick a movie, pour something festive, and play along.
 {GAME_NOTE}</p></section>
 <div class="grid">{grid}</div>

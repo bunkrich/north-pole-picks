@@ -1,0 +1,59 @@
+"""The Sweater Weather design (site/style.css, site/toys, site/fonts): every picture and font the stylesheet or the
+pages point at is really in site/, and headings keep their emoji."""
+import re
+import unittest
+from pathlib import Path
+
+from npp import home, layout, list_pages
+
+ROOT = Path(__file__).resolve().parents[1]
+CSS = (ROOT / "site" / "style.css").read_text()
+
+
+class DesignFilesTest(unittest.TestCase):
+    def test_every_file_the_stylesheet_names_exists(self):
+        urls = set(re.findall(r"url\((/[^)\"']+)\)", CSS))
+        self.assertTrue(any(u.startswith("/toys/") for u in urls) and any(u.startswith("/fonts/") for u in urls))
+        for u in urls:
+            self.assertTrue((ROOT / "site" / u.lstrip("/")).is_file(), u)
+
+    def test_every_font_has_its_license_beside_it(self):
+        for f in ("fredoka", "outfit", "grandhotel"):
+            self.assertTrue((ROOT / "site" / "fonts" / f"{f}.woff2").is_file())
+            self.assertIn("SIL Open Font License", (ROOT / "site" / "fonts" / f"OFL-{f}.txt").read_text())
+
+    def test_toys_used_in_pages_have_a_class_in_the_stylesheet(self):
+        toys = {toy for _v, _label, toy, _fab in list_pages.FEATURED} | set(list_pages.LIST_TOYS.values()) | {"tv", "medal", "reel"}
+        toys |= set(re.findall(r"o3 o-(\w+)", home.HERO_TOYS))
+        for toy in toys:
+            self.assertIn(f".o-{toy}{{", CSS)
+            self.assertIn(f".t-{toy}{{", CSS)
+        for _v, _label, _toy, fab in list_pages.FEATURED:
+            self.assertIn(f".{fab}{{", CSS)
+
+    def test_one_look_for_every_device_and_motion_can_be_turned_off(self):
+        self.assertNotIn("prefers-color-scheme", CSS)
+        # every animation sits inside a block that only applies when the device has not asked for reduced motion
+        blocks = CSS.split("prefers-reduced-motion:no-preference")
+        self.assertGreater(len(blocks), 1)
+        self.assertFalse("animation:" in blocks[0], "an animation runs outside a reduced-motion check")
+        for later in blocks[1:]:
+            inside, _, after = later.partition("\n}\n") if later.startswith("){\n") else later.partition("}}")
+            self.assertFalse("animation:" in after, "an animation runs outside a reduced-motion check")
+
+
+class HeadingEmojiTest(unittest.TestCase):
+    def test_emoji_in_headings_are_wrapped_and_text_is_untouched(self):
+        html = layout.emoji_safe_headings('<main><h1>🍻 Games</h1><h2><a href="/new/">🆕 New for 2026</a></h2>'
+                                          '<h3>🎄 not a heading we stitch</h3><p>🎄 Top pick</p></main>')
+        self.assertIn('<h1><span class="emo">🍻</span> Games</h1>', html)
+        self.assertIn('<h2><a href="/new/"><span class="emo">🆕</span> New for 2026</a></h2>', html)
+        self.assertIn("<h3>🎄 not a heading we stitch</h3><p>🎄 Top pick</p>", html)
+
+    def test_a_heading_without_emoji_is_left_alone(self):
+        html = "<h1>Elf &amp; friends: 100% ★ fun</h1>"
+        self.assertEqual(layout.emoji_safe_headings(html).replace('<span class="emo">★</span>', "★"), html)
+
+
+if __name__ == "__main__":
+    unittest.main()
