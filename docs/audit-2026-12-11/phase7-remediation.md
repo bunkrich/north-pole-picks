@@ -13,7 +13,7 @@ Nothing below has been merged or deployed. Items marked **Brent** need a decisio
 | 1 | Add the 5 missing 2026 premieres (F-23): A Very Merry Detour (Lifetime, Dec 12), An Inseparable Christmas (Lifetime, Dec 12), Letters From Christmas Past (Lifetime, Dec 13), A Christmas Rescue (Great American Family, Nov 28), Another Disaster Holiday (Netflix, sources say Dec 11 or Dec 18) | Three air this weekend and a visitor searching for them finds nothing | **Brent**: OK to add. Then a session with TMDB access looks up the ids and adds them to `include` | Small |
 | 2 | Merge this audit's fix PR, then run **Refresh data** once by hand | 78 corrections on 63 movies, 7 in the top 300. They only show after a refresh | **Brent**: OK to merge | Small |
 | 3 | Decide the 14 corrections marked `needs Brent` (list in section 4) | 2 are in the top 100 and one is a 2026 premiere (Mickey's Home Alone) | **Brent** | Small |
-| 4 | Make the daily refresh start (F-02): a second trigger that does not rely on GitHub's schedule, and an alert when no run starts in 24 hours (F-14) | In December the where-to-watch data and new premieres go stale each day a run is missed. Only hand-started refreshes have run on the new repo | **Brent**: OK to build | Medium |
+| 4 | Make the daily refresh start (F-02): a second trigger that does not rely on GitHub's schedule, and an alert when no run starts in 24 hours (F-14) | In December the where-to-watch data and new premieres go stale each day a run is missed. Only hand-started refreshes have run on the new repo; re-checked at 15:01 UTC on Dec 11, today's 09:23 UTC slot passed with no run | **Brent**: OK to build | Medium |
 | 5 | Delete the 6 `fetched-data` artifacts (F-01) | They hold licensed data and can be downloaded until they expire on Dec 16 | **Brent**: OK to delete | Tiny |
 | 6 | Decide on the licensed files in this public repo's git history (F-01): rewrite history, or accept and note it | Licensing. The files are gone from the current tree but 8 old commits still hold them | **Brent** | Medium |
 
@@ -59,6 +59,17 @@ A smaller step that could go first: add only the 33 missing Hallmark premieres f
 | C-098 | 31 Minutes: One Hot Christmas, Making Of | Exclude: a making-of | Inclusion is Brent's call (R9) |
 
 One conflict stays open: C-046 Bratz Babyz Save Christmas (two Wikipedia pages give Nov 4 and Nov 5, 2008).
+
+### Late leads (after the blind check; read against the source, not applied)
+
+A note added to the audit task in Brent HQ on Dec 11 ("Kim live QA") named two of this season's premieres. Both
+were opened and read on Dec 11. Neither is in `proposed-corrections.json` or in the PR: they arrived after the
+blind check, so they wait for Brent's word.
+
+| Movie | TMDB id | What the network's own page says | What would change | Why it waits |
+|---|---|---|---|---|
+| Snow Globe Town (2026) | 1773035 | [Hallmark Channel](https://www.hallmarkchannel.com/snow-globe-town): premieres Saturday December 12, 8/7c, a Hallmark Channel original; on Hallmark+ the next day | Add the missing network, Hallmark Channel. Date and "TV" already match. Same kind of fix as C-007 | Brent's OK to add it to the PR |
+| Christmas by the Spoonful (2026) | 1682440 | [Great American Media](https://www.greatamericanfamily.com/2026/): world premiere streaming Friday December 4 on Great American Pure Flix; on Great American Family Sunday December 6 | Nothing yet. We show the Dec 6 TV premiere | The open rule question: which date counts when streaming comes a few days before TV |
 
 ## 5. Holes that remain, by field and rank band
 

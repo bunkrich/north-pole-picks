@@ -59,6 +59,10 @@ from Dec 8 to Dec 11 show no curated value reverting. The built site holds exact
 - **Affected.** Every day since Dec 8. The data is only fresh when a person or an AI session starts the workflow.
 - **Proposed correction.** Add a second trigger that does not depend on GitHub's scheduler (a scheduled job that
   calls the workflow's dispatch API each morning), and keep the cron as a backup.
+- **Re-checked 15:01 UTC, Dec 11.** The "Refresh data" slot at 09:23 UTC passed with no run; its last 8 runs are
+  all manual. "Refresh TV airings" has now run on schedule twice (03:49 and 09:27 UTC); its slots are 10:41 and
+  18:47 UTC, so each run started at least 9 hours after its slot, one at least 14 hours. So GitHub is running this
+  repo's schedules, but many hours late, and the refresh's has not come at all.
 - **Confidence.** High on the evidence, low on the cause.
 - **Stop it recurring.** Set the Healthchecks check to expect a ping every 24 hours, so a refresh that never starts
   raises the alarm. Today the ping only happens when a run starts, so a missing run is silent unless that period is set.
