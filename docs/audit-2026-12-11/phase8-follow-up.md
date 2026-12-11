@@ -171,19 +171,51 @@ Brent, in chat: "merge and remove what you need to".
 | One last change before merging | The R1 check on the real catalog (`PremiereFollowsReleaseInTheCatalog`) now only warns during a refresh, like every other per-movie data check (Brent's Dec 9 safety-net rule). As first written it could have stopped a day's refresh over one odd new TMDB entry |
 | Delete the six `fetched-data` artifacts (F-01) | Deleted. Nine artifacts remain (run logs and TV schedule dumps); the audit did not flag those |
 | Live site | Checked right after the deploy: the home page, On TV, New and the matcher load; Mickey's Home Alone shows "Not enough ratings yet"; Elf still shows its Picks Score |
-| Refresh data | **Not run yet when this was written.** Until it runs, the corrections, R1, R6 and the three premieres are not on the site |
+| Refresh data | Run once at 16:48 UTC with Brent's go-ahead (results below) |
 | Licensed files in git history (F-01) | **Not touched.** "Remove" was read as the six artifacts named in the question. Rewriting history cannot be undone and needs its own clear OK |
 
-In the first refresh's run log, look for: `picked_titles_waiting` (premieres TMDB does not have yet),
-`premiere_wide_over_limited` (how many premieres R6 moved) and `data_drift` (a per-movie check that warned).
+### The first refresh with the new rules (Dec 11, 16:48 to 16:57 UTC)
+
+Status `ok`, no `data_drift`. 3,533 movies, 3,219 published (5 added, 1 removed). Compared with the data from
+before the merge:
+
+| What | Result |
+|---|---|
+| Hand-picked titles | **2 of 3 found and published:** A Very Merry Detour (TMDB 1799525, Lifetime, Dec 12) and Another Disaster Holiday (TMDB 1780021, Netflix, Dec 16). Letters From Christmas Past is in `picked_titles_waiting`: TMDB has no dated entry under either title yet. The refresh tries again every run |
+| The agreed corrections | All landed as written, including the six from the follow-up |
+| R1 | 273 premiere lines aligned, the same count and split as predicted offline |
+| R6 | `premiere_wide_over_limited`: 29 (22 published: 11 on the main list, 11 Secretly Christmas). Read one by one, they are the known cases: Die Hard (Jul 15 to Jul 22, 1988), The Nightmare Before Christmas (Oct 13 to Oct 29, 1993), The Holdovers (Oct 27 to Nov 10, 2023), It's a Wonderful Life (Dec 20, 1946 to Jan 7, 1947). Median gap 14 days |
+| Picks Score | Changed by one point on 34 movies and appeared on 2, from new votes. Nothing from the rules |
+
+**R14 now has its evidence.** Neither found premiere has a Christmas word in its TMDB title or plot ("merry",
+"holiday" and "disaster" are not on the list). A Very Merry Detour was on the TV schedule's unmatched list, TMDB
+has it under that exact title, and the pipeline still dropped it. So the word filter was the cause, and without
+`include_titles` both would still be missing. The rule to ask Brent about: an exact title and year match from a
+Christmas TV schedule does not also need a Christmas word.
+
+**One R6 case to tighten later.** An unpublished 1966 film moved 417 days, to what reads as a re-release the
+next year. The "same or next year" guard allowed it. A cap of about six months on the gap would stop that. No
+published movie is affected.
+
+**Live site, checked at 17:00 UTC after the rebuild.** A Very Merry Detour and Another Disaster Holiday have
+pages. Snow Globe Town says "Premieres Dec 12, 2026 on Hallmark Channel". Mickey's Home Alone says Nov 26 on
+Disney Jr.
+
+**One typo from a correction.** That last page read "on Disney Jr.." because the network's name ends in a
+period and the sentence adds one. It is the only page affected. Fixed in code (`seasons.premiere_sentence`) with
+a test, on branch `claude/bold-ramanujan-u3mslr`. **Not on main yet:** it needs a small pull request and Brent's OK.
+
+**Not from this change:** the one movie removed is Harry Potter and the Chamber of Secrets (2002), which was on
+the main list. No curation entry names it, so the likely cause is that TMDB no longer tags it with a Christmas
+keyword. Its page is gone from the site.
 
 ## Still open
 
 | What | Who |
 |---|---|
-| Run **Refresh data** once (PR 42 is merged, the six artifacts are deleted) | Brent |
+| Letters From Christmas Past: still waiting for a TMDB entry (airs Dec 13) | The refresh, each run |
 | Question 3: which date counts when streaming comes a few days before TV. Decides Christmas by the Spoonful and A Rescue Dog for Christmas | Brent |
 | Question 5: the licensed files in git history | Brent |
-| R14, and the alert for a refresh that does not start | Brent, then build |
+| R14 (evidence above), a six-month cap on R6's gap, and the alert for a refresh that does not start | Brent, then build |
 | Nine corrections marked `needs Brent` (ratings on three TV movies, four inclusion calls, Season of Love) and one conflict | Brent |
 | Coverage rules R11 and R12 | After Christmas |
