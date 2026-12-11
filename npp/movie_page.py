@@ -309,7 +309,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     <h1>{e(m["title"])}</h1>
     <p class="meta">{e(meta_line(m))}{" · " + e(", ".join(m["genres"][:3])) if m["genres"] else ""}</p>
     {f'<p class="tagline">{e(m["tagline"])}</p>' if m.get("tagline") else ""}
-    {f'<p class="premiere"><a href="/new/">🆕</a> {e(prem)}</p>' if not m.get("home_premiere") and (prem := seasons.premiere_sentence(m, today or seasons.today_us())) else ""}
+    {f'<p class="premiere"><a href="/new/">🆕</a> {e(prem)}{"<br>" + e(then) if (then := seasons.then_sentence(m)) else ""}</p>' if not m.get("home_premiere") and (prem := seasons.premiere_sentence(m, today or seasons.today_us())) else ""}
   </div>
   <div class="mv-score">{ratebox}</div>
   <div class="mv-body">

@@ -406,6 +406,13 @@ def apply_facts(r: dict, fact: dict) -> None:
         raise ValueError(f"curation facts for {r['tmdb_id']}: unknown field(s) {sorted(unknown)}")
     if not fact.get("source"):
         raise ValueError(f"curation facts for {r['tmdb_id']}: every fix needs a source")
+    then = (fact.get("premiere") or {}).get("then")   # the second US debut (streaming, then TV, or the reverse)
+    if then is not None:
+        first = fact["premiere"]
+        if (set(then) != {"date", "how", "where"} or then["how"] not in ("tv", "streaming") or not then["where"]
+                or then["how"] == first.get("how") or not first.get("date") or then["date"] < first["date"]):
+            raise ValueError(f"curation facts for {r['tmdb_id']}: premiere \"then\" needs a date, a how (tv or "
+                             f"streaming, not the premiere's own) and a where, on or after the premiere")
     # "home_premiere": where a foreign TV movie with no US release first aired at home (ZDF, TF1...). Kept apart
     # from "premiere" (the first US release) so it never puts a German TV movie on the US-only /new/ page.
     for key in ("certification", "release_date", "premiere", "title", "home_premiere"):   # "title": the US title; the URL stays

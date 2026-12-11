@@ -111,6 +111,27 @@ def premiere_sentence(m: dict, today: date) -> str:
     return f"{verb} {d:%b} {d.day}, {d.year}{' ' + where if where else ''}".rstrip(".") + "."   # "on Disney Jr." has its own
 
 
+def then_debut(m: dict) -> dict | None:
+    """The second US debut, when a movie reached streaming and TV a few days apart: {"date", "how", "where"}.
+    Hand-entered from the network's own page (curation facts, premiere "then"); TMDB keeps one debut only."""
+    t = (m.get("premiere") or {}).get("then")
+    return t if isinstance(t, dict) and t.get("how") in ("tv", "streaming") and t.get("where") and t.get("date") else None
+
+
+def then_sentence(m: dict) -> str:
+    """'TV premiere Dec 6, 2026 on Great American Family.' or 'Streaming from Dec 13, 2026 on Hallmark+.'
+    Reads the same before and after the day. '' when the movie has one debut."""
+    t = then_debut(m)
+    if not t:
+        return ""
+    try:
+        d = date.fromisoformat(t["date"][:10])
+    except ValueError:
+        return ""
+    lead = "TV premiere" if t["how"] == "tv" else "Streaming from"
+    return f"{lead} {d:%b} {d.day}, {d.year} on {t['where']}".rstrip(".") + "."
+
+
 def us_relevant(m: dict) -> bool:
     """Release lists are for US viewers: keep a movie that debuted in the US, streams in the US, or
     is in English. A German TV movie with no US release stays in the catalog, just off /new/.

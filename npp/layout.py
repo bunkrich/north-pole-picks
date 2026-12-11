@@ -383,7 +383,8 @@ def card(m: dict, track: str = "open-movie", meta: str | None = None,
     if today is not None:
         if seasons.in_theaters(m, today) == "now":
             on = '<span class="on th">🎟️ In theaters now</span>'
-        how = f' data-how="{e((m.get("premiere") or {}).get("how") or "other")}"'
+        hows = [(m.get("premiere") or {}).get("how") or "other", (seasons.then_debut(m) or {}).get("how")]
+        how = f' data-how="{e(" ".join(dict.fromkeys(h for h in hows if h)))}"'   # two debuts: both filter chips
     badge = ('<span class="score new" title="New this season">New</span>' if m.get("is_new") else
              '<span class="score pick" title="Top pick: one of the best-scored Christmas movies" aria-label="Top pick">🎄</span>' if m.get("top_pick") else "")
     stars = (f'<p class="stars">{e(rating)}</p>' if (rating := card_rating(m)) else

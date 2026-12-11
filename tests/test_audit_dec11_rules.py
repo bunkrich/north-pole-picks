@@ -5,6 +5,7 @@
 - R6: a wide cinema date wins over an earlier limited run or event (finding F-15).
 - R8: "Not enough ratings yet" in place of a Picks Score that rests on a handful of votes (finding F-17).
 - The backup trigger for the data refresh (finding F-02): tools/refresh_nudge.py, run by the TV airings workflow.
+- Two debuts: a movie that streams first and reaches TV days later (or the reverse) shows both dates (premiere "then").
 """
 import copy
 import json
@@ -13,9 +14,10 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
-from npp import catalog, info_pages, pipeline, quiz, score, seasons, site, tags
+from npp import airings, catalog, info_pages, new_pages, pipeline, quiz, score, seasons, site, tags
 from tests.helpers import drift_tolerant, fixture
 from tools import refresh_nudge
+from tools.audit import streaming_first
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -256,6 +258,144 @@ class NotEnoughRatings(unittest.TestCase):
         self.assertIn("Not enough ratings yet", html)
         self.assertIn(f"{score.SHOW_MIN_VOTES} TMDB votes", html)
         self.assertNotIn("{min_votes}", html)
+
+
+class TwoDebuts(unittest.TestCase):
+    """Brent, Dec 11 2026: when a movie streams first and airs on TV days later, show both dates, the first one as
+    the premiere. The second debut is premiere "then", hand-entered from the network's own page."""
+
+    TODAY = date(2026, 12, 11)
+    GAF = {"date": "2026-12-04", "how": "streaming", "where": "Great American Pure Flix",
+           "then": {"date": "2026-12-06", "how": "tv", "where": "Great American Family"}}
+    HALLMARK = {"date": "2026-12-12", "how": "tv", "where": "Hallmark Channel",
+                "then": {"date": "2026-12-13", "how": "streaming", "where": "Hallmark+"}}
+
+    def movie(self, premiere, **extra):
+        return {"id": "m1", "tmdb_id": 1, "title": "Movie 1", "year": 2026, "release_date": premiere["date"], "lang": "en",
+                "premiere": copy.deepcopy(premiere), "score": {"picks": None, "confidence": "low"}, "popularity": 1,
+                "providers": {}, "runtime": 90, **extra}
+
+    def test_the_second_line_reads_the_same_before_and_after_the_day(self):
+        self.assertEqual(seasons.then_sentence(self.movie(self.GAF)), "TV premiere Dec 6, 2026 on Great American Family.")
+        self.assertEqual(seasons.then_sentence(self.movie(self.HALLMARK)), "Streaming from Dec 13, 2026 on Hallmark+.")
+        self.assertEqual(seasons.premiere_sentence(self.movie(self.GAF), self.TODAY),
+                         "Premiered Dec 4, 2026 on Great American Pure Flix.")   # the first date stays the premiere
+
+    def test_one_debut_or_a_broken_second_one_adds_no_line(self):
+        one = {"date": "2026-12-04", "how": "tv", "where": "Hallmark Channel"}
+        self.assertEqual(seasons.then_sentence(self.movie(one)), "")
+        for bad in ({"date": "2026-12-06", "how": "tv"}, {"date": "soon", "how": "tv", "where": "CBS"},
+                    {"date": "2026-12-06", "how": "theaters", "where": "AMC"}, "Dec 6"):
+            self.assertEqual(seasons.then_sentence(self.movie(one | {"then": bad})), "", bad)
+        self.assertEqual(seasons.then_sentence({"premiere": None}), "")
+
+    def test_the_movie_page_shows_both_dates(self):
+        m = catalog.build_record(fixture("tmdb_elf.json"))
+        pipeline.finalise([m], {"launch_limit": None})
+        m |= {"year": 2026, "release_date": "2026-12-04", "premiere": copy.deepcopy(self.GAF)}
+        html = site.movie_page(m, "Dec 11, 2026", today=self.TODAY)
+        self.assertIn("Premiered Dec 4, 2026 on Great American Pure Flix.<br>TV premiere Dec 6, 2026 on Great American "
+                      "Family.</p>", html)
+        del m["premiere"]["then"]
+        html = site.movie_page(m, "Dec 11, 2026", today=self.TODAY)
+        self.assertIn("Premiered Dec 4, 2026 on Great American Pure Flix.</p>", html)
+        self.assertNotIn("TV premiere", html)
+
+    def test_the_card_answers_to_both_filter_chips(self):
+        self.assertIn('data-how="streaming tv"', site.release_card(self.movie(self.GAF, poster=None), self.TODAY))
+        self.assertIn('data-how="tv streaming"', site.release_card(self.movie(self.HALLMARK, poster=None), self.TODAY))
+        css = (ROOT / "site" / "style.css").read_text()
+        for how in ("theaters", "tv", "streaming"):
+            self.assertIn(f".card:not([data-how~={how}])", css)     # one word of the list, not the whole value
+            self.assertNotIn(f"[data-how={how}]", css)
+        # the TV chip is offered when the only TV debuts are second ones
+        cinema = self.movie({"date": "2026-11-25", "how": "theaters", "where": None})
+        self.assertIn('id="how-tv"', new_pages.how_filter([self.movie(self.GAF), cinema]))
+        self.assertEqual(new_pages.how_filter([self.movie({"date": "2026-12-04", "how": "streaming", "where": "Netflix"}),
+                                               self.movie({"date": "2026-12-05", "how": "streaming", "where": "Hulu"})]), "")
+
+    def test_the_tv_guide_gets_the_tv_day_not_the_streaming_day(self):
+        days = [date(2026, 12, d) for d in range(4, 15)]
+        rows = airings.from_tmdb([self.movie(self.GAF), self.movie(self.HALLMARK)], days)
+        self.assertEqual([(r["network"], r["et"][:10], r["premiere"]) for r in rows],
+                         [("Great American Family", "2026-12-06", True), ("Hallmark Channel", "2026-12-12", True)])
+
+    def test_a_listing_on_either_network_matches_the_movie(self):
+        gaf = self.movie(self.GAF, title="A Christmas Wish")
+        other = self.movie({"date": "2025-12-01", "how": "tv", "where": "Lifetime"}, id="m2", tmdb_id=2,
+                           title="A Christmas Wish", popularity=50)
+        idx = airings.title_index([gaf, other])
+        self.assertEqual(airings.match(["A Christmas Wish"], idx, network="Great American Family")[0]["id"], "m1")
+        self.assertEqual(airings.match(["A Christmas Wish"], idx, network="Lifetime")[0]["id"], "m2")
+
+    def test_the_streaming_first_premiere_is_still_a_great_american_movie(self):
+        r = {"tmdb_id": 1, "title": "Movie 1", "year": 2026, "genres": ["TV Movie"], "keywords": [], "production_companies": [],
+             "premiere": copy.deepcopy(self.GAF)}
+        self.assertIn("gaf", tags.derive(r))
+        self.assertEqual(tags.release_type(r, {"gaf"}), "tv")
+
+    def test_a_fact_with_a_broken_second_debut_is_refused(self):
+        def apply(premiere):
+            r = {"tmdb_id": 1, "title": "Movie 1", "year": 2026}
+            pipeline.apply_facts(r, {"premiere": premiere, "source": "https://example.org"})
+            return r
+        self.assertEqual(apply(self.GAF)["premiere"], self.GAF)
+        self.assertEqual(apply(self.HALLMARK)["premiere"]["then"]["where"], "Hallmark+")
+        first = {k: v for k, v in self.GAF.items() if k != "then"}
+        for bad in ({"date": "2026-12-06", "how": "streaming", "where": "GFAM+"},              # the premiere's own kind
+                    {"date": "2026-12-03", "how": "tv", "where": "Great American Family"},     # before the premiere
+                    {"date": "2026-12-06", "how": "tv", "where": ""},                          # no network
+                    {"date": "2026-12-06", "how": "theaters", "where": "AMC"},                 # not a second home debut
+                    {"date": "2026-12-06", "how": "tv", "where": "CBS", "time": "8p"},         # an unknown key
+                    {"date": "2026-12-06", "how": "tv"}):
+            with self.assertRaises(ValueError, msg=bad):
+                apply(first | {"then": bad})
+
+    def test_every_second_debut_in_curation_is_well_formed_and_sourced(self):
+        facts = pipeline.load_curation()["facts"]
+        two = {k: v for k, v in facts.items() if isinstance(v, dict) and (v.get("premiere") or {}).get("then")}
+        self.assertGreaterEqual(len(two), 18)
+        for key, fact in two.items():
+            with self.subTest(key):
+                pipeline.apply_facts({"tmdb_id": int(key), "title": "", "year": 2026}, fact)   # raises when malformed
+                self.assertRegex(fact["source"], r"greatamericanfamily\.com|hallmarkchannel\.com")   # the network's own page
+                self.assertLessEqual((date.fromisoformat(fact["premiere"]["then"]["date"])
+                                      - date.fromisoformat(fact["premiere"]["date"])).days, 7)
+
+
+class StreamingFirstScript(unittest.TestCase):
+    """tools/audit/streaming_first.py reads the network's lineup page; a made-up page in the same shape stands in."""
+
+    PAGE = """<html><style>p{color:red}</style><body><h1>The 2026 lineup</h1>
+    <p><b>A Made Up Christmas</b>, starring Some One and Any Body, World Premiere, streaming Thursday, December 3,
+    Great American Pure Flix, premiering Great American Family and GFAM+, Saturday, December 5 (8p).</p>
+    <p><b>Comma Inside Christmas,</b> starring Some One, World Premiere Friday, December 11, Great American Pure Flix,
+    premiering Great American Family and GFAM+, Sunday, December 13 (8p).</p>
+    <p><b>Only On TV Christmas</b>, starring Some One, premiering Great American Family and GFAM+, Saturday,
+    December 19 (8p).</p>
+    <p><b>Backwards Christmas</b>, starring Some One, World Premiere, streaming Thursday, December 10, Great American
+    Pure Flix, premiering Great American Family and GFAM+, Saturday, December 5 (8p).</p></body></html>"""
+
+    def test_it_reads_only_entries_that_state_both_dates_in_order(self):
+        self.assertEqual(streaming_first.slate(" ".join(self.PAGE.split())),
+                         {"A Made Up Christmas": ("2026-12-03", "2026-12-05"),
+                          "Comma Inside Christmas": ("2026-12-11", "2026-12-13")})
+
+    def test_a_title_matches_only_that_years_movie_by_exact_title_or_alias(self):
+        movies = [{"tmdb_id": 1, "title": "A Made-Up Christmas", "year": 2026},
+                  {"tmdb_id": 2, "title": "Comma Inside Christmas", "year": 2025},
+                  {"tmdb_id": 3, "title": "Punctuation Party", "year": 2026}]
+        hits = streaming_first.match(["A Made Up Christmas", "Comma Inside Christmas"], movies, {"3": ["Comma Inside Christmas"]})
+        self.assertEqual({t: m["tmdb_id"] for t, m in hits.items()}, {"A Made Up Christmas": 1, "Comma Inside Christmas": 3})
+
+    def test_the_fact_it_writes_passes_the_curation_check(self):
+        fact = streaming_first.fact("2026-12-03", "2026-12-05", "A Made Up Christmas")
+        self.assertEqual(fact["premiere"], {"date": "2026-12-03", "how": "streaming", "where": "Great American Pure Flix",
+                                            "then": {"date": "2026-12-05", "how": "tv", "where": "Great American Family"}})
+        self.assertEqual(fact["source"], "https://www.greatamericanfamily.com/2026/")
+        r = {"tmdb_id": 1, "title": "A Made Up Christmas", "year": 2026}
+        pipeline.apply_facts(r, fact)
+        self.assertEqual(r["premiere"]["then"]["date"], "2026-12-05")
 
 
 class RefreshNudge(unittest.TestCase):

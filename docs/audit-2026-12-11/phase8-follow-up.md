@@ -203,19 +203,103 @@ Disney Jr.
 
 **One typo from a correction.** That last page read "on Disney Jr.." because the network's name ends in a
 period and the sentence adds one. It is the only page affected. Fixed in code (`seasons.premiere_sentence`) with
-a test, on branch `claude/bold-ramanujan-u3mslr`. **Not on main yet:** it needs a small pull request and Brent's OK.
+a test. Merged in PR 43 (below).
 
 **Not from this change:** the one movie removed is Harry Potter and the Chamber of Secrets (2002), which was on
 the main list. No curation entry names it, so the likely cause is that TMDB no longer tags it with a Christmas
 keyword. Its page is gone from the site.
+
+## Brent's next three answers (Dec 11, afternoon)
+
+Brent, in chat, to three numbered questions: "1. yes sure 2. remove it 3. yes".
+
+| # | Question | Answer | Result |
+|---|---|---|---|
+| 1 | Show both dates when streaming comes before TV? | "yes sure" | Built (below). This closes question 3 from the first round |
+| 2 | The licensed files in old git history: remove them? | "remove it" | **Decided: remove.** Not done yet, and it is a bigger job than one rewrite (below) |
+| 3 | Open a small pull request for the doubled-period fix, the refresh results and the cost rows, and merge it when green? | "yes" | PR 43, squash-merged into `main` as `52e97f5` |
+
+### Two debuts: both dates shown
+
+**What changed.** A premiere can carry a second debut, `then`: `{"date", "how", "where"}`. The first US date
+stays the premiere. The movie page adds a second line:
+
+- Christmas by the Spoonful: "Premiered Dec 4, 2026 on Great American Pure Flix." then "TV premiere Dec 6, 2026 on
+  Great American Family."
+- Snow Globe Town: "Premieres Dec 12, 2026 on Hallmark Channel." then "Streaming from Dec 13, 2026 on Hallmark+."
+
+On `/new/` the card keeps one date (the first) and answers to both the TV and the Streaming chip. The TV guide
+gets the TV day, not the streaming day (`airings.from_tmdb`). A listing on either network still matches the movie.
+
+**Where the dates come from.** Only the network's own page, entered as curation facts. TMDB keeps one debut.
+
+| Source | Movies | How |
+|---|---|---|
+| [Great American Media's 2026 lineup](https://www.greatamericanfamily.com/2026/), read Dec 11 | 17 | `tools/audit/streaming_first.py` reads a saved copy of the page. 18 entries give both a Pure Flix date and a Great American Family date; 17 are in the catalog. The 18th is the 2025 cinema film The Christmas Ring, which is a different release and was left alone |
+| [Hallmark's Snow Globe Town page](https://www.hallmarkchannel.com/snow-globe-town), read Dec 11 | 1 | By hand: "Streaming Next Day on Hallmark+" |
+
+Seven of the 17 already had a TV-date fact from the Dec 7 and 8 network research (source: TVLine). Those TV dates
+match the network's page, so nothing conflicts: the TV date moved to the second line and the network's page is now
+the source. Rows are in `data/curation-log.csv` (PR 44).
+
+**One side effect, a correct one.** Letters This Christmas had no network before. It now has the Great American tag.
+
+**Guard.** `pipeline.apply_facts` refuses a `then` that is the same kind as the premiere, earlier than it, has no
+network, or has an unknown key. A test reads every `then` in `curation.json` and checks its source is the
+network's own site.
+
+**Not done, on purpose.** Other Hallmark premieres also stream the next day on Hallmark+, but only Snow Globe
+Town's page was read. No rule adds a line without a source.
+
+**The facts show on the site after the next Refresh data run.** The code ships with the merge; a fact reaches
+the data only when the refresh re-applies curation.
+
+Checks: lint clean, 410 tests pass (on the pinned data and on a local re-score), build 3,219 pages, quiz parity
+200/200, search check 28 queries. Movie page and `/new/` chips checked at 430, 1180 and 1920 px, light and dark,
+on a local build of the re-scored data: no sideways scroll, both lines readable, the chips filter correctly.
+
+### Licensed files in git history (F-01): decided, not done yet
+
+Brent decided to remove them. Before touching anything the whole repo was measured on a scratch copy (Dec 11):
+
+| Where the files still are | Count |
+|---|---|
+| Commits on `main` | 8 (Dec 8 and 9) |
+| Commits across every branch and pull request | 83 |
+| Branches with the files in their history | all 40 |
+| Branches where the files are in the current folder view | 23 |
+| Pull request records (GitHub keeps each PR's commits forever) | 43, of which 22 show the files |
+| Forks | 0 |
+
+So rewriting `main` alone would not remove them. Anyone could still open an old branch or an old pull request.
+
+**Rehearsed, not pushed.** `git filter-repo --invert-paths` over the five paths on a scratch copy of `main`:
+63 commits before and after, the final folder contents identical (same tree id), no licensed path left. Every
+commit id changes.
+
+**What a full removal needs.** Two ways, both end with the files gone:
+
+| | A. Rewrite and clean up | B. Re-create the repo (as on Dec 8) |
+|---|---|---|
+| Steps | Rewrite `main` (force-push). Delete the 39 other branches. Ask GitHub Support to purge the old pull request records and unreachable commits | Archive this repo privately, make a new public one with a single fresh commit |
+| Keeps | Settings, secrets, the Netlify link, the schedules | Nothing; all must be set up again |
+| Loses | Old commit ids. Old pull request pages lose their code views | All pull requests and issues (kept in the private archive) |
+| Risk | Low for the site: the folder contents do not change. Depends on GitHub Support for the last step | Higher: after the Dec 8 re-creation the daily schedule never fired (F-02) |
+
+Recommended: **A, after Christmas**, at a quiet hour right after a refresh, with the workflows paused for a few
+minutes. Of the 39 other branches, 31 are exactly a merged pull request. The other 8 need a look first: PR 33
+(open, a cost-log row), four closed and unmerged fix branches, `private-data`, and two branches with no pull
+request (`claude/tag-audit-round2`, `fix/refresh-keeps-facts`).
+
+Nothing was deleted, rewritten or pushed for this. It needs Brent's go on the day, because a force-push to
+`main` cannot be undone, and the request to GitHub Support has to come from the repo owner.
 
 ## Still open
 
 | What | Who |
 |---|---|
 | Letters From Christmas Past: still waiting for a TMDB entry (airs Dec 13) | The refresh, each run |
-| Question 3: which date counts when streaming comes a few days before TV. Decides Christmas by the Spoonful and A Rescue Dog for Christmas | Brent |
-| Question 5: the licensed files in git history | Brent |
+| Licensed files in git history: decided ("remove it"), needs a day and Brent's go (plan above) | Brent, then one session |
 | R14 (evidence above), a six-month cap on R6's gap, and the alert for a refresh that does not start | Brent, then build |
 | Nine corrections marked `needs Brent` (ratings on three TV movies, four inclusion calls, Season of Love) and one conflict | Brent |
 | Coverage rules R11 and R12 | After Christmas |

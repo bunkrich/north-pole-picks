@@ -19,7 +19,7 @@ Licensed data is not in these files. They hold counts, TMDB ids, titles, years, 
 | `phase4-deep-check.md` | Deep check results read against their sources (F-27 to F-31) |
 | `phase5-data-model.md` | Proposal: source, date and method on every value; locks against refresh overwrites |
 | `phase6-blind-check.md` | A fresh checker's verdict on the corrections, and the agreement rate |
-| `phase8-follow-up.md` | Brent's answers on Dec 11 and what was built from them: rules R1, R6, R8, three premieres added by title, the backup refresh trigger |
+| `phase8-follow-up.md` | Brent's answers on Dec 11 and what was built from them: rules R1, R6, R8, three premieres added by title, the backup refresh trigger, both dates for movies that stream first, the plan for the git history |
 
 Numbers behind the reports: `phase1-*.json`, `phase1-sample.csv`, `phase2-checks.json`, `phase3-coverage.json`,
 `phase3-justwatch.json`, `phase3-schedule-diff.json`, `phase4-hit-rates.json`.
@@ -33,7 +33,7 @@ Status: **fixed here** (in this audit's PR; "built" means a rule from `phase8-fo
 
 | # | Finding | Severity | Root cause | Status |
 |---|---|---|---|---|
-| F-01 | Licensed data is still public: 8 commits in this repo's history and 6 `fetched-data` Actions artifacts | High | pipeline (artifact upload, history) | fixed in part: the 6 artifacts were deleted on Dec 11 with Brent's OK, and a test blocks new artifact uploads. The 8 commits in history are still open (Brent's call) |
+| F-01 | Licensed data is still public: 8 commits in this repo's history and 6 `fetched-data` Actions artifacts | High | pipeline (artifact upload, history) | fixed in part: the 6 artifacts were deleted on Dec 11 with Brent's OK, and a test blocks new artifact uploads. The history: Brent decided on Dec 11 to remove it; not done yet (the files are also in 39 old branches and the pull request records, see `phase8-follow-up.md`) |
 | F-02 | The scheduled daily refresh has never fired on the new repo | High | pipeline (GitHub schedule) | fixed here in part: the TV airings run now starts a refresh when none has started in 20 hours. A backup inside GitHub, not an independent trigger |
 | F-22 | About half of 2024's TV premieres are missing, and 573 Wikidata Christmas films are not in the catalog | High | discovery: title search covers only 3 years | proposed (R11, R12) |
 | F-23 | Three of this season's premieres are not in the catalog (first counted as five; two were not missing) | High | discovery: TMDB entry missing or untagged | fixed here: added by title (`include_titles`). After the Dec 11 refresh 2 of the 3 are published; Letters From Christmas Past waits for a TMDB entry |

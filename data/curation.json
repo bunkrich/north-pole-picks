@@ -3684,12 +3684,17 @@
   },
   "1776532": {
    "premiere": {
-    "date": "2026-11-08",
-    "how": "tv",
-    "where": "Great American Family"
+    "date": "2026-11-06",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-11-08",
+     "how": "tv",
+     "where": "Great American Family"
+    }
    },
-   "source": "https://tvline.com/2265350/2026-great-american-family-christmas-movies-schedule-full-cast-photos-list",
-   "why": "An Ozark Mountain Christmas: premiered on Great American Family 2026-11-08 (Dec 7 2026 network research, batch 2); TMDB had no network"
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "An Ozark Mountain Christmas: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Nov 6 on Great American Pure Flix and the TV premiere as Nov 8 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
   },
   "1780060": {
    "premiere": {
@@ -3775,12 +3780,17 @@
   },
   "1664264": {
    "premiere": {
-    "date": "2026-10-31",
-    "how": "tv",
-    "where": "Great American Family"
+    "date": "2026-10-29",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-10-31",
+     "how": "tv",
+     "where": "Great American Family"
+    }
    },
-   "source": "https://tvline.com/2265350/2026-great-american-family-christmas-movies-schedule-full-cast-photos-list",
-   "why": "A Very Arctic Christmas: premieres on Great American Family 2026-10-31 per the network schedule (Dec 8 2026 network research, batch 4); TMDB had no network"
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "A Very Arctic Christmas: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Oct 29 on Great American Pure Flix and the TV premiere as Oct 31 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
   },
   "1695819": {
    "premiere": {
@@ -3802,12 +3812,17 @@
   },
   "1702318": {
    "premiere": {
-    "date": "2026-12-13",
-    "how": "tv",
-    "where": "Great American Family"
+    "date": "2026-12-11",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-12-13",
+     "how": "tv",
+     "where": "Great American Family"
+    }
    },
-   "source": "https://tvline.com/2265350/2026-great-american-family-christmas-movies-schedule-full-cast-photos-list",
-   "why": "A Very Evergreen Christmas: premieres on Great American Family 2026-12-13 per the network schedule (Dec 8 2026 network research, batch 4); TMDB had no network"
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "A Very Evergreen Christmas: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Dec 11 on Great American Pure Flix and the TV premiere as Dec 13 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
   },
   "1733866": {
    "premiere": {
@@ -3820,12 +3835,17 @@
   },
   "1754943": {
    "premiere": {
-    "date": "2026-10-24",
-    "how": "tv",
-    "where": "Great American Family"
+    "date": "2026-10-22",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-10-24",
+     "how": "tv",
+     "where": "Great American Family"
+    }
    },
-   "source": "https://tvline.com/2265350/2026-great-american-family-christmas-movies-schedule-full-cast-photos-list",
-   "why": "A Christmas Prayer Tradition: premieres on Great American Family 2026-10-24 per the network schedule (Dec 8 2026 network research, batch 4); TMDB had no network"
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "A Christmas Prayer Tradition: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Oct 22 on Great American Pure Flix and the TV premiere as Oct 24 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
   },
   "1773006": {
    "premiere": {
@@ -3892,30 +3912,45 @@
   },
   "1776645": {
    "premiere": {
-    "date": "2026-11-14",
-    "how": "tv",
-    "where": "Great American Family"
+    "date": "2026-11-12",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-11-14",
+     "how": "tv",
+     "where": "Great American Family"
+    }
    },
-   "source": "https://tvline.com/2265350/2026-great-american-family-christmas-movies-schedule-full-cast-photos-list",
-   "why": "The Christmas Yes List: premieres on Great American Family 2026-11-14 per the network schedule (Dec 8 2026 network research, batch 4); TMDB had no network"
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "The Christmas Yes List: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Nov 12 on Great American Pure Flix and the TV premiere as Nov 14 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
   },
   "1776670": {
    "premiere": {
-    "date": "2026-11-29",
-    "how": "tv",
-    "where": "Great American Family"
+    "date": "2026-11-27",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-11-29",
+     "how": "tv",
+     "where": "Great American Family"
+    }
    },
-   "source": "https://tvline.com/2265350/2026-great-american-family-christmas-movies-schedule-full-cast-photos-list",
-   "why": "The Greatest Christmas Gift: premieres on Great American Family 2026-11-29 per the network schedule (Dec 8 2026 network research, batch 4); TMDB had no network"
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "The Greatest Christmas Gift: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Nov 27 on Great American Pure Flix and the TV premiere as Nov 29 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
   },
   "1776687": {
    "premiere": {
-    "date": "2026-12-12",
-    "how": "tv",
-    "where": "Great American Family"
+    "date": "2026-12-10",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-12-12",
+     "how": "tv",
+     "where": "Great American Family"
+    }
    },
-   "source": "https://tvline.com/2265350/2026-great-american-family-christmas-movies-schedule-full-cast-photos-list",
-   "why": "Making Christmas Bright: premieres on Great American Family 2026-12-12 per the network schedule (Dec 8 2026 network research, batch 4); TMDB had no network"
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "Making Christmas Bright: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Dec 10 on Great American Pure Flix and the TV premiere as Dec 12 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
   },
   "1780067": {
    "premiere": {
@@ -5671,10 +5706,155 @@
    "premiere": {
     "date": "2026-12-12",
     "how": "tv",
-    "where": "Hallmark Channel"
+    "where": "Hallmark Channel",
+    "then": {
+     "date": "2026-12-13",
+     "how": "streaming",
+     "where": "Hallmark+"
+    }
    },
    "source": "https://www.hallmarkchannel.com/snow-globe-town",
-   "why": "Snow Globe Town: premieres Saturday December 12 8/7c, a Hallmark Channel original; on Hallmark+ the next day (Dec 11 2026 audit, C-099; found by QA note on the audit task in Brent HQ (Dec 11))"
+   "why": "Snow Globe Town: premieres Saturday December 12 8/7c, a Hallmark Channel original; on Hallmark+ the next day (Dec 11 2026 audit, C-099; found by QA note on the audit task in Brent HQ (Dec 11)) Hallmark's page also says \"Streaming Next Day on Hallmark+\" (read again Dec 11 2026), kept as the second debut. Brent, Dec 11 2026: show both dates."
+  },
+  "1652348": {
+   "premiere": {
+    "date": "2026-10-08",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-10-10",
+     "how": "tv",
+     "where": "Great American Family"
+    }
+   },
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "A Second Chance Christmas: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Oct 8 on Great American Pure Flix and the TV premiere as Oct 10 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
+  },
+  "1701085": {
+   "premiere": {
+    "date": "2026-10-15",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-10-17",
+     "how": "tv",
+     "where": "Great American Family"
+    }
+   },
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "Silver Bells at Christmas: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Oct 15 on Great American Pure Flix and the TV premiere as Oct 17 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
+  },
+  "1665375": {
+   "premiere": {
+    "date": "2026-11-13",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-11-15",
+     "how": "tv",
+     "where": "Great American Family"
+    }
+   },
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "Christmas at Moose Lake: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Nov 13 on Great American Pure Flix and the TV premiere as Nov 15 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
+  },
+  "1684294": {
+   "premiere": {
+    "date": "2026-11-19",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-11-21",
+     "how": "tv",
+     "where": "Great American Family"
+    }
+   },
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "Three Generations, One Christmas: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Nov 19 on Great American Pure Flix and the TV premiere as Nov 21 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
+  },
+  "1650093": {
+   "premiere": {
+    "date": "2026-11-20",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-11-22",
+     "how": "tv",
+     "where": "Great American Family"
+    }
+   },
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "Letters This Christmas: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Nov 20 on Great American Pure Flix and the TV premiere as Nov 22 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
+  },
+  "1776668": {
+   "premiere": {
+    "date": "2026-11-24",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-11-27",
+     "how": "tv",
+     "where": "Great American Family"
+    }
+   },
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "A Sweet Christmas Anniversary: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Nov 24 on Great American Pure Flix and the TV premiere as Nov 27 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
+  },
+  "1774011": {
+   "premiere": {
+    "date": "2026-11-25",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-11-28",
+     "how": "tv",
+     "where": "Great American Family"
+    }
+   },
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "A Rescue Dog for Christmas: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Nov 25 on Great American Pure Flix and the TV premiere as Nov 28 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
+  },
+  "1768108": {
+   "premiere": {
+    "date": "2026-12-03",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-12-05",
+     "how": "tv",
+     "where": "Great American Family"
+    }
+   },
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "The Christmas Ornament Library: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Dec 3 on Great American Pure Flix and the TV premiere as Dec 5 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
+  },
+  "1682440": {
+   "premiere": {
+    "date": "2026-12-04",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-12-06",
+     "how": "tv",
+     "where": "Great American Family"
+    }
+   },
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "Christmas by the Spoonful: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Dec 4 on Great American Pure Flix and the TV premiere as Dec 6 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
+  },
+  "1754947": {
+   "premiere": {
+    "date": "2026-12-17",
+    "how": "streaming",
+    "where": "Great American Pure Flix",
+    "then": {
+     "date": "2026-12-19",
+     "how": "tv",
+     "where": "Great American Family"
+    }
+   },
+   "source": "https://www.greatamericanfamily.com/2026/",
+   "why": "Christmas Wrapped in Love: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Dec 17 on Great American Pure Flix and the TV premiere as Dec 19 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
   }
  },
  "aliases": {

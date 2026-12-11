@@ -101,7 +101,10 @@ class Corrections(unittest.TestCase):
                     fact = self.cur["facts"][str(c["tmdb_id"])]
                     self.assertTrue(fact.get("source"))
                     for k, v in new.items():
-                        self.assertEqual(fact[k], v)
+                        got = fact[k]
+                        if k == "premiere":   # a second debut ("then") added later does not undo the correction
+                            got = {a: b for a, b in got.items() if a != "then"}
+                        self.assertEqual(got, v)
                 else:
                     self.assertIn(new, self.cur["vibes"][str(c["tmdb_id"])])
 
