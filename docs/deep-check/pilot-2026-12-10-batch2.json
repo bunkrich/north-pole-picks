@@ -1,0 +1,1324 @@
+{
+ "movies": [
+  {
+   "rank": 1026,
+   "tmdb_id": 81307,
+   "title": "The Christmas Secret",
+   "year": "2000",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A zoology professor tries to prove reindeer can fly and meets Santa; Christmas is the whole story.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/The_Christmas_Secret"
+   },
+   "tags_add": [
+    {
+     "tag": "santa",
+     "reason": "Beau Bridges plays Nick, the Santa Claus character the scientist encounters, so a Santa figure drives the story.",
+     "source": "https://en.wikipedia.org/wiki/The_Christmas_Secret",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2000-12-17",
+    "where": "CBS",
+    "how": "tv",
+    "source": "https://tcm.com/tcmdb/title/461478/the-christmas-secret"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "book",
+    "what": "Robert Sullivan's 1996 book 'Flight of the Reindeer: The True Story of Santa Claus and His Christmas Mission' (TV Guide says partially based)",
+    "source": "https://www.tvguide.com/movies/the-christmas-secret/cast/2060184169"
+   },
+   "alt_titles": [
+    {
+     "title": "Flight of the Reindeer",
+     "where": "UK release title / original title",
+     "source": "https://www.allmovie.com/movie/the-christmas-secret-v266146/corrections"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Summaries describe the professor meeting the real Santa (Nick); the story affirms Santa rather than debunking him. Not checked against a parents' guide.",
+    "source": "https://en.wikipedia.org/wiki/The_Christmas_Secret"
+   },
+   "scary_moments": [
+    {
+     "note": "Backstory has the lead falling as a boy and being rescued by a reindeer (mild peril).",
+     "source": "https://tcm.com/tcmdb/title/461478/the-christmas-secret"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "It was shot quickly for a same-year broadcast: filming ran from September 11 to October 12, 2000, about two months before it aired.",
+     "source": "https://tcm.com/tcmdb/title/461478/the-christmas-secret"
+    },
+    {
+     "fact": "The source book is a tongue-in-cheek 'investigation' into how Santa's reindeer fly, which is why the movie's hero is a scientist.",
+     "source": "https://allmovie.com/movie/the-christmas-secret-am230787"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our certification 'G' is an MPA-style rating on a CBS TV movie; I found no reliable source for a rating, so left null. Runtime listings disagree (83 vs 100 min).",
+   "searches": 3
+  },
+  {
+   "rank": 1027,
+   "tmdb_id": 85181,
+   "title": "To All a Goodnight",
+   "year": "1980",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Slasher set at a finishing school over Christmas break, with a killer dressed as Santa at a Christmas party.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/To_All_a_Goodnight"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": null,
+    "where": "Limited US theatrical release in January 1980 (Intercontinental Releasing Corporation); exact day not confirmed by a usable source",
+    "how": "theatrical",
+    "source": "https://en.wikipedia.org/wiki/To_All_a_Goodnight"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "To All a Good Night",
+     "where": "US streaming / catalogue spelling (Apple TV, Rotten Tomatoes)",
+     "source": "https://rottentomatoes.com/m/to_all_a_good_night"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "Not a family film at all: the 'Santa' is a killer in a costume. No source discusses Santa belief.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "Adults-only slasher: students are murdered one by one by a killer in a Santa suit.",
+     "source": "https://en.wikipedia.org/wiki/To_All_a_Goodnight"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "It is the only film David Hess ever directed; he is better known as an actor, especially as the villain Krug in The Last House on the Left.",
+     "source": "https://en.wikipedia.org/wiki/To_All_a_Goodnight"
+    },
+    {
+     "fact": "It was shot in Santa Barbara, California in late 1979 on a budget of roughly $70,000 to $75,000.",
+     "source": "https://en.wikipedia.org/wiki/To_All_a_Goodnight"
+    },
+    {
+     "fact": "Its killer Santa reached screens about four years before Silent Night, Deadly Night made the idea notorious, and the film came out a few months ahead of Friday the 13th.",
+     "source": "https://bloody-disgusting.com/editorials/3792315/to-all-a-goodnight-unwrapping-the-christmas-slasher-released-the-same-year-as-friday-the-13th/"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Rating sources conflict: one review site lists MPAA R, while Blu-ray listings (blu-ray.com, DVD Verdict) say Not Rated, so certification left null. Our premiere date 1980-01-30 appears to rest on IMDb only; January 1980 limited release is what Wikipedia supports. First Blu-ray was Kino Lorber/Scorpion, Oct 21 2014 (https://m.blu-ray.com/movies/To-All-a-Goodnight-Blu-ray/106788).",
+   "searches": 4
+  },
+  {
+   "rank": 1028,
+   "tmdb_id": 144725,
+   "title": "The Wishing Tree",
+   "year": "2012",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A widowed teacher looks after boarding-school students with nowhere to go for the holidays; a Christmas wishing tree is the centrepiece.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.broadwayworld.com/bwwtv/article/Hallmarks-THE-WISHING-TREE-Garners-Ratings-Records-20121113"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2012-11-10",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://www.broadwayworld.com/bwwtv/article/Hallmarks-THE-WISHING-TREE-Garners-Ratings-Records-20121113"
+   },
+   "certification": {
+    "rating": "TV-G",
+    "source": "https://allmovie.com/movie/the-wishing-tree-am62902"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The lead is grieving his late wife, and the students are 'holiday orphans' left at school; sad rather than scary.",
+     "source": "https://www.broadwayworld.com/bwwtv/article/Hallmarks-THE-WISHING-TREE-Garners-Ratings-Records-20121113"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Hallmark said its premiere drew close to 3.9 million viewers and made it the channel's most-watched original movie of 2012 up to that point.",
+     "source": "https://www.broadwayworld.com/bwwtv/article/Hallmarks-THE-WISHING-TREE-Garners-Ratings-Records-20121113"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere date (2012-11-11) looks one day late: Hallmark's own release calls Saturday November 10 the world premiere, and TheTVDB lists Nov 10 too (https://thetvdb.com:443/series/hallmark-countdown-to-christmas/episodes/5858344). Story is set at a Maine boarding school per TheTVDB.",
+   "searches": 1
+  },
+  {
+   "rank": 1029,
+   "tmdb_id": 149786,
+   "title": "Christmas with Holly",
+   "year": "2012",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A Christmas-season family romance; a little girl who has stopped speaking and her uncles build a new family by Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.wikiwand.com/en/articles/Christmas_with_Holly"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2012-12-09",
+    "where": "ABC (Hallmark Hall of Fame presentation)",
+    "how": "tv",
+    "source": "https://www.wikiwand.com/en/articles/Christmas_with_Holly"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "book",
+    "what": "Lisa Kleypas's 2010 novel 'Christmas Eve at Friday Harbor' (later reissued under the movie's title, 'Christmas with Holly')",
+    "source": "https://www.wikiwand.com/en/articles/Christmas_with_Holly"
+   },
+   "alt_titles": [
+    {
+     "title": "Christmas Eve at Friday Harbor",
+     "where": "title of the source novel",
+     "source": "https://www.bookreporter.com/reviews/christmas-eve-at-friday-harbor"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The child, Holly, has stopped talking since her mother's death; a parent's death is the emotional core.",
+     "source": "https://www.wikiwand.com/en/articles/Christmas_with_Holly"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Although it is set on San Juan Island in Washington State, the whole film was shot in Nova Scotia in August 2012, in Halifax, Chester and Windsor.",
+     "source": "https://www.wikiwand.com/en/articles/Christmas_with_Holly"
+    },
+    {
+     "fact": "The novel was the first of Lisa Kleypas's Friday Harbor series, and the book was later republished with the movie's title.",
+     "source": "https://mitpressbookstore.mit.edu/book/9781250035141"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere 'where' says Hallmark; it first aired on ABC as a Hallmark Hall of Fame film (the `hallmark` tag is still right under the tag rules). Character surnames differ between sources (Nagle/Nolan, Conway/Conroy). No film sequel found, though the book series continues.",
+   "searches": 3
+  },
+  {
+   "rank": 1030,
+   "tmdb_id": 238018,
+   "title": "The Christmas Ornament",
+   "year": "2013",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A recent widow avoiding Christmas is drawn back into it by a Christmas tree shop owner and a hopeful ornament.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/The_Christmas_Ornament"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2013-11-16",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://en.wikipedia.org/wiki/The_Christmas_Ornament"
+   },
+   "certification": {
+    "rating": "TV-G",
+    "source": "https://allmovie.com/movie/the-christmas-ornament-am95193"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "Lead character is newly widowed; grief is a running theme.",
+     "source": "https://en.wikipedia.org/wiki/The_Christmas_Ornament"
+    }
+   ],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Ours matches on date and network. Our certification 'NR' could be TV-G (AllMovie). Little else online; runtime listings vary 83-86 min.",
+   "searches": 1
+  },
+  {
+   "rank": 1031,
+   "tmdb_id": 313093,
+   "title": "The Christmas Switch",
+   "year": "2014",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Santa swaps bodies with a con man to get through the Christmas season.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://peacocktv.com/watch-online/movies/the-christmas-switch/117b88e1-4260-3d3a-a6c7-38a42e5e6d06"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": null,
+   "certification": {
+    "rating": "TV-PG",
+    "source": "https://rottentomatoes.com/m/the_christmas_switch"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Santa is a real character in the plot (he swaps bodies with the lead). Not checked against a parents' guide.",
+    "source": "https://peacocktv.com/watch-online/movies/the-christmas-switch/117b88e1-4260-3d3a-a6c7-38a42e5e6d06"
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [
+    {
+     "title": "A Christmas Switch",
+     "year": "2018",
+     "why": "Different film with a near-identical title: two women swap bodies at Christmas; directed by Brian Herzlinger. Easy to confuse with this one.",
+     "source": "https://www.tvguide.com/movies/a-christmas-switch/2000196704/"
+    },
+    {
+     "title": "The Great Christmas Switch",
+     "year": null,
+     "why": "Another similarly titled Christmas title that turned up in TV Guide listings; not checked further.",
+     "source": "https://www.tvguide.com/movies/the-great-christmas-switch/2000471515/"
+    }
+   ],
+   "notes": "Premiere left null: I could not find which network or service first showed it in the US. Our record says 'theaters' on 2014-12-22, which nothing supports (it is a Canadian TV movie directed by Paul Lynch); AllMovie gives Nov 9, 2014 (https://allmovie.com/movie/the-christmas-switch-am138045). The lead is a con man / card dealer, so `kids` may be generous, but I found no review to back a change. An alternate title showed up only on IMDb, which we can't use. Yidio's synopsis for this title describes a different plot (twin sisters), so aggregator blurbs are unreliable here.",
+   "searches": 2
+  },
+  {
+   "rank": 1032,
+   "tmdb_id": 550030,
+   "title": "Homegrown Christmas",
+   "year": "2018",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Home-for-the-holidays romance built around organising a high-school Christmas dance.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.ibtimes.com/homegrown-christmas-hallmark-channel-premiere-see-cast-trailer-air-date-2739284"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2018-12-08",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://www.ibtimes.com/homegrown-christmas-hallmark-channel-premiere-see-cast-trailer-air-date-2739284"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [
+    {
+     "title": "What If Christmas",
+     "year": "2026 (unconfirmed)",
+     "why": "Reported as Lori Loughlin's first Hallmark holiday movie since Homegrown Christmas, co-starring Tom Cavanagh, premiering October 25. Year and details need checking.",
+     "source": "https://entertainmentnow.com/hallmark/lori-loughlin-2026-christmas-movie-development/"
+    }
+   ],
+   "notes": "Ours matches. No filming location found. TVLine has a piece on Loughlin's four Hallmark Christmas movies (https://www.tvline.com/2319476/lori-loughlin-hallmark-christmas-movies-ranked/), a possible 'more with this star' source of titles only.",
+   "searches": 3
+  },
+  {
+   "rank": 1033,
+   "tmdb_id": 654580,
+   "title": "A Family Reunion Christmas",
+   "year": "2019",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A Christmas special of the Netflix sitcom Family Reunion, built around a church Christmas pageant and lessons about giving.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.commonsensemedia.org/tv-reviews/a-family-reunion-christmas"
+   },
+   "tags_add": [
+    {
+     "tag": "black-leads",
+     "reason": "The special stars the Family Reunion cast (Tia Mowry-Hardrict, Anthony Alabi, Loretta Devine); the leads are Black.",
+     "source": "https://www.essence.com/entertainment/tia-mowry-loretta-devine-family-reunion-netflix",
+     "confidence": "high"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2019-12-09",
+    "where": "Netflix",
+    "how": "streaming",
+    "source": "https://www.commonsensemedia.org/tv-reviews/a-family-reunion-christmas"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "Netflix series Family Reunion (2019; this is a standalone holiday special of the series, not a film sequel)",
+    "followed_by": [],
+    "source": "https://www.commonsensemedia.org/tv-reviews/a-family-reunion-christmas"
+   },
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "Nothing frightening noted; it touches on homelessness and family conflict. Common Sense Media suggests ages 10+.",
+     "source": "https://www.commonsensemedia.org/tv-reviews/a-family-reunion-christmas"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Jackée Harry guest stars, reuniting her with Tia Mowry-Hardrict, whose TV mum she played on Sister, Sister.",
+     "source": "https://blavity.com/entertainment/sister-sister-reunion-tia-mowry-and-jackee-harry-reunite-in-netflixs-family-reunion-holiday-special"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our first_us_release and premiere 'how' say tv, but it debuted on Netflix, so 'streaming' is right. It is a 29-minute sitcom episode/special rather than a movie. No US TV rating found (Netflix Australia shows G, which isn't a US rating).",
+   "searches": 2
+  },
+  {
+   "rank": 1034,
+   "tmdb_id": 874244,
+   "title": "Gingerbread Miracle",
+   "year": "2021",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Christmas-season romance around a Mexican bakery whose gingerbread cookies are said to grant wishes.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://culturess.com/2021/11/04/hallmark-channels-gingerbread-miracle-synopsis-cast-watch"
+   },
+   "tags_add": [
+    {
+     "tag": "latino-leads",
+     "reason": "Male lead Alex Casillas (Jon-Michael Ecker) and his family's bakery, Casillas Panaderia, are Mexican-American; the film is included in a roundup of Hallmark holiday movies with Latino leads.",
+     "source": "https://wearemitu.com/wearemitu/entertainment/hallmark-christmas-movies-with-latino-leads/",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2021-11-05",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://culturess.com/2021/11/04/hallmark-channels-gingerbread-miracle-synopsis-cast-watch"
+   },
+   "certification": {
+    "rating": "TV-G",
+    "source": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg1MTEzNDg"
+   },
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [],
+   "missing_movies": [],
+   "notes": "Ours matches on date (Friday Nov 5, 2021, 8pm). One fan site gives Oct 31, which looks wrong. Our certification 'G' should read TV-G. A search result mentioned filming in August in Burnaby and Langley, BC, but I couldn't pin it to a page, so it isn't listed as a fact.",
+   "searches": 2
+  },
+  {
+   "rank": 1035,
+   "tmdb_id": 1035932,
+   "title": "A Miracle Before Christmas",
+   "year": "2022",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A marriage therapist gets help from an angel to save her own marriage at Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://ratedrnb.com/?p=127055"
+   },
+   "tags_add": [
+    {
+     "tag": "black-leads",
+     "reason": "Leads are LeToya Luckett and Romeo Miller, with Keith David; a BET+ original.",
+     "source": "https://blackfilmandtv.com/news/letoya-luckett-romeo-miller-and-keith-david-cast-in-a-miracle-before-christmas",
+     "confidence": "high"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2022-12-08",
+    "where": "BET+",
+    "how": "streaming",
+    "source": "https://www.sportskeeda.com/pop-culture/a-miracle-before-christmas-cast-list-letoya-luckett-romeo-miller-others-star-bet-holiday-film"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "LeToya Luckett and Keith David had already worked together on the OWN drama Greenleaf before reuniting here.",
+     "source": "https://blackfilmandtv.com/news/letoya-luckett-romeo-miller-and-keith-david-cast-in-a-miracle-before-christmas"
+    },
+    {
+     "fact": "LazRael Lison wrote, directed and produced the film himself.",
+     "source": "https://www.sportskeeda.com/pop-culture/a-miracle-before-christmas-cast-list-letoya-luckett-romeo-miller-others-star-bet-holiday-film"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Christmas Angel",
+     "year": "unconfirmed (BET+ holiday film)",
+     "why": "BET+ Christmas movie with Romeo Miller, DaniLeigh and Skyh Black; turned up next to this one.",
+     "source": "https://news.yahoo.com/christmas-angel-first-look-romeo-212359541.html"
+    },
+    {
+     "title": "BET+ 2022 holiday slate (10 titles)",
+     "year": "2022",
+     "why": "Variety's announcement of the full BET+ 2022 Christmas slate is a ready list to check against the site.",
+     "source": "https://uk.news.yahoo.com/bet-sets-2022-original-holiday-134300647.html"
+    }
+   ],
+   "notes": "Ours matches on date and service. Our cast list omits Romeo Miller, who is the male lead.",
+   "searches": 1
+  },
+  {
+   "rank": 1036,
+   "tmdb_id": 80663,
+   "title": "Holiday Switch",
+   "year": "2007",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Set in the week before Christmas; a struggling mum is dropped into the life she'd have had with her rich ex.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://nexttv.com/news/lifetime-unwraps-holiday-movie-stunt-369958"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2007-12-01",
+    "where": "Lifetime",
+    "how": "tv",
+    "source": "https://nexttv.com/news/lifetime-unwraps-holiday-movie-stunt-369958"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It opened Lifetime's 2007 'Fa La La La Lifetime' holiday movie block.",
+     "source": "https://nexttv.com/news/lifetime-unwraps-holiday-movie-stunt-369958"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Ours matches. Tags look right (alternate-life swap). Synopses disagree on how she crosses over: through the washer/dryer or down a laundry chute. Yidio's blurb describes a different swap plot and looks wrong.",
+   "searches": 1
+  },
+  {
+   "rank": 1037,
+   "tmdb_id": 141871,
+   "title": "The Miracle on 34th Street",
+   "year": "1955",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A TV retelling of Miracle on 34th Street: a department-store Santa insists he is the real one.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/The_Miracle_on_34th_Street_(The_20th_Century_Fox_Hour)"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "1955-12-14",
+    "where": "CBS (episode of The 20th Century Fox Hour)",
+    "how": "tv",
+    "source": "https://en.wikipedia.org/wiki/The_Miracle_on_34th_Street_(The_20th_Century_Fox_Hour)"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": {
+    "type": "film (remake)",
+    "what": "The 1947 film Miracle on 34th Street (story by Valentine Davies)",
+    "source": "https://catalog.afi.com/Catalog/moviedetails/25270"
+   },
+   "alt_titles": [
+    {
+     "title": "Meet Mr. Kringle",
+     "where": "US rerun / syndication title",
+     "source": "https://www.tcm.com/articles/372713/pop-culture-101-miracle-on-34th-street"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "Like every version of this story, characters openly doubt that Santa exists and the question goes to court before the story sides with Kris. Parents of believers may want to know; no parents' guide found for this version.",
+    "source": "https://en.wikipedia.org/wiki/The_Miracle_on_34th_Street_(The_20th_Century_Fox_Hour)"
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "This is not a standalone film but the Christmas episode of the CBS anthology series The 20th Century Fox Hour, running only about 46 minutes.",
+     "source": "https://www.foxnews.com/entertainment/miracle-on-34th-street-first-released-1947-christmas-classic-remade-since.print"
+    },
+    {
+     "fact": "When it was rerun later it was retitled Meet Mr. Kringle, and it still circulates under that name.",
+     "source": "https://www.tcm.com/articles/372713/pop-culture-101-miracle-on-34th-street"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Miracle on 34th Street (TV version)",
+     "year": "1959",
+     "why": "Another TV adaptation of the same Christmas story.",
+     "source": "https://www.foxnews.com/entertainment/miracle-on-34th-street-first-released-1947-christmas-classic-remade-since.print"
+    },
+    {
+     "title": "Miracle on 34th Street (TV movie)",
+     "year": "1973",
+     "why": "TV movie remake with Sebastian Cabot and Jane Alexander.",
+     "source": "https://wikipedia.com/wiki/Miracle_on_34th_Street_(1973_film)"
+    }
+   ],
+   "notes": "Ours matches. It's an anthology episode, so it sits oddly in a movie list. Runtime listed as 45, 46 or 60 minutes depending on the source.",
+   "searches": 3
+  },
+  {
+   "rank": 1038,
+   "tmdb_id": 145840,
+   "title": "Hitched for the Holidays",
+   "year": "2012",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Two singles fake a relationship through Christmas and Hanukkah to quiet their Catholic and Jewish families.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://tv.apple.com/us/movie//umc.cmc.19fwhtps1t1v4qo30a6qyghiz"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2012-11-25",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://beverlypress.com/2012/11/local-screenwriter-fuels-holiday-cheer/"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Writer Gary Goldstein first wrote it as a theatrical feature script; when it didn't sell, his agent placed it with Hallmark as a TV movie years later.",
+     "source": "https://beverlypress.com/2012/11/local-screenwriter-fuels-holiday-cheer/"
+    },
+    {
+     "fact": "Goldstein has been profiled as a Jewish screenwriter who became a regular writer of Christmas TV movies.",
+     "source": "https://www.jpost.com/diaspora/jewish-mistletoe-meet-the-jewish-writer-of-christmas-classics-688994"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Ours matches; `hanukkah` and `fake-dating` are supported by the synopses.",
+   "searches": 2
+  },
+  {
+   "rank": 1039,
+   "tmdb_id": 355068,
+   "title": "Pororo to the Cookie Castle",
+   "year": "2004",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Santa falls ill and Pororo and friends carry his Christmas glaze to the Cookie Castle to save Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.themoviedb.org/movie/355068/translations"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": null,
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Santa is a real character who sends the heroes a message. Not checked against a parents' guide.",
+    "source": "https://www.themoviedb.org/movie/355068/translations"
+   },
+   "scary_moments": [
+    {
+     "note": "A wicked Witch of Winter tries to steal the glaze; mild preschool-level peril.",
+     "source": "https://www.themoviedb.org/movie/355068/translations"
+    }
+   ],
+   "fun_facts": [],
+   "missing_movies": [
+    {
+     "title": "Pororo, the Snow Fairy Village Adventure",
+     "year": "2014",
+     "why": "35-minute Pororo winter special released in South Korea on Dec 11, 2014; may or may not be Christmas-themed, worth a look.",
+     "source": "https://www.boxofficemojo.com/release/rl3025175809/weekend"
+    }
+   ],
+   "notes": "Premiere left null. Our record (2004-11-24, 'streaming') is the South Korean release date, and streaming didn't exist as a release route in 2004, so the US debut is really unknown. An English-language version exists (Oznoz lists a 71-min English/Korean edition: https://dev3.oznoz.com/movie/pororo-to-the-cookie-castle-english-korean.html). An Air New Zealand listing for 'Pororo Movie: Sweet Castle Adventure' may be the same film under another English title, unconfirmed. Very thin coverage in English.",
+   "searches": 2
+  },
+  {
+   "rank": 1040,
+   "tmdb_id": 479607,
+   "title": "Engaging Father Christmas",
+   "year": "2017",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Second film in the Father Christmas series; Miranda returns to her new-found family for Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/Father_Christmas_(film_series)"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2017-11-12",
+    "where": "Hallmark Movies & Mysteries",
+    "how": "tv",
+    "source": "https://en.wikipedia.org/wiki/Father_Christmas_(film_series)"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "Finding Father Christmas (2016)",
+    "followed_by": [
+     "Marrying Father Christmas (2018)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Father_Christmas_(film_series)"
+   },
+   "based_on": {
+    "type": "book",
+    "what": "Robin Jones Gunn's novel 'Engaging Father Christmas', the follow-up to 'Finding Father Christmas'",
+    "source": "https://hachettebookgroup.com/series/robin-jones-gunn/father-christmas"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "The books are set in England, but the films move the town of Carlton Heath to Vermont, and it was actually filmed in Abbotsford, British Columbia, with the same street (Montrose Avenue) used across the trilogy.",
+     "source": "https://heavy.com/?p=1843061"
+    },
+    {
+     "fact": "Hallmark announced the sequel in May 2017, shot it that June, and premiered it alongside a rerun of the first film.",
+     "source": "https://en.wikipedia.org/wiki/Father_Christmas_(film_series)"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Ours matches. The third film (Marrying Father Christmas) premiered Nov 4, 2018; the third book is titled 'Kissing Father Christmas', so the film title differs from the book.",
+   "searches": 2
+  },
+  {
+   "rank": 1041,
+   "tmdb_id": 486865,
+   "title": "Christmas in Mississippi",
+   "year": "2017",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A photographer comes home to Gulfport for Christmas as the town revives its holiday light show after a hurricane.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://ibtimes.com/christmas-mississippi-lifetime-movie-premiere-meet-cast-watch-trailer-2626150"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2017-12-09",
+    "where": "Lifetime",
+    "how": "tv",
+    "source": "https://ibtimes.com/christmas-mississippi-lifetime-movie-premiere-meet-cast-watch-trailer-2626150"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "A destructive hurricane five years earlier is part of the backstory; nothing shown as frightening per synopses.",
+     "source": "https://ibtimes.com/christmas-mississippi-lifetime-movie-premiere-meet-cast-watch-trailer-2626150"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "It was filmed on location in Gulfport, Mississippi, the same town where the story is set, and the town's real harbour light display features in it.",
+     "source": "https://www.onlyinyourstate.com/experiences/mississippi/harbor-lights-in-gulfport"
+    },
+    {
+     "fact": "Lead Jana Kramer is a country singer as well as an actress, and she later headlined a second Lifetime Christmas movie, The Holiday Fix Up.",
+     "source": "https://www.mylifetime.com/movies/the-holiday-fix-up"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Fills our empty premiere: Lifetime, Saturday Dec 9, 2017, 8pm. A Yahoo piece lists Lifetime/Hallmark Christmas movies shot in Mississippi (https://www.yahoo.com/entertainment/movies/articles/did-know-lifetime-hallmark-christmas-100858678.html), a possible source of missing titles.",
+   "searches": 1
+  },
+  {
+   "rank": 1042,
+   "tmdb_id": 631403,
+   "title": "Our Christmas Love Song",
+   "year": "2019",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A country star accused of copying her Christmas single goes home for the holidays.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://ibtimes.com/our-christmas-love-song-hallmark-movie-premiere-alicia-witt-interview-cast-trailer-2871955"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2019-11-24",
+    "where": "Hallmark Movies & Mysteries",
+    "how": "tv",
+    "source": "https://ibtimes.com/our-christmas-love-song-hallmark-movie-premiere-alicia-witt-interview-cast-trailer-2871955"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Alicia Witt, a working singer-songwriter, performs a new song called 'Heart of Christmas' in the film and duets with co-star Brendan Hines on 'Christmas, I Miss You'.",
+     "source": "https://www.tvinsider.com/gallery/our-christmas-love-song-hallmark-movies-mysteries"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Ours matches. I did not add `musical`: the songs are stage/studio performances by a singer character, which the definition excludes. Filming location not confirmed.",
+   "searches": 1
+  },
+  {
+   "rank": 1043,
+   "tmdb_id": 653904,
+   "title": "Spirit Riding Free: Spirit of Christmas",
+   "year": "2019",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Christmas Eve special of the series: the girls must get home through a snowstorm in time for Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.awn.com/news/dreamworks-spirit-riding-free-spirit-christmas-launches-today-netflix"
+   },
+   "tags_add": [
+    {
+     "tag": "western",
+     "reason": "Part of Spirit Riding Free, set in the frontier town of Miradero with horses and riders; the tag covers Westerns and ranch/cowboy settings.",
+     "source": "https://www.commonsensemedia.org/tv-reviews/spirit-riding-free-pony-tales",
+     "confidence": "medium"
+    }
+   ],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2019-12-06",
+    "where": "Netflix",
+    "how": "streaming",
+    "source": "https://www.awn.com/news/dreamworks-spirit-riding-free-spirit-christmas-launches-today-netflix"
+   },
+   "certification": {
+    "rating": "TV-Y7",
+    "source": "https://www.allmovie.com/movie/spirit-riding-free-spirit-of-christmas-am219766/cast-crew"
+   },
+   "sequel": {
+    "follows": "Netflix series Spirit Riding Free (a holiday special of the series, not a film sequel)",
+    "followed_by": [],
+    "source": "https://en.wikipedia.org/wiki/List_of_Spirit_Riding_Free_episodes"
+   },
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "A falling boulder and a serious snowstorm put the girls in peril on the way home. Common Sense Media suggests ages 7+.",
+     "source": "https://www.netflix.com/bg/title/81146370"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "Katherine McNamara guest stars as a singing star called Sally Jessup and performs original holiday songs in the special.",
+     "source": "https://www.awn.com/news/dreamworks-spirit-riding-free-spirit-christmas-launches-today-netflix"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our certification 'PG' looks wrong for a Netflix kids' special; AllMovie lists TV-Y7 (the series rating). `snowed-in` is supported by the snowstorm plot. Not adding `musical` (songs are a performer's numbers).",
+   "searches": 2
+  },
+  {
+   "rank": 1044,
+   "tmdb_id": 881245,
+   "title": "The Holiday Fix Up",
+   "year": "2021",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Exes renovate an inn in time for its Christmas Eve Harborfest.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.mylifetime.com/movies/the-holiday-fix-up"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2021-12-11",
+    "where": "Lifetime",
+    "how": "tv",
+    "source": "https://ibtimes.com/holiday-fix-lifetime-movie-premiere-trailer-synopsis-cast-3353940"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It was shot in Connecticut during the summer, and the Muddy Waters Cafe in New London appears prominently.",
+     "source": "https://www.distractify.com/p/where-was-the-holiday-fix-up-filmed"
+    },
+    {
+     "fact": "Stars Jana Kramer and Ryan McPartlin were also executive producers, and Kramer recorded a song for it, 'Second Chances', in Nashville.",
+     "source": "https://thecinemaholic.com/where-was-lifetimes-the-holiday-fix-up-filmed-who-is-in-the-cast"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Ours matches on date and network. Tags look right.",
+   "searches": 1
+  },
+  {
+   "rank": 1045,
+   "tmdb_id": 973471,
+   "title": "The Sacrifice Game",
+   "year": "2023",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Horror set at a snowbound girls' boarding school over Christmas break 1971; Christmas Eve is the setting throughout.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://bloody-disgusting.com/reviews/3771328/the-sacrifice-game-fantasia-review/"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2023-12-08",
+    "where": "Shudder",
+    "how": "streaming",
+    "source": "https://www.fangoria.com/original/jenn-wexlers-the-sacrifice-game-is-headed-to-shudder-here-are-the-details/"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "Adult horror: a murderous cult invades a boarding school and terrorises two students and their teacher. Not for children.",
+     "source": "https://www.dreadcentral.com/interviews/464867/the-sacrifice-game-director-jenn-wexler-on-female-friendships-and-killer-cults-fantastic-fest-2023"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "The school is the former Oka Abbey, a disused monastery about half an hour outside Montreal that now hosts weddings and film shoots; the director saw it in 2019 and built the film around it.",
+     "source": "https://www.fangoria.com/original/the-sacrifice-game-director-jenn-wexler-interview/"
+    },
+    {
+     "fact": "Jenn Wexler wrote her first drafts back in 2013, a full decade before the film came out.",
+     "source": "https://www.rogerebert.com/interviews/fantasia-2023-interview-jenn-wexler-launches-the-sacrifice-game"
+    },
+    {
+     "fact": "It had its world premiere at Montreal's Fantasia festival on July 28, 2023, months before its December streaming debut.",
+     "source": "https://en.wikipedia.org/wiki/The_Sacrifice_Game"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Ours matches. No MPA rating found (NR is consistent). The 1971 setting could arguably fit `history`, but it's a horror film, so I left it out.",
+   "searches": 4
+  },
+  {
+   "rank": 1046,
+   "tmdb_id": 1026561,
+   "title": "Reindeer in Here",
+   "year": "2022",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A young reindeer and friends recover Santa's stolen snow globe to save Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://tvtropes.org/pmwiki/pmwiki.php/WesternAnimation/ReindeerInHere"
+   },
+   "tags_add": [],
+   "tags_remove": [
+    {
+     "tag": "snowed-in",
+     "reason": "Looks like a keyword false alarm: the hero is a reindeer named Blizzard. Plot summaries describe a stolen snow globe, not anyone being stranded by weather.",
+     "source": "https://tvtropes.org/pmwiki/pmwiki.php/WesternAnimation/ReindeerInHere",
+     "confidence": "high"
+    }
+   ],
+   "premiere": {
+    "date": "2022-11-29",
+    "where": "CBS (broadcast right after Rudolph the Red-Nosed Reindeer; also on Paramount+ the same day)",
+    "how": "tv",
+    "source": "https://www.awn.com/animationworld/reindeer-here-proves-wishes-do-come-true"
+   },
+   "certification": {
+    "rating": "TV-PG",
+    "source": "https://tv.apple.com/us/show/reindeer-in-here/umc.cmc.65r3yjr119sh9t82jndhbzx26"
+   },
+   "sequel": null,
+   "based_on": {
+    "type": "book",
+    "what": "Adam Reed's children's book and plush set 'Reindeer in Here' (2017)",
+    "source": "https://www.laughingplace.com/w/articles/2022/11/29/how-reindeer-in-here-went-from-a-book-and-plush-set-to-an-animated-holiday-classic-on-cbs/"
+   },
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Santa (voiced by Jim Gaffigan) is a real character at the North Pole.",
+    "source": "https://nexttv.com/news/jim-gaffigan-plays-santa-in-cbs-special-reindeer-in-here"
+   },
+   "scary_moments": [
+    {
+     "note": "A dark, robed and hooded villain and some scenes of peril may frighten very young viewers; the villain turns good by the end.",
+     "source": "https://www.movieguide.org/reviews/reindeer-in-here.html"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "The special began as a picture book sold with a plush reindeer, created by a dad who wanted a lower-stress Christmas tradition.",
+     "source": "https://www.laughingplace.com/w/articles/2022/11/29/how-reindeer-in-here-went-from-a-book-and-plush-set-to-an-animated-holiday-classic-on-cbs/"
+    },
+    {
+     "fact": "CBS scheduled it straight after its annual broadcast of Rudolph the Red-Nosed Reindeer, the network's best-known Christmas special.",
+     "source": "https://www.awn.com/animationworld/reindeer-here-proves-wishes-do-come-true"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our premiere says streaming on Paramount+; it was a CBS network broadcast (tv) with same-day streaming, so first_us_release should probably be tv. Rating: Apple TV lists TV-PG, which conflicts with our 'G'; worth a second source. Sources give the book's year as 2017 or 2018.",
+   "searches": 4
+  },
+  {
+   "rank": 1047,
+   "tmdb_id": 1051959,
+   "title": "The Claus Family 3",
+   "year": "2022",
+   "christmas": {
+    "verdict": "yes",
+    "note": "Third Claus Family film; the grandchildren of Santa must save Christmas when deliveries go wrong.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.rottentomatoes.com/m/the_claus_family_3"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2023-11-08",
+    "where": "Netflix",
+    "how": "streaming",
+    "source": "https://www.whats-on-netflix.com/whats-new/new-christmas-movies-on-netflix-in-2023/"
+   },
+   "certification": null,
+   "sequel": {
+    "follows": "The Claus Family (2020) and The Claus Family 2",
+    "followed_by": [],
+    "source": "https://www.commonsensemedia.org/movie-reviews/the-claus-family-2"
+   },
+   "based_on": null,
+   "alt_titles": [
+    {
+     "title": "De Familie Claus 3",
+     "where": "original Dutch title",
+     "source": "https://www.flandersimage.com/titles/the-claus-family-3"
+    }
+   ],
+   "santa_spoiler": {
+    "verdict": "no",
+    "note": "Grandpa Noel is Santa and the family runs the gift deliveries; Santa is real in this world.",
+    "source": "https://www.rottentomatoes.com/m/the_claus_family_3"
+   },
+   "scary_moments": [
+    {
+     "note": "Described as gentle and heartwarming; Common Sense Media suggests ages 8+. Grandpa gets into trouble, but no specifics found.",
+     "source": "https://www.commonsensemedia.org/movie-reviews/claus-family-3"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "The first Claus Family film was meant to open in Belgian cinemas in November 2020, but the pandemic sent it to Netflix instead, where it became Netflix's first Dutch-Flemish Christmas film.",
+     "source": "https://www.vrt.be/vrtnws/nl/2020/12/04/familie-claus-is-eerste-vlaamse-kerstfilm-op-netflix/"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Our US date (2023-11-08, Netflix) matches. The 2022 year is the production/Benelux year: Flanders Image lists it as a completed 2022 film and Dutch press said it would reach Netflix in the Netherlands, Belgium and France at the end of 2022, so US viewers got it a year later. Site year (2022) vs US release (2023) may confuse visitors. I couldn't source the year of The Claus Family 2.",
+   "searches": 4
+  },
+  {
+   "rank": 1048,
+   "tmdb_id": 1142767,
+   "title": "Bringing Christmas Home",
+   "year": "2023",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A professor and an antiques dealer race to return a WWII soldier's uniform and love letters to his family by Christmas.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://www.aol.com/jill-wagner-paul-greene-reunite-175752216.html"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2023-10-28",
+    "where": "Great American Family",
+    "how": "tv",
+    "source": "https://www.aol.com/jill-wagner-paul-greene-reunite-175752216.html"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "Co-star Paul Greene wrote and performs the title song, 'Bringing Christmas Home'.",
+     "source": "https://www.aol.com/jill-wagner-paul-greene-reunite-175752216.html"
+    },
+    {
+     "fact": "It reunited Jill Wagner and Paul Greene, who had starred together before, and was shot in early summer, wrapping at the end of June 2023.",
+     "source": "https://itsawonderfulmovie.blogspot.com/2023/07/jill-wagner-and-paul-greene-to-star-in.html"
+    }
+   ],
+   "missing_movies": [
+    {
+     "title": "Great American Family 2023 Christmas lineup (20 new movies)",
+     "year": "2023",
+     "why": "Full network lineup announcement; useful to check GAF coverage for 2023.",
+     "source": "https://www.movieguide.org/news-articles/great-american-family-releases-2023-christmas-movie-lineup.html"
+    }
+   ],
+   "notes": "Ours matches. The plot is a present-day search with a WWII backstory; could be argued for `mystery` or `history` but I left both out.",
+   "searches": 1
+  },
+  {
+   "rank": 1049,
+   "tmdb_id": 1359060,
+   "title": "Sugarplummed",
+   "year": "2024",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A mum's wish for a perfect Christmas brings a Christmas-movie character to life.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://tvline.com/lists/best-holiday-movies-this-weekend-hallmark-sugarplummed"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "2024-12-07",
+    "where": "Hallmark Channel",
+    "how": "tv",
+    "source": "https://soaphub.com/entertainment/news/heres-what-you-should-know-about-hallmark-channels-sugarplummed"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [],
+   "fun_facts": [
+    {
+     "fact": "It was shot around Metro Vancouver starting in September 2024, barely three months before it aired.",
+     "source": "https://thecinemaholic.com/hallmark-sugarplummed"
+    },
+    {
+     "fact": "The film is a send-up of Hallmark's own formula: Sugarplum is the heroine of a fictional long-running Christmas movie series who steps into the real world with her movie 'rules'.",
+     "source": "https://cinemablend.com/television/hallmark-aired-meta-christmas-movie-sugarplummed-my-three-key-problems"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Ours matches. No sequel found in searches.",
+   "searches": 2
+  },
+  {
+   "rank": 1050,
+   "tmdb_id": 50933,
+   "title": "The Leprechauns' Christmas Gold",
+   "year": "1981",
+   "christmas": {
+    "verdict": "yes",
+    "note": "A cabin boy looking for a Christmas tree helps leprechauns protect their Christmas gold from a banshee before Christmas morning.",
+    "wrong_match_or_duplicate": null,
+    "source": "https://en.wikipedia.org/wiki/The_Leprechauns%27_Christmas_Gold"
+   },
+   "tags_add": [],
+   "tags_remove": [],
+   "premiere": {
+    "date": "1981-12-23",
+    "where": "ABC",
+    "how": "tv",
+    "source": "https://en.wikipedia.org/wiki/The_Leprechauns%27_Christmas_Gold"
+   },
+   "certification": null,
+   "sequel": null,
+   "based_on": null,
+   "alt_titles": [],
+   "santa_spoiler": {
+    "verdict": "unclear",
+    "note": "No source found that addresses it.",
+    "source": null
+   },
+   "scary_moments": [
+    {
+     "note": "The villain is a banshee who schemes to steal the gold; a spooky figure for small children.",
+     "source": "https://en.wikipedia.org/wiki/The_Leprechauns%27_Christmas_Gold"
+    }
+   ],
+   "fun_facts": [
+    {
+     "fact": "It started life as a St. Patrick's Day special; ABC pushed for a Christmas show instead, which is why leprechauns and banshees ended up in a Christmas story.",
+     "source": "https://www.remindmagazine.com/article/11899/rankin-bass-the-leprechauns-christmas-gold-st-patricks-day-christmas-special"
+    },
+    {
+     "fact": "The songs are by Rankin/Bass regular Maury Laws, with lyrics by Jules Bass writing under the pen name Julian P. Gardner.",
+     "source": "https://cartoonresearch.com/index.php/the-more-the-merrier-3-seldom-seen-christmas-specials/"
+    },
+    {
+     "fact": "It is often described as Rankin/Bass's last stop-motion Christmas special (one source calls it the second-to-last).",
+     "source": "https://www.mentalfloss.com/holidays/christmas/forgotten-rankin-bass-christmas-specials"
+    }
+   ],
+   "missing_movies": [],
+   "notes": "Fills our empty premiere 'where': ABC. Tags look right (`musical`, `stop-motion`). No Santa in the story as far as summaries show. Which page carried the songwriting credit wasn't certain from the search summary; treat that source as approximate.",
+   "searches": 3
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "Premiere 'how' is sometimes wrong for the route we already know",
+   "examples": "The Christmas Switch (TV movie recorded as 'theaters'); A Family Reunion Christmas (Netflix recorded as 'tv'); Reindeer in Here (a CBS broadcast recorded as 'streaming' on Paramount+); Pororo to the Cookie Castle ('streaming' in 2004)."
+  },
+  {
+   "pattern": "A foreign or database date stands in for the US premiere",
+   "examples": "Pororo (South Korean date used); The Claus Family 3 (site year 2022, US Netflix debut Nov 2023); The Wishing Tree (one day late vs Hallmark's own press release, Nov 10 not Nov 11); To All a Goodnight (exact day only on IMDb)."
+  },
+  {
+   "pattern": "TV movies and specials carry MPA-style ratings (G, PG, NR) where a TV rating applies",
+   "examples": "The Christmas Secret 'G', Gingerbread Miracle 'G' (TV-G), Spirit of Christmas 'PG' (TV-Y7), Reindeer in Here 'G' (Apple lists TV-PG), The Christmas Ornament 'NR' (TV-G). AllMovie, Philo and Apple TV listings were the easiest places to find TV ratings."
+  },
+  {
+   "pattern": "Missing `black-leads` / `latino-leads`",
+   "examples": "A Miracle Before Christmas and A Family Reunion Christmas (both clearly Black-led, untagged); Gingerbread Miracle (Latino male lead and Mexican bakery). 3 of 25 in this batch."
+  },
+  {
+   "pattern": "Keyword false alarm confirmed",
+   "examples": "Reindeer in Here has `snowed-in`, apparently because the reindeer is called Blizzard."
+  },
+  {
+   "pattern": "TV episodes and series specials sit in the movie list",
+   "examples": "The Miracle on 34th Street (1955) is an episode of The 20th Century Fox Hour; A Family Reunion Christmas is a sitcom special; Spirit of Christmas is a series special. A 'TV special / episode of <series>' field would explain short runtimes and help people find the parent show."
+  },
+  {
+   "pattern": "'Based on a book' is common and easy to source for Hallmark-type movies",
+   "examples": "Christmas with Holly (Lisa Kleypas), Engaging Father Christmas (Robin Jones Gunn), The Christmas Secret (Robert Sullivan), Reindeer in Here (Adam Reed). 4 of 25. Could be a tag or filter ('From a book')."
+  },
+  {
+   "pattern": "'Set in' vs 'filmed in' is a reliable fun-fact source",
+   "examples": "Christmas with Holly (set in Washington State, shot in Nova Scotia); Engaging Father Christmas (set in Vermont, shot in Abbotsford BC; the books are set in England); Christmas in Mississippi (unusually, shot where it is set, in Gulfport); The Holiday Fix Up (Connecticut); Sugarplummed (Metro Vancouver); The Sacrifice Game (Oka Abbey, Quebec)."
+  },
+  {
+   "pattern": "Stars who sing an original song in the movie",
+   "examples": "Alicia Witt (Our Christmas Love Song), Paul Greene (Bringing Christmas Home), Jana Kramer (The Holiday Fix Up), Katherine McNamara (Spirit of Christmas). Not `musical` under the definition, but 'features an original song' could be its own data point."
+  },
+  {
+   "pattern": "Grief as the setup (useful for parents and for `tearjerker` checks)",
+   "examples": "Widowed leads in The Wishing Tree and The Christmas Ornament; a child mute after her mother's death in Christmas with Holly. A simple 'deals with loss of a parent/spouse' note would cover what parents ask."
+  },
+  {
+   "pattern": "Near-identical titles and unreliable aggregator blurbs",
+   "examples": "The Christmas Switch (2014) vs A Christmas Switch (2018) vs Holiday Switch (2007) vs The Great Christmas Switch; Yidio showed the wrong plot for two of them. Same-title checks should use cast/director, not synopsis text."
+  },
+  {
+   "pattern": "Hallmark Hall of Fame films premiere on broadcast networks",
+   "examples": "Christmas with Holly first aired on ABC; our 'where' said Hallmark. The tag is right, the premiere field isn't."
+  },
+  {
+   "pattern": "Network holiday-block announcements are good sources for missing movies and exact premiere dates",
+   "examples": "Lifetime's 2007 'Fa La La La Lifetime' (nexttv), BET+ 2022 slate (Variety via Yahoo), Great American Family 2023 lineup (Movieguide), and IBTimes 'premiere' articles for Hallmark/Lifetime dates."
+  },
+  {
+   "pattern": "Santa-spoiler answers are hard to source for TV romances",
+   "examples": "Only the kids' titles had anything usable (Reindeer in Here, Claus Family 3, Pororo, Christmas Secret, Christmas Switch all treat Santa as real). For romances and horror the question mostly doesn't apply; a 'not relevant' option would be more honest than 'unclear'."
+  }
+ ],
+ "summary": "25 movies checked with 55 lookups (44 web searches that returned results, 11 page fetches that all failed). Good online coverage for about 14 (the Hallmark/Lifetime/GAF titles from 2017 on, the two Netflix specials, Reindeer in Here, The Sacrifice Game, To All a Goodnight, The Leprechauns' Christmas Gold, the 1955 Miracle on 34th Street); moderate for about 7 (2012-2013 Hallmark titles, The Christmas Secret, Holiday Switch, The Claus Family 3, A Miracle Before Christmas); little for 4 (The Christmas Switch, Pororo to the Cookie Castle, The Christmas Ornament, Homegrown Christmas). Main difficulty: this session could not open web pages directly. en.wikipedia.org, www.wikiwand.com and www.commonsensemedia.org all failed to resolve (outside the session's allowed network domains), so everything here comes from search-result summaries and the URLs they listed, not from pages I read in full. That limits santa_spoiler and scary_moments most, since parents' guides need to be read in detail; those fields are thin and should be treated as provisional. Source URLs are pages that appeared in search results; a few facts are attributed to the most likely page among several returned by the same search and are flagged in notes. IMDb was often the only place with alternate titles, filming locations or exact dates; those facts were left out. No ratings or review scores were collected."
+}

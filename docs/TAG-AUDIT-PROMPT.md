@@ -70,7 +70,7 @@ or with facts about the movie that are well established. A wrong tag costs us mo
 | id | Shown as | Means |
 |---|---|---|
 | hallmark | Hallmark | Premiered on Hallmark Channel / Hallmark Movies & Mysteries / Hallmark+, or is a Hallmark Hall of Fame presentation (those count even when they aired on CBS, ABC or NBC) |
-| lifetime | Lifetime | Premiered on Lifetime |
+| lifetime | Lifetime | Premiered on Lifetime or Lifetime Movie Network (LMN) (Brent, Dec 10) |
 | gaf | Great American Family | Premiered on Great American Family / Great American Media |
 | netflix-original | Netflix originals | Premiered on Netflix in the US |
 | theatrical | Theatrical releases | First US release was in cinemas (see rule 3) |
