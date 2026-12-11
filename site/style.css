@@ -429,9 +429,9 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 ::selection{background:var(--gold);color:#3A2600}
 
 /* embroidery: headings are satin-stitched. Emoji inside a heading are wrapped in .emo (layout.page) so they keep their colors; /me sets its heading by script, so it stays plain */
-:where(main:not(.match,.me)) :is(h1,h2){color:var(--thread-a)}
+:where(main:not(.me)) :is(h1,h2){color:var(--thread-a)}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
-  :where(main:not(.match,.me)) :is(h1,h2){background:repeating-linear-gradient(98deg,var(--thread-a) 0 1.3px,var(--thread-b) 1.3px 2.7px);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 var(--thread-edge)) drop-shadow(0 3px 3px rgba(0,0,0,.3))}
+  :where(main:not(.me)) :is(h1,h2){background:repeating-linear-gradient(98deg,var(--thread-a) 0 1.3px,var(--thread-b) 1.3px 2.7px);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 var(--thread-edge)) drop-shadow(0 3px 3px rgba(0,0,0,.3))}
   :where(main) :is(h1,h2) .emo{-webkit-text-fill-color:initial}
 }
 @media(forced-colors:active){:where(main) :is(h1,h2){background:none;-webkit-text-fill-color:currentColor;filter:none}}
@@ -478,7 +478,6 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 .hero .ask{color:var(--cream)}
 .hero.h-thanksgiving{--k:#8A4B1E}.hero.h-hanukkah{--k:#1F3157}   /* the other holidays get their own yarn */
 main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
-html:has(main.match) .top{background:none}
 @media(max-width:600px){
   .hero.wrap,.newstrip.wrap,.secretly.wrap{width:calc(100% - 20px)}
   .hero{padding:20px 18px 50px}.hero h1{font-size:clamp(30px,9.4vw,44px)}.hero p{font-size:15.5px;margin-top:10px}
@@ -688,6 +687,18 @@ html:has(main.match) .top{background:none}
 .foot::before{content:"";position:absolute;left:0;right:0;top:0;height:28px;border-radius:34px 34px 0 0;background:var(--rib),linear-gradient(180deg,rgba(0,0,0,.24),rgba(0,0,0,.06));pointer-events:none}
 .foot p{color:var(--text-2)}
 
+/* "Let it snow": a switch in the home hero (app.js shows it; off until tapped). The flakes stay inside the knit panel */
+.hero-acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:18px}
+.hero-acts .cta{margin-top:0}
+.snowtoggle{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:6px 16px 6px 8px;border:0;border-radius:99px;background:rgba(0,0,0,.26);color:var(--cream);font:600 14.5px/1 var(--font);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.snowtoggle i{position:relative;flex:none;width:40px;height:24px;border-radius:99px;background:rgba(255,255,255,.3);transition:background .2s}
+.snowtoggle i::after{content:"";position:absolute;left:2px;top:2px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 3px rgba(0,0,0,.3);transition:transform .22s var(--bounce)}
+.snowtoggle[aria-pressed=true] i{background:var(--gold)}
+.snowtoggle[aria-pressed=true] i::after{transform:translateX(16px)}
+.snow{position:absolute;z-index:2;inset:0;overflow:hidden;pointer-events:none}
+.snow i{position:absolute;top:-14px;width:8px;height:8px;border-radius:50%;background:#fff;opacity:.9}
+@keyframes fall{to{transform:translate3d(var(--dx,20px),760px,0)}}
+
 /* motion: the cloth moves a little. All of it stops when the device asks for reduced motion */
 @media(prefers-reduced-motion:no-preference){
   .hero::before{animation:folds 15s ease-in-out infinite alternate;will-change:transform}
@@ -695,8 +706,10 @@ html:has(main.match) .top{background:none}
   .hero-stage .hs-santa{animation-duration:7.5s;animation-delay:-2s}.hero-stage .hs-star,.hero-stage .hs-cane{animation-duration:5.2s;animation-delay:-3.5s}
   .hang{animation:swing 5s ease-in-out infinite}
   .fiband{filter:url(#breeze)}
+  .snow i{animation:fall linear infinite}.snow.off i{animation-play-state:paused}
 }
 @media(prefers-reduced-motion:reduce){
   .art,.btn,.cta,.pill,.tag,.tile,.tile .o3,.prow li a{transition:none}
+  .snowtoggle,.snow{display:none}
   .card:hover .art,.tile:hover,.tile:hover .o3{transform:none}
 }

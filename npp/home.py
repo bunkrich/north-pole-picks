@@ -32,6 +32,13 @@ HERO_TOYS = ('<div class="hero-stage" aria-hidden="true"><i class="o3 o-cane hs-
              'repeatCount="indefinite"/></feComposite><feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" '
              'yChannelSelector="G"/></filter></svg>')
 
+# "Let it snow": 18 flakes inside the home hero, hidden until the switch (shown by app.js) is tapped. Each flake gets
+# its own place, drift, speed and size from its number, so the page is the same on every build.
+SNOW = ('<div class="snow" aria-hidden="true" hidden>' + "".join(
+    f'<i style="left:{(i * 6.1 + 2) % 100:.1f}%;--dx:{(-1 if i % 2 else 1) * (12 + i * 3)}px;'
+    f'animation-duration:{8 + (i * 1.7) % 7:.1f}s;animation-delay:-{(i * 1.3) % 9:.1f}s;scale:{.5 + (i % 4) * .22:.2f}"></i>'
+    for i in range(18)) + "</div>")
+
 
 def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
     """Home page row: the newest arrivals you can watch now, then what's premiering next."""
@@ -55,8 +62,9 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
     main = [m for m in movies if not m.get("secretly")]
     hero = f"""<div class="hero-copy"><h1>Every Christmas movie, ranked.</h1>
   <p>{len(main):,} movies, one Picks Score, and where to stream each one in the US. Updated {e(updated)}.</p>
-  <a class="cta" href="/match/" data-track="match-cta"><span class="cta-q">Not sure what to watch? </span><b>Take the Matchmaker quiz</b> ›</a></div>
-  {HERO_TOYS}"""
+  <div class="hero-acts"><a class="cta" href="/match/" data-track="match-cta"><span class="cta-q">Not sure what to watch? </span><b>Take the Matchmaker quiz</b> ›</a>
+  <button class="snowtoggle" id="snow" type="button" aria-pressed="false" data-track="snow" hidden><i></i>Let it snow</button></div></div>
+  {HERO_TOYS}{SNOW}"""
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "North Pole Picks", "url": f"{BASE_URL}/",
                "description": "Every Christmas movie, one score, and where to watch it."}
     return browse_page(

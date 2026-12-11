@@ -17,6 +17,20 @@ class DesignFilesTest(unittest.TestCase):
         for u in urls:
             self.assertTrue((ROOT / "site" / u.lstrip("/")).is_file(), u)
 
+    def test_the_quiz_wears_the_same_look(self):
+        quiz = (ROOT / "site" / "match.css").read_text()
+        for u in set(re.findall(r"url\((/[^)\"']+)\)", quiz)):
+            self.assertTrue((ROOT / "site" / u.lstrip("/")).is_file(), u)
+        self.assertNotIn("@font-face", quiz)            # fonts and colors come from style.css
+        self.assertNotIn("prefers-color-scheme", quiz)
+
+    def test_snow_is_off_until_the_visitor_turns_it_on(self):
+        hero = home.index_page([], "Dec 1, 2026")
+        self.assertRegex(hero, r'<button class="snowtoggle"[^>]* hidden>')     # app.js shows it; no JS, no switch
+        self.assertIn('<div class="snow" aria-hidden="true" hidden>', hero)
+        self.assertEqual(home.SNOW.count("<i "), 18)
+        self.assertIn(".snowtoggle,.snow{display:none}", CSS.split("prefers-reduced-motion:reduce")[-1])
+
     def test_every_font_has_its_license_beside_it(self):
         for f in ("fredoka", "outfit", "grandhotel"):
             self.assertTrue((ROOT / "site" / "fonts" / f"{f}.woff2").is_file())

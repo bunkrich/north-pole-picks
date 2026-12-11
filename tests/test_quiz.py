@@ -134,7 +134,7 @@ class Page(unittest.TestCase):
             self.assertIn("quiz.json?v=", page)
             self.assertIn("/match/", (out / "sitemap.xml").read_text())
             self.assertIn('href="/match/"', (out / "index.html").read_text())
-            for f in ("match.css", "fonts/fraunces.woff2", "fonts/OFL.txt"):
+            for f in ("match.css", "toys/santa.webp", "toys/medal.webp"):   # match.css names both toys
                 self.assertTrue((out / f).exists(), f)
 
 

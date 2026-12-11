@@ -42,4 +42,4 @@ node rm.js             # reduced motion, should report 0 running animations
 - Never tested with real posters; the prototype falls back to fabric title plates.
 - Color contrast, screen readers and Lighthouse are not measured.
 - The prototype puts the Picks Score on cards. The real site keeps the TMDB star rating on cards (decided Dec 7, 2026, confirmed Dec 11); the prototype was not changed to match.
-- The prototype's extras that the real site does not have yet: the three sweater colors, the "Let it snow" switch, "Unwrap a pick", the Wrapped advent page and the cloth ripple on card hover.
+- The prototype's extras: Brent picked "Let it snow" for the real site (Dec 11, 2026); it is in the home hero, off until tapped. Not on the real site: the three sweater colors, "Unwrap a pick", the Wrapped advent page and the cloth ripple on card hover.
