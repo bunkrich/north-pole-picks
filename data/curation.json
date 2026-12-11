@@ -512,7 +512,8 @@
    "-kids"
   ],
   "374211": [
-   "hallmark"
+   "hallmark",
+   "black-leads"
   ],
   "125504": [
    "-theatrical"
@@ -579,7 +580,8 @@
    "-true-story"
   ],
   "1201640": [
-   "latino-leads"
+   "latino-leads",
+   "theatrical"
   ],
   "1205925": [
    "-true-story",
@@ -907,7 +909,7 @@
   "746467": [
    "-mystery",
    "romance",
-   "date-night"
+   "-date-night"
   ],
   "751126": [
    "-hanukkah"
@@ -1223,7 +1225,8 @@
   ],
   "764316": [
    "romance",
-   "date-night"
+   "-date-night",
+   "latino-leads"
   ],
   "50356": [
    "romance",
@@ -1254,9 +1257,9 @@
    "-kids"
   ],
   "653765": [
-   "-horror",
-   "thriller",
-   "comedy"
+   "comedy",
+   "horror",
+   "-thriller"
   ],
   "872130": [
    "musical",
@@ -1379,7 +1382,8 @@
    "concert"
   ],
   "559176": [
-   "concert"
+   "concert",
+   "black-leads"
   ],
   "567443": [
    "concert"
@@ -1556,7 +1560,8 @@
    "musical"
   ],
   "488969": [
-   "black-leads"
+   "black-leads",
+   "romance"
   ],
   "1020473": [
    "black-leads",
@@ -1679,7 +1684,8 @@
    "-kids"
   ],
   "245934": [
-   "-kids"
+   "-kids",
+   "time-loop"
   ],
   "26987": [
    "-kids"
@@ -1922,7 +1928,8 @@
    "family"
   ],
   "1028549": [
-   "tearjerker"
+   "tearjerker",
+   "faith"
   ],
   "495003": [
    "tearjerker"
@@ -2019,7 +2026,9 @@
    "-santa"
   ],
   "874238": [
-   "-santa"
+   "-santa",
+   "black-leads",
+   "fake-dating"
   ],
   "744952": [
    "-santa"
@@ -2774,7 +2783,9 @@
   ],
   "570556": [
    "family",
-   "magic"
+   "magic",
+   "musical",
+   "theatrical"
   ],
   "1773195": [
    "hallmark"
@@ -3132,6 +3143,136 @@
    "black-leads"
   ],
   "486820": [
+   "black-leads"
+  ],
+  "413990": [
+   "theatrical",
+   "small-town"
+  ],
+  "654580": [
+   "black-leads"
+  ],
+  "1026561": [
+   "-snowed-in"
+  ],
+  "220980": [
+   "sequel"
+  ],
+  "240357": [
+   "black-leads"
+  ],
+  "149032": [
+   "musical",
+   "black-leads"
+  ],
+  "1035932": [
+   "black-leads"
+  ],
+  "652776": [
+   "black-leads"
+  ],
+  "552011": [
+   "black-leads"
+  ],
+  "551603": [
+   "black-leads"
+  ],
+  "631402": [
+   "black-leads"
+  ],
+  "866660": [
+   "black-leads"
+  ],
+  "235494": [
+   "black-leads"
+  ],
+  "1361154": [
+   "black-leads"
+  ],
+  "1034130": [
+   "black-leads"
+  ],
+  "1037099": [
+   "black-leads"
+  ],
+  "1180746": [
+   "black-leads"
+  ],
+  "879229": [
+   "black-leads"
+  ],
+  "116265": [
+   "-international",
+   "dogs"
+  ],
+  "306449": [
+   "musical"
+  ],
+  "26312": [
+   "musical"
+  ],
+  "1185776": [
+   "theatrical"
+  ],
+  "1189733": [
+   "latino-leads"
+  ],
+  "474978": [
+   "latino-leads"
+  ],
+  "423891": [
+   "romance"
+  ],
+  "421633": [
+   "romance"
+  ],
+  "299591": [
+   "romance"
+  ],
+  "169510": [
+   "romance"
+  ],
+  "236417": [
+   "-carol"
+  ],
+  "1028223": [
+   "black-leads",
+   "-royal"
+  ],
+  "81307": [
+   "santa"
+  ],
+  "365762": [
+   "snowed-in"
+  ],
+  "1003487": [
+   "-carol"
+  ],
+  "878670": [
+   "sequel"
+  ],
+  "42443": [
+   "-theatrical"
+  ],
+  "245840": [
+   "true-story"
+  ],
+  "631705": [
+   "theatrical"
+  ],
+  "639409": [
+   "sequel"
+  ],
+  "746049": [
+   "sequel"
+  ],
+  "1028538": [
+   "sequel"
+  ],
+  "866669": [
+   "sequel"
+  ],
+  "1046852": [
    "black-leads"
   ]
  },
@@ -4743,12 +4884,13 @@
   },
   "631705": {
    "premiere": {
-    "date": "2019-12-01",
-    "how": "tv",
-    "where": "BYUtv"
+    "date": "2019-11-04",
+    "how": "theaters",
+    "where": "Fathom Events"
    },
-   "source": "https://www.standard.net/entertainment/2019/nov/25/holidays-looking-merry-and-bright-with-strong-programming-on-byutv/",
-   "why": "Christmas Jars: BYUtv TV premiere at 6pm Dec 1, 2019 (Standard-Examiner)"
+   "source": "https://www.prnewswire.com/news-releases/feature-film-adaptation-of-christmas-jars-premieres-in-cinemas-for-special-one-night-event-nov-4-300926676.html",
+   "why": "Christmas Jars: Fathom one-night screening in 800+ US cinemas Nov 4 2019, before its BYUtv premiere Dec 1; Brent Dec 10 2026: one-night Fathom runs count as theatrical",
+   "release": "theatrical"
   },
   "1029231": {
    "premiere": {
@@ -4984,6 +5126,116 @@
    },
    "source": "https://www.movieguide.org/news-articles/grab-the-popcorn-uptv-is-launching-12-new-christmas-movies.html",
    "why": "12 Dares of Christmas: UPtv premiere. Movieguide's 2024 UPtv lineup: '12 DARES OF CHRISTMAS with Brittany Underwood, Sean Yves Lessard and Marnie Mahannah, on Sunday, Dec. 8 at 7 p.m. ET' (Dec 8 2024 was a Sunday). Restored Dec 8 2026: #78 had it sourced, #79 removed it with Gemini's one-row-off entries"
+  },
+  "413990": {
+   "premiere": {
+    "date": "2017-11-10",
+    "how": "theaters",
+    "where": "Echo Bridge"
+   },
+   "release": "theatrical",
+   "source": "https://www.the-numbers.com/movie/Pottersville",
+   "why": "Pottersville: limited US theatrical release Nov 10 2017 via Echo Bridge before Netflix (Round 4, all 3 AIs)"
+  },
+  "654580": {
+   "premiere": {
+    "date": "2019-12-09",
+    "how": "streaming",
+    "where": "Netflix"
+   },
+   "release": "streaming",
+   "source": "https://www.commonsensemedia.org/tv-reviews/a-family-reunion-christmas",
+   "why": "A Family Reunion Christmas: Netflix special, premiered Dec 9 2019 (Round 4)"
+  },
+  "1026561": {
+   "premiere": {
+    "date": "2022-11-29",
+    "how": "tv",
+    "where": "CBS"
+   },
+   "release": "tv",
+   "source": "https://www.awn.com/print/news/animated-holiday-special-reindeer-here-coming-cbs",
+   "why": "Reindeer in Here: CBS animated special premiered Nov 29 2022 after Rudolph (Round 4, all 3 AIs)"
+  },
+  "306449": {
+   "premiere": {
+    "date": "2014-12-05",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "release": "tv",
+   "source": "https://en.wikipedia.org/wiki/How_Murray_Saved_Christmas",
+   "why": "How Murray Saved Christmas: NBC animated special premiered Dec 5 2014 (Round 4)"
+  },
+  "1185776": {
+   "premiere": {
+    "date": "2023-11-03",
+    "how": "theaters",
+    "where": "Cinemark"
+   },
+   "release": "theatrical",
+   "source": "https://www.prnewswire.com/news-releases/build-a-bears-new-holiday-film-glisten-and-the-merry-mission-opens-this-weekend-in-theaters-301977376.html",
+   "why": "Glisten and the Merry Mission: opened in US Cinemark theaters Nov 3 2023 (Round 4)"
+  },
+  "1201640": {
+   "premiere": {
+    "date": "2023-12-01",
+    "how": "theaters",
+    "where": "Lionsgate"
+   },
+   "release": "theatrical",
+   "source": "https://www.the-numbers.com/movie/How-the-Gringo-Stole-Christmas-%282023%29",
+   "why": "How the Gringo Stole Christmas: Lionsgate limited US theatrical release Dec 1 2023 alongside digital (Round 4)"
+  },
+  "125878": {
+   "premiere": {
+    "date": "1993-12-03",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "release": "tv",
+   "source": "https://en.wikipedia.org/wiki/The_Town_Santa_Forgot",
+   "why": "The Town Santa Forgot: Hanna-Barbera special premiered on NBC Dec 3 1993 (Round 4)"
+  },
+  "13699": {
+   "premiere": {
+    "date": "2005-12-02",
+    "how": "tv",
+    "where": "NBC"
+   },
+   "release": "tv",
+   "source": "https://en.wikipedia.org/wiki/The_Happy_Elf",
+   "why": "The Happy Elf: animated special premiered on NBC Dec 2 2005 (Round 4)"
+  },
+  "495151": {
+   "premiere": {
+    "date": "2017-12-25",
+    "how": "tv",
+    "where": "BBC America"
+   },
+   "release": "tv",
+   "source": "https://en.wikipedia.org/wiki/Twice_Upon_a_Time_(Doctor_Who)",
+   "why": "Doctor Who: Twice Upon a Time: US premiere on BBC America Dec 25 2017, before Fathom screenings (Round 4)"
+  },
+  "1585709": {
+   "premiere": {
+    "date": "2025-12-16",
+    "how": "streaming",
+    "where": "Shudder"
+   },
+   "release": "streaming",
+   "source": "https://bloody-disgusting.com/movie/3919751/the-boulet-brothers-holiday-of-horrors-trailer-shudder-anthology-stars-lauren-lavera-bonnie-aarons-david-dastmalchian/",
+   "why": "The Boulet Brothers' Holiday of Horrors: premiered on Shudder and AMC+ Dec 16 2025 (Round 4)"
+  },
+  "570556": {
+   "premiere": {
+    "date": "2018-12-08",
+    "how": "theaters",
+    "where": "Fathom Events"
+   },
+   "release": "theatrical",
+   "source": "https://www.broadwayworld.com/article/Dick-Van-Dyke-and-Angela-Lansbury-Star-in-BUTTONS-A-NEW-MUSICAL-FILM-20181016",
+   "why": "Buttons: first US release was a Fathom Events screening in 500+ theaters Dec 8 2018; Brent Dec 10 2026: one-night Fathom runs count as theatrical"
   }
  },
  "aliases": {
