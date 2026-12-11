@@ -223,12 +223,12 @@ a.pill{display:inline-flex;align-items:center;text-decoration:none}a.pill:hover{
 .howf label{display:inline-flex;align-items:center}
 .howf input:checked+label{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .howf input:focus-visible+label{outline:2px solid var(--hi);outline-offset:2px}
-main:has(#how-theaters:checked) .grid .card:not([data-how=theaters]),
-main:has(#how-tv:checked) .grid .card:not([data-how=tv]),
-main:has(#how-streaming:checked) .grid .card:not([data-how=streaming]){display:none}
-main:has(#how-theaters:checked) section.wrap:has(.grid):not(:has(.card[data-how=theaters])),
-main:has(#how-tv:checked) section.wrap:has(.grid):not(:has(.card[data-how=tv])),
-main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how=streaming])){display:none}
+main:has(#how-theaters:checked) .grid .card:not([data-how~=theaters]),
+main:has(#how-tv:checked) .grid .card:not([data-how~=tv]),
+main:has(#how-streaming:checked) .grid .card:not([data-how~=streaming]){display:none}
+main:has(#how-theaters:checked) section.wrap:has(.grid):not(:has(.card[data-how~=theaters])),
+main:has(#how-tv:checked) section.wrap:has(.grid):not(:has(.card[data-how~=tv])),
+main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how~=streaming])){display:none}
 .theaters{margin:0 0 12px;font-size:15px}
 .moves{list-style:none;padding:0;margin:0 0 12px;font-size:14px;font-weight:600}
 .moves li{margin:4px 0}.moves li .muted{font-weight:500}

@@ -64,6 +64,11 @@ top 25 and every classic stays in the top 18. The benchmark runs in CI and after
   TMDB's own answer is kept as `tmdb_how`. When TMDB lists a premiere night or a limited run before the wide
   cinema release, the premiere is the wide date and the earlier one is kept as `limited` (`catalog._premiere`).
   A premiere pinned in `curation.json` "facts" always wins.
+- **Two debuts.** Some TV movies stream a few days before they air (Great American Pure Flix, then Great
+  American Family), or air first and stream the next day (Hallmark Channel, then Hallmark+). The first US date is
+  the premiere; the second is `premiere.then` (`date`, `how`, `where`) and shows as a second line on the movie
+  page. It is hand-entered in `curation.json` "facts" from the network's own page, never guessed
+  (`tools/audit/streaming_first.py` reads Great American's lineup page).
 - **In theaters.** A movie whose US premiere is theatrical (TMDB release type 2/3) shows *In theaters now*
   for up to 75 days, until its US digital release (type 4) or until any US service streams, rents or sells it.
   `/new/` has no-JavaScript filter chips (Theaters / TV / Streaming) built from radio buttons and CSS `:has()`.
