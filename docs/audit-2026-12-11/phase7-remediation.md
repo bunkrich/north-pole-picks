@@ -115,6 +115,7 @@ So checking another 100 movies end to end the way this pass did (research, then 
 about 1.4 million checker tokens, plus the lead session. If every claim's source could be opened (7.8 claims per
 movie instead of 3.6), verification alone would be about 1.7 million per 100 movies.
 
-The lead session's measured cost is the Dec 11 row in `data/cost-log.csv` (written by `tools/cost_row.py` from
-the session's own record; API list prices, not Brent's bill). No dollar figure is given here because none was
-measured for the checkers.
+The lead session's measured use is the Dec 11 row in `data/cost-log.csv`, written by `tools/cost_row.py` from the
+session's own record: 66.6 million tokens re-read from cache, 1.12 million written to cache and 375,000 output
+tokens. The row has no dollar figure: the script has no list price for this session's model, and it leaves the
+cost out instead of guessing. No dollar figure was measured for the checkers either, so none is given here.

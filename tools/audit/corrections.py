@@ -302,27 +302,37 @@ def apply() -> None:
 
 def log_sources(pr: str) -> None:
     """Fill the reason and source on this PR's tag rows in data/curation-log.csv (tools/curation_log.py leaves them
-    blank for tag overrides, which is how 837 of 978 logged tag changes came to have no source)."""
+    blank for tag overrides, which is how 837 of 978 logged tag changes came to have no source).
+
+    Only the rows this PR just appended (the file's last lines) are rewritten; every earlier line stays byte for byte.
+    """
     import csv
+    import io
     log = common.ROOT / "data" / "curation-log.csv"
     by = defaultdict(list)
     for c in json.loads(FILE.read_text())["corrections"]:
         if c["status"] == "agreed" and (c.get("curation") or {}).get("section") == "vibes":
             by[str(c["tmdb_id"])].append(c)
     with log.open(newline="") as f:
-        rows = list(csv.DictReader(f))
-    n = 0
-    for r in rows:
-        if r["pr"] == pr and r["section"] == "vibes" and not r["reason"] and r["tmdb_id"] in by:
+        lines = f.read().splitlines(keepends=True)
+    cols = next(csv.reader([lines[0]]))
+    n, i = 0, len(lines)
+    while i > 1:
+        r = dict(zip(cols, next(csv.reader([lines[i - 1]]))))
+        if len(r) != len(cols) or r["pr"] != pr:
+            break
+        i -= 1
+        if r["section"] == "vibes" and not r["reason"] and r["tmdb_id"] in by:
             cs = by[r["tmdb_id"]]
             r["reason"] = "; ".join(f"{c['proposed']}: {c['evidence'][0]['says']} ({c['id']})" for c in cs)[:240]
             r["source"] = cs[0]["evidence"][0]["source"]
+            out = io.StringIO(newline="")
+            csv.DictWriter(out, fieldnames=cols).writerow(r)   # same dialect as tools/curation_log.py
+            lines[i] = out.getvalue()
             n += 1
     with log.open("w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), lineterminator="\n")
-        w.writeheader()
-        w.writerows(rows)
-    print("sourced", n, "tag rows")
+        f.write("".join(lines))
+    print("sourced", n, "tag rows;", len(lines) - i, "rows belong to PR", pr)
 
 
 if __name__ == "__main__":
