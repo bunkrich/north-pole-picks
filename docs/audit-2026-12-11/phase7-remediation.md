@@ -6,14 +6,20 @@ readable from here. 98 of the 100 most-viewed movies are inside rank 1 to 300, s
 
 Nothing below has been merged or deployed. Items marked **Brent** need a decision first.
 
+**Update, later on Dec 11.** Brent answered the questions; `phase8-follow-up.md` has the detail. Done in the PR:
+item 1 (three premieres, not five: two were not missing), item 4 (as a backup inside GitHub), rules R1, R6 and R8,
+and five of the corrections in section 4 plus Snow Globe Town's network. R13 was checked and not built. Still
+waiting for Brent: items 2, 5 and 6, and nine corrections. The tables below are as first written, with a
+"Now" note where something changed.
+
 ## 1. This week (before Christmas)
 
 | # | What | Why now | Who | Size |
 |---|---|---|---|---|
-| 1 | Add the 5 missing 2026 premieres (F-23): A Very Merry Detour (Lifetime, Dec 12), An Inseparable Christmas (Lifetime, Dec 12), Letters From Christmas Past (Lifetime, Dec 13), A Christmas Rescue (Great American Family, Nov 28), Another Disaster Holiday (Netflix, sources say Dec 11 or Dec 18) | Three air this weekend and a visitor searching for them finds nothing | **Brent**: OK to add. Then a session with TMDB access looks up the ids and adds them to `include` | Small |
+| 1 | Add the 5 missing 2026 premieres (F-23): A Very Merry Detour (Lifetime, Dec 12), An Inseparable Christmas (Lifetime, Dec 12), Letters From Christmas Past (Lifetime, Dec 13), A Christmas Rescue (Great American Family, Nov 28), Another Disaster Holiday (Netflix, sources say Dec 11 or Dec 18) | Three air this weekend and a visitor searching for them finds nothing | **Brent**: OK to add. Then a session with TMDB access looks up the ids and adds them to `include`. **Now:** agreed and done by title for the three that are really missing | Small |
 | 2 | Merge this audit's fix PR, then run **Refresh data** once by hand | 78 corrections on 63 movies, 7 in the top 300. They only show after a refresh | **Brent**: OK to merge | Small |
-| 3 | Decide the 14 corrections marked `needs Brent` (list in section 4) | 2 are in the top 100 and one is a 2026 premiere (Mickey's Home Alone) | **Brent** | Small |
-| 4 | Make the daily refresh start (F-02): a second trigger that does not rely on GitHub's schedule, and an alert when no run starts in 24 hours (F-14) | In December the where-to-watch data and new premieres go stale each day a run is missed. Only hand-started refreshes have run on the new repo; re-checked at 15:01 UTC on Dec 11, today's 09:23 UTC slot passed with no run | **Brent**: OK to build | Medium |
+| 3 | Decide the 14 corrections marked `needs Brent` (list in section 4). **Now:** 5 applied, 9 left | 2 are in the top 100 and one is a 2026 premiere (Mickey's Home Alone) | **Brent** | Small |
+| 4 | Make the daily refresh start (F-02): a second trigger that does not rely on GitHub's schedule, and an alert when no run starts in 24 hours (F-14) | In December the where-to-watch data and new premieres go stale each day a run is missed. Only hand-started refreshes have run on the new repo; re-checked at 15:01 UTC on Dec 11, today's 09:23 UTC slot passed with no run | **Brent**: OK to build. **Now:** the backup trigger is built; the alert is not | Medium |
 | 5 | Delete the 6 `fetched-data` artifacts (F-01) | They hold licensed data and can be downloaded until they expire on Dec 16 | **Brent**: OK to delete | Tiny |
 | 6 | Decide on the licensed files in this public repo's git history (F-01): rewrite history, or accept and note it | Licensing. The files are gone from the current tree but 8 old commits still hold them | **Brent** | Medium |
 
@@ -23,10 +29,10 @@ Ordered by how many visitors see the effect. Counts are movies affected on the p
 
 | Rule | What it does | Finding | Movies | Seen where |
 |---|---|---|---|---|
-| R13 | When a movie has both Hulu and Disney+, show Hulu (or label Disney+ "with Hulu") | F-24 | 39 | Where to watch, top of the list |
-| R1 | `premiere.how` follows the corrected release type | F-05 | 298 | "Premiered on TV / in theaters" lines, release filters |
-| R6 | Prefer the wide cinema date over a limited or event date | F-15 | counted on a live refresh | Premiere dates of well-known films |
-| R8 | Show "Not enough ratings yet" below a vote floor | F-17 | 1,992 at a floor of 25 | Every card with a score of about 30 |
+| R13 | When a movie has both Hulu and Disney+, show Hulu (or label Disney+ "with Hulu"). **Now: not built**, it would hide Disney+ on movies that are on it | F-24 | 39 | Where to watch, top of the list |
+| R1 | `premiere.how` follows the corrected release type. **Now: built** (273 aligned) | F-05 | 298 | "Premiered on TV / in theaters" lines, release filters |
+| R6 | Prefer the wide cinema date over a limited or event date. **Now: built** | F-15 | counted on a live refresh | Premiere dates of well-known films |
+| R8 | Show "Not enough ratings yet" below a vote floor. **Now: built**; 1,519 movies switch (a critics score keeps the number, and 469 already said "Not scored yet") | F-17 | 1,992 at a floor of 25 | Movie pages, the matcher and TV listings (cards never showed the score) |
 | R3 | Standard names for network variants; count unknown names in the run log | F-06 | about 115 | Network line and filters |
 | R4, R10 | Fill a missing network and US rating from Wikidata by TMDB id | fill | 37 networks; ratings counted on a live refresh | TV movies |
 | R2 | Leave fubo and Philo out of "just added and just left" | F-04 | 82 events a day | The changes list |
@@ -48,12 +54,12 @@ A smaller step that could go first: add only the 33 missing Hallmark premieres f
 
 | Id | Movie | What | Why it waits |
 |---|---|---|---|
-| C-003 | Mickey's Home Alone (2026), rank 62 | Premiere Nov 26 on Disney Jr. (TV), not Nov 27 on Disney+ | Wikipedia against TMDB |
-| C-005 | Home Alone: The Holiday Heist (2012), rank 78 | Network ABC Family, not ABC | Wikipedia against TMDB |
-| C-011 | Christmas Do-Over (2006) | Network ABC Family, not ABC | Wikipedia against TMDB |
-| C-012 | Fallen Angel (2003) | Premiere Nov 23, 2003, not Mar 23 | Wikipedia against TMDB |
-| C-080, C-081 | Season of Love (2019) | A limited cinema run a week before streaming, and the "theatrical" tag | Wikipedia against TMDB |
-| C-087 | Where God Left His Shoes (2007) | US release Dec 12, 2008; our date is the festival screening | Wikipedia against TMDB |
+| C-003 | Mickey's Home Alone (2026), rank 62 | Premiere Nov 26 on Disney Jr. (TV), not Nov 27 on Disney+ | Wikipedia against TMDB. **Now: applied** |
+| C-005 | Home Alone: The Holiday Heist (2012), rank 78 | Network ABC Family, not ABC | Wikipedia against TMDB. **Now: applied** |
+| C-011 | Christmas Do-Over (2006) | Network ABC Family, not ABC | Wikipedia against TMDB. **Now: applied** |
+| C-012 | Fallen Angel (2003) | Premiere Nov 23, 2003, not Mar 23 | Wikipedia against TMDB. **Now: applied** |
+| C-080, C-081 | Season of Love (2019) | A limited cinema run a week before streaming, and the "theatrical" tag | Wikipedia against TMDB. **Now: still held**, it would add a filter tag on Wikipedia's word alone |
+| C-087 | Where God Left His Shoes (2007) | US release Dec 12, 2008; our date is the festival screening | Wikipedia against TMDB. **Now: applied** |
 | C-032, C-077, C-078 | One Starry Christmas, All I Want for Christmas (2013), Christmas with the Andersons | TV ratings in place of film ratings | Rotten Tomatoes against TMDB |
 | C-018, C-028, C-053 | Silent Night, Lonely Night; Thank God: Christmas at Keller Ranch; Tony, Shelly and the Magic Light | Judged "marginal" Christmas movies | Inclusion is Brent's call |
 | C-098 | 31 Minutes: One Hot Christmas, Making Of | Exclude: a making-of | Inclusion is Brent's call (R9) |
@@ -68,7 +74,7 @@ blind check, so they wait for Brent's word.
 
 | Movie | TMDB id | What the network's own page says | What would change | Why it waits |
 |---|---|---|---|---|
-| Snow Globe Town (2026) | 1773035 | [Hallmark Channel](https://www.hallmarkchannel.com/snow-globe-town): premieres Saturday December 12, 8/7c, a Hallmark Channel original; on Hallmark+ the next day | Add the missing network, Hallmark Channel. Date and "TV" already match. Same kind of fix as C-007 | Brent's OK to add it to the PR |
+| Snow Globe Town (2026) | 1773035 | [Hallmark Channel](https://www.hallmarkchannel.com/snow-globe-town): premieres Saturday December 12, 8/7c, a Hallmark Channel original; on Hallmark+ the next day | Add the missing network, Hallmark Channel. Date and "TV" already match. Same kind of fix as C-007 | Brent's OK to add it to the PR. **Now: applied** (C-099) |
 | Christmas by the Spoonful (2026) | 1682440 | [Great American Media](https://www.greatamericanfamily.com/2026/): world premiere streaming Friday December 4 on Great American Pure Flix; on Great American Family Sunday December 6 | Nothing yet. We show the Dec 6 TV premiere | The open rule question: which date counts when streaming comes a few days before TV |
 
 ## 5. Holes that remain, by field and rank band

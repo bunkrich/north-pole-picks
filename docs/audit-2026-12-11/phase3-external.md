@@ -94,6 +94,11 @@ movies is `docs/deep-check/verified-missing-movies.json`. Saved pages stay outsi
 - **Confidence.** High that they are missing. Medium on the cause.
 - **Stop it recurring.** Run `tools/audit/phase3_schedules.py` against one schedule page weekly in December and put
   the unmatched movie count in the run log.
+- **Correction, later on Dec 11 (see `phase8-follow-up.md`).** Three are missing, not five. A Christmas Rescue is
+  in the catalog as A Rescue Dog for Christmas (TMDB 1774011): same stars, network and date. An Inseparable
+  Christmas is not a separate movie: Lifetime's own schedule has A Very Merry Detour in that slot and no movie by
+  that title. The other three are now in `curation.json` under `include_titles`, which the refresh looks up by
+  title, so no TMDB id is needed.
 
 ### F-24 Where-to-watch matches JustWatch; the blanks are real (Info), with two listing differences (Medium, Low)
 
@@ -146,6 +151,10 @@ movies is `docs/deep-check/verified-missing-movies.json`. Saved pages stay outsi
 | R11 | Run the title search once for every year back to 2000 (a one-time backfill), then keep the 3-year window | F-22 | likely several hundred |
 | R12 | Use Wikidata's Christmas-film list (by TMDB id) as one more discovery source on each refresh | F-22 | up to 573 |
 | R13 | When a movie has both Hulu and Disney+, show it as Hulu (or label Disney+ as "with Hulu") | F-24 | 39 |
+
+**Later on Dec 11 (see `phase8-follow-up.md`):** R13 was checked against JustWatch before building and was not
+built. Of 16 top-100 movies we list on both services, JustWatch lists Disney+ itself on 4, and the other 12
+include a Disney+ original. The rule would hide Disney+ on movies that are on it.
 
 Both R11 and R12 only add candidates. Each still has to pass the inclusion rules (a Christmas word, the minimum
 runtime, the held-back check), so they cannot let in a non-Christmas movie on their own. They will add many
