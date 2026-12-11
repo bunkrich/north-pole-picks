@@ -214,6 +214,7 @@ class NotEnoughRatings(unittest.TestCase):
         self.assertIn("Only 7 people have rated it on TMDB so far", html)
         self.assertNotIn('class="pnum"', html)
         self.assertNotIn("Low confidence", html)
+        self.assertNotIn("Audience-only", html)        # no number shown, so no note about what it is based on
 
         known = self.movie(400)
         self.assertFalse(seasons.few_ratings(known))
