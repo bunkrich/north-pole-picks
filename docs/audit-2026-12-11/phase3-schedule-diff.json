@@ -1,0 +1,1093 @@
+{
+ "checked": "2026-12-11",
+ "sources": {
+  "TVLine": {
+   "url": "https://www.tvline.com/2287838/2026-christmas-tv-movie-schedule-hallmark-lifetime-netflix/",
+   "titles": 85,
+   "in_catalog": 81
+  },
+  "Den of Geek": {
+   "url": "https://www.denofgeek.com/tv/christmas-movies-tv-specials-full-2026-schedule/",
+   "titles": 139,
+   "in_catalog": 97
+  },
+  "TV Insider": {
+   "url": "https://www.tvinsider.com/shows/calendar/holiday-movie-schedule/",
+   "titles": 92,
+   "in_catalog": 41
+  },
+  "Geeky Hobbies": {
+   "url": "https://www.geekyhobbies.com/2026-christmas-tv-and-streaming-schedule/",
+   "titles": 92,
+   "in_catalog": 82
+  }
+ },
+ "distinct_titles": 323,
+ "matched": {
+  "published": 215,
+  "holiday section": 2,
+  "excluded on purpose": 1,
+  "in the data, not published": 1
+ },
+ "not_matched": 104,
+ "note": "not_matched is a list to judge by hand: it holds series episodes, variety specials and non-Christmas films as well as real gaps. Titles and dates only.",
+ "titles": [
+  {
+   "title": "The 5-Year Christmas Party",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A ’90s Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "94th Annual Christmas at Rockefeller Center (NBC)",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/2/2026"
+   ],
+   "networks": [
+    "Peacock"
+   ]
+  },
+  {
+   "title": "Abbott Elementary: “Parents”",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/9/2026"
+   ],
+   "networks": [
+    "ABC"
+   ]
+  },
+  {
+   "title": "Adam Sandler’s 8 Crazy Nights",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/1/2026"
+   ],
+   "networks": [
+    "Peacock"
+   ]
+  },
+  {
+   "title": "Alan Jackson: The Last Show",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/8/2026"
+   ],
+   "networks": [
+    "NBC"
+   ]
+  },
+  {
+   "title": "Amazon Live Holiday Market Special",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/4/2026"
+   ],
+   "networks": [
+    "Prime Video"
+   ]
+  },
+  {
+   "title": "America’s Funniest Home Videos: “Festive Flops, Santa’s Knee, and Holiday Hijinks”",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/6/2026"
+   ],
+   "networks": [
+    "ABC"
+   ]
+  },
+  {
+   "title": "Another Disaster Holiday",
+   "sites": [
+    "Geeky Hobbies"
+   ],
+   "dates": [
+    "December 11"
+   ],
+   "networks": [
+    "Netflix"
+   ]
+  },
+  {
+   "title": "Another Disaster Holiday (ZA)",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/18/2026"
+   ],
+   "networks": [
+    "Netflix"
+   ]
+  },
+  {
+   "title": "Blended Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Bluegrass Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Bob's Burgers: On the Fort Day of Christmas",
+   "sites": [
+    "Geeky Hobbies"
+   ],
+   "dates": [
+    "December 7"
+   ],
+   "networks": [
+    "Hulu (special)"
+   ]
+  },
+  {
+   "title": "Brewster’s Millions: Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Carpenter Christmas Romance",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Charlie’s Christmas Wish",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/1/2026"
+   ],
+   "networks": [
+    "Peacock"
+   ]
+  },
+  {
+   "title": "The Chosen: The Three Kings",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/14/2026"
+   ],
+   "networks": [
+    "Fox"
+   ]
+  },
+  {
+   "title": "Christmas at the Opry",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Christmas Castle Proposal",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Christmas Eve at St. Peter's Basilica",
+   "sites": [
+    "Geeky Hobbies"
+   ],
+   "dates": [
+    "December 24"
+   ],
+   "networks": [
+    "NBC (special)"
+   ]
+  },
+  {
+   "title": "Christmas Eve Mass",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/24/2026"
+   ],
+   "networks": [
+    "NBC"
+   ]
+  },
+  {
+   "title": "Christmas in Rockefeller Center",
+   "sites": [
+    "Geeky Hobbies"
+   ],
+   "dates": [
+    "December 7"
+   ],
+   "networks": [
+    "NBC (special)"
+   ]
+  },
+  {
+   "title": "Christmas in the Hood",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/1/2026"
+   ],
+   "networks": [
+    "Peacock"
+   ]
+  },
+  {
+   "title": "The Christmas Quest",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Christmas Rescue",
+   "sites": [
+    "TVLine"
+   ],
+   "dates": [
+    "November 28"
+   ],
+   "networks": [
+    "Great American Family"
+   ]
+  },
+  {
+   "title": "Christmas Under the Lights",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Christmas with Snoop (NBC Special)",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/2/2026"
+   ],
+   "networks": [
+    "Peacock"
+   ]
+  },
+  {
+   "title": "Christmas with the Singhs",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Christmas Wreaths and Ribbons",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Confessions of a Christmas Letter",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Countdown to Macy's Thanksgiving Day Parade",
+   "sites": [
+    "Geeky Hobbies"
+   ],
+   "dates": [
+    "November 25"
+   ],
+   "networks": [
+    "NBC (special)"
+   ]
+  },
+  {
+   "title": "A Cozy Christmas Quilt",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Dance in the Snow",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Dancing with the Holidays",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/1/2026"
+   ],
+   "networks": [
+    "ABC"
+   ]
+  },
+  {
+   "title": "The Day Before Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Deck the Halls on Cherry Lane",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Diary of a Wimpy Kid: The Getaway",
+   "sites": [
+    "TVLine"
+   ],
+   "dates": [
+    "December 4"
+   ],
+   "networks": [
+    "Disney+"
+   ]
+  },
+  {
+   "title": "Engaged by Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "The Ex of Christmas Past",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/1/2026"
+   ],
+   "networks": [
+    "Peacock"
+   ]
+  },
+  {
+   "title": "Festival of Trees",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "The First Christmas: The First Christmas Snow",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/14/2026",
+    "12/15/2026",
+    "12/18/2026"
+   ],
+   "networks": [
+    "AMC"
+   ]
+  },
+  {
+   "title": "Five Gold Rings",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Following Yonder Star",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Frozen II",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/10/2026"
+   ],
+   "networks": [
+    "Freeform"
+   ]
+  },
+  {
+   "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/9/2026"
+   ],
+   "networks": [
+    "Netflix"
+   ]
+  },
+  {
+   "title": "Garfield “11 Days of Catmas”",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/11/0206"
+   ],
+   "networks": [
+    "Paramount+"
+   ]
+  },
+  {
+   "title": "The Hallmark Christmas Experience: A Hometown Holiday",
+   "sites": [
+    "Geeky Hobbies"
+   ],
+   "dates": [
+    "December 5"
+   ],
+   "networks": [
+    "Hallmark Channel (special)"
+   ]
+  },
+  {
+   "title": "Happy Holidays from Cherry Lane",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Haunted Wedding",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Holiday Hideout",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "The Holiday Junkie",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Holiday Mismatch",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Home Again for Christmas",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/1/2026"
+   ],
+   "networks": [
+    "Peacock"
+   ]
+  },
+  {
+   "title": "Homicide for the Holidays, Season 6A – Finale (Oxygen)",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/13/2026"
+   ],
+   "networks": [
+    "Peacock"
+   ]
+  },
+  {
+   "title": "Ice Age",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/12/2026"
+   ],
+   "networks": [
+    "Freeform"
+   ]
+  },
+  {
+   "title": "Ice Age: Collision Course",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/8/2026"
+   ],
+   "networks": [
+    "Freeform"
+   ]
+  },
+  {
+   "title": "Ice Age: Continental Drift",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/7/2026"
+   ],
+   "networks": [
+    "Freeform"
+   ]
+  },
+  {
+   "title": "Ice Age: Dawn of the Dinosaurs",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/12/2026"
+   ],
+   "networks": [
+    "Freeform"
+   ]
+  },
+  {
+   "title": "Ice Age: The Meltdown",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/12/2026"
+   ],
+   "networks": [
+    "Freeform"
+   ]
+  },
+  {
+   "title": "“iHeartRadio Jingle Ball 2026”",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/17/2026"
+   ],
+   "networks": [
+    "ABC"
+   ]
+  },
+  {
+   "title": "An Inseparable Christmas",
+   "sites": [
+    "Geeky Hobbies"
+   ],
+   "dates": [
+    "December 12"
+   ],
+   "networks": [
+    "Lifetime"
+   ]
+  },
+  {
+   "title": "Jack in Time for Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Jingle Bell Love",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Jingle Bell Run",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Debbie Macomber’s Joyful Mrs. Miracle",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Leah’s Perfect Gift",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Letters From Christmas Past",
+   "sites": [
+    "Den of Geek",
+    "TVLine"
+   ],
+   "dates": [
+    "12/13/2026",
+    "December 13"
+   ],
+   "networks": [
+    "Lifetime"
+   ]
+  },
+  {
+   "title": "Life-Size 2: A Christmas Eve",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/2/2026"
+   ],
+   "networks": [
+    "Freeform"
+   ]
+  },
+  {
+   "title": "Lionsgate Holiday Collection",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/8/2026"
+   ],
+   "networks": [
+    "Prime Video"
+   ]
+  },
+  {
+   "title": "Make or Bake Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Mama Mae’s Christmas",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/1/2026"
+   ],
+   "networks": [
+    "Peacock"
+   ]
+  },
+  {
+   "title": "Michael Bublé",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/1/2026"
+   ],
+   "networks": [
+    "Peacock"
+   ]
+  },
+  {
+   "title": "Mistletoe & Matrimony",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "My Sweet Austrian Holiday",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "NBC100: The Live Celebration",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/10/2026"
+   ],
+   "networks": [
+    "NBC"
+   ]
+  },
+  {
+   "title": "NFL Netflix Gameday: Christmas, Bills vs. Broncos",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/25/2026"
+   ],
+   "networks": [
+    "Netflix"
+   ]
+  },
+  {
+   "title": "NFL Netflix Gameday: Christmas, Packers vs. Bears",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/25/2026"
+   ],
+   "networks": [
+    "Netflix"
+   ]
+  },
+  {
+   "title": "North by North Pole: A Dial S Mystery",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Novel Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Nutcrackers",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Once Upon a Christmas Wish",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Our Holiday Story",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Pillsbury Bake-Off Classic",
+   "sites": [
+    "Geeky Hobbies"
+   ],
+   "dates": [
+    "November 23"
+   ],
+   "networks": [
+    "CBS (special)"
+   ]
+  },
+  {
+   "title": "Pinnocchio’s Christmas",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/2/2026"
+   ],
+   "networks": [
+    "AMC"
+   ]
+  },
+  {
+   "title": "Press Your Luck: “Holiday Extravaganza IV: Oh My Gracious!”",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/10/2026"
+   ],
+   "networks": [
+    "ABC"
+   ]
+  },
+  {
+   "title": "THE PRICE IS RIGHT AT NIGHT: LIVE HOLIDAY SPECIAL",
+   "sites": [
+    "Den of Geek",
+    "Geeky Hobbies"
+   ],
+   "dates": [
+    "12/13/2026",
+    "December 13"
+   ],
+   "networks": [
+    "CBS",
+    "CBS (special)"
+   ]
+  },
+  {
+   "title": "A Puzzle Time Mystery: A Christmas Cookie Caper",
+   "sites": [
+    "Geeky Hobbies"
+   ],
+   "dates": [
+    "October 10"
+   ],
+   "networks": [
+    "UP"
+   ]
+  },
+  {
+   "title": "Queens of Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Ready, Set, Glow!",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Reason for the Season",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Royal Christmas Ballet",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Santa Buddies: The Legend of Santa Paws",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/16/2026",
+    "12/6/2026",
+    "12/7/2026"
+   ],
+   "networks": [
+    "Freeform"
+   ]
+  },
+  {
+   "title": "The Santa Class",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Scrubs: “My Wonderful Life”",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/9/2026"
+   ],
+   "networks": [
+    "ABC"
+   ]
+  },
+  {
+   "title": "Season’s Greetings From Cherry Lane",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Snow Day",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "11/30/2026"
+   ],
+   "networks": [
+    "AMC"
+   ]
+  },
+  {
+   "title": "Style Me for Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Tails of Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "That Thrifting Show with Lara Spencer: Holiday Edition – Sleigh the Family Room!",
+   "sites": [
+    "Den of Geek"
+   ],
+   "dates": [
+    "12/16/2026",
+    "12/22/2026",
+    "12/3/2026"
+   ],
+   "networks": [
+    "Freeform"
+   ]
+  },
+  {
+   "title": "To Have and To Holiday",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "Trading Up Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Very Merry Detour",
+   "sites": [
+    "Den of Geek",
+    "TVLine"
+   ],
+   "dates": [
+    "12/12/2026",
+    "December 12"
+   ],
+   "networks": [
+    "Lifetime"
+   ]
+  },
+  {
+   "title": "Watch TV Like an Insider",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  },
+  {
+   "title": "A Wesley South African Christmas",
+   "sites": [
+    "TV Insider"
+   ],
+   "dates": [],
+   "networks": []
+  }
+ ]
+}

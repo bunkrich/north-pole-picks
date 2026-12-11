@@ -13,7 +13,7 @@ from __future__ import annotations
 from datetime import date, datetime, timedelta
 
 from . import airings as air
-from . import site
+from . import seasons, site
 
 e = site.e
 ZONES = (("et", "Eastern"), ("ct", "Central"), ("mt", "Mountain"), ("pt", "Pacific"))
@@ -58,7 +58,8 @@ def row(a: dict, m: dict | None) -> str:
         art = site.placeholder(title, m.get("year") if m else None, m["id"] if m else title)
     head = (f'<a href="/movie/{e(m["id"])}/" data-track="open-movie-ontv" data-movie="{e(m["id"])}">{e(title)}</a>'
             if m else e(title))
-    score = (m.get("score") or {}).get("picks") if m else None
+    # no badge for a score that rests on a handful of votes (rule R8: the movie page says "Not enough ratings yet")
+    score = (m.get("score") or {}).get("picks") if m and not seasons.few_ratings(m) else None
     tags = ""
     if a.get("premiere"):
         tags += '<span class="bdg prem">Premiere</span>'

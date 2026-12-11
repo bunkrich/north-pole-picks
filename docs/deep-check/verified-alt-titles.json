@@ -1,0 +1,151 @@
+{
+ "_shape": "One item per fact: tmdb_id (the movie the item is about; null for a movie not in the catalog), type, value, source (URL), checked (date), links (TMDB ids of other movies the fact points to), note.",
+ "_about": "Deep-check findings whose cited source was opened and states the fact (Dec 11, 2026 audit, phase 4). Research by other AIs, sentences as they wrote them. Nothing on the site reads this file.",
+ "checked": "2026-12-11",
+ "items": [
+  {
+   "tmdb_id": 27531,
+   "type": "alt_title",
+   "value": {
+    "title": "The BBC3 Christmas Rock Opera: AD/BC",
+    "where": "UK"
+   },
+   "source": "https://en.wikipedia.org/wiki/AD/BC%3A_A_Rock_Opera",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 48873,
+   "type": "alt_title",
+   "value": {
+    "title": "The Flintstones: Christmas Misdemeanors",
+    "where": "working title"
+   },
+   "source": "https://en.wikipedia.org/wiki/A_Flintstone_Family_Christmas",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 49045,
+   "type": "alt_title",
+   "value": {
+    "title": "Baby's First Christmas",
+    "where": "original title"
+   },
+   "source": "https://en.wikipedia.org/wiki/List_of_The_Smurfs_(1981_TV_series)_episodes",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 79221,
+   "type": "alt_title",
+   "value": {
+    "title": "Listy do M.",
+    "where": "original title"
+   },
+   "source": "https://en.wikipedia.org/wiki/Letters_to_Santa_%28film%29",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 366630,
+   "type": "alt_title",
+   "value": {
+    "title": "Karen Kingsbury's The Bridge",
+    "where": "US retitle"
+   },
+   "source": "https://www.hallmarkchannel.com/christmas/karen-kingsburys-the-bridge",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 366630,
+   "type": "alt_title",
+   "value": {
+    "title": "Karen Kingsbury's The Bridge - Part 1",
+    "where": "US retitle"
+   },
+   "source": "https://en.wikipedia.org/wiki/Karen_Kingsbury",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 428014,
+   "type": "alt_title",
+   "value": {
+    "title": "메리 크리스마스 미스터 모",
+    "where": "original title"
+   },
+   "source": "https://en.wikipedia.org/wiki/Merry_Christmas_Mr._Mo",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 727246,
+   "type": "alt_title",
+   "value": {
+    "title": "In vacanza su Marte",
+    "where": "original title"
+   },
+   "source": "https://en.wikipedia.org/wiki/In_vacanza_su_Marte",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 947650,
+   "type": "alt_title",
+   "value": {
+    "title": "Tonda, Slávka a kouzelné světlo",
+    "where": "original title"
+   },
+   "source": "https://en.wikipedia.org/wiki/Tony%2C_Shelly_and_the_Magic_Light",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by ChatGPT."
+  },
+  {
+   "tmdb_id": 947650,
+   "type": "alt_title",
+   "value": {
+    "title": "Tony, Shelly and Genius",
+    "where": "working title"
+   },
+   "source": "https://en.wikipedia.org/wiki/Tony,_Shelly_and_the_Magic_Light",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1180383,
+   "type": "alt_title",
+   "value": {
+    "title": "A Time Capsule Christmas",
+    "where": "working title"
+   },
+   "source": "https://www.greatamericanfamily.com/2023/",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  },
+  {
+   "tmdb_id": 1788827,
+   "type": "alt_title",
+   "value": {
+    "title": "The Bride's Chamber",
+    "where": "UK"
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Bride%27s_Chamber",
+   "checked": "2026-12-11",
+   "links": [],
+   "note": "Found by Gemini."
+  }
+ ]
+}

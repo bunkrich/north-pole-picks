@@ -1,0 +1,7916 @@
+{
+ "checked": "2026-12-11",
+ "data_commit": "e7562b792ac4a86333fd34eaf0445526b7419e1f",
+ "movies": 3529,
+ "published": 3214,
+ "checks": {
+  "identity: duplicate tmdb_id": {
+   "section": "identity",
+   "count": 0,
+   "items": []
+  },
+  "identity: duplicate imdb_id": {
+   "section": "identity",
+   "count": 0,
+   "items": []
+  },
+  "identity: duplicate id": {
+   "section": "identity",
+   "count": 0,
+   "items": []
+  },
+  "identity: same title and year, different TMDB id (possible duplicate)": {
+   "section": "identity",
+   "count": 3,
+   "items": [
+    [
+     {
+      "tmdb_id": 139455,
+      "title": "Silent Night",
+      "year": 2012,
+      "rank": 297,
+      "detail": {
+       "director": "Steven C. Miller",
+       "imdb_id": true,
+       "runtime": 94
+      }
+     },
+     {
+      "tmdb_id": 178221,
+      "title": "Silent Night",
+      "year": 2012,
+      "rank": 2455,
+      "detail": {
+       "director": "Christian Vuissa",
+       "imdb_id": true,
+       "runtime": 95
+      }
+     }
+    ],
+    [
+     {
+      "tmdb_id": 399372,
+      "title": "Red Christmas",
+      "year": 2016,
+      "rank": 2020,
+      "detail": {
+       "director": "Craig Anderson",
+       "imdb_id": true,
+       "runtime": 82
+      }
+     },
+     {
+      "tmdb_id": 1402949,
+      "title": "Red Christmas",
+      "year": 2016,
+      "rank": 3132,
+      "detail": {
+       "director": "Vince Lopez",
+       "imdb_id": false,
+       "runtime": 63
+      }
+     }
+    ],
+    [
+     {
+      "tmdb_id": 555303,
+      "title": "Home for the Holidays",
+      "year": 2017,
+      "rank": 1745,
+      "detail": {
+       "director": "Gary Harvey",
+       "imdb_id": true,
+       "runtime": 88
+      }
+     },
+     {
+      "tmdb_id": 1235177,
+      "title": "Home for the Holidays",
+      "year": 2017,
+      "rank": 3058,
+      "detail": {
+       "director": null,
+       "imdb_id": false,
+       "runtime": 82
+      }
+     }
+    ]
+   ]
+  },
+  "identity: page address does not match the title (title pinned by a fact; address kept on purpose)": {
+   "section": "identity",
+   "count": 2,
+   "items": [
+    {
+     "tmdb_id": 671,
+     "title": "Harry Potter and the Sorcerer's Stone",
+     "year": 2001,
+     "rank": null,
+     "detail": "harry-potter-and-the-philosophers-stone-2001"
+    },
+    {
+     "tmdb_id": 1761233,
+     "title": "The Toymaker's Christmas Romance",
+     "year": 2026,
+     "rank": 568,
+     "detail": "a-toymakers-christmas-romance-2026"
+    }
+   ]
+  },
+  "schema: runtime outside 20-300 minutes": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: year outside 1895-2027": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: certification is not a US rating": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: premiere.how not one of tv/streaming/theaters/video": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: premiere.date not a date": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: tag not in the tag list": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: concert and musical together": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: kids tag on PG-13/TV-14 or stronger": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: family tag on R/TV-MA": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: classic tag does not match the year": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: short tag does not match the runtime": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: two origin tags": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: theatrical tag does not match first-release type": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: TV-network origin tag but first release is not tv": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: international tag on an English-language movie": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: grown-ups together with kids or family": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: Picks Score outside 0-100": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: where-to-watch entries without a link": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: where-to-watch link is for another movie": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: imdb_id not in tt1234567 form": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: poster path malformed": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "schema: US premiere 2+ years after the movie's year (re-release or late US debut)": {
+   "section": "schema",
+   "count": 24,
+   "items": [
+    {
+     "tmdb_id": 6296,
+     "title": "Who Killed Santa Claus?",
+     "year": 1941,
+     "rank": 1237,
+     "detail": {
+      "premiere": "1948-04-22",
+      "year": 1941
+     }
+    },
+    {
+     "tmdb_id": 10722,
+     "title": "The Day of the Beast",
+     "year": 1995,
+     "rank": null,
+     "detail": {
+      "premiere": "1998-12-23",
+      "year": 1995
+     }
+    },
+    {
+     "tmdb_id": 11421,
+     "title": "C.R.A.Z.Y.",
+     "year": 2005,
+     "rank": null,
+     "detail": {
+      "premiere": "2022-06-03",
+      "year": 2005
+     }
+    },
+    {
+     "tmdb_id": 13396,
+     "title": "The Snowman",
+     "year": 1982,
+     "rank": 273,
+     "detail": {
+      "premiere": "1984-12-15",
+      "year": 1982
+     }
+    },
+    {
+     "tmdb_id": 13642,
+     "title": "The Very First Noel",
+     "year": 2006,
+     "rank": 1709,
+     "detail": {
+      "premiere": "2020-11-27",
+      "year": 2006
+     }
+    },
+    {
+     "tmdb_id": 14645,
+     "title": "Santa Claus Is a Stinker",
+     "year": 1982,
+     "rank": 343,
+     "detail": {
+      "premiere": "2011-12-28",
+      "year": 1982
+     }
+    },
+    {
+     "tmdb_id": 28565,
+     "title": "Silent Night, Zombie Night",
+     "year": 2009,
+     "rank": 2392,
+     "detail": {
+      "premiere": "2011-10-03",
+      "year": 2009
+     }
+    },
+    {
+     "tmdb_id": 28694,
+     "title": "Bob the Builder: A Christmas to Remember - The Movie",
+     "year": 2001,
+     "rank": 955,
+     "detail": {
+      "premiere": "2003-09-30",
+      "year": 2001
+     }
+    },
+    {
+     "tmdb_id": 37047,
+     "title": "Love Hina Christmas Special: Silent Eve",
+     "year": 2000,
+     "rank": 1897,
+     "detail": {
+      "premiere": "2002-12-02",
+      "year": 2000
+     }
+    },
+    {
+     "tmdb_id": 46959,
+     "title": "Dial Code Santa Claus",
+     "year": 1990,
+     "rank": 364,
+     "detail": {
+      "premiere": "2018-12-18",
+      "year": 1990
+     }
+    },
+    {
+     "tmdb_id": 52873,
+     "title": "My Favorite Season",
+     "year": 1993,
+     "rank": 1432,
+     "detail": {
+      "premiere": "1996-04-19",
+      "year": 1993
+     }
+    },
+    {
+     "tmdb_id": 75725,
+     "title": "A Christmas Tale",
+     "year": 2005,
+     "rank": 2535,
+     "detail": {
+      "premiere": "2008-08-19",
+      "year": 2005
+     }
+    },
+    {
+     "tmdb_id": 79817,
+     "title": "The Holly and the Ivy",
+     "year": 1952,
+     "rank": 1363,
+     "detail": {
+      "premiere": "1954-02-04",
+      "year": 1952
+     }
+    },
+    {
+     "tmdb_id": 100182,
+     "title": "Kings and Desperate Men",
+     "year": 1981,
+     "rank": null,
+     "detail": {
+      "premiere": "1983-11-13",
+      "year": 1981
+     }
+    },
+    {
+     "tmdb_id": 185025,
+     "title": "The Snowman and the Snowdog",
+     "year": 2012,
+     "rank": 1268,
+     "detail": {
+      "premiere": "2014-01-01",
+      "year": 2012
+     }
+    },
+    {
+     "tmdb_id": 239285,
+     "title": "My Angel",
+     "year": 2011,
+     "rank": 1038,
+     "detail": {
+      "premiere": "2013-11-19",
+      "year": 2011
+     }
+    },
+    {
+     "tmdb_id": 260787,
+     "title": "Winter Wonderland",
+     "year": 2003,
+     "rank": 1483,
+     "detail": {
+      "premiere": "2006-12-06",
+      "year": 2003
+     }
+    },
+    {
+     "tmdb_id": 305387,
+     "title": "The Magic Snowflake",
+     "year": 2013,
+     "rank": 600,
+     "detail": {
+      "premiere": "2015-12-20",
+      "year": 2013
+     }
+    },
+    {
+     "tmdb_id": 306107,
+     "title": "Holiday Hookers",
+     "year": 1976,
+     "rank": 1520,
+     "detail": {
+      "premiere": "1979-11-01",
+      "year": 1976
+     }
+    },
+    {
+     "tmdb_id": 363461,
+     "title": "Heart of Christmas",
+     "year": 1998,
+     "rank": 2657,
+     "detail": {
+      "premiere": "2025-12-21",
+      "year": 1998
+     }
+    },
+    {
+     "tmdb_id": 416364,
+     "title": "Get Santa",
+     "year": 2016,
+     "rank": 2658,
+     "detail": {
+      "premiere": "2019-11-03",
+      "year": 2016
+     }
+    },
+    {
+     "tmdb_id": 569433,
+     "title": "Silent Night: A Song for the World",
+     "year": 2018,
+     "rank": 1226,
+     "detail": {
+      "premiere": "2020-12-10",
+      "year": 2018
+     }
+    },
+    {
+     "tmdb_id": 936798,
+     "title": "Christmas Cheer",
+     "year": 2021,
+     "rank": 2527,
+     "detail": {
+      "premiere": "2023-06-26",
+      "year": 2021
+     }
+    },
+    {
+     "tmdb_id": 1129782,
+     "title": "Creating Christmas",
+     "year": 2023,
+     "rank": 1417,
+     "detail": {
+      "premiere": "2025-11-16",
+      "year": 2023
+     }
+    }
+   ]
+  },
+  "schema: premiere says theaters but first-release type is not theatrical": {
+   "section": "schema",
+   "count": 256,
+   "items": [
+    {
+     "tmdb_id": 6468,
+     "title": "First Snow",
+     "year": 1999,
+     "rank": 2189
+    },
+    {
+     "tmdb_id": 11910,
+     "title": "Hogfather",
+     "year": 2007,
+     "rank": 354,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 12536,
+     "title": "Home Alone 4",
+     "year": 2002,
+     "rank": 48,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 13356,
+     "title": "Christmas in the Clouds",
+     "year": 2001,
+     "rank": 773
+    },
+    {
+     "tmdb_id": 14089,
+     "title": "Christmas on Mars",
+     "year": 2008,
+     "rank": 2519
+    },
+    {
+     "tmdb_id": 15216,
+     "title": "Midnight Clear",
+     "year": 2006,
+     "rank": 1280
+    },
+    {
+     "tmdb_id": 18970,
+     "title": "Bam Margera Presents: Where The #$&% Is Santa?",
+     "year": 2008,
+     "rank": 2046
+    },
+    {
+     "tmdb_id": 21767,
+     "title": "A Chipmunk Christmas",
+     "year": 1981,
+     "rank": 1757
+    },
+    {
+     "tmdb_id": 25170,
+     "title": "The Blackout",
+     "year": 2009,
+     "rank": 2295
+    },
+    {
+     "tmdb_id": 25741,
+     "title": "Niko and the Way to the Stars",
+     "year": 2008,
+     "rank": 304
+    },
+    {
+     "tmdb_id": 26312,
+     "title": "Buster & Chauncey's Silent Night",
+     "year": 1998,
+     "rank": 1087
+    },
+    {
+     "tmdb_id": 26536,
+     "title": "The Little Drummer Boy: Book II",
+     "year": 1976,
+     "rank": 1550
+    },
+    {
+     "tmdb_id": 26962,
+     "title": "Puppet Master vs. Demonic Toys",
+     "year": 2004,
+     "rank": 841,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 27190,
+     "title": "A Muppets Christmas: Letters to Santa",
+     "year": 2008,
+     "rank": 315,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 27765,
+     "title": "Where God Left His Shoes",
+     "year": 2007,
+     "rank": 1596
+    },
+    {
+     "tmdb_id": 28098,
+     "title": "Psycho Santa",
+     "year": 2003,
+     "rank": 2893
+    },
+    {
+     "tmdb_id": 28275,
+     "title": "Jingle Bells",
+     "year": 1999,
+     "rank": 1383
+    },
+    {
+     "tmdb_id": 28559,
+     "title": "The Munsters' Scary Little Christmas",
+     "year": 1996,
+     "rank": 856,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 28565,
+     "title": "Silent Night, Zombie Night",
+     "year": 2009,
+     "rank": 2392
+    },
+    {
+     "tmdb_id": 28694,
+     "title": "Bob the Builder: A Christmas to Remember - The Movie",
+     "year": 2001,
+     "rank": 955
+    },
+    {
+     "tmdb_id": 32933,
+     "title": "Raggedy Ann & Andy: The Great Santa Claus Caper",
+     "year": 1978,
+     "rank": 1726
+    },
+    {
+     "tmdb_id": 33137,
+     "title": "In Search of Santa",
+     "year": 2004,
+     "rank": 2505
+    },
+    {
+     "tmdb_id": 35385,
+     "title": "Ebenezer",
+     "year": 1998,
+     "rank": 842,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 37047,
+     "title": "Love Hina Christmas Special: Silent Eve",
+     "year": 2000,
+     "rank": 1897
+    },
+    {
+     "tmdb_id": 39877,
+     "title": "If You Believe",
+     "year": 1999,
+     "rank": 1998,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 40246,
+     "title": "Rudolph and Frosty's Christmas in July",
+     "year": 1979,
+     "rank": 344,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 42443,
+     "title": "Christmas Vacation '90",
+     "year": 1990,
+     "rank": 1282
+    },
+    {
+     "tmdb_id": 44213,
+     "title": "The Melancholy Fantastic",
+     "year": 2011,
+     "rank": 2655
+    },
+    {
+     "tmdb_id": 44761,
+     "title": "The Man Who Saved Christmas",
+     "year": 2002,
+     "rank": 1597,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 45731,
+     "title": "John Denver and the Muppets: A Christmas Together",
+     "year": 1979,
+     "rank": 857,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 46126,
+     "title": "A Christmas Carol",
+     "year": 1971,
+     "rank": 834,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 46162,
+     "title": "Abbott and Costello Christmas Show",
+     "year": 1952,
+     "rank": 2148,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 47520,
+     "title": "Miracle at Sage Creek",
+     "year": 2005,
+     "rank": 1567
+    },
+    {
+     "tmdb_id": 48880,
+     "title": "The Life and Adventures of Santa Claus",
+     "year": 1985,
+     "rank": 808
+    },
+    {
+     "tmdb_id": 49045,
+     "title": "The Smurfs: Baby's First Christmas",
+     "year": 1983,
+     "rank": 1460
+    },
+    {
+     "tmdb_id": 49742,
+     "title": "Mister Magoo's Christmas Carol",
+     "year": 1962,
+     "rank": 657,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 49854,
+     "title": "A Pink Christmas",
+     "year": 1978,
+     "rank": 2227
+    },
+    {
+     "tmdb_id": 50063,
+     "title": "He-Man and She-Ra: A Christmas Special",
+     "year": 1985,
+     "rank": 621,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 50105,
+     "title": "Coopers' Camera",
+     "year": 2010,
+     "rank": 1405
+    },
+    {
+     "tmdb_id": 50393,
+     "title": "Kung Fu Panda Holiday",
+     "year": 2010,
+     "rank": 163,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 51210,
+     "title": "Prancer Returns",
+     "year": 2001,
+     "rank": 1552
+    },
+    {
+     "tmdb_id": 51282,
+     "title": "Noelle",
+     "year": 2007,
+     "rank": 1760
+    },
+    {
+     "tmdb_id": 57493,
+     "title": "Bratz Babyz Save Christmas",
+     "year": 2008,
+     "rank": 1501
+    },
+    {
+     "tmdb_id": 58372,
+     "title": "Reckless",
+     "year": 1995,
+     "rank": 1657
+    },
+    {
+     "tmdb_id": 58785,
+     "title": "The Town That Banned Christmas",
+     "year": 2006,
+     "rank": 1433
+    },
+    {
+     "tmdb_id": 59195,
+     "title": "A Very Merry Cricket",
+     "year": 1973,
+     "rank": 2473
+    },
+    {
+     "tmdb_id": 62505,
+     "title": "Expecting Mary",
+     "year": 2010,
+     "rank": 1658
+    },
+    {
+     "tmdb_id": 62952,
+     "title": "A Christmas Memory",
+     "year": 1966,
+     "rank": 1737,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 68628,
+     "title": "Prima Princessa presents The Nutcracker",
+     "year": 2010,
+     "rank": 2766
+    },
+    {
+     "tmdb_id": 70393,
+     "title": "The House Without a Christmas Tree",
+     "year": 1972,
+     "rank": 1869,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 71312,
+     "title": "Christmas Child",
+     "year": 2004,
+     "rank": 1986
+    },
+    {
+     "tmdb_id": 74496,
+     "title": "The Nutcracker and the Mouseking",
+     "year": 2004,
+     "rank": 594
+    },
+    {
+     "tmdb_id": 75765,
+     "title": "The Santa Trap",
+     "year": 2002,
+     "rank": 894
+    },
+    {
+     "tmdb_id": 79007,
+     "title": "My Dog's Christmas Miracle",
+     "year": 2011,
+     "rank": 1598
+    },
+    {
+     "tmdb_id": 79218,
+     "title": "Ice Age: A Mammoth Christmas",
+     "year": 2011,
+     "rank": 95,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 79579,
+     "title": "An Elf's Story",
+     "year": 2011,
+     "rank": 1031
+    },
+    {
+     "tmdb_id": 80085,
+     "title": "Little Miss Christmas",
+     "year": 2006,
+     "rank": 2048
+    },
+    {
+     "tmdb_id": 80689,
+     "title": "It Nearly Wasn't Christmas",
+     "year": 1989,
+     "rank": 1179,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 81419,
+     "title": "It Came Upon the Midnight Clear",
+     "year": 1984,
+     "rank": 581,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 81484,
+     "title": "Becoming Santa",
+     "year": 2011,
+     "rank": 2622
+    },
+    {
+     "tmdb_id": 81907,
+     "title": "A Christmas Carol",
+     "year": 1994,
+     "rank": 1871
+    },
+    {
+     "tmdb_id": 82616,
+     "title": "A Christmas Too Many",
+     "year": 2007,
+     "rank": 1463
+    },
+    {
+     "tmdb_id": 82625,
+     "title": "Homeless for the Holidays",
+     "year": 2009,
+     "rank": 2491
+    },
+    {
+     "tmdb_id": 85348,
+     "title": "Walk a Mile in My Pradas",
+     "year": 2011,
+     "rank": 895
+    },
+    {
+     "tmdb_id": 86778,
+     "title": "Carol for Another Christmas",
+     "year": 1964,
+     "rank": 674,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 98365,
+     "title": "Little Gobie",
+     "year": 2010,
+     "rank": 2792
+    },
+    {
+     "tmdb_id": 100182,
+     "title": "Kings and Desperate Men",
+     "year": 1981,
+     "rank": null
+    },
+    {
+     "tmdb_id": 102022,
+     "title": "The Junky's Christmas",
+     "year": 1993,
+     "rank": 1588
+    },
+    {
+     "tmdb_id": 102431,
+     "title": "A Child's Christmas in Wales",
+     "year": 1987,
+     "rank": 2002,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 102923,
+     "title": "The Christmas Elves",
+     "year": 1995,
+     "rank": 2729
+    },
+    {
+     "tmdb_id": 103097,
+     "title": "The Night Before Christmas",
+     "year": 1994,
+     "rank": 1669
+    },
+    {
+     "tmdb_id": 105357,
+     "title": "Felix the Cat Saves Christmas",
+     "year": 2004,
+     "rank": 1537
+    },
+    {
+     "tmdb_id": 108018,
+     "title": "The Christmas Wife",
+     "year": 1988,
+     "rank": 1873,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 113093,
+     "title": "The Perfect Gift",
+     "year": 2009,
+     "rank": 2578
+    },
+    {
+     "tmdb_id": 114680,
+     "title": "The Toy Castle: Nutcracker Sweet",
+     "year": 2006,
+     "rank": 2866
+    },
+    {
+     "tmdb_id": 124601,
+     "title": "A Christmas Snow",
+     "year": 2010,
+     "rank": 2314
+    },
+    {
+     "tmdb_id": 132020,
+     "title": "Summertime Christmas",
+     "year": 2010,
+     "rank": 2623
+    },
+    {
+     "tmdb_id": 135652,
+     "title": "Christmas in Compton",
+     "year": 2012,
+     "rank": 1967
+    },
+    {
+     "tmdb_id": 135675,
+     "title": "12 Dogs of Christmas: Great Puppy Rescue",
+     "year": 2012,
+     "rank": 1643
+    },
+    {
+     "tmdb_id": 137231,
+     "title": "Babar and Father Christmas",
+     "year": 1986,
+     "rank": 1599
+    },
+    {
+     "tmdb_id": 139804,
+     "title": "Tales of the Third Dimension",
+     "year": 1984,
+     "rank": 2360
+    },
+    {
+     "tmdb_id": 141614,
+     "title": "Niko 2: Little Brother, Big Trouble",
+     "year": 2012,
+     "rank": 292
+    },
+    {
+     "tmdb_id": 142295,
+     "title": "The Yummy Gummy Search for Santa",
+     "year": 2012,
+     "rank": 2066
+    },
+    {
+     "tmdb_id": 142303,
+     "title": "Switchmas",
+     "year": 2012,
+     "rank": 1059
+    },
+    {
+     "tmdb_id": 143569,
+     "title": "Elf-Man",
+     "year": 2012,
+     "rank": 1335
+    },
+    {
+     "tmdb_id": 144741,
+     "title": "Holiday Baggage",
+     "year": 2008,
+     "rank": 2717
+    },
+    {
+     "tmdb_id": 144903,
+     "title": "Deck the Halls",
+     "year": 2005,
+     "rank": 1600,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 145037,
+     "title": "Hercules Saves Christmas",
+     "year": 2011,
+     "rank": 2208
+    },
+    {
+     "tmdb_id": 146138,
+     "title": "Feeders 2: Slay Bells",
+     "year": 1998,
+     "rank": 2411
+    },
+    {
+     "tmdb_id": 147490,
+     "title": "Yes, Virginia, There Is a Santa Claus",
+     "year": 1974,
+     "rank": 1691,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 147763,
+     "title": "The Dog Who Saved the Holidays",
+     "year": 2012,
+     "rank": 1035,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 149023,
+     "title": "Christmas Oranges",
+     "year": 2012,
+     "rank": 786
+    },
+    {
+     "tmdb_id": 149187,
+     "title": "Ms. Scrooge",
+     "year": 1997,
+     "rank": 1434,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 149722,
+     "title": "The 12 Disasters of Christmas",
+     "year": 2012,
+     "rank": 812,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 150136,
+     "title": "The Back-up Bride",
+     "year": 2011,
+     "rank": 2193
+    },
+    {
+     "tmdb_id": 150654,
+     "title": "Finding Mrs. Claus",
+     "year": 2012,
+     "rank": 1204,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 150792,
+     "title": "Dear Santa",
+     "year": 1998,
+     "rank": 2793
+    },
+    {
+     "tmdb_id": 151172,
+     "title": "What She Wants for Christmas",
+     "year": 2012,
+     "rank": 2493
+    },
+    {
+     "tmdb_id": 160663,
+     "title": "Sandi Patty: Christmas Live",
+     "year": 2009,
+     "rank": 2944
+    },
+    {
+     "tmdb_id": 168774,
+     "title": "Postman Pat: Christmas Eve",
+     "year": 2006,
+     "rank": 3107
+    },
+    {
+     "tmdb_id": 185025,
+     "title": "The Snowman and the Snowdog",
+     "year": 2012,
+     "rank": 1268,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 190879,
+     "title": "Yes Virginia, There Is a Santa Claus",
+     "year": 1991,
+     "rank": 489,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 193139,
+     "title": "The Perfect Gift",
+     "year": 2011,
+     "rank": 2520
+    },
+    {
+     "tmdb_id": 193970,
+     "title": "Christmas in Tattertown",
+     "year": 1988,
+     "rank": 2096,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 197857,
+     "title": "Christmas in Paradise",
+     "year": 2007,
+     "rank": 1987,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 207431,
+     "title": "The Harry Connick, Jr. Christmas Special",
+     "year": 1993,
+     "rank": 2595
+    },
+    {
+     "tmdb_id": 209284,
+     "title": "Christmas for a Dollar",
+     "year": 2013,
+     "rank": 776
+    },
+    {
+     "tmdb_id": 209307,
+     "title": "The GLO Friends Save Christmas",
+     "year": 1985,
+     "rank": 1538,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 210071,
+     "title": "Mr. Willowby's Christmas Tree",
+     "year": 1995,
+     "rank": 1001,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 213826,
+     "title": "Santa's Summer House",
+     "year": 2012,
+     "rank": 2097
+    },
+    {
+     "tmdb_id": 214400,
+     "title": "The Origins of Christmas",
+     "year": 1999,
+     "rank": 2959
+    },
+    {
+     "tmdb_id": 215963,
+     "title": "A Sesame Street Christmas Carol",
+     "year": 2006,
+     "rank": 822
+    },
+    {
+     "tmdb_id": 227655,
+     "title": "So This Is Christmas",
+     "year": 2013,
+     "rank": 1269
+    },
+    {
+     "tmdb_id": 229056,
+     "title": "The Christmas Carol",
+     "year": 1949,
+     "rank": 1887,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 231530,
+     "title": "K-9 Adventures: A Christmas Tale",
+     "year": 2013,
+     "rank": 1061
+    },
+    {
+     "tmdb_id": 233481,
+     "title": "A Christmas Tree Miracle",
+     "year": 2013,
+     "rank": 1088
+    },
+    {
+     "tmdb_id": 235887,
+     "title": "All American Christmas Carol",
+     "year": 2013,
+     "rank": 650
+    },
+    {
+     "tmdb_id": 239285,
+     "title": "My Angel",
+     "year": 2011,
+     "rank": 1038
+    },
+    {
+     "tmdb_id": 239617,
+     "title": "The Wiggles: Go Santa Go",
+     "year": 2013,
+     "rank": 2135
+    },
+    {
+     "tmdb_id": 240906,
+     "title": "Let It Snow",
+     "year": 2013,
+     "rank": 761,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 241089,
+     "title": "Jingle Bell Rocks!",
+     "year": 2013,
+     "rank": 2718
+    },
+    {
+     "tmdb_id": 241495,
+     "title": "The Hard Nut",
+     "year": 1992,
+     "rank": 2794
+    },
+    {
+     "tmdb_id": 242682,
+     "title": "The Naughty List",
+     "year": 2013,
+     "rank": 1728
+    },
+    {
+     "tmdb_id": 243306,
+     "title": "The Perfect Wedding",
+     "year": 2012,
+     "rank": 2413
+    },
+    {
+     "tmdb_id": 245107,
+     "title": "Christmas with the Dead",
+     "year": 2012,
+     "rank": 2435
+    },
+    {
+     "tmdb_id": 245336,
+     "title": "Noël",
+     "year": 1992,
+     "rank": 1242,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 245840,
+     "title": "Christmas on Division Street",
+     "year": 1991,
+     "rank": 1422,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 248561,
+     "title": "Krampus: The Christmas Devil",
+     "year": 2013,
+     "rank": 1830,
+     "detail": "video"
+    },
+    {
+     "tmdb_id": 249033,
+     "title": "A Country Christmas",
+     "year": 2013,
+     "rank": 1089
+    },
+    {
+     "tmdb_id": 250987,
+     "title": "A Wonderful Christmas",
+     "year": 2006,
+     "rank": 2811
+    },
+    {
+     "tmdb_id": 252665,
+     "title": "Little Spirit: Christmas in New York",
+     "year": 2008,
+     "rank": 896
+    },
+    {
+     "tmdb_id": 260787,
+     "title": "Winter Wonderland",
+     "year": 2003,
+     "rank": 1483
+    },
+    {
+     "tmdb_id": 271067,
+     "title": "I'll Be Homeless for Christmas",
+     "year": 2012,
+     "rank": 2670
+    },
+    {
+     "tmdb_id": 273689,
+     "title": "Santa's Christmas Crash",
+     "year": 1995,
+     "rank": 2277
+    },
+    {
+     "tmdb_id": 273747,
+     "title": "Christmas at Maxwell's",
+     "year": 2006,
+     "rank": 2436
+    },
+    {
+     "tmdb_id": 276633,
+     "title": "Mandie and the Forgotten Christmas",
+     "year": 2011,
+     "rank": 2136
+    },
+    {
+     "tmdb_id": 294828,
+     "title": "Saint Street",
+     "year": 2012,
+     "rank": 2671
+    },
+    {
+     "tmdb_id": 294861,
+     "title": "An Evergreen Christmas",
+     "year": 2014,
+     "rank": 1741
+    },
+    {
+     "tmdb_id": 298539,
+     "title": "A Belle for Christmas",
+     "year": 2014,
+     "rank": 1244
+    },
+    {
+     "tmdb_id": 299579,
+     "title": "Northpole",
+     "year": 2014,
+     "rank": 308,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 301607,
+     "title": "The Borrowed Christmas",
+     "year": 2014,
+     "rank": 2855
+    },
+    {
+     "tmdb_id": 303026,
+     "title": "Mule-Tide Christmas",
+     "year": 2014,
+     "rank": 2961
+    },
+    {
+     "tmdb_id": 305355,
+     "title": "A Miser Brothers' Christmas",
+     "year": 2008,
+     "rank": 425,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 306220,
+     "title": "My Dad Is Scrooge",
+     "year": 2014,
+     "rank": 1369
+    },
+    {
+     "tmdb_id": 306227,
+     "title": "Christmas in Hollywood",
+     "year": 2014,
+     "rank": 2837
+    },
+    {
+     "tmdb_id": 306626,
+     "title": "Small Town Santa",
+     "year": 2014,
+     "rank": 2173
+    },
+    {
+     "tmdb_id": 307647,
+     "title": "The City That Forgot About Christmas",
+     "year": 1974,
+     "rank": 2880
+    },
+    {
+     "tmdb_id": 307713,
+     "title": "Monster & Me",
+     "year": 2013,
+     "rank": 2330
+    },
+    {
+     "tmdb_id": 308516,
+     "title": "The Christmas Tree Train",
+     "year": 1983,
+     "rank": 2672
+    },
+    {
+     "tmdb_id": 308794,
+     "title": "The Christmas Tree",
+     "year": 1991,
+     "rank": 2813,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 309768,
+     "title": "The Last Straw",
+     "year": 2014,
+     "rank": 2296
+    },
+    {
+     "tmdb_id": 311218,
+     "title": "A Very Pink Christmas",
+     "year": 2011,
+     "rank": 2069
+    },
+    {
+     "tmdb_id": 311362,
+     "title": "Shelby: The Dog Who Saved Christmas",
+     "year": 2014,
+     "rank": 1304
+    },
+    {
+     "tmdb_id": 312122,
+     "title": "Santa's Magic Toy Bag",
+     "year": 1983,
+     "rank": 2744
+    },
+    {
+     "tmdb_id": 312439,
+     "title": "Spike 2",
+     "year": 2012,
+     "rank": 2579
+    },
+    {
+     "tmdb_id": 313036,
+     "title": "Violent Night: The Movie",
+     "year": 2012,
+     "rank": 2814
+    },
+    {
+     "tmdb_id": 313093,
+     "title": "The Christmas Switch",
+     "year": 2014,
+     "rank": 978
+    },
+    {
+     "tmdb_id": 314859,
+     "title": "By God's Grace",
+     "year": 2014,
+     "rank": 2494
+    },
+    {
+     "tmdb_id": 315869,
+     "title": "Let The Season In",
+     "year": 2014,
+     "rank": 2361
+    },
+    {
+     "tmdb_id": 327626,
+     "title": "The Light Before Christmas",
+     "year": 2007,
+     "rank": 2279
+    },
+    {
+     "tmdb_id": 337783,
+     "title": "A Bulldog for Christmas",
+     "year": 2013,
+     "rank": 2418
+    },
+    {
+     "tmdb_id": 339543,
+     "title": "Northpole: Open for Christmas",
+     "year": 2015,
+     "rank": 324,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 339708,
+     "title": "Minky Momo: Please, Santa Claus?",
+     "year": 2015,
+     "rank": 2815
+    },
+    {
+     "tmdb_id": 358055,
+     "title": "Snuffy, the Elf Who Saved Christmas",
+     "year": 1991,
+     "rank": 2745
+    },
+    {
+     "tmdb_id": 358719,
+     "title": "Dismembering Christmas",
+     "year": 2015,
+     "rank": 2624
+    },
+    {
+     "tmdb_id": 364572,
+     "title": "Thomas & Friends: Thomas' Christmas Carol",
+     "year": 2015,
+     "rank": 1889
+    },
+    {
+     "tmdb_id": 366242,
+     "title": "Christmas in the Smokies",
+     "year": 2015,
+     "rank": 1305,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 367536,
+     "title": "A Gift Wrapped Christmas",
+     "year": 2015,
+     "rank": 959,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 369327,
+     "title": "Headed South for Christmas",
+     "year": 2013,
+     "rank": 2746
+    },
+    {
+     "tmdb_id": 370651,
+     "title": "It's Your 50th Christmas Charlie Brown",
+     "year": 2015,
+     "rank": 2195
+    },
+    {
+     "tmdb_id": 372258,
+     "title": "Christmas Slay",
+     "year": 2015,
+     "rank": 2332
+    },
+    {
+     "tmdb_id": 372449,
+     "title": "Bob's Broken Sleigh",
+     "year": 2015,
+     "rank": 1039
+    },
+    {
+     "tmdb_id": 372681,
+     "title": "The Cast of a Christmas Story: Where Are They Now?",
+     "year": 2013,
+     "rank": 3124
+    },
+    {
+     "tmdb_id": 373017,
+     "title": "Red Boots for Christmas",
+     "year": 1995,
+     "rank": 2522
+    },
+    {
+     "tmdb_id": 373519,
+     "title": "John Grin's Christmas",
+     "year": 1986,
+     "rank": 1954,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 373539,
+     "title": "Keep Christmas With You",
+     "year": 2015,
+     "rank": 2051
+    },
+    {
+     "tmdb_id": 373562,
+     "title": "Deck the Halls with Wacky Walls",
+     "year": 1983,
+     "rank": 2102
+    },
+    {
+     "tmdb_id": 373975,
+     "title": "The Real Story of Christmas",
+     "year": 2010,
+     "rank": 2748
+    },
+    {
+     "tmdb_id": 374211,
+     "title": "Mariah Carey's Merriest Christmas",
+     "year": 2015,
+     "rank": 1389,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 374317,
+     "title": "A Christmas Eve Conversation With Quentin Tarantino & Paul Thomas Anderson",
+     "year": 2015,
+     "rank": 2437
+    },
+    {
+     "tmdb_id": 375870,
+     "title": "Operation Christmas List",
+     "year": 2016,
+     "rank": 2212
+    },
+    {
+     "tmdb_id": 386119,
+     "title": "VeggieTales Christmas Spectacular!",
+     "year": 1998,
+     "rank": 2749,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 402883,
+     "title": "How to Marry a Billionaire: A Christmas Tale",
+     "year": 2000,
+     "rank": 1161,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 403449,
+     "title": "Christmas Mountain: The Story Of A Cowboy Angel",
+     "year": 1981,
+     "rank": 1440
+    },
+    {
+     "tmdb_id": 410179,
+     "title": "Ernie Hasse and Signature Sound: Christmas Live!",
+     "year": 2013,
+     "rank": 3130
+    },
+    {
+     "tmdb_id": 410948,
+     "title": "The Toys That Rescued Christmas",
+     "year": 2001,
+     "rank": 3048
+    },
+    {
+     "tmdb_id": 423628,
+     "title": "Believe",
+     "year": 2016,
+     "rank": 1575
+    },
+    {
+     "tmdb_id": 426578,
+     "title": "Tree Man",
+     "year": 2016,
+     "rank": 2868
+    },
+    {
+     "tmdb_id": 426789,
+     "title": "A Doggone Christmas",
+     "year": 2016,
+     "rank": 2344
+    },
+    {
+     "tmdb_id": 429151,
+     "title": "A Christmas to Remember",
+     "year": 2015,
+     "rank": 2021
+    },
+    {
+     "tmdb_id": 429809,
+     "title": "The Snowy Day",
+     "year": 2016,
+     "rank": 1804
+    },
+    {
+     "tmdb_id": 430618,
+     "title": "Christmas Grace",
+     "year": 2014,
+     "rank": 2832
+    },
+    {
+     "tmdb_id": 430844,
+     "title": "PAW Patrol: Pups Save Christmas",
+     "year": 2016,
+     "rank": 2625
+    },
+    {
+     "tmdb_id": 431387,
+     "title": "A Stained Glass Christmas",
+     "year": 2007,
+     "rank": 2980
+    },
+    {
+     "tmdb_id": 443607,
+     "title": "Red Lodge",
+     "year": 2013,
+     "rank": 2908
+    },
+    {
+     "tmdb_id": 447672,
+     "title": "Naughty or Nice",
+     "year": 2004,
+     "rank": 2071
+    },
+    {
+     "tmdb_id": 450545,
+     "title": "Secret Santa",
+     "year": 2018,
+     "rank": 2421,
+     "detail": "video"
+    },
+    {
+     "tmdb_id": 475249,
+     "title": "Christmas Blood",
+     "year": 2017,
+     "rank": 2569
+    },
+    {
+     "tmdb_id": 476919,
+     "title": "Christmas Crime Story",
+     "year": 2017,
+     "rank": 1623
+    },
+    {
+     "tmdb_id": 485784,
+     "title": "Savage Christmas",
+     "year": 2013,
+     "rank": 2895
+    },
+    {
+     "tmdb_id": 493282,
+     "title": "Christmas Time",
+     "year": 2017,
+     "rank": 2687
+    },
+    {
+     "tmdb_id": 500464,
+     "title": "The Trouble with Mistletoe",
+     "year": 2017,
+     "rank": 778
+    },
+    {
+     "tmdb_id": 564675,
+     "title": "I'll Be Next Door for Christmas",
+     "year": 2018,
+     "rank": 1393
+    },
+    {
+     "tmdb_id": 568826,
+     "title": "Our Dream Christmas",
+     "year": 2017,
+     "rank": 2008
+    },
+    {
+     "tmdb_id": 572488,
+     "title": "A Christmas Carol",
+     "year": 2020,
+     "rank": 1325
+    },
+    {
+     "tmdb_id": 588467,
+     "title": "Clara's Ultimate Christmas",
+     "year": 2018,
+     "rank": 2973
+    },
+    {
+     "tmdb_id": 604889,
+     "title": "Scream for Christmas",
+     "year": 2000,
+     "rank": 2896
+    },
+    {
+     "tmdb_id": 649317,
+     "title": "Elfette Saves Christmas",
+     "year": 2019,
+     "rank": 2571
+    },
+    {
+     "tmdb_id": 649469,
+     "title": "Christmas Every Day",
+     "year": 1986,
+     "rank": 2600
+    },
+    {
+     "tmdb_id": 655766,
+     "title": "A Lot Like Christmas",
+     "year": 2018,
+     "rank": 2924
+    },
+    {
+     "tmdb_id": 702001,
+     "title": "Stagecoach Santa",
+     "year": 2010,
+     "rank": 2981
+    },
+    {
+     "tmdb_id": 744080,
+     "title": "Dear Santa",
+     "year": 2020,
+     "rank": 2782
+    },
+    {
+     "tmdb_id": 757995,
+     "title": "The Christmas Ride",
+     "year": 2020,
+     "rank": 2775
+    },
+    {
+     "tmdb_id": 766486,
+     "title": "The Christmas Project Reunion",
+     "year": 2020,
+     "rank": 1678
+    },
+    {
+     "tmdb_id": 768167,
+     "title": "A Wrestling Christmas Miracle",
+     "year": 2020,
+     "rank": 1625
+    },
+    {
+     "tmdb_id": 773001,
+     "title": "The Santa Box",
+     "year": 2020,
+     "rank": 2498
+    },
+    {
+     "tmdb_id": 773394,
+     "title": "The Forgotten Carols",
+     "year": 2020,
+     "rank": 2982
+    },
+    {
+     "tmdb_id": 776059,
+     "title": "Voices of Christmas",
+     "year": 2007,
+     "rank": 2903
+    },
+    {
+     "tmdb_id": 790720,
+     "title": "Christmas in July",
+     "year": 2021,
+     "rank": 2549
+    },
+    {
+     "tmdb_id": 823657,
+     "title": "They Wore The Red Suit",
+     "year": 2013,
+     "rank": 2953
+    },
+    {
+     "tmdb_id": 834001,
+     "title": "Nutcracker on Ice",
+     "year": 1995,
+     "rank": 2939,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 834018,
+     "title": "Winter Wonderland",
+     "year": 2008,
+     "rank": 3074
+    },
+    {
+     "tmdb_id": 874166,
+     "title": "Christmas at Castle Hart",
+     "year": 2021,
+     "rank": 829,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 874309,
+     "title": "Fair Haven",
+     "year": 2020,
+     "rank": 2954
+    },
+    {
+     "tmdb_id": 892051,
+     "title": "Christmas In Florida",
+     "year": 2021,
+     "rank": 1070
+    },
+    {
+     "tmdb_id": 917165,
+     "title": "All I Want for Christmas",
+     "year": 2021,
+     "rank": 2467
+    },
+    {
+     "tmdb_id": 923026,
+     "title": "Banking on Love",
+     "year": 2021,
+     "rank": 2784
+    },
+    {
+     "tmdb_id": 1035369,
+     "title": "It's Christmas Again",
+     "year": 2022,
+     "rank": 1703
+    },
+    {
+     "tmdb_id": 1037372,
+     "title": "Christmas in the Caribbean",
+     "year": 2022,
+     "rank": 1276
+    },
+    {
+     "tmdb_id": 1063590,
+     "title": "Merry Christmas Officer Hansel",
+     "year": 2022,
+     "rank": 2858
+    },
+    {
+     "tmdb_id": 1063950,
+     "title": "Scrooge",
+     "year": 2022,
+     "rank": 3075
+    },
+    {
+     "tmdb_id": 1064875,
+     "title": "Christmas in Washington",
+     "year": 1984,
+     "rank": 2886
+    },
+    {
+     "tmdb_id": 1128959,
+     "title": "The Christmas Classic",
+     "year": 2023,
+     "rank": 1534
+    },
+    {
+     "tmdb_id": 1132337,
+     "title": "Gingersnap Christmas",
+     "year": 2024,
+     "rank": 2678,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1176128,
+     "title": "Santa Isn't Real",
+     "year": 2023,
+     "rank": 1594
+    },
+    {
+     "tmdb_id": 1183438,
+     "title": "Because of Bethlehem with Max Lucado",
+     "year": 2023,
+     "rank": 2927
+    },
+    {
+     "tmdb_id": 1190486,
+     "title": "The Perfect Christmas",
+     "year": 2023,
+     "rank": 2429
+    },
+    {
+     "tmdb_id": 1191560,
+     "title": "How to Ruin the Holidays",
+     "year": 2023,
+     "rank": 1346
+    },
+    {
+     "tmdb_id": 1198448,
+     "title": "Christmas with Jerks",
+     "year": 2023,
+     "rank": 2551
+    },
+    {
+     "tmdb_id": 1199981,
+     "title": "Christmas Holidate",
+     "year": 2023,
+     "rank": 2552
+    },
+    {
+     "tmdb_id": 1205925,
+     "title": "Saint Nick of Bethlehem",
+     "year": 2024,
+     "rank": 1609
+    },
+    {
+     "tmdb_id": 1218114,
+     "title": "Bringing Back Christmas",
+     "year": 2023,
+     "rank": 1456
+    },
+    {
+     "tmdb_id": 1258859,
+     "title": "Jingle Hell",
+     "year": 2023,
+     "rank": 2591
+    },
+    {
+     "tmdb_id": 1328877,
+     "title": "Blue Christmas",
+     "year": 2024,
+     "rank": 2447
+    },
+    {
+     "tmdb_id": 1367213,
+     "title": "Santa's Village of Madness",
+     "year": 2012,
+     "rank": 2354
+    },
+    {
+     "tmdb_id": 1384793,
+     "title": "Mr. Santa: A Christmas Extravaganza",
+     "year": 2024,
+     "rank": 2386
+    },
+    {
+     "tmdb_id": 1391200,
+     "title": "Ebenezer the Traveler",
+     "year": 2024,
+     "rank": 2931
+    },
+    {
+     "tmdb_id": 1399178,
+     "title": "Wrench",
+     "year": 2024,
+     "rank": 2863
+    },
+    {
+     "tmdb_id": 1424393,
+     "title": "The Christmas Hot Dog",
+     "year": 2017,
+     "rank": 2681
+    },
+    {
+     "tmdb_id": 1475755,
+     "title": "Break the Ice",
+     "year": 2025,
+     "rank": 3082
+    },
+    {
+     "tmdb_id": 1477541,
+     "title": "Another Sweet Christmas",
+     "year": 2025,
+     "rank": 494,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1822669,
+     "title": "What Happened On November 1st?",
+     "year": 2026,
+     "rank": 2566
+    },
+    {
+     "tmdb_id": 1858374,
+     "title": "CMA Country Christmas",
+     "year": 2026,
+     "rank": 1849
+    },
+    {
+     "tmdb_id": 1859105,
+     "title": "94th Annual Christmas in Rockefeller Center",
+     "year": 2026,
+     "rank": 2451
+    },
+    {
+     "tmdb_id": 1859672,
+     "title": "The Christmas Showdown 2",
+     "year": 2026,
+     "rank": 2246
+    },
+    {
+     "tmdb_id": 1873397,
+     "title": "Christmas With a Stranger",
+     "year": 2025,
+     "rank": 3137
+    }
+   ]
+  },
+  "schema: TV or streaming premiere with no network or service named": {
+   "section": "schema",
+   "count": 432,
+   "items": [
+    {
+     "tmdb_id": 13396,
+     "title": "The Snowman",
+     "year": 1982,
+     "rank": 273,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 13642,
+     "title": "The Very First Noel",
+     "year": 2006,
+     "rank": 1709,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 13664,
+     "title": "Annabelle's Wish",
+     "year": 1997,
+     "rank": 349,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 17007,
+     "title": "Call Me Claus",
+     "year": 2001,
+     "rank": 359,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 24046,
+     "title": "Bernard and the Genie",
+     "year": 1991,
+     "rank": 916,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 27163,
+     "title": "The Best Christmas Pageant Ever",
+     "year": 1983,
+     "rank": 656,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 35966,
+     "title": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
+     "year": 1999,
+     "rank": 1219,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 42854,
+     "title": "A Christmas Proposal",
+     "year": 2008,
+     "rank": 983,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 47670,
+     "title": "The Christmas Toy",
+     "year": 1986,
+     "rank": 1154,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 48881,
+     "title": "The Little Troll Prince",
+     "year": 1987,
+     "rank": 1816,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 49240,
+     "title": "The Smurfs Christmas Special",
+     "year": 1982,
+     "rank": 1404,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 49743,
+     "title": "Cricket on the Hearth",
+     "year": 1967,
+     "rank": 638,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 50933,
+     "title": "The Leprechauns' Christmas Gold",
+     "year": 1981,
+     "rank": 998,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 61494,
+     "title": "Jiminy Cricket's Christmas",
+     "year": 1983,
+     "rank": 2190,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 62238,
+     "title": "The Fat Albert Christmas Special",
+     "year": 1977,
+     "rank": 1569,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 72263,
+     "title": "Christmas Snow",
+     "year": 1986,
+     "rank": 2170,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 77848,
+     "title": "Under the Mistletoe",
+     "year": 2006,
+     "rank": 2000,
+     "detail": [
+      "lifetime"
+     ]
+    },
+    {
+     "tmdb_id": 79443,
+     "title": "The Smurfs: A Christmas Carol",
+     "year": 2011,
+     "rank": 249,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 80170,
+     "title": "A Russell Peters Christmas",
+     "year": 2011,
+     "rank": 1738,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 80357,
+     "title": "Winnie the Pooh & Christmas Too",
+     "year": 1991,
+     "rank": 551,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 83394,
+     "title": "Off Season",
+     "year": 2001,
+     "rank": 1480,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 84074,
+     "title": "The Night Before Christmas",
+     "year": 1968,
+     "rank": 2017,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 113518,
+     "title": "The Christmas Dinosaur",
+     "year": 2004,
+     "rank": 2192,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 149490,
+     "title": "All About Christmas Eve",
+     "year": 2012,
+     "rank": 811,
+     "detail": [
+      "lifetime"
+     ]
+    },
+    {
+     "tmdb_id": 150670,
+     "title": "A Christmas Wedding Date",
+     "year": 2012,
+     "rank": 1714,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 208296,
+     "title": "Snow Wonder",
+     "year": 2005,
+     "rank": 1850,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 212970,
+     "title": "The Powerpuff Girls: 'Twas the Fight Before Christmas",
+     "year": 2003,
+     "rank": 418,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 234582,
+     "title": "Nick & Noel",
+     "year": 1993,
+     "rank": 1366,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 248740,
+     "title": "The Elf Who Didn't Believe",
+     "year": 1997,
+     "rank": 1367,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 272459,
+     "title": "The Spirit of Christmas",
+     "year": 1953,
+     "rank": 1951,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 275604,
+     "title": "My Friends Tigger & Pooh: Super Sleuth Christmas Movie",
+     "year": 2007,
+     "rank": 689,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 278818,
+     "title": "Sesame Street: Elmo Saves Christmas",
+     "year": 1996,
+     "rank": 793,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 299400,
+     "title": "Santa Claws",
+     "year": 2014,
+     "rank": 1852,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 303601,
+     "title": "Naughty & Nice",
+     "year": 2014,
+     "rank": 1062,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 305816,
+     "title": "Santa's Little Ferrets",
+     "year": 2014,
+     "rank": 2278,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 308979,
+     "title": "Tim and Eric Awesome Show, Great Job! Chrimbus Special",
+     "year": 2010,
+     "rank": 1521,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 310524,
+     "title": "Elmo's Christmas Countdown",
+     "year": 2007,
+     "rank": 731,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 315623,
+     "title": "Doctor Who: The Doctor, the Widow and the Wardrobe",
+     "year": 2011,
+     "rank": 700,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 315906,
+     "title": "Santa, Baby!",
+     "year": 2001,
+     "rank": 1803,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 323262,
+     "title": "Holidays",
+     "year": 2016,
+     "rank": null,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 338598,
+     "title": "Slay Belles",
+     "year": 2018,
+     "rank": 2034,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 347340,
+     "title": "Naked City: A Killer Christmas",
+     "year": 1998,
+     "rank": 1991,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 353417,
+     "title": "The Dean Martin Christmas Show",
+     "year": 1968,
+     "rank": 739,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 355068,
+     "title": "Pororo to the Cookie Castle",
+     "year": 2004,
+     "rank": 987,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 357901,
+     "title": "I'll Be Home for Christmas",
+     "year": 1988,
+     "rank": 1622,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 366978,
+     "title": "Arthur's Perfect Christmas",
+     "year": 2000,
+     "rank": 1647,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 368062,
+     "title": "A Christmas for Boomer",
+     "year": 1979,
+     "rank": 2331,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 372763,
+     "title": "The Bears Who Saved Christmas: Christopher & Holly",
+     "year": 1994,
+     "rank": 1125,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 374072,
+     "title": "Ms. Velma's Most Incredibly Magnificent Christmas Week",
+     "year": 1976,
+     "rank": 3112,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 374251,
+     "title": "Stick Man",
+     "year": 2015,
+     "rank": 223,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 375735,
+     "title": "The Tiny Tree",
+     "year": 1975,
+     "rank": 2103,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 412401,
+     "title": "A Norman Rockwell Christmas Story",
+     "year": 1995,
+     "rank": 2420,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 422792,
+     "title": "Holiday Breakup",
+     "year": 2016,
+     "rank": 1487,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 427513,
+     "title": "If You Give a Mouse a Christmas Cookie",
+     "year": 2016,
+     "rank": 1082,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 428007,
+     "title": "The First Christmas",
+     "year": 1998,
+     "rank": 2457,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 428164,
+     "title": "Mariah Carey: Merry Christmas to You",
+     "year": 2010,
+     "rank": 2196,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 428550,
+     "title": "Andy Richter's Home for the Holidays",
+     "year": 2016,
+     "rank": 1522,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 429275,
+     "title": "Mickey Mouse Clubhouse - Mickey Saves Santa",
+     "year": 2006,
+     "rank": 1672,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 429657,
+     "title": "Albert",
+     "year": 2016,
+     "rank": 1083,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 430798,
+     "title": "The First Silent Night: The Christmas Carol That United the World",
+     "year": 2014,
+     "rank": 2231,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 431221,
+     "title": "Amahl and the Night Visitors",
+     "year": 1955,
+     "rank": 2795,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 431230,
+     "title": "Inspector Gadget Saves Christmas",
+     "year": 1992,
+     "rank": 1505,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 431294,
+     "title": "Joe’s Pub Presents: A Holiday Special",
+     "year": 2016,
+     "rank": 1992,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 431600,
+     "title": "A Royal Family Christmas",
+     "year": 2015,
+     "rank": 1576,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 431763,
+     "title": "A Special Sesame Street Christmas",
+     "year": 1978,
+     "rank": 1286,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 451850,
+     "title": "The Lundstroms Country Christmas",
+     "year": 1977,
+     "rank": 2611,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 451852,
+     "title": "The Lundstroms: Colorado Christmas",
+     "year": 1978,
+     "rank": 2869,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 451853,
+     "title": "The Lundstroms' Wilderness Christmas",
+     "year": 1979,
+     "rank": 2673,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 453217,
+     "title": "Home for Christmas Day",
+     "year": 2017,
+     "rank": 1143,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 453991,
+     "title": "The Alpha-Bots Christmas",
+     "year": 2004,
+     "rank": 3032,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 467340,
+     "title": "A Dream for Christmas",
+     "year": 1973,
+     "rank": 2315,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 472294,
+     "title": "In the Nick of Time",
+     "year": 1991,
+     "rank": 1832,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 477623,
+     "title": "Mother Krampus",
+     "year": 2017,
+     "rank": 2422,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 478788,
+     "title": "Christmas at Cadillac Jack's",
+     "year": 2007,
+     "rank": 1744,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 485258,
+     "title": "Christmas with Crosby & Kate",
+     "year": 1966,
+     "rank": 2523,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 485612,
+     "title": "Christmas in the Heartland",
+     "year": 2017,
+     "rank": 289,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 485906,
+     "title": "The Elf",
+     "year": 2016,
+     "rank": 2423,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 488242,
+     "title": "Killer Christmas",
+     "year": 2017,
+     "rank": 3102,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 489887,
+     "title": "Scary Little Fuckers (A Christmas Movie)",
+     "year": 2017,
+     "rank": 2703,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 490935,
+     "title": "A Frozen Christmas 2",
+     "year": 2017,
+     "rank": 2215,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 491064,
+     "title": "Bing Crosby and the Sounds of Christmas",
+     "year": 1971,
+     "rank": 2477,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 491400,
+     "title": "A Meowy Christmas",
+     "year": 2017,
+     "rank": 2816,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 492562,
+     "title": "The Chimes",
+     "year": 1999,
+     "rank": 2316,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 492690,
+     "title": "Decorating Disney: Holiday Magic",
+     "year": 2017,
+     "rank": 1834,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 498276,
+     "title": "A Frozen Christmas",
+     "year": 2016,
+     "rank": 2921,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 505240,
+     "title": "Dorf's Christmas Specials",
+     "year": 2015,
+     "rank": 2838,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 512408,
+     "title": "Ugly Sweater Party",
+     "year": 2018,
+     "rank": 2732,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 512474,
+     "title": "All the Creatures Were Stirring",
+     "year": 2018,
+     "rank": 851,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 518418,
+     "title": "A Christmas in New York",
+     "year": 2017,
+     "rank": 1731,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 537302,
+     "title": "Liberace's Christmas Special",
+     "year": 1953,
+     "rank": 2459,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 542571,
+     "title": "The Passion of Scrooge",
+     "year": 2018,
+     "rank": 3033,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 543745,
+     "title": "A Raunchy Christmas Story",
+     "year": 2018,
+     "rank": 2870,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 548558,
+     "title": "Dolly Parton... Christmas at Home",
+     "year": 1990,
+     "rank": 963,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 556160,
+     "title": "This Is Our Christmas",
+     "year": 2018,
+     "rank": 2283,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 557920,
+     "title": "Elves",
+     "year": 2018,
+     "rank": 3011,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 559552,
+     "title": "Elf Pets: Santa's St. Bernards Save Christmas",
+     "year": 2018,
+     "rank": 2232,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 559740,
+     "title": "Krampus Origins",
+     "year": 2018,
+     "rank": 2175,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 560811,
+     "title": "Christmas With the Karountzoses",
+     "year": 2015,
+     "rank": 2157,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 561155,
+     "title": "Saving Christmas",
+     "year": 2017,
+     "rank": 1370,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 562490,
+     "title": "Holly Star",
+     "year": 2018,
+     "rank": 1836,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 563388,
+     "title": "Fall City",
+     "year": 2018,
+     "rank": 2733,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 563558,
+     "title": "The Judy Garland Christmas Show",
+     "year": 1963,
+     "rank": 2023,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 565047,
+     "title": "Rocky Mountain Christmas",
+     "year": 1975,
+     "rank": 2075,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 566263,
+     "title": "A Christmas Tree",
+     "year": 1972,
+     "rank": 2556,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 566389,
+     "title": "A Stone Cold Christmas",
+     "year": 2018,
+     "rank": 1541,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 566494,
+     "title": "Christmas Break-In",
+     "year": 2018,
+     "rank": 533,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 566693,
+     "title": "A String of Blue Beads",
+     "year": 1953,
+     "rank": 2525,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 566705,
+     "title": "Storybook Friends: A Little Christmas Magic",
+     "year": 1998,
+     "rank": 2298,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 567599,
+     "title": "Pentatonix: A Not So Silent Night",
+     "year": 2018,
+     "rank": 2052,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 567616,
+     "title": "Darci Lynne: My Hometown Christmas",
+     "year": 2018,
+     "rank": 1577,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 567666,
+     "title": "Oh Deer, It's Christmas",
+     "year": 2018,
+     "rank": 2217,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 568025,
+     "title": "The Christmas Reunion",
+     "year": 2016,
+     "rank": 2856,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 568645,
+     "title": "The Perry Como Christmas Show",
+     "year": 1974,
+     "rank": 2538,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 568806,
+     "title": "Faith Filled Christmas",
+     "year": 2017,
+     "rank": 3080,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 568907,
+     "title": "Wild Kratts: A Creature Christmas",
+     "year": 2015,
+     "rank": 2257,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 568914,
+     "title": "The Top 12 Greatest Christmas Movies of All Time",
+     "year": 2016,
+     "rank": 2363,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 568928,
+     "title": "Scrooge's Rock 'N' Roll Christmas",
+     "year": 1984,
+     "rank": 2300,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 569434,
+     "title": "Andy Williams and the NBC Kids Search for Santa",
+     "year": 1985,
+     "rank": 2399,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 570827,
+     "title": "Brer Rabbit's Christmas Carol",
+     "year": 1992,
+     "rank": 1624,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 571908,
+     "title": "Nightmare on 34th Street",
+     "year": 2023,
+     "rank": 2461,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 581317,
+     "title": "Bing Crosby: The Christmas Years",
+     "year": 1978,
+     "rank": 2441,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 585510,
+     "title": "Holiday Spectacular",
+     "year": 2018,
+     "rank": 2570,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 602139,
+     "title": "Christmas in Disneyland",
+     "year": 1976,
+     "rank": 2284,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 606117,
+     "title": "A Cinderella Story: Christmas Wish",
+     "year": 2019,
+     "rank": 166,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 606243,
+     "title": "Season of Love",
+     "year": 2019,
+     "rank": 1559,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 627078,
+     "title": "Santa Girl",
+     "year": 2019,
+     "rank": 1770,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 630908,
+     "title": "'Twas the Night Before Christmas",
+     "year": 1977,
+     "rank": 1892,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 633761,
+     "title": "3 Bears Christmas",
+     "year": 2019,
+     "rank": 1747,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 636502,
+     "title": "Santa Fake",
+     "year": 2019,
+     "rank": 1721,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 643076,
+     "title": "Christmas Coupon",
+     "year": 2019,
+     "rank": 2599,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 648163,
+     "title": "The Christmas Cabin",
+     "year": 2019,
+     "rank": 1821,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 648686,
+     "title": "My Music: A Classic Christmas",
+     "year": 2019,
+     "rank": 1859,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 650809,
+     "title": "Elf Pets: A Fox Cub's Christmas Tale",
+     "year": 2019,
+     "rank": 2364,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 653049,
+     "title": "The Magic Garden Christmas Special",
+     "year": 1981,
+     "rank": 2648,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 653402,
+     "title": "A Holiday Boyfriend",
+     "year": 2019,
+     "rank": 2572,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 654083,
+     "title": "A New Christmas",
+     "year": 2019,
+     "rank": 2558,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 654088,
+     "title": "The Carpenters at Christmas",
+     "year": 1977,
+     "rank": 2234,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 654529,
+     "title": "Tennessee Ernie Ford's White Christmas",
+     "year": 1972,
+     "rank": 2559,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 656676,
+     "title": "A Mermaid for Christmas",
+     "year": 2019,
+     "rank": 2122,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 657412,
+     "title": "Greyson Family Christmas",
+     "year": 2021,
+     "rank": 2160,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 657912,
+     "title": "The Christmas Letter",
+     "year": 2019,
+     "rank": 2462,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 658060,
+     "title": "Rekindling Christmas",
+     "year": 2020,
+     "rank": 2689,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 658188,
+     "title": "Dorothy's Christmas in Oz",
+     "year": 2018,
+     "rank": 2055,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 659240,
+     "title": "Snowball's Christmas Tails By the Fire",
+     "year": 2016,
+     "rank": 2938,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 661187,
+     "title": "Outback Christmas",
+     "year": 2005,
+     "rank": 2035,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 663300,
+     "title": "City of Trees",
+     "year": 2019,
+     "rank": 2773,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 666416,
+     "title": "The Gift of the Magi",
+     "year": 1958,
+     "rank": 1542,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 687847,
+     "title": "Timothy Tweedle the First Christmas Elf",
+     "year": 2000,
+     "rank": 2076,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 702179,
+     "title": "The Super Simple Show - Christmas",
+     "year": 2018,
+     "rank": 2584,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 708829,
+     "title": "Happy Holidays with Bing and Frank",
+     "year": 1957,
+     "rank": 1525,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 724959,
+     "title": "The Adventures of Candy Claus",
+     "year": 1987,
+     "rank": 2774,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 736422,
+     "title": "12 Days of Christmas",
+     "year": 2020,
+     "rank": 1925,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 738370,
+     "title": "Hosts",
+     "year": 2020,
+     "rank": 1772,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 741917,
+     "title": "Happy Horror Days",
+     "year": 2020,
+     "rank": 2303,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 748765,
+     "title": "Middleton Christmas",
+     "year": 2020,
+     "rank": 1838,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 753926,
+     "title": "Toys of Terror",
+     "year": 2020,
+     "rank": 1066,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 754053,
+     "title": "My Dad's Christmas Date",
+     "year": 2020,
+     "rank": 559,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 758209,
+     "title": "Elfland",
+     "year": 2019,
+     "rank": 2285,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 760263,
+     "title": "Worst. Christmas. Ever.",
+     "year": 2020,
+     "rank": 2911,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 762614,
+     "title": "The Key to Christmas",
+     "year": 2020,
+     "rank": 2602,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 762797,
+     "title": "A Bennett Song Holiday",
+     "year": 2020,
+     "rank": 2286,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 762921,
+     "title": "A Creepshow Holiday Special",
+     "year": 2020,
+     "rank": 780,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 765830,
+     "title": "Charles Dickens' A Christmas Carol",
+     "year": 2020,
+     "rank": 1955,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 766333,
+     "title": "The App That Stole Christmas",
+     "year": 2020,
+     "rank": 1749,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 766385,
+     "title": "Edith Ann's Christmas (Just Say Noël)",
+     "year": 1996,
+     "rank": 1395,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 767066,
+     "title": "The Jinkx & DeLa Holiday Special",
+     "year": 2020,
+     "rank": 1807,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 767478,
+     "title": "A BuzzFeed Holiday Special: Live!",
+     "year": 2018,
+     "rank": 2627,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 769226,
+     "title": "The Greatest Christmas Moments of All Time!",
+     "year": 1997,
+     "rank": 2840,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 769737,
+     "title": "A Holly Dolly Christmas",
+     "year": 2020,
+     "rank": 2219,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 770156,
+     "title": "Lucy Shimmers and the Prince of Peace",
+     "year": 2020,
+     "rank": 82,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 770323,
+     "title": "Marry Me This Christmas",
+     "year": 2020,
+     "rank": 2261,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 772239,
+     "title": "Smelf the Elf Holiday Special",
+     "year": 2020,
+     "rank": 3113,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 773401,
+     "title": "Trees for Christmas",
+     "year": 2020,
+     "rank": 3024,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 774029,
+     "title": "Have Yourself A 5/4 Little Christmas",
+     "year": 2020,
+     "rank": 2884,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 774377,
+     "title": "Hip Hop Holiday",
+     "year": 2019,
+     "rank": 2661,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 774454,
+     "title": "Red Snow",
+     "year": 2021,
+     "rank": 1448,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 775440,
+     "title": "A Christmas Love",
+     "year": 2020,
+     "rank": 2304,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 775720,
+     "title": "Drag Queen Christmas 2020",
+     "year": 2020,
+     "rank": 2662,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 778506,
+     "title": "Garth & Trisha Live! A Holiday Concert Event",
+     "year": 2020,
+     "rank": 2573,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 779500,
+     "title": "Walt Disney World Very Merry Christmas Parade",
+     "year": 1987,
+     "rank": 2287,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 783596,
+     "title": "Amahl and the Night Visitors",
+     "year": 1978,
+     "rank": 2776,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 786560,
+     "title": "Four Cousins and a Christmas",
+     "year": 2021,
+     "rank": 1332,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 796438,
+     "title": "A Tiny House Christmas",
+     "year": 2021,
+     "rank": 2841,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 805973,
+     "title": "Christmas at the Ranch",
+     "year": 2021,
+     "rank": 572,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 811947,
+     "title": "Christmas Cars",
+     "year": 2019,
+     "rank": 2012,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 828595,
+     "title": "The Good Witch of Christmas",
+     "year": 2022,
+     "rank": 1788,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 828930,
+     "title": "Deck the Heart",
+     "year": 2021,
+     "rank": 1626,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 832465,
+     "title": "Andy Williams: Best of Christmas",
+     "year": 2001,
+     "rank": 2948,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 842500,
+     "title": "See You Next Christmas",
+     "year": 2021,
+     "rank": 2263,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 847463,
+     "title": "A Chance for Christmas",
+     "year": 2021,
+     "rank": 1839,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 847553,
+     "title": "A Very Retail Christmas",
+     "year": 1990,
+     "rank": 1976,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 854424,
+     "title": "Secret Santa: A Christmas Adventure",
+     "year": 2021,
+     "rank": 2706,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 870359,
+     "title": "Urkel Saves Santa: The Movie!",
+     "year": 2023,
+     "rank": 677,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 872226,
+     "title": "A Rich Christmas",
+     "year": 2021,
+     "rank": 2026,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 882253,
+     "title": "Christmas Collision",
+     "year": 2021,
+     "rank": 2499,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 884546,
+     "title": "Christmas on the Carousel",
+     "year": 2021,
+     "rank": 2338,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 884622,
+     "title": "A Match Made at Christmas",
+     "year": 2021,
+     "rank": 2586,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 891728,
+     "title": "Miracles Across 125th Street",
+     "year": 2021,
+     "rank": 1397,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 897533,
+     "title": "Bing Crosby's Sun Valley Christmas Show",
+     "year": 1973,
+     "rank": 2109,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 899382,
+     "title": "Christmas Is Canceled",
+     "year": 2021,
+     "rank": 409,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 900232,
+     "title": "A Frozen Christmas Time",
+     "year": 2019,
+     "rank": 2800,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 903090,
+     "title": "Thugaboo: A Miracle on D-roc's Street",
+     "year": 2006,
+     "rank": 1025,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 903954,
+     "title": "Beebo Saves Christmas",
+     "year": 2021,
+     "rank": 1344,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 904039,
+     "title": "Madagascar: A Little Wild - Holiday Goose Chase",
+     "year": 2021,
+     "rank": 1196,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 908165,
+     "title": "Christmas at the Movies",
+     "year": 2021,
+     "rank": 2925,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 911758,
+     "title": "Mistletoe Mixup",
+     "year": 2021,
+     "rank": 1427,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 913407,
+     "title": "The Play of the Nativity of the Child Jesus",
+     "year": 1952,
+     "rank": 1860,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 917241,
+     "title": "Jim Henson’s Emmet Otter’s Jug-Band Christmas",
+     "year": 2021,
+     "rank": 2665,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 917788,
+     "title": "20 Years of Christmas With The Tabernacle Choir",
+     "year": 2021,
+     "rank": 2306,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 919242,
+     "title": "Our Victorian Christmas",
+     "year": 2021,
+     "rank": 3109,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 920440,
+     "title": "The True Story of Santa Claus",
+     "year": 2020,
+     "rank": 3069,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 929194,
+     "title": "Miracle on 19th Street",
+     "year": 2021,
+     "rank": 2588,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 934644,
+     "title": "Mistletoe Massacre",
+     "year": 2026,
+     "rank": 1700,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 936798,
+     "title": "Christmas Cheer",
+     "year": 2021,
+     "rank": 2527,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 944936,
+     "title": "The Christmas Checklist",
+     "year": 2022,
+     "rank": 2080,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 980128,
+     "title": "The Killing Tree",
+     "year": 2022,
+     "rank": 2319,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 996806,
+     "title": "A Christmas Karen",
+     "year": 2022,
+     "rank": 1355,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1015539,
+     "title": "Santastein",
+     "year": 2023,
+     "rank": 1682,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1018403,
+     "title": "Tom and Jerry: Snowman's Land",
+     "year": 2022,
+     "rank": 210,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1020182,
+     "title": "The Christmas Tapes",
+     "year": 2022,
+     "rank": 2350,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1033230,
+     "title": "Another Christmas",
+     "year": 2022,
+     "rank": 2835,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1035919,
+     "title": "Christmas with My Ex",
+     "year": 2022,
+     "rank": 1862,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1036162,
+     "title": "Christmas Journey",
+     "year": 2022,
+     "rank": 3013,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1036168,
+     "title": "Mistletoe Time Machine",
+     "year": 2022,
+     "rank": 2083,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1036281,
+     "title": "The Christmas Spirit",
+     "year": 2022,
+     "rank": 2945,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1037099,
+     "title": "All I Didn't Want for Christmas",
+     "year": 2022,
+     "rank": 1400,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1038157,
+     "title": "Looking for Her",
+     "year": 2022,
+     "rank": 2404,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1047431,
+     "title": "Prancer: A Christmas Tale",
+     "year": 2022,
+     "rank": 435,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1054115,
+     "title": "A Wonderful Time of the Year",
+     "year": 2022,
+     "rank": 2028,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1056182,
+     "title": "Christmas at the Holly Day Inn",
+     "year": 2023,
+     "rank": 952,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1059276,
+     "title": "LEGO Friends: Holiday Special",
+     "year": 2021,
+     "rank": 2144,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1061850,
+     "title": "O Holy Night: Christmas with The Tabernacle Choir",
+     "year": 2022,
+     "rank": 1580,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1062738,
+     "title": "A Bocelli Family Christmas",
+     "year": 2022,
+     "rank": 2084,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1063530,
+     "title": "Christmas Around the USA",
+     "year": 2022,
+     "rank": 2825,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1063535,
+     "title": "Christmas Around the World",
+     "year": 2021,
+     "rank": 2629,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1064866,
+     "title": "It's Ho-Ho Hope's Jolly Christmas Hour",
+     "year": 1984,
+     "rank": 2469,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1065064,
+     "title": "Joel & Julia's Haunted Holiday Singalong!",
+     "year": 2022,
+     "rank": 2708,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1066376,
+     "title": "Night of the Missing",
+     "year": 2023,
+     "rank": 863,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1068544,
+     "title": "Dog Patrol: Operation Santa Paws",
+     "year": 2025,
+     "rank": 485,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1072751,
+     "title": "Bottom Feeders",
+     "year": 2024,
+     "rank": 2487,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1075730,
+     "title": "Christmas with the Pups",
+     "year": 2023,
+     "rank": 2200,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1080380,
+     "title": "Christmas Queens Sing-Along Concert Special",
+     "year": 2017,
+     "rank": 2240,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1084439,
+     "title": "SLEIGH!",
+     "year": 2021,
+     "rank": 2887,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1094537,
+     "title": "Colorado Christmas",
+     "year": 2023,
+     "rank": 1864,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1098349,
+     "title": "The Thistle in the Kiss",
+     "year": 2025,
+     "rank": 2201,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1100998,
+     "title": "SuperKlaus",
+     "year": 2024,
+     "rank": 890,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1101090,
+     "title": "Dear Dad,",
+     "year": 2022,
+     "rank": 3049,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1106722,
+     "title": "Christmas in Maple Hills",
+     "year": 2023,
+     "rank": 1581,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1111794,
+     "title": "The Holiday Exchange",
+     "year": 2024,
+     "rank": 1663,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1127890,
+     "title": "The Christmas Spirit",
+     "year": 1956,
+     "rank": 2724,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1131338,
+     "title": "Secret Santa",
+     "year": 2013,
+     "rank": 2761,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1134086,
+     "title": "A Very Quarantwinned Christmas",
+     "year": 2020,
+     "rank": 2540,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1134596,
+     "title": "Christmas Casanova",
+     "year": 2023,
+     "rank": 1808,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1145474,
+     "title": "Down Below",
+     "year": 2024,
+     "rank": 1959,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1182908,
+     "title": "The Christmas Pledge",
+     "year": 2023,
+     "rank": 2926,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1183097,
+     "title": "Chip and Bernie Save Christmas with Dorf",
+     "year": 2016,
+     "rank": 2762,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1183658,
+     "title": "Christmas Time",
+     "year": 2023,
+     "rank": 2324,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1185538,
+     "title": "Santa's Chimney of Secrets",
+     "year": 2024,
+     "rank": 2763,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1186238,
+     "title": "Merry Good Enough",
+     "year": 2023,
+     "rank": 2650,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1187984,
+     "title": "A Christmas Reckoning",
+     "year": 2023,
+     "rank": 2928,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1194431,
+     "title": "Me and Mr. Christmas",
+     "year": 2023,
+     "rank": 1865,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1196139,
+     "title": "A Small Town Christmas",
+     "year": 2023,
+     "rank": 2995,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1203612,
+     "title": "Jingle Smells",
+     "year": 2023,
+     "rank": 1961,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1203862,
+     "title": "Snow White's Christmas Adventure",
+     "year": 2023,
+     "rank": 2117,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1212213,
+     "title": "A Beverly Hills Christmas",
+     "year": 1987,
+     "rank": 2087,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1214399,
+     "title": "Ejnar's Christmas: 10th Anniversary Edition",
+     "year": 2023,
+     "rank": 2985,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1215717,
+     "title": "A Cowboy Christmas",
+     "year": 2023,
+     "rank": 2489,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1219345,
+     "title": "Christmas at Westminster: An Evening of Readings and Carols",
+     "year": 2023,
+     "rank": 2962,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1220229,
+     "title": "The 12 Slays of Christmas: 2023 Edition",
+     "year": 2023,
+     "rank": 2385,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1220805,
+     "title": "Christmas with the Princess",
+     "year": 2024,
+     "rank": 2860,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1221115,
+     "title": "The George Burns (Early) Early, Early Christmas Special",
+     "year": 1981,
+     "rank": 2088,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1221591,
+     "title": "Trappin' 4 Christmas",
+     "year": 2022,
+     "rank": 2963,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1224371,
+     "title": "A Naughty Christmess Story",
+     "year": 2023,
+     "rank": 2513,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1231623,
+     "title": "A Christmas Castle Proposal: A Royal in Paradise 2",
+     "year": 2024,
+     "rank": 206,
+     "detail": [
+      "gaf"
+     ]
+    },
+    {
+     "tmdb_id": 1234743,
+     "title": "Stationed At Home",
+     "year": 2025,
+     "rank": 2590,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1254251,
+     "title": "Dashing Through the Snow",
+     "year": 2025,
+     "rank": 939,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1261853,
+     "title": "Holiday Homecoming with Jewel",
+     "year": 2016,
+     "rank": 2353,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1280961,
+     "title": "12 Toys of Christmas",
+     "year": 2025,
+     "rank": 2542,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1288084,
+     "title": "Christmas Overtime",
+     "year": 2024,
+     "rank": 2543,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1308607,
+     "title": "23rd Street",
+     "year": 2023,
+     "rank": 2222,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1308632,
+     "title": "Porch Pirates",
+     "year": 2024,
+     "rank": 2490,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1310634,
+     "title": "A Christmas Less Traveled",
+     "year": 2024,
+     "rank": 839,
+     "detail": [
+      "gaf"
+     ]
+    },
+    {
+     "tmdb_id": 1311494,
+     "title": "Holiday in the Hamptons",
+     "year": 2024,
+     "rank": 1994,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1315692,
+     "title": "The Christmas Letter",
+     "year": 2024,
+     "rank": 1931,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1323872,
+     "title": "Impractical Jokers: The Staten Island Holiday Spectacular",
+     "year": 2018,
+     "rank": 2290,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1336859,
+     "title": "Monster High: Howliday Special",
+     "year": 2017,
+     "rank": 2202,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1340826,
+     "title": "Home Sweet Christmas",
+     "year": 2024,
+     "rank": 655,
+     "detail": [
+      "gaf"
+     ]
+    },
+    {
+     "tmdb_id": 1340828,
+     "title": "A Little Women's Christmas",
+     "year": 2024,
+     "rank": 855,
+     "detail": [
+      "gaf"
+     ]
+    },
+    {
+     "tmdb_id": 1354297,
+     "title": "Saving Christmas",
+     "year": 2024,
+     "rank": 2848,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1356829,
+     "title": "The National Christmas Tree, A Century of Celebration",
+     "year": 2024,
+     "rank": 2695,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1358980,
+     "title": "A Cheesy Christmas",
+     "year": 2024,
+     "rank": 3007,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1361253,
+     "title": "All I Need for Christmas",
+     "year": 2024,
+     "rank": 1056,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1368265,
+     "title": "A Christmas of Wonders",
+     "year": 2024,
+     "rank": 2183,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1369064,
+     "title": "A Christmas in New Hope",
+     "year": 2024,
+     "rank": 1811,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1371534,
+     "title": "He Sees You When You're Sleeping",
+     "year": 2024,
+     "rank": 1777,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1374853,
+     "title": "A Christmas Party",
+     "year": 2026,
+     "rank": 2849,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1381388,
+     "title": "Holiday Hold-Up",
+     "year": 2025,
+     "rank": 2355,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1382316,
+     "title": "The Holiday Hitman",
+     "year": 2026,
+     "rank": 819,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1382980,
+     "title": "Mixed Christmas",
+     "year": 2024,
+     "rank": 2592,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1394389,
+     "title": "A Jar Full of Christmas",
+     "year": 2024,
+     "rank": 1474,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1394505,
+     "title": "Nate Bargatze's Nashville Christmas",
+     "year": 2024,
+     "rank": 1217,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1396038,
+     "title": "'Twas The Night",
+     "year": 2023,
+     "rank": 3022,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1396080,
+     "title": "The Fright Before Christmas",
+     "year": 2020,
+     "rank": 2862,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1396726,
+     "title": "Elf in the Hood",
+     "year": 2024,
+     "rank": 2753,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1402949,
+     "title": "Red Christmas",
+     "year": 2016,
+     "rank": 3132,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1402970,
+     "title": "Hanna's Ark Christmas Special",
+     "year": 1982,
+     "rank": 2786,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1404687,
+     "title": "Christmas Romance at the Roanoke Ranch",
+     "year": 2024,
+     "rank": 2326,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1406011,
+     "title": "Deck'd 3",
+     "year": 2011,
+     "rank": 2996,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1406924,
+     "title": "Christmas Special Vol. 1",
+     "year": 2022,
+     "rank": 2118,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1407315,
+     "title": "A Very Special Terrifier Christmas",
+     "year": 2024,
+     "rank": 2516,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1408020,
+     "title": "Christmas at the Four Seasons: Park Lane",
+     "year": 2024,
+     "rank": 2533,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1435882,
+     "title": "Family Christmas Party",
+     "year": 2018,
+     "rank": 2741,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1436248,
+     "title": "Ian Aber: Big Santa",
+     "year": 2025,
+     "rank": 2876,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1448282,
+     "title": "A Christmas Wish for Everyone",
+     "year": 2026,
+     "rank": 1610,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1452741,
+     "title": "A Statlers Christmas Present",
+     "year": 1985,
+     "rank": 2608,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1458249,
+     "title": "Unbearable Christmas",
+     "year": 2026,
+     "rank": 276,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1485646,
+     "title": "The Christmas Heartbeat",
+     "year": 2026,
+     "rank": 1199,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1491727,
+     "title": "Once Upon a Christmas Crown",
+     "year": 2025,
+     "rank": 1794,
+     "detail": [
+      "gaf"
+     ]
+    },
+    {
+     "tmdb_id": 1491739,
+     "title": "Christmas in Chicago",
+     "year": 2026,
+     "rank": 970,
+     "detail": [
+      "lifetime"
+     ]
+    },
+    {
+     "tmdb_id": 1506077,
+     "title": "Christmas Elegy for a Summer Day",
+     "year": 2025,
+     "rank": 3104,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1516208,
+     "title": "She's Making a List",
+     "year": 2025,
+     "rank": 649,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1520119,
+     "title": "He Kills at Night",
+     "year": 2025,
+     "rank": 2713,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1522547,
+     "title": "Merry Heistmas",
+     "year": 2025,
+     "rank": 2620,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1537560,
+     "title": "A Newport Christmas",
+     "year": 2025,
+     "rank": 1119,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1538632,
+     "title": "The Christmas Decoy",
+     "year": 2025,
+     "rank": 2902,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1540678,
+     "title": "How to Kill Your Family On Christmas",
+     "year": 2026,
+     "rank": 940,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1540708,
+     "title": "A Royal Christmas Secret",
+     "year": 2026,
+     "rank": 1587,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1546001,
+     "title": "The More the Merrier",
+     "year": 2025,
+     "rank": 735,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1547918,
+     "title": "We Met in December",
+     "year": 2025,
+     "rank": 643,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1547920,
+     "title": "The Snow Must Go On",
+     "year": 2025,
+     "rank": 1074,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1547925,
+     "title": "A Suite Holiday Romance",
+     "year": 2025,
+     "rank": 1334,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1548594,
+     "title": "The Nutcracker at the Jacobs School of Music",
+     "year": 2025,
+     "rank": 3114,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1548823,
+     "title": "The Christmas Royal Romance",
+     "year": 2025,
+     "rank": 2311,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1549507,
+     "title": "Christmas in the Ballroom",
+     "year": 2025,
+     "rank": 1218,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1549609,
+     "title": "Exes of Christmas Past",
+     "year": 2025,
+     "rank": 1419,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1552367,
+     "title": "The Spirit of Christmas Station",
+     "year": 2025,
+     "rank": 1075,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1554293,
+     "title": "Christmas at the Inn",
+     "year": 2025,
+     "rank": 1912,
+     "detail": [
+      "gaf"
+     ]
+    },
+    {
+     "tmdb_id": 1561968,
+     "title": "The Christmas Bookshop",
+     "year": 2025,
+     "rank": 2407,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1563696,
+     "title": "Christmas in Mistletoe",
+     "year": 2025,
+     "rank": 1883,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1563897,
+     "title": "Christmas Snowed in with a Prince",
+     "year": 2025,
+     "rank": 1725,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1563903,
+     "title": "The Christmas Princess Switch",
+     "year": 2025,
+     "rank": 2356,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1566623,
+     "title": "Rocky's Galaxy: A Totally Mundane Christmas Adventure",
+     "year": 2025,
+     "rank": 1796,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1569889,
+     "title": "Christmas North of Nashville",
+     "year": 2025,
+     "rank": 2119,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1574367,
+     "title": "Christmas at Fields Ranch",
+     "year": 2025,
+     "rank": 805,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1575382,
+     "title": "Merry Little Mystery",
+     "year": 2025,
+     "rank": 2132,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1575393,
+     "title": "A Runaway Bride for Christmas",
+     "year": 2025,
+     "rank": 2205,
+     "detail": [
+      "lifetime"
+     ]
+    },
+    {
+     "tmdb_id": 1586587,
+     "title": "A Winnie-the-Pooh Christmas",
+     "year": 2025,
+     "rank": 1707,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1587027,
+     "title": "A Mary Little Christmas",
+     "year": 2025,
+     "rank": 2224,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1587524,
+     "title": "Dead Before Christmas",
+     "year": 2025,
+     "rank": 2714,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1587722,
+     "title": "CMA Country Christmas 2025",
+     "year": 2025,
+     "rank": 2565,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1589376,
+     "title": "A Very Merry Cherry Christmas",
+     "year": 2025,
+     "rank": 2965,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1590012,
+     "title": "Music City Mistletoe",
+     "year": 2025,
+     "rank": 2668,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1593545,
+     "title": "An Aspen Christmas Conspiracy",
+     "year": 2025,
+     "rank": 2865,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1594356,
+     "title": "Hank’s Christmas Wish 3: Elvis Lives",
+     "year": 2025,
+     "rank": 2293,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1596442,
+     "title": "\"Christmas Special\"",
+     "year": 2025,
+     "rank": 2966,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1596971,
+     "title": "The Christmas King!",
+     "year": 2025,
+     "rank": 3009,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1597822,
+     "title": "Christmas For The Soul",
+     "year": 2025,
+     "rank": 2471,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1598050,
+     "title": "A Very Benji Christmas",
+     "year": 2025,
+     "rank": 3106,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1599329,
+     "title": "All for Christmas",
+     "year": 2026,
+     "rank": 139,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1599579,
+     "title": "It's Christmas, Dr Joe!",
+     "year": 2004,
+     "rank": 3110,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1600063,
+     "title": "Christmas Rape Tree",
+     "year": 2025,
+     "rank": 3003,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1600346,
+     "title": "The Jinkx and DeLa Holiday Show 2025",
+     "year": 2025,
+     "rank": 2243,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1602125,
+     "title": "The Winans' Real Meaning Of Christmas",
+     "year": 1992,
+     "rank": 2167,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1602206,
+     "title": "Christmas Cards",
+     "year": 2025,
+     "rank": 2244,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1602653,
+     "title": "A Grand Biltmore Christmas",
+     "year": 2026,
+     "rank": 83,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1603053,
+     "title": "Keeping Christmas",
+     "year": 2022,
+     "rank": 2890,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1603186,
+     "title": "Rekindled for Christmas",
+     "year": 2025,
+     "rank": 3098,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1603195,
+     "title": "Hope of the Season: Christmas with The Tabernacle Choir",
+     "year": 2025,
+     "rank": 1848,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1603655,
+     "title": "Advance Base Christmas Special",
+     "year": 2025,
+     "rank": 3076,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1603757,
+     "title": "A Special Christmastime: A Special Christmas Special",
+     "year": 2025,
+     "rank": 2756,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1603927,
+     "title": "Christmas with André Rieu - Live in Maastricht",
+     "year": 2025,
+     "rank": 2643,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1604431,
+     "title": "Christmas at the Zoo",
+     "year": 2026,
+     "rank": 544,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1617005,
+     "title": "Walt Disney World Very Merry Christmas Parade",
+     "year": 1996,
+     "rank": 1914,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1629109,
+     "title": "Unholy Night",
+     "year": 2026,
+     "rank": 65,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1629250,
+     "title": "A Very Don't Get Out Christmas",
+     "year": 2025,
+     "rank": 3061,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1629920,
+     "title": "A Royal Christmas Switch",
+     "year": 2026,
+     "rank": 2472,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1630699,
+     "title": "The Great Nickmas Tree Sliming",
+     "year": 2022,
+     "rank": 1137,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1646471,
+     "title": "Christmas in Glendale",
+     "year": 2026,
+     "rank": 3127,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1650093,
+     "title": "Letters This Christmas",
+     "year": 2026,
+     "rank": 1381,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1650645,
+     "title": "Behind the Beard: Making Santa Real",
+     "year": 2026,
+     "rank": 3040,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1660908,
+     "title": "The Nutcracker Wish",
+     "year": 2026,
+     "rank": 1934,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1689948,
+     "title": "The Fight Before Christmas",
+     "year": 2026,
+     "rank": 282,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1695069,
+     "title": "Royal Puppies for Christmas",
+     "year": 2026,
+     "rank": 1982,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1702771,
+     "title": "Since We’ve No Place To Go",
+     "year": 2026,
+     "rank": 2918,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1720842,
+     "title": "00K9: Operation Christmas",
+     "year": 2020,
+     "rank": 2828,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1734051,
+     "title": "Forgiven For Christmas",
+     "year": 2025,
+     "rank": 3083,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1749825,
+     "title": "Ebenezer Scrooge: A Christmas Carol Horror",
+     "year": 2026,
+     "rank": 171,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1767395,
+     "title": "Love Reins at Christmas",
+     "year": 2026,
+     "rank": 1946,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1773035,
+     "title": "Snow Globe Town",
+     "year": 2026,
+     "rank": 1815,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773042,
+     "title": "Return to Santa",
+     "year": 2026,
+     "rank": 575,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773195,
+     "title": "Winter Wonderlanes",
+     "year": 2026,
+     "rank": 417,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773280,
+     "title": "An Angel in My Stocking",
+     "year": 2026,
+     "rank": 100,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773286,
+     "title": "The Snowflake Effect",
+     "year": 2026,
+     "rank": 252,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773293,
+     "title": "Miles to Christmas",
+     "year": 2026,
+     "rank": 429,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773316,
+     "title": "The Most Wonderful Secret",
+     "year": 2026,
+     "rank": 436,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773318,
+     "title": "The Christmas Eve Feast",
+     "year": 2026,
+     "rank": 561,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773329,
+     "title": "Double Booked for the Holidays",
+     "year": 2026,
+     "rank": 549,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773345,
+     "title": "The Nights Before Christmas",
+     "year": 2026,
+     "rank": 291,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773350,
+     "title": "My Christmas Cowboy",
+     "year": 2026,
+     "rank": 441,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773378,
+     "title": "Who's Coming for Christmas?",
+     "year": 2026,
+     "rank": 317,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1773382,
+     "title": "Forgotten Holiday",
+     "year": 2026,
+     "rank": 227,
+     "detail": [
+      "hallmark"
+     ]
+    },
+    {
+     "tmdb_id": 1786213,
+     "title": "A Christmas Cookie Caper: A Puzzle Time Mystery",
+     "year": 2026,
+     "rank": 1476,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1791040,
+     "title": "A Snowbound Christmas",
+     "year": 2026,
+     "rank": 1362,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1795143,
+     "title": "An Earl E. Christmas",
+     "year": 2025,
+     "rank": 3016,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1795658,
+     "title": "My Christmas Storybook with You",
+     "year": 2026,
+     "rank": 2698,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1795661,
+     "title": "A Christmas Ornament to Remember",
+     "year": 2026,
+     "rank": 1896,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1796880,
+     "title": "The Holiday Spark",
+     "year": 2026,
+     "rank": 1780,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1797319,
+     "title": "Single Before Christmas",
+     "year": 2026,
+     "rank": 2892,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1800082,
+     "title": "A Richer Christmas",
+     "year": 2026,
+     "rank": 954,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1801544,
+     "title": "Coming Home for Christmas",
+     "year": 2026,
+     "rank": 2935,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1801857,
+     "title": "A Memorable Christmas",
+     "year": 2026,
+     "rank": 2064,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1806266,
+     "title": "Frosty Nights, Santa Fights",
+     "year": 2026,
+     "rank": 1175,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1807995,
+     "title": "Postcards for Christmas",
+     "year": 2026,
+     "rank": 232,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1810813,
+     "title": "Christmas at the Interlaken",
+     "year": 2026,
+     "rank": 2226,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1814951,
+     "title": "Holiday House Divided",
+     "year": 2026,
+     "rank": 3115,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1816424,
+     "title": "The Fright Before Christmas 2",
+     "year": 2025,
+     "rank": 3063,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1817690,
+     "title": "Marie Osmond's Merry Christmas",
+     "year": 1986,
+     "rank": 2780,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1820727,
+     "title": "Christmas Owes Me Nothing",
+     "year": 2026,
+     "rank": 3084,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1822260,
+     "title": "Christmas to the Rescue",
+     "year": 2026,
+     "rank": 2188,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1823586,
+     "title": "A Merry Marvel Christmas Carol",
+     "year": 2025,
+     "rank": 2391,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1823922,
+     "title": "Christmas in the Tropics",
+     "year": 2026,
+     "rank": 3038,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1827012,
+     "title": "Not Quite My Christmas",
+     "year": 2023,
+     "rank": 2905,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1838810,
+     "title": "A Snowflake Christmas",
+     "year": 2026,
+     "rank": 2433,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1842996,
+     "title": "Christmas at the Campground",
+     "year": 2026,
+     "rank": 3064,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1843420,
+     "title": "Christmas with Snoop",
+     "year": 2026,
+     "rank": 686,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1846407,
+     "title": "Ho! Ho! Ho!",
+     "year": 2026,
+     "rank": 3085,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1846860,
+     "title": "The Christmas Bowl",
+     "year": 2026,
+     "rank": 2653,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1857252,
+     "title": "The Flight Before Christmas",
+     "year": 2025,
+     "rank": 2979,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1858671,
+     "title": "Christmas in Rockefeller Center 2026",
+     "year": 2026,
+     "rank": 2654,
+     "detail": "tv"
+    },
+    {
+     "tmdb_id": 1860900,
+     "title": "The Nutcracker",
+     "year": 2026,
+     "rank": 3030,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1864114,
+     "title": "Tapping into Christmas",
+     "year": 2026,
+     "rank": 2371,
+     "detail": "streaming"
+    },
+    {
+     "tmdb_id": 1865616,
+     "title": "Red Door Holiday Special",
+     "year": 2019,
+     "rank": 3101,
+     "detail": "streaming"
+    }
+   ]
+  },
+  "schema: year differs from the release date's year (year pinned by a fact)": {
+   "section": "schema",
+   "count": 16,
+   "items": [
+    {
+     "tmdb_id": 14267,
+     "title": "Female Trouble",
+     "year": 1974,
+     "rank": null,
+     "detail": {
+      "release_date": "1976-02-15",
+      "year": 1974
+     }
+    },
+    {
+     "tmdb_id": 21865,
+     "title": "Santa vs. the Snowman",
+     "year": 1997,
+     "rank": 1635,
+     "detail": {
+      "release_date": "2002-11-01",
+      "year": 1997
+     }
+    },
+    {
+     "tmdb_id": 32764,
+     "title": "71 Fragments of a Chronology of Chance",
+     "year": 1994,
+     "rank": null,
+     "detail": {
+      "release_date": "1995-03-10",
+      "year": 1994
+     }
+    },
+    {
+     "tmdb_id": 81330,
+     "title": "Desperately Seeking Santa",
+     "year": 2011,
+     "rank": 931,
+     "detail": {
+      "release_date": "2012-11-07",
+      "year": 2011
+     }
+    },
+    {
+     "tmdb_id": 178221,
+     "title": "Silent Night",
+     "year": 2012,
+     "rank": 2455,
+     "detail": {
+      "release_date": "2013-11-28",
+      "year": 2012
+     }
+    },
+    {
+     "tmdb_id": 241999,
+     "title": "A Star for Christmas",
+     "year": 2012,
+     "rank": 1620,
+     "detail": {
+      "release_date": "2013-12-09",
+      "year": 2012
+     }
+    },
+    {
+     "tmdb_id": 242555,
+     "title": "Holidaze",
+     "year": 2013,
+     "rank": 762,
+     "detail": {
+      "release_date": "2014-10-22",
+      "year": 2013
+     }
+    },
+    {
+     "tmdb_id": 416011,
+     "title": "J.T.",
+     "year": 1969,
+     "rank": 2251,
+     "detail": {
+      "release_date": "1971-12-24",
+      "year": 1969
+     }
+    },
+    {
+     "tmdb_id": 429275,
+     "title": "Mickey Mouse Clubhouse - Mickey Saves Santa",
+     "year": 2006,
+     "rank": 1672,
+     "detail": {
+      "release_date": "2013-01-11",
+      "year": 2006
+     }
+    },
+    {
+     "tmdb_id": 510030,
+     "title": "Solstice",
+     "year": 1994,
+     "rank": 2731,
+     "detail": {
+      "release_date": "2018-12-18",
+      "year": 1994
+     }
+    },
+    {
+     "tmdb_id": 552365,
+     "title": "Lina from Lima",
+     "year": 2020,
+     "rank": 2674,
+     "detail": {
+      "release_date": "2022-03-24",
+      "year": 2020
+     }
+    },
+    {
+     "tmdb_id": 753926,
+     "title": "Toys of Terror",
+     "year": 2020,
+     "rank": 1066,
+     "detail": {
+      "release_date": "2021-12-02",
+      "year": 2020
+     }
+    },
+    {
+     "tmdb_id": 1015539,
+     "title": "Santastein",
+     "year": 2023,
+     "rank": 1682,
+     "detail": {
+      "release_date": "2024-11-25",
+      "year": 2023
+     }
+    },
+    {
+     "tmdb_id": 1032588,
+     "title": "A Belgian Chocolate Christmas",
+     "year": 2023,
+     "rank": 1702,
+     "detail": {
+      "release_date": "2022-12-11",
+      "year": 2023
+     }
+    },
+    {
+     "tmdb_id": 1132388,
+     "title": "A World Record Christmas",
+     "year": 2023,
+     "rank": 816,
+     "detail": {
+      "release_date": "2025-12-04",
+      "year": 2023
+     }
+    },
+    {
+     "tmdb_id": 1547917,
+     "title": "Melt My Heart This Christmas",
+     "year": 2025,
+     "rank": 755,
+     "detail": {
+      "release_date": "2026-12-24",
+      "year": 2025
+     }
+    }
+   ]
+  },
+  "schema: premiere network differs from the Wikidata broadcaster": {
+   "section": "schema",
+   "count": 15,
+   "items": [
+    {
+     "tmdb_id": 36427,
+     "title": "I Saw Mommy Kissing Santa Claus",
+     "year": 2002,
+     "rank": 1104,
+     "detail": {
+      "where": "PAX",
+      "broadcaster": [
+       "Ion Television"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 48874,
+     "title": "A Flintstones Christmas Carol",
+     "year": 1994,
+     "rank": 346,
+     "detail": {
+      "where": "ABC",
+      "broadcaster": [
+       "broadcast syndication"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 54443,
+     "title": "Yes, Virginia",
+     "year": 2009,
+     "rank": 1985,
+     "detail": {
+      "where": "TV-Y rating",
+      "broadcaster": [
+       "CBS"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 81330,
+     "title": "Desperately Seeking Santa",
+     "year": 2011,
+     "rank": 931,
+     "detail": {
+      "where": "ABC Family",
+      "broadcaster": [
+       "American Broadcasting Company"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 81393,
+     "title": "12 Dates of Christmas",
+     "year": 2011,
+     "rank": 220,
+     "detail": {
+      "where": "ABC Family",
+      "broadcaster": [
+       "American Broadcasting Company"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 134375,
+     "title": "Home Alone: The Holiday Heist",
+     "year": 2012,
+     "rank": 78,
+     "detail": {
+      "where": "ABC",
+      "broadcaster": [
+       "Freeform"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 149786,
+     "title": "Christmas with Holly",
+     "year": 2012,
+     "rank": 976,
+     "detail": {
+      "where": "Hallmark",
+      "broadcaster": [
+       "American Broadcasting Company"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 240820,
+     "title": "Christmas in Conway",
+     "year": 2013,
+     "rank": 524,
+     "detail": {
+      "where": "Hallmark Hall of Fame",
+      "broadcaster": [
+       "American Broadcasting Company"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 310972,
+     "title": "The Christmas Secret",
+     "year": 2014,
+     "rank": 366,
+     "detail": {
+      "where": "Hallmark Channel",
+      "broadcaster": [
+       "Hallmark Mystery"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 369055,
+     "title": "The Christmas Note",
+     "year": 2015,
+     "rank": 1307,
+     "detail": {
+      "where": "Hallmark Channel",
+      "broadcaster": [
+       "Hallmark Mystery"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 369057,
+     "title": "A Prince for Christmas",
+     "year": 2015,
+     "rank": 553,
+     "detail": {
+      "where": "ION",
+      "broadcaster": [
+       "Starz"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 421630,
+     "title": "Finding Father Christmas",
+     "year": 2016,
+     "rank": 813,
+     "detail": {
+      "where": "Hallmark Movies  & Mysteries",
+      "broadcaster": [
+       "Hallmark Mystery"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 426473,
+     "title": "A Snow Capped Christmas",
+     "year": 2016,
+     "rank": 962,
+     "detail": {
+      "where": "UPtv",
+      "broadcaster": [
+       "W Network"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 552004,
+     "title": "Once Upon a Christmas Miracle",
+     "year": 2018,
+     "rank": 603,
+     "detail": {
+      "where": "Hallmark Movies & Mysteries",
+      "broadcaster": [
+       "Hallmark Channel"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 1550797,
+     "title": "Prep & Landing: The Snowball Protocol",
+     "year": 2025,
+     "rank": 167,
+     "detail": {
+      "where": "Disney Channel",
+      "broadcaster": [
+       "American Broadcasting Company",
+       "Disney+"
+      ]
+     }
+    }
+   ]
+  },
+  "schema: no kind tag (comedy, drama, romance...)": {
+   "section": "schema",
+   "count": 80,
+   "items": [
+    {
+     "tmdb_id": 44418,
+     "title": "Benji's Very Own Christmas Story",
+     "year": 1978,
+     "rank": 1999
+    },
+    {
+     "tmdb_id": 52752,
+     "title": "Finding John Christmas",
+     "year": 2003,
+     "rank": 1478
+    },
+    {
+     "tmdb_id": 62505,
+     "title": "Expecting Mary",
+     "year": 2010,
+     "rank": 1658
+    },
+    {
+     "tmdb_id": 71312,
+     "title": "Christmas Child",
+     "year": 2004,
+     "rank": 1986
+    },
+    {
+     "tmdb_id": 141976,
+     "title": "Mistletoe Over Manhattan",
+     "year": 2011,
+     "rank": 2018
+    },
+    {
+     "tmdb_id": 143248,
+     "title": "The Curious Case Of Santa Claus",
+     "year": 1982,
+     "rank": 2635
+    },
+    {
+     "tmdb_id": 145018,
+     "title": "Christmas Miracle",
+     "year": 2012,
+     "rank": 1571
+    },
+    {
+     "tmdb_id": 145037,
+     "title": "Hercules Saves Christmas",
+     "year": 2011,
+     "rank": 2208
+    },
+    {
+     "tmdb_id": 151172,
+     "title": "What She Wants for Christmas",
+     "year": 2012,
+     "rank": 2493
+    },
+    {
+     "tmdb_id": 169938,
+     "title": "Fast Freddie, the Widow and Me",
+     "year": 2011,
+     "rank": 2005
+    },
+    {
+     "tmdb_id": 231530,
+     "title": "K-9 Adventures: A Christmas Tale",
+     "year": 2013,
+     "rank": 1061
+    },
+    {
+     "tmdb_id": 240723,
+     "title": "Coming Home for Christmas",
+     "year": 2013,
+     "rank": 1555
+    },
+    {
+     "tmdb_id": 249033,
+     "title": "A Country Christmas",
+     "year": 2013,
+     "rank": 1089
+    },
+    {
+     "tmdb_id": 249050,
+     "title": "Silver Bells",
+     "year": 2013,
+     "rank": 2414
+    },
+    {
+     "tmdb_id": 257180,
+     "title": "Sesame Street: Elmo's World: Happy Holidays!",
+     "year": 2002,
+     "rank": 1090
+    },
+    {
+     "tmdb_id": 271067,
+     "title": "I'll Be Homeless for Christmas",
+     "year": 2012,
+     "rank": 2670
+    },
+    {
+     "tmdb_id": 298539,
+     "title": "A Belle for Christmas",
+     "year": 2014,
+     "rank": 1244
+    },
+    {
+     "tmdb_id": 301607,
+     "title": "The Borrowed Christmas",
+     "year": 2014,
+     "rank": 2855
+    },
+    {
+     "tmdb_id": 305816,
+     "title": "Santa's Little Ferrets",
+     "year": 2014,
+     "rank": 2278
+    },
+    {
+     "tmdb_id": 307115,
+     "title": "12 Dog Days Till Christmas",
+     "year": 2014,
+     "rank": 1467
+    },
+    {
+     "tmdb_id": 307713,
+     "title": "Monster & Me",
+     "year": 2013,
+     "rank": 2330
+    },
+    {
+     "tmdb_id": 308686,
+     "title": "Signed, Sealed, Delivered for Christmas",
+     "year": 2014,
+     "rank": 868
+    },
+    {
+     "tmdb_id": 309768,
+     "title": "The Last Straw",
+     "year": 2014,
+     "rank": 2296
+    },
+    {
+     "tmdb_id": 311362,
+     "title": "Shelby: The Dog Who Saved Christmas",
+     "year": 2014,
+     "rank": 1304
+    },
+    {
+     "tmdb_id": 312122,
+     "title": "Santa's Magic Toy Bag",
+     "year": 1983,
+     "rank": 2744
+    },
+    {
+     "tmdb_id": 313093,
+     "title": "The Christmas Switch",
+     "year": 2014,
+     "rank": 978
+    },
+    {
+     "tmdb_id": 343892,
+     "title": "Thomas & Friends: Thomas' Christmas Wonderland and Other Thomas Adventures",
+     "year": 2000,
+     "rank": 1716
+    },
+    {
+     "tmdb_id": 362883,
+     "title": "My One Christmas Wish",
+     "year": 2015,
+     "rank": 1646
+    },
+    {
+     "tmdb_id": 366242,
+     "title": "Christmas in the Smokies",
+     "year": 2015,
+     "rank": 1305
+    },
+    {
+     "tmdb_id": 369064,
+     "title": "A Baby for Christmas",
+     "year": 2015,
+     "rank": 2100
+    },
+    {
+     "tmdb_id": 374073,
+     "title": "Christy: Santa's First Female Reindeer",
+     "year": 1996,
+     "rank": 3031
+    },
+    {
+     "tmdb_id": 426140,
+     "title": "Merry Christmas, Baby",
+     "year": 2016,
+     "rank": 2280
+    },
+    {
+     "tmdb_id": 426789,
+     "title": "A Doggone Christmas",
+     "year": 2016,
+     "rank": 2344
+    },
+    {
+     "tmdb_id": 427506,
+     "title": "A Miracle on Christmas Lake",
+     "year": 2016,
+     "rank": 1743
+    },
+    {
+     "tmdb_id": 427561,
+     "title": "An American Girl Story: Maryellen 1955 - Extraordinary Christmas",
+     "year": 2016,
+     "rank": 925
+    },
+    {
+     "tmdb_id": 428040,
+     "title": "The Christmas Project",
+     "year": 2016,
+     "rank": 2398
+    },
+    {
+     "tmdb_id": 428058,
+     "title": "A Puppy for Christmas",
+     "year": 2016,
+     "rank": 1285
+    },
+    {
+     "tmdb_id": 476860,
+     "title": "Kiwi Christmas",
+     "year": 2017,
+     "rank": 2106
+    },
+    {
+     "tmdb_id": 485612,
+     "title": "Christmas in the Heartland",
+     "year": 2017,
+     "rank": 289
+    },
+    {
+     "tmdb_id": 488670,
+     "title": "Santa Stole Our Dog: A Merry Doggone Christmas!",
+     "year": 2017,
+     "rank": 1330
+    },
+    {
+     "tmdb_id": 495003,
+     "title": "Second Chance Christmas",
+     "year": 2014,
+     "rank": 1489
+    },
+    {
+     "tmdb_id": 547971,
+     "title": "Guess How Much I Love You: The Adventures of Little Nutbrown Hare - Christmas to the Moon and Back",
+     "year": 2017,
+     "rank": 2548
+    },
+    {
+     "tmdb_id": 550084,
+     "title": "Reunited at Christmas",
+     "year": 2018,
+     "rank": 1188
+    },
+    {
+     "tmdb_id": 561155,
+     "title": "Saving Christmas",
+     "year": 2017,
+     "rank": 1370
+    },
+    {
+     "tmdb_id": 566494,
+     "title": "Christmas Break-In",
+     "year": 2018,
+     "rank": 533
+    },
+    {
+     "tmdb_id": 585510,
+     "title": "Holiday Spectacular",
+     "year": 2018,
+     "rank": 2570
+    },
+    {
+     "tmdb_id": 588467,
+     "title": "Clara's Ultimate Christmas",
+     "year": 2018,
+     "rank": 2973
+    },
+    {
+     "tmdb_id": 617807,
+     "title": "Santa in Training",
+     "year": 2019,
+     "rank": 2614
+    },
+    {
+     "tmdb_id": 633761,
+     "title": "3 Bears Christmas",
+     "year": 2019,
+     "rank": 1747
+    },
+    {
+     "tmdb_id": 645832,
+     "title": "Megan's Christmas Miracle",
+     "year": 2018,
+     "rank": 2139
+    },
+    {
+     "tmdb_id": 659240,
+     "title": "Snowball's Christmas Tails By the Fire",
+     "year": 2016,
+     "rank": 2938
+    },
+    {
+     "tmdb_id": 702001,
+     "title": "Stagecoach Santa",
+     "year": 2010,
+     "rank": 2981
+    },
+    {
+     "tmdb_id": 705538,
+     "title": "Camp Christmas",
+     "year": 1993,
+     "rank": 2463
+    },
+    {
+     "tmdb_id": 773394,
+     "title": "The Forgotten Carols",
+     "year": 2020,
+     "rank": 2982
+    },
+    {
+     "tmdb_id": 773401,
+     "title": "Trees for Christmas",
+     "year": 2020,
+     "rank": 3024
+    },
+    {
+     "tmdb_id": 774458,
+     "title": "A Berry Royal Christmas",
+     "year": 2019,
+     "rank": 3012
+    },
+    {
+     "tmdb_id": 790720,
+     "title": "Christmas in July",
+     "year": 2021,
+     "rank": 2549
+    },
+    {
+     "tmdb_id": 811947,
+     "title": "Christmas Cars",
+     "year": 2019,
+     "rank": 2012
+    },
+    {
+     "tmdb_id": 847553,
+     "title": "A Very Retail Christmas",
+     "year": 1990,
+     "rank": 1976
+    },
+    {
+     "tmdb_id": 861900,
+     "title": "We Need A Little Christmas",
+     "year": 2017,
+     "rank": 2237
+    },
+    {
+     "tmdb_id": 913257,
+     "title": "Merry Switchmas",
+     "year": 2021,
+     "rank": 2778
+    },
+    {
+     "tmdb_id": 1015194,
+     "title": "One Delicious Christmas",
+     "year": 2022,
+     "rank": 2628
+    },
+    {
+     "tmdb_id": 1023795,
+     "title": "Best in Snow",
+     "year": 2022,
+     "rank": 1509
+    },
+    {
+     "tmdb_id": 1063535,
+     "title": "Christmas Around the World",
+     "year": 2021,
+     "rank": 2629
+    },
+    {
+     "tmdb_id": 1134086,
+     "title": "A Very Quarantwinned Christmas",
+     "year": 2020,
+     "rank": 2540
+    },
+    {
+     "tmdb_id": 1375343,
+     "title": "A Christmas Miracle",
+     "year": 2024,
+     "rank": 2241
+    },
+    {
+     "tmdb_id": 1384793,
+     "title": "Mr. Santa: A Christmas Extravaganza",
+     "year": 2024,
+     "rank": 2386
+    },
+    {
+     "tmdb_id": 1394397,
+     "title": "Mary Makes Christmas",
+     "year": 2024,
+     "rank": 2576
+    },
+    {
+     "tmdb_id": 1563903,
+     "title": "The Christmas Princess Switch",
+     "year": 2025,
+     "rank": 2356
+    },
+    {
+     "tmdb_id": 1578221,
+     "title": "Ebony's Christmas Carol",
+     "year": 2025,
+     "rank": 2988
+    },
+    {
+     "tmdb_id": 1586820,
+     "title": "Elmo and Mark Rober's Merry Giftmas",
+     "year": 2025,
+     "rank": 1250
+    },
+    {
+     "tmdb_id": 1594356,
+     "title": "Hank’s Christmas Wish 3: Elvis Lives",
+     "year": 2025,
+     "rank": 2293
+    },
+    {
+     "tmdb_id": 1630699,
+     "title": "The Great Nickmas Tree Sliming",
+     "year": 2022,
+     "rank": 1137
+    },
+    {
+     "tmdb_id": 1661035,
+     "title": "The Holiday of Surprises with Globy",
+     "year": 2026,
+     "rank": 3111
+    },
+    {
+     "tmdb_id": 1667990,
+     "title": "The Baby-sitters Special Christmas",
+     "year": 1990,
+     "rank": 2370
+    },
+    {
+     "tmdb_id": 1771303,
+     "title": "Bobo Saves Christmas",
+     "year": 2026,
+     "rank": 2518
+    },
+    {
+     "tmdb_id": 1822260,
+     "title": "Christmas to the Rescue",
+     "year": 2026,
+     "rank": 2188
+    },
+    {
+     "tmdb_id": 1827862,
+     "title": "An Angel Messed Up My Christmas",
+     "year": 2026,
+     "rank": 2092
+    },
+    {
+     "tmdb_id": 1862535,
+     "title": "Clint Denn's Christmas Time Cruise in Europe",
+     "year": 1992,
+     "rank": 3065
+    },
+    {
+     "tmdb_id": 1865616,
+     "title": "Red Door Holiday Special",
+     "year": 2019,
+     "rank": 3101
+    }
+   ]
+  },
+  "schema: no poster": {
+   "section": "schema",
+   "count": 69,
+   "items": [
+    {
+     "tmdb_id": 114680,
+     "title": "The Toy Castle: Nutcracker Sweet",
+     "year": 2006,
+     "rank": 2866
+    },
+    {
+     "tmdb_id": 139791,
+     "title": "The Thirteenth Day of Christmas",
+     "year": 1985,
+     "rank": 2634
+    },
+    {
+     "tmdb_id": 143248,
+     "title": "The Curious Case Of Santa Claus",
+     "year": 1982,
+     "rank": 2635
+    },
+    {
+     "tmdb_id": 160663,
+     "title": "Sandi Patty: Christmas Live",
+     "year": 2009,
+     "rank": 2944
+    },
+    {
+     "tmdb_id": 193139,
+     "title": "The Perfect Gift",
+     "year": 2011,
+     "rank": 2520
+    },
+    {
+     "tmdb_id": 214400,
+     "title": "The Origins of Christmas",
+     "year": 1999,
+     "rank": 2959
+    },
+    {
+     "tmdb_id": 220308,
+     "title": "The Nutcracker: A Fantasy on Ice",
+     "year": 1984,
+     "rank": 1818
+    },
+    {
+     "tmdb_id": 279404,
+     "title": "Ballad About a Trumpet and a Cloud",
+     "year": 1961,
+     "rank": 2879
+    },
+    {
+     "tmdb_id": 313036,
+     "title": "Violent Night: The Movie",
+     "year": 2012,
+     "rank": 2814
+    },
+    {
+     "tmdb_id": 315247,
+     "title": "Christmas Spirits",
+     "year": 1981,
+     "rank": 2907
+    },
+    {
+     "tmdb_id": 315632,
+     "title": "A Christmas Story Documentary: Road Trip For Ralphie",
+     "year": 2008,
+     "rank": 2972
+    },
+    {
+     "tmdb_id": 324472,
+     "title": "Christmas Wafer",
+     "year": 1977,
+     "rank": 2947
+    },
+    {
+     "tmdb_id": 372681,
+     "title": "The Cast of a Christmas Story: Where Are They Now?",
+     "year": 2013,
+     "rank": 3124
+    },
+    {
+     "tmdb_id": 373979,
+     "title": "The World's Most Expensive Christmas",
+     "year": 2015,
+     "rank": 3091
+    },
+    {
+     "tmdb_id": 374072,
+     "title": "Ms. Velma's Most Incredibly Magnificent Christmas Week",
+     "year": 1976,
+     "rank": 3112
+    },
+    {
+     "tmdb_id": 375196,
+     "title": "Follow the Star",
+     "year": 1979,
+     "rank": 2831
+    },
+    {
+     "tmdb_id": 392489,
+     "title": "Ending Up",
+     "year": 1989,
+     "rank": 1160
+    },
+    {
+     "tmdb_id": 429034,
+     "title": "Trouble in Toyland",
+     "year": 1935,
+     "rank": 3067
+    },
+    {
+     "tmdb_id": 429868,
+     "title": "Joanie Greggains' Holiday Workout",
+     "year": 1995,
+     "rank": 3092
+    },
+    {
+     "tmdb_id": 430484,
+     "title": "The Unwrapping of Christmas",
+     "year": 1999,
+     "rank": 2993
+    },
+    {
+     "tmdb_id": 490615,
+     "title": "95th Annual National Christmas Tree Lighting",
+     "year": 2017,
+     "rank": 2214
+    },
+    {
+     "tmdb_id": 620667,
+     "title": "The Christmas Tree",
+     "year": 1958,
+     "rank": 2526
+    },
+    {
+     "tmdb_id": 757847,
+     "title": "Elfing Around",
+     "year": 2020,
+     "rank": 2823
+    },
+    {
+     "tmdb_id": 769226,
+     "title": "The Greatest Christmas Moments of All Time!",
+     "year": 1997,
+     "rank": 2840
+    },
+    {
+     "tmdb_id": 775720,
+     "title": "Drag Queen Christmas 2020",
+     "year": 2020,
+     "rank": 2662
+    },
+    {
+     "tmdb_id": 816159,
+     "title": "The Nutcracker",
+     "year": 1964,
+     "rank": 2912
+    },
+    {
+     "tmdb_id": 860979,
+     "title": "Jul för nybörjare",
+     "year": 2011,
+     "rank": 2799
+    },
+    {
+     "tmdb_id": 917823,
+     "title": "A Northern Irish Christmas",
+     "year": 2020,
+     "rank": 3094
+    },
+    {
+     "tmdb_id": 919242,
+     "title": "Our Victorian Christmas",
+     "year": 2021,
+     "rank": 3109
+    },
+    {
+     "tmdb_id": 945788,
+     "title": "Torino, una città si accende",
+     "year": 1998,
+     "rank": 2885
+    },
+    {
+     "tmdb_id": 1064866,
+     "title": "It's Ho-Ho Hope's Jolly Christmas Hour",
+     "year": 1984,
+     "rank": 2469
+    },
+    {
+     "tmdb_id": 1064875,
+     "title": "Christmas in Washington",
+     "year": 1984,
+     "rank": 2886
+    },
+    {
+     "tmdb_id": 1065249,
+     "title": "Christmas with Delta",
+     "year": 2022,
+     "rank": 1842
+    },
+    {
+     "tmdb_id": 1132163,
+     "title": "A Christmas Fairy Tale",
+     "year": 1993,
+     "rank": 2955
+    },
+    {
+     "tmdb_id": 1281832,
+     "title": "Ken Jeong Cracks Christmas",
+     "year": 2018,
+     "rank": 2847
+    },
+    {
+     "tmdb_id": 1367213,
+     "title": "Santa's Village of Madness",
+     "year": 2012,
+     "rank": 2354
+    },
+    {
+     "tmdb_id": 1393062,
+     "title": "Samson & Marie: Christmas Show: Circus",
+     "year": 2024,
+     "rank": 2898
+    },
+    {
+     "tmdb_id": 1444739,
+     "title": "Aladdin",
+     "year": 1974,
+     "rank": 2544
+    },
+    {
+     "tmdb_id": 1450806,
+     "title": "Viv's Yuletide Tales",
+     "year": 2025,
+     "rank": 3043
+    },
+    {
+     "tmdb_id": 1534456,
+     "title": "Marga's Christmas",
+     "year": 2025,
+     "rank": 3059
+    },
+    {
+     "tmdb_id": 1564347,
+     "title": "Cardigans at Christmas",
+     "year": 1997,
+     "rank": 2787
+    },
+    {
+     "tmdb_id": 1574578,
+     "title": "Fall Christmas",
+     "year": 2025,
+     "rank": 3118
+    },
+    {
+     "tmdb_id": 1578221,
+     "title": "Ebony's Christmas Carol",
+     "year": 2025,
+     "rank": 2988
+    },
+    {
+     "tmdb_id": 1578223,
+     "title": "Hard Holiday",
+     "year": 2025,
+     "rank": 3052
+    },
+    {
+     "tmdb_id": 1583892,
+     "title": "Tod eines Vaters",
+     "year": 1978,
+     "rank": 2789
+    },
+    {
+     "tmdb_id": 1584324,
+     "title": "The Families Stone",
+     "year": 2027,
+     "rank": 1706
+    },
+    {
+     "tmdb_id": 1594532,
+     "title": "Jake & Pete’s Christmas Special",
+     "year": 2025,
+     "rank": 3105
+    },
+    {
+     "tmdb_id": 1598751,
+     "title": "A Star for Christmas' Eve",
+     "year": 2025,
+     "rank": 3088
+    },
+    {
+     "tmdb_id": 1603790,
+     "title": "Royal Carols: Together At Christmas 2025",
+     "year": 2025,
+     "rank": 2328
+    },
+    {
+     "tmdb_id": 1629250,
+     "title": "A Very Don't Get Out Christmas",
+     "year": 2025,
+     "rank": 3061
+    },
+    {
+     "tmdb_id": 1729575,
+     "title": "L'étrange Noël de Sylvaine",
+     "year": 2026,
+     "rank": 3023
+    },
+    {
+     "tmdb_id": 1749751,
+     "title": "A propósito de Santa",
+     "year": 2026,
+     "rank": 3135
+    },
+    {
+     "tmdb_id": 1754420,
+     "title": "Holidays with Catfish",
+     "year": 2026,
+     "rank": 3090
+    },
+    {
+     "tmdb_id": 1765686,
+     "title": "A Stocking Full of Christmas Cliches",
+     "year": 1991,
+     "rank": 3128
+    },
+    {
+     "tmdb_id": 1776687,
+     "title": "Making Christmas Bright",
+     "year": 2026,
+     "rank": 1431
+    },
+    {
+     "tmdb_id": 1786194,
+     "title": "The Christmas Gift Guide",
+     "year": 2026,
+     "rank": 737
+    },
+    {
+     "tmdb_id": 1799520,
+     "title": "Christmas from the Heart",
+     "year": 2026,
+     "rank": 900
+    },
+    {
+     "tmdb_id": 1799526,
+     "title": "A Second Chance Christmas Letter",
+     "year": 2026,
+     "rank": 2989
+    },
+    {
+     "tmdb_id": 1803750,
+     "title": "Celebrity Call Centre at Christmas",
+     "year": 2018,
+     "rank": 2699
+    },
+    {
+     "tmdb_id": 1805611,
+     "title": "12 Letters of Christmas",
+     "year": 2026,
+     "rank": 3037
+    },
+    {
+     "tmdb_id": 1807270,
+     "title": "Christmare",
+     "year": 2025,
+     "rank": 3122
+    },
+    {
+     "tmdb_id": 1808499,
+     "title": "No Present for Noël",
+     "year": 1986,
+     "rank": 3054
+    },
+    {
+     "tmdb_id": 1816664,
+     "title": "Christmas Dinner",
+     "year": 2026,
+     "rank": 3077
+    },
+    {
+     "tmdb_id": 1824966,
+     "title": "Disney Parks Magical Christmas Day Parade",
+     "year": 2026,
+     "rank": 2016
+    },
+    {
+     "tmdb_id": 1826117,
+     "title": "Mortal Kombat: Lost Tape",
+     "year": 2025,
+     "rank": 2998
+    },
+    {
+     "tmdb_id": 1826770,
+     "title": "Austrian Train at Christmas",
+     "year": 2026,
+     "rank": 2716
+    },
+    {
+     "tmdb_id": 1855647,
+     "title": "Christmas Fireplace with the DRTV Girls Choir",
+     "year": 2026,
+     "rank": 3129
+    },
+    {
+     "tmdb_id": 1863404,
+     "title": "An Ex-Hooker's Christmas Nightmare",
+     "year": 2026,
+     "rank": 2434
+    },
+    {
+     "tmdb_id": 1870199,
+     "title": "TJPW Se~No, Merry Christmas! 2026",
+     "year": 2026,
+     "rank": 3123
+    }
+   ]
+  },
+  "schema: no overview": {
+   "section": "schema",
+   "count": 18,
+   "items": [
+    {
+     "tmdb_id": 297124,
+     "title": "Il mio amico Babbo Natale 2",
+     "year": 2006,
+     "rank": 2507
+    },
+    {
+     "tmdb_id": 429275,
+     "title": "Mickey Mouse Clubhouse - Mickey Saves Santa",
+     "year": 2006,
+     "rank": 1672
+    },
+    {
+     "tmdb_id": 537302,
+     "title": "Liberace's Christmas Special",
+     "year": 1953,
+     "rank": 2459
+    },
+    {
+     "tmdb_id": 564744,
+     "title": "La Véritable Histoire du Père Noël",
+     "year": 1999,
+     "rank": 3020
+    },
+    {
+     "tmdb_id": 698583,
+     "title": "Who Framed Santa Claus?",
+     "year": 2021,
+     "rank": 1876
+    },
+    {
+     "tmdb_id": 774259,
+     "title": "An Unremarkable Christmas",
+     "year": 2020,
+     "rank": 2162
+    },
+    {
+     "tmdb_id": 1062892,
+     "title": "Uma Carta para Papai Noel",
+     "year": 2023,
+     "rank": 2563
+    },
+    {
+     "tmdb_id": 1390577,
+     "title": "JEONG DONG WON'S CHRISTMAS CONCERT : THE MOVIE",
+     "year": 2024,
+     "rank": 2964
+    },
+    {
+     "tmdb_id": 1544906,
+     "title": "I Believe in Santa 2",
+     "year": 2025,
+     "rank": 1812
+    },
+    {
+     "tmdb_id": 1610457,
+     "title": "Santa Claus Operation",
+     "year": 2026,
+     "rank": 2206
+    },
+    {
+     "tmdb_id": 1659417,
+     "title": "Homeless Christmas",
+     "year": 2026,
+     "rank": 2609
+    },
+    {
+     "tmdb_id": 1689567,
+     "title": "Sr. Papai Noel",
+     "year": 2026,
+     "rank": 3035
+    },
+    {
+     "tmdb_id": 1729575,
+     "title": "L'étrange Noël de Sylvaine",
+     "year": 2026,
+     "rank": 3023
+    },
+    {
+     "tmdb_id": 1730571,
+     "title": "Santa",
+     "year": 2026,
+     "rank": 3089
+    },
+    {
+     "tmdb_id": 1749751,
+     "title": "A propósito de Santa",
+     "year": 2026,
+     "rank": 3135
+    },
+    {
+     "tmdb_id": 1777575,
+     "title": "Le Noël d'Ernest et Célestine",
+     "year": 2026,
+     "rank": 2245
+    },
+    {
+     "tmdb_id": 1813714,
+     "title": "Little Weird Christmas Tales",
+     "year": 2026,
+     "rank": 1966
+    },
+    {
+     "tmdb_id": 1839700,
+     "title": "Monki Christmas",
+     "year": 2026,
+     "rank": 3046
+    }
+   ]
+  },
+  "schema: premiere says streaming but first-release type is tv": {
+   "section": "schema",
+   "count": 42,
+   "items": [
+    {
+     "tmdb_id": 298016,
+     "title": "It's a SpongeBob Christmas!",
+     "year": 2012,
+     "rank": 272,
+     "detail": {
+      "where": null,
+      "broadcaster": [
+       "Nickelodeon"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 348634,
+     "title": "A Christmas Detour",
+     "year": 2015,
+     "rank": 1245,
+     "detail": {
+      "where": null,
+      "broadcaster": [
+       "Hallmark Channel"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 374251,
+     "title": "Stick Man",
+     "year": 2015,
+     "rank": 223,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 550385,
+     "title": "Christmas with a View",
+     "year": 2018,
+     "rank": 352,
+     "detail": {
+      "where": "Netflix",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 569982,
+     "title": "Mr. 365",
+     "year": 2018,
+     "rank": 229,
+     "detail": {
+      "where": "Lifetime",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 656676,
+     "title": "A Mermaid for Christmas",
+     "year": 2019,
+     "rank": 2122,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 748897,
+     "title": "A Royal Christmas Engagement",
+     "year": 2020,
+     "rank": 1098,
+     "detail": {
+      "where": "ION",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 767478,
+     "title": "A BuzzFeed Holiday Special: Live!",
+     "year": 2018,
+     "rank": 2627,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 769635,
+     "title": "Christmas in the Rockies",
+     "year": 2020,
+     "rank": 1128,
+     "detail": {
+      "where": null,
+      "broadcaster": [
+       "Fox Nation"
+      ]
+     }
+    },
+    {
+     "tmdb_id": 818857,
+     "title": "A Snowy Christmas",
+     "year": 2021,
+     "rank": 1374,
+     "detail": {
+      "where": "UPtv",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 847463,
+     "title": "A Chance for Christmas",
+     "year": 2021,
+     "rank": 1839,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 874239,
+     "title": "Every Time a Bell Rings",
+     "year": 2021,
+     "rank": 573,
+     "detail": {
+      "where": "Hallmark Movies Now",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 877004,
+     "title": "Next Stop, Christmas",
+     "year": 2021,
+     "rank": 313,
+     "detail": {
+      "where": "Hallmark Channel",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 877690,
+     "title": "Debbie Macomber's A Mrs. Miracle Christmas",
+     "year": 2021,
+     "rank": 545,
+     "detail": {
+      "where": "Hallmark Movies & Mysteries",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 877692,
+     "title": "You, Me and the Christmas Trees",
+     "year": 2021,
+     "rank": 1212,
+     "detail": {
+      "where": "Hallmark Channel",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 877831,
+     "title": "Sugar Plum Twist",
+     "year": 2021,
+     "rank": 1840,
+     "detail": {
+      "where": "Hallmark Movies Now",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 944936,
+     "title": "The Christmas Checklist",
+     "year": 2022,
+     "rank": 2080,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1029231,
+     "title": "Merry & Gay",
+     "year": 2022,
+     "rank": 2267,
+     "detail": {
+      "where": "DivaBoxOffice.TV",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1132388,
+     "title": "A World Record Christmas",
+     "year": 2023,
+     "rank": 816,
+     "detail": {
+      "where": "Hallmark Movies Now",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1134596,
+     "title": "Christmas Casanova",
+     "year": 2023,
+     "rank": 1808,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1142775,
+     "title": "Time for Her to Come Home for Christmas",
+     "year": 2023,
+     "rank": 1582,
+     "detail": {
+      "where": "Hallmark Movies Now",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1162002,
+     "title": "Merry Magic Christmas",
+     "year": 2023,
+     "rank": 2446,
+     "detail": {
+      "where": "Lifetime",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1175674,
+     "title": "Coupled Up for Christmas",
+     "year": 2023,
+     "rank": 666,
+     "detail": {
+      "where": "Great American Family",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1175703,
+     "title": "Dial S for Santa",
+     "year": 2023,
+     "rank": 1734,
+     "detail": {
+      "where": "UPtv",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1180655,
+     "title": "An Ice Palace Romance",
+     "year": 2023,
+     "rank": 1724,
+     "detail": {
+      "where": "Hallmark Movies Now",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1183990,
+     "title": "Mom's Christmas Boyfriend",
+     "year": 2023,
+     "rank": 1418,
+     "detail": {
+      "where": "Lifetime",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1298476,
+     "title": "Operation Nutcracker",
+     "year": 2024,
+     "rank": 953,
+     "detail": {
+      "where": "Hallmark Movies Now",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1336859,
+     "title": "Monster High: Howliday Special",
+     "year": 2017,
+     "rank": 2202,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1359241,
+     "title": "Unwrapping Christmas: Tina's Miracle",
+     "year": 2024,
+     "rank": 1430,
+     "detail": {
+      "where": "Hallmark+",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1359243,
+     "title": "Unwrapping Christmas: Mia's Prince",
+     "year": 2024,
+     "rank": 818,
+     "detail": {
+      "where": "Hallmark+",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1359244,
+     "title": "Unwrapping Christmas: Lily's Destiny",
+     "year": 2024,
+     "rank": 1584,
+     "detail": {
+      "where": "Hallmark+",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1359246,
+     "title": "Unwrapping Christmas: Olivia's Reunion",
+     "year": 2024,
+     "rank": 1792,
+     "detail": {
+      "where": "Hallmark+",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1361232,
+     "title": "Happy Howlidays",
+     "year": 2024,
+     "rank": 1656,
+     "detail": {
+      "where": "Hallmark+",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1491727,
+     "title": "Once Upon a Christmas Crown",
+     "year": 2025,
+     "rank": 1794,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1491739,
+     "title": "Christmas in Chicago",
+     "year": 2026,
+     "rank": 970,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1554293,
+     "title": "Christmas at the Inn",
+     "year": 2025,
+     "rank": 1912,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1768108,
+     "title": "The Christmas Ornament Library",
+     "year": 2026,
+     "rank": 181,
+     "detail": {
+      "where": "Great American Pure Flix",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1771940,
+     "title": "Yes, Christmas",
+     "year": 2026,
+     "rank": 290,
+     "detail": {
+      "where": "Streaming",
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1795661,
+     "title": "A Christmas Ornament to Remember",
+     "year": 2026,
+     "rank": 1896,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1800082,
+     "title": "A Richer Christmas",
+     "year": 2026,
+     "rank": 954,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1807995,
+     "title": "Postcards for Christmas",
+     "year": 2026,
+     "rank": 232,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    },
+    {
+     "tmdb_id": 1838810,
+     "title": "A Snowflake Christmas",
+     "year": 2026,
+     "rank": 2433,
+     "detail": {
+      "where": null,
+      "broadcaster": []
+     }
+    }
+   ]
+  },
+  "schema: US premiere is before the movie's year": {
+   "section": "schema",
+   "count": 3,
+   "items": [
+    {
+     "tmdb_id": 657412,
+     "title": "Greyson Family Christmas",
+     "year": 2021,
+     "rank": 2160,
+     "detail": {
+      "premiere": "2019-12-08",
+      "year": 2021
+     }
+    },
+    {
+     "tmdb_id": 1381388,
+     "title": "Holiday Hold-Up",
+     "year": 2025,
+     "rank": 2355,
+     "detail": {
+      "premiere": "2024-10-08",
+      "year": 2025
+     }
+    },
+    {
+     "tmdb_id": 1386749,
+     "title": "Merry Missed Connection",
+     "year": 2026,
+     "rank": 281,
+     "detail": {
+      "premiere": "2025-12-06",
+      "year": 2026
+     }
+    }
+   ]
+  },
+  "schema: no tags at all": {
+   "section": "schema",
+   "count": 2,
+   "items": [
+    {
+     "tmdb_id": 1071028,
+     "title": "365 Days of Christmas",
+     "year": 1991,
+     "rank": 2845
+    },
+    {
+     "tmdb_id": 1842996,
+     "title": "Christmas at the Campground",
+     "year": 2026,
+     "rank": 3064
+    }
+   ]
+  },
+  "schema: premiere is in the future (upcoming movie)": {
+   "section": "schema",
+   "count": 20,
+   "items": [
+    {
+     "tmdb_id": 1215281,
+     "title": "Naughty",
+     "year": 2027,
+     "rank": 969,
+     "detail": "2027-11-05"
+    },
+    {
+     "tmdb_id": 1290568,
+     "title": "Margie Claus",
+     "year": 2027,
+     "rank": 641,
+     "detail": "2027-11-12"
+    },
+    {
+     "tmdb_id": 1478111,
+     "title": "Christmas Eve",
+     "year": 2027,
+     "rank": 2203,
+     "detail": "2027-09-10"
+    },
+    {
+     "tmdb_id": 1582700,
+     "title": "Christmas at Mistletoe Hall",
+     "year": 2025,
+     "rank": 2043,
+     "detail": "2026-12-20"
+    },
+    {
+     "tmdb_id": 1584324,
+     "title": "The Families Stone",
+     "year": 2027,
+     "rank": 1706,
+     "detail": "2027-11-19"
+    },
+    {
+     "tmdb_id": 1702318,
+     "title": "A Very Evergreen Christmas",
+     "year": 2026,
+     "rank": 1358,
+     "detail": "2026-12-13"
+    },
+    {
+     "tmdb_id": 1711282,
+     "title": "wyrdo",
+     "year": 2026,
+     "rank": 1756,
+     "detail": "2026-12-25"
+    },
+    {
+     "tmdb_id": 1754947,
+     "title": "Christmas Wrapped in Love",
+     "year": 2026,
+     "rank": 2534,
+     "detail": "2026-12-19"
+    },
+    {
+     "tmdb_id": 1770388,
+     "title": "Love on the Christmas List",
+     "year": 2026,
+     "rank": 521,
+     "detail": "2026-12-19"
+    },
+    {
+     "tmdb_id": 1773035,
+     "title": "Snow Globe Town",
+     "year": 2026,
+     "rank": 1815,
+     "detail": "2026-12-12"
+    },
+    {
+     "tmdb_id": 1773265,
+     "title": "Save the Date for Christmas",
+     "year": 2026,
+     "rank": 1634,
+     "detail": "2026-12-20"
+    },
+    {
+     "tmdb_id": 1773266,
+     "title": "Barking All the Way",
+     "year": 2026,
+     "rank": 1825,
+     "detail": "2026-12-19"
+    },
+    {
+     "tmdb_id": 1773270,
+     "title": "Hearts All Aglow",
+     "year": 2026,
+     "rank": 2621,
+     "detail": "2026-12-18"
+    },
+    {
+     "tmdb_id": 1773275,
+     "title": "Noelle Nomads",
+     "year": 2026,
+     "rank": 1360,
+     "detail": "2026-12-13"
+    },
+    {
+     "tmdb_id": 1776687,
+     "title": "Making Christmas Bright",
+     "year": 2026,
+     "rank": 1431,
+     "detail": "2026-12-12"
+    },
+    {
+     "tmdb_id": 1786205,
+     "title": "The Christmas Treehouse",
+     "year": 2026,
+     "rank": 2791,
+     "detail": "2026-12-17"
+    },
+    {
+     "tmdb_id": 1799524,
+     "title": "Mistletoe in Mexico",
+     "year": 2026,
+     "rank": 2168,
+     "detail": "2026-12-12"
+    },
+    {
+     "tmdb_id": 1799526,
+     "title": "A Second Chance Christmas Letter",
+     "year": 2026,
+     "rank": 2989,
+     "detail": "2026-12-13"
+    },
+    {
+     "tmdb_id": 1824966,
+     "title": "Disney Parks Magical Christmas Day Parade",
+     "year": 2026,
+     "rank": 2016,
+     "detail": "2026-12-25"
+    },
+    {
+     "tmdb_id": 1863404,
+     "title": "An Ex-Hooker's Christmas Nightmare",
+     "year": 2026,
+     "rank": 2434,
+     "detail": "2026-12-14"
+    }
+   ]
+  },
+  "schema: royal tag without romance": {
+   "section": "schema",
+   "count": 1,
+   "items": [
+    {
+     "tmdb_id": 1563903,
+     "title": "The Christmas Princess Switch",
+     "year": 2025,
+     "rank": 2356
+    }
+   ]
+  },
+  "schema: horror together with thriller, mystery or crime": {
+   "section": "schema",
+   "count": 1,
+   "items": [
+    {
+     "tmdb_id": 1587524,
+     "title": "Dead Before Christmas",
+     "year": 2025,
+     "rank": 2714
+    }
+   ]
+  },
+  "schema: date-night tag on a TV movie": {
+   "section": "schema",
+   "count": 1,
+   "items": [
+    {
+     "tmdb_id": 1799521,
+     "title": "Mending Hearts for Christmas",
+     "year": 2026,
+     "rank": 1548
+    }
+   ]
+  },
+  "schema: has a content advisory (the field is empty everywhere else)": {
+   "section": "schema",
+   "count": 0,
+   "items": []
+  },
+  "curation: fact not reflected in the data": {
+   "section": "curation",
+   "count": 0,
+   "items": []
+  },
+  "curation: tag override not reflected in the data": {
+   "section": "curation",
+   "count": 0,
+   "items": []
+  },
+  "curation: Secretly Christmas pick not flagged": {
+   "section": "curation",
+   "count": 0,
+   "items": []
+  },
+  "curation: hand-featured movie not published": {
+   "section": "curation",
+   "count": 0,
+   "items": []
+  },
+  "curation: excluded movie still in the data": {
+   "section": "curation",
+   "count": 0,
+   "items": []
+  },
+  "curation: entry points at a movie that is not in the data (all are also excluded: dead entries)": {
+   "section": "curation",
+   "count": 12,
+   "items": [
+    {
+     "section": "approved",
+     "tmdb_id": 9089,
+     "entry": "Home for the Holidays (1995)"
+    },
+    {
+     "section": "secretly_christmas",
+     "tmdb_id": 539181,
+     "entry": "Relic"
+    },
+    {
+     "section": "secretly_christmas",
+     "tmdb_id": 396940,
+     "entry": "Super Dark Times"
+    },
+    {
+     "section": "secretly_christmas",
+     "tmdb_id": 11326,
+     "entry": "Tommy"
+    },
+    {
+     "section": "vibes",
+     "tmdb_id": 1761463,
+     "entry": [
+      "-adventure"
+     ]
+    },
+    {
+     "section": "vibes",
+     "tmdb_id": 757463,
+     "entry": [
+      "-mystery",
+      "concert",
+      "hallmark"
+     ]
+    },
+    {
+     "section": "vibes",
+     "tmdb_id": 792570,
+     "entry": [
+      "-mystery",
+      "-santa"
+     ]
+    },
+    {
+     "section": "vibes",
+     "tmdb_id": 892937,
+     "entry": [
+      "-history"
+     ]
+    },
+    {
+     "section": "vibes",
+     "tmdb_id": 245056,
+     "entry": [
+      "latino-leads"
+     ]
+    },
+    {
+     "section": "vibes",
+     "tmdb_id": 762508,
+     "entry": [
+      "concert",
+      "hallmark"
+     ]
+    },
+    {
+     "section": "vibes",
+     "tmdb_id": 1604306,
+     "entry": [
+      "-western"
+     ]
+    },
+    {
+     "section": "vibes",
+     "tmdb_id": 1851747,
+     "entry": [
+      "documentary"
+     ]
+    }
+   ]
+  },
+  "curation: logged tag changes without a source": {
+   "section": "curation",
+   "count": 837,
+   "of": 978,
+   "by_ai": {
+    "Claude": 488,
+    "Gemini": 349
+   },
+   "items": []
+  },
+  "snapshots: refresh-to-refresh changes (private data repo)": {
+   "section": "snapshots",
+   "count": 5,
+   "items": [
+    {
+     "from": "1b3f081",
+     "to": "ac4023d",
+     "published": "2026-12-09T10:05:09-05:00",
+     "removed": 1,
+     "added": 0,
+     "values_lost": {},
+     "values_changed": {
+      "premiere": 81
+     },
+     "director_same_names_new_order": 0,
+     "streaming_events": 0,
+     "streaming_events_fubo_philo": 0,
+     "streaming_batch_dropped": null
+    },
+    {
+     "from": "ac4023d",
+     "to": "bb8793a",
+     "published": "2026-12-10T14:50:27+00:00",
+     "removed": 1,
+     "added": 13,
+     "values_lost": {
+      "release": 3
+     },
+     "values_changed": {
+      "director": 62,
+      "poster": 7,
+      "premiere": 1,
+      "runtime": 1
+     },
+     "director_same_names_new_order": 55,
+     "streaming_events": 86,
+     "streaming_events_fubo_philo": 82,
+     "streaming_batch_dropped": null
+    },
+    {
+     "from": "bb8793a",
+     "to": "de92b04",
+     "published": "2026-12-10T14:51:51+00:00",
+     "removed": 0,
+     "added": 0,
+     "values_lost": {},
+     "values_changed": {},
+     "director_same_names_new_order": 0,
+     "streaming_events": 0,
+     "streaming_events_fubo_philo": 0,
+     "streaming_batch_dropped": null
+    },
+    {
+     "from": "de92b04",
+     "to": "dcd7dae",
+     "published": "2026-12-10T22:51:51+00:00",
+     "removed": 0,
+     "added": 0,
+     "values_lost": {
+      "release": 1
+     },
+     "values_changed": {},
+     "director_same_names_new_order": 0,
+     "streaming_events": 0,
+     "streaming_events_fubo_philo": 0,
+     "streaming_batch_dropped": null
+    },
+    {
+     "from": "dcd7dae",
+     "to": "e825040",
+     "published": "2026-12-11T00:11:52+00:00",
+     "removed": 0,
+     "added": 0,
+     "values_lost": {
+      "release": 1
+     },
+     "values_changed": {
+      "premiere": 11,
+      "release": 6
+     },
+     "director_same_names_new_order": 0,
+     "streaming_events": 0,
+     "streaming_events_fubo_philo": 0,
+     "streaming_batch_dropped": null
+    }
+   ]
+  },
+  "runlog: summary": {
+   "section": "runlog",
+   "count": 32,
+   "items": [
+    {
+     "runs": 32,
+     "first": "2026-12-01T02:27:33+00:00",
+     "last": "2026-12-11T00:11:31+00:00",
+     "status": {
+      "partial": 6,
+      "failed": 11,
+      "ok": 15
+     },
+     "failed_validation": 10,
+     "longest_run_of_failures": 4,
+     "wikidata_failed": 5,
+     "runs_with_live_tmdb_fetch": 17,
+     "runs_from_cache_only": 15,
+     "last_published_live_fetch": "2026-12-10T14:50:11+00:00",
+     "published_runs_after_it_from_cache_only": [
+      "2026-12-10T14:51:33+00:00",
+      "2026-12-10T22:51:33+00:00",
+      "2026-12-11T00:11:31+00:00"
+     ],
+     "runs_with_leaving_truncated": 17,
+     "last_run_leaving_truncated": "stopped at 16 pages; later dates not checked this run",
+     "last_run": {
+      "movies": 3529,
+      "blank_where": 932,
+      "with_broadcaster": 344,
+      "with_critics": 347,
+      "certifications_retained": 25,
+      "ratings_retained": 5,
+      "warnings": [
+       "10 streaming premiere(s) with no platform and no US provider: A Christmas Wish for Everyone; A Royal Christmas Switch; Christmas at the Campground; Christmas in Glendale; Coming Home for Christmas; Frosty Nights, Santa Fights; Ho! Ho! Ho!; How to Kill Your Family On Christmas; Since We’ve No Place To Go; The Nutcracker",
+       "2 new title-search hit(s) held back, nothing vouches for them yet (to publish one, add its id to data/tags-reviewed.json or curation feature): FailArmy 25 Fails of Xmas (1870690); Priest and the Ugly Christmas Tree (1543766)"
+      ]
+     }
+    }
+   ]
+  },
+  "runlog: daily tag check": {
+   "section": "runlog",
+   "count": 4,
+   "items": [
+    {
+     "last_row_date": "2026-12-08"
+    }
+   ]
+  },
+  "build: built site vs data": {
+   "section": "build",
+   "count": 0,
+   "items": [
+    {
+     "published_in_data": 3214,
+     "rows_in_built_movies_json": 3214,
+     "movie_pages": 3295,
+     "published_without_a_page": [],
+     "pages_without_a_published_movie": [
+      "a-charlie-brown-thanksgiving-1973",
+      "a-royal-family-holiday-2015",
+      "a-rugrats-chanukah-1996",
+      "a-very-gaga-thanksgiving-2011",
+      "a-walton-thanksgiving-reunion-1993",
+      "a-winnie-the-pooh-thanksgiving-1998",
+      "an-arthur-thanksgiving-2020",
+      "an-old-fashioned-thanksgiving-2008",
+      "awkward-thanksgiving-2014",
+      "b-c-the-first-thanksgiving-1973",
+      "black-friday-2017",
+      "bone-chillers-frankenturkey-1996",
+      "cold-turkey-2013",
+      "eight-gifts-of-hanukkah-2021",
+      "eight-nights-for-love-2026",
+      "flesh-blood-2018",
+      "friendsgiving-2020",
+      "garfields-thanksgiving-1989",
+      "grinder-2009",
+      "hannah-and-her-sisters-1986"
+     ],
+     "search_rows_without_a_published_movie": []
+    }
+   ]
+  },
+  "fills: TV premiere with no network named, but Wikidata gives the original broadcaster": {
+   "section": "fills",
+   "count": 37,
+   "items": [
+    {
+     "tmdb_id": 13247,
+     "title": "A Muppet Family Christmas",
+     "year": 1987,
+     "rank": 381,
+     "detail": [
+      "American Broadcasting Company"
+     ]
+    },
+    {
+     "tmdb_id": 13352,
+     "title": "It's a Very Merry Muppet Christmas Movie",
+     "year": 2002,
+     "rank": 230,
+     "detail": [
+      "NBC"
+     ]
+    },
+    {
+     "tmdb_id": 13379,
+     "title": "Olive, the Other Reindeer",
+     "year": 1999,
+     "rank": 382,
+     "detail": [
+      "Fox Broadcasting Company"
+     ]
+    },
+    {
+     "tmdb_id": 13397,
+     "title": "The Year Without a Santa Claus",
+     "year": 1974,
+     "rank": 178,
+     "detail": [
+      "American Broadcasting Company"
+     ]
+    },
+    {
+     "tmdb_id": 20785,
+     "title": "Emmet Otter's Jug-Band Christmas",
+     "year": 1977,
+     "rank": 523,
+     "detail": [
+      "CBC Television",
+      "HBO"
+     ]
+    },
+    {
+     "tmdb_id": 26547,
+     "title": "'Twas the Night Before Christmas",
+     "year": 1974,
+     "rank": 774,
+     "detail": [
+      "CBS"
+     ]
+    },
+    {
+     "tmdb_id": 26984,
+     "title": "Babes in Toyland",
+     "year": 1986,
+     "rank": 416,
+     "detail": [
+      "NBC"
+     ]
+    },
+    {
+     "tmdb_id": 27531,
+     "title": "AD/BC: A Rock Opera",
+     "year": 2004,
+     "rank": 1612,
+     "detail": [
+      "BBC Three"
+     ]
+    },
+    {
+     "tmdb_id": 30059,
+     "title": "Rudolph's Shiny New Year",
+     "year": 1976,
+     "rank": 322,
+     "detail": [
+      "American Broadcasting Company"
+     ]
+    },
+    {
+     "tmdb_id": 33871,
+     "title": "Merry Christmas, Drake & Josh",
+     "year": 2008,
+     "rank": 279,
+     "detail": [
+      "Nickelodeon"
+     ]
+    },
+    {
+     "tmdb_id": 40934,
+     "title": "The Night They Saved Christmas",
+     "year": 1984,
+     "rank": 593,
+     "detail": [
+      "American Broadcasting Company"
+     ]
+    },
+    {
+     "tmdb_id": 42332,
+     "title": "Santa Who?",
+     "year": 2000,
+     "rank": 528,
+     "detail": [
+      "Freeform"
+     ]
+    },
+    {
+     "tmdb_id": 45851,
+     "title": "Yogi's First Christmas",
+     "year": 1980,
+     "rank": 1318,
+     "detail": [
+      "broadcast syndication"
+     ]
+    },
+    {
+     "tmdb_id": 46163,
+     "title": "Casper's First Christmas",
+     "year": 1979,
+     "rank": 1057,
+     "detail": [
+      "NBC"
+     ]
+    },
+    {
+     "tmdb_id": 46165,
+     "title": "Christmas Comes to Pac-land",
+     "year": 1982,
+     "rank": 1184,
+     "detail": [
+      "American Broadcasting Company"
+     ]
+    },
+    {
+     "tmdb_id": 48873,
+     "title": "Flintstone Family Christmas",
+     "year": 1993,
+     "rank": 1613,
+     "detail": [
+      "American Broadcasting Company"
+     ]
+    },
+    {
+     "tmdb_id": 50064,
+     "title": "A Christmas Story",
+     "year": 1972,
+     "rank": 1758,
+     "detail": [
+      "broadcast syndication"
+     ]
+    },
+    {
+     "tmdb_id": 50577,
+     "title": "The Year Without a Santa Claus",
+     "year": 2006,
+     "rank": 681,
+     "detail": [
+      "NBC"
+     ]
+    },
+    {
+     "tmdb_id": 50941,
+     "title": "Mr. Krueger's Christmas",
+     "year": 1980,
+     "rank": 1177,
+     "detail": [
+      "NBC"
+     ]
+    },
+    {
+     "tmdb_id": 51531,
+     "title": "Grandma Got Run Over by a Reindeer",
+     "year": 2000,
+     "rank": 347,
+     "detail": [
+      "The WB"
+     ]
+    },
+    {
+     "tmdb_id": 61550,
+     "title": "Christmas Every Day",
+     "year": 1996,
+     "rank": 1178,
+     "detail": [
+      "Freeform"
+     ]
+    },
+    {
+     "tmdb_id": 146401,
+     "title": "The Gathering",
+     "year": 1977,
+     "rank": 1139,
+     "detail": [
+      "American Broadcasting Company"
+     ]
+    },
+    {
+     "tmdb_id": 150067,
+     "title": "From All of Us, To All of You",
+     "year": 1958,
+     "rank": 1267,
+     "detail": [
+      "American Broadcasting Company"
+     ]
+    },
+    {
+     "tmdb_id": 210123,
+     "title": "12 Tiny Christmas Tales",
+     "year": 2001,
+     "rank": 2019,
+     "detail": [
+      "Cartoon Network"
+     ]
+    },
+    {
+     "tmdb_id": 240905,
+     "title": "Christmas Bounty",
+     "year": 2013,
+     "rank": 1618,
+     "detail": [
+      "Freeform"
+     ]
+    },
+    {
+     "tmdb_id": 279926,
+     "title": "Christmas Miracle in Caufield, U.S.A.",
+     "year": 1977,
+     "rank": 1368,
+     "detail": [
+      "NBC"
+     ]
+    },
+    {
+     "tmdb_id": 428936,
+     "title": "The Little Rascals' Christmas Special",
+     "year": 1979,
+     "rank": 2476,
+     "detail": [
+      "NBC"
+     ]
+    },
+    {
+     "tmdb_id": 486859,
+     "title": "Angry Angel",
+     "year": 2017,
+     "rank": 2254,
+     "detail": [
+      "Freeform"
+     ]
+    },
+    {
+     "tmdb_id": 491066,
+     "title": "Bing Crosby's Merrie Olde Christmas",
+     "year": 1977,
+     "rank": 1673,
+     "detail": [
+      "CBS"
+     ]
+    },
+    {
+     "tmdb_id": 492141,
+     "title": "Snowed Inn Christmas",
+     "year": 2017,
+     "rank": 702,
+     "detail": [
+      "Lifetime"
+     ]
+    },
+    {
+     "tmdb_id": 504448,
+     "title": "Tukiki and His Search for a Merry Christmas",
+     "year": 1979,
+     "rank": 2922,
+     "detail": [
+      "Canadian Broadcasting Corporation"
+     ]
+    },
+    {
+     "tmdb_id": 550024,
+     "title": "Christmas at Grand Valley",
+     "year": 2018,
+     "rank": 367,
+     "detail": [
+      "Hallmark Mystery"
+     ]
+    },
+    {
+     "tmdb_id": 561461,
+     "title": "RuPaul's Drag Race Holi-Slay Spectacular",
+     "year": 2018,
+     "rank": 766,
+     "detail": [
+      "VH1"
+     ]
+    },
+    {
+     "tmdb_id": 746056,
+     "title": "A Glenbrooke Christmas",
+     "year": 2020,
+     "rank": 965,
+     "detail": [
+      "Hallmark Mystery"
+     ]
+    },
+    {
+     "tmdb_id": 891708,
+     "title": "The Bitch Who Stole Christmas",
+     "year": 2021,
+     "rank": 612,
+     "detail": [
+      "VH1"
+     ]
+    },
+    {
+     "tmdb_id": 925946,
+     "title": "Billy and Mandy Save Christmas",
+     "year": 2005,
+     "rank": 679,
+     "detail": [
+      "Cartoon Network"
+     ]
+    },
+    {
+     "tmdb_id": 1478406,
+     "title": "A Loud House Christmas Movie: Naughty or Nice",
+     "year": 2025,
+     "rank": 341,
+     "detail": [
+      "Nickelodeon"
+     ]
+    }
+   ]
+  },
+  "fills: research gaps left after script fills, by rank band": {
+   "section": "fills",
+   "count": 0,
+   "items": [
+    {
+     "field": "premiere",
+     "secretly": 4,
+     "1-100": 0,
+     "101-300": 7,
+     "1501-2500": 270,
+     "2501+": 295,
+     "301-1000": 45,
+     "1001-1500": 54,
+     "all": 675
+    },
+    {
+     "field": "network (TV/streaming premieres)",
+     "secretly": 1,
+     "1-100": 4,
+     "101-300": 15,
+     "1501-2500": 182,
+     "2501+": 139,
+     "301-1000": 51,
+     "1001-1500": 40,
+     "all": 432
+    },
+    {
+     "field": "certification",
+     "secretly": 7,
+     "1-100": 5,
+     "101-300": 35,
+     "1501-2500": 691,
+     "2501+": 526,
+     "301-1000": 373,
+     "1001-1500": 301,
+     "all": 1938
+    },
+    {
+     "field": "where to watch",
+     "secretly": 6,
+     "1-100": 4,
+     "101-300": 9,
+     "1501-2500": 382,
+     "2501+": 401,
+     "301-1000": 51,
+     "1001-1500": 79,
+     "all": 932
+    },
+    {
+     "field": "imdb_id (blocks Wikidata matching)",
+     "secretly": 0,
+     "1-100": 0,
+     "101-300": 0,
+     "1501-2500": 57,
+     "2501+": 189,
+     "301-1000": 0,
+     "1001-1500": 1,
+     "all": 247
+    },
+    {
+     "field": "poster",
+     "secretly": 0,
+     "1-100": 0,
+     "101-300": 0,
+     "1501-2500": 9,
+     "2501+": 56,
+     "301-1000": 2,
+     "1001-1500": 2,
+     "all": 69
+    }
+   ]
+  }
+ }
+}

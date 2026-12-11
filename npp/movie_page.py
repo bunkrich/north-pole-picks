@@ -4,9 +4,10 @@ from __future__ import annotations
 from datetime import date
 
 from . import research, seasons
+from . import score as score_mod
 from . import tags as tags_mod
 from .layout import (
-    BASE_URL, IMG, LEAVING_CREDIT, PUBLIC_RATINGS, RATING_LABELS, SERVICE_LABELS, UNSCORED_LABEL, VIBE_LABELS,
+    BASE_URL, FEW_RATINGS_LABEL, IMG, LEAVING_CREDIT, PUBLIC_RATINGS, RATING_LABELS, SERVICE_LABELS, UNSCORED_LABEL, VIBE_LABELS,
     VOTE_SOURCES, advisory_line, card, card_rating, clip, e, group_plans, imdb_on, meta_line, movie_title,
     other_service, page, poster, public_ratings, rating_text, services, short_date, streams, theater_row, thin,
     vibe_path, with_year,
@@ -258,16 +259,20 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     # The Picks Score sits lower down, with how it was worked out: the site is for finding a movie.
     ratebox = (f'<div class="ratebox"><ul class="sub">{srcs}{lists_li}</ul>{pick_tag}</div>'
                if srcs or lists_li or pick_tag else noscore if s.get("picks") is None else "")
-    scorebox = (f'<div class="scorebox"><h2>Picks Score <b class="pnum">{s["picks"]}</b></h2>'
+    votes = (r.get("tmdb") or {}).get("votes") or 0
+    fewbox = (f'<div class="scorebox"><h2>Picks Score</h2><p class="muted noscore"><span class="badge">{FEW_RATINGS_LABEL}</span> '
+              f'Only {votes:,} {"person has" if votes == 1 else "people have"} rated it on TMDB so far. We show a Picks Score '
+              f'once {score_mod.SHOW_MIN_VOTES} have. <a href="/how-we-score/">How it works</a></p></div>')
+    scorebox = (noscore if s.get("picks") is None else fewbox if seasons.few_ratings(m) else
+                f'<div class="scorebox"><h2>Picks Score <b class="pnum">{s["picks"]}</b></h2>'
                 f'<ul class="sub">{sub}</ul>'
-                f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/how-we-score/">how it works</a></p></div>'
-                if s.get("picks") is not None else noscore)
+                f'<p class="muted conf">{e((s.get("confidence") or "low").title())} confidence · <a href="/how-we-score/">how it works</a></p></div>')
     # Hallmark / Lifetime / GAF: their Picks Scores are nearly all alike, so say where it stands on its own shelf
     shelf = next(((path, n, t) for path, _label, n, t in (ranks or []) if path in SHELF_PATHS), None)
     shelf_line = (f'<p class="shelf"><b>#{shelf[1]:,}</b> of {shelf[2]:,} {e(VIBE_LABELS[shelf[0].split("/")[2]])} movies, '
                   f'compared with each other · <a href="{e(shelf[0])}">see the list</a></p>' if shelf else "")
     only = ('<p class="muted aonly"><span class="badge">Audience-only</span> No critics score yet, so this one is '
-            'based on audience ratings alone.</p>' if s.get("audience_only") else "")
+            'based on audience ratings alone.</p>' if s.get("audience_only") and not seasons.few_ratings(m) else "")
     row = lambda label, items: provider_row(label, items, p.get("link"), m["id"])
     watch = (row("Stream with a subscription", p.get("flatrate", [])) + row("Free", p.get("free", []) + p.get("ads", []))
              + row("Rent", p.get("rent", [])) + row("Buy", p.get("buy", [])))

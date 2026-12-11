@@ -1,0 +1,5016 @@
+{
+ "checked": "2026-12-11T06:44Z",
+ "our_data_fetched": "2026-12-10T14:50Z",
+ "method": "JustWatch US title pages, matched by IMDb id; service ids compared by kind",
+ "top": {
+  "movies": 100,
+  "found_on_justwatch": 97,
+  "all kinds match exactly": 28,
+  "streaming (subscription, free, ads) matches exactly": 75,
+  "we show none, JustWatch has an option": 0,
+  "we show an option, JustWatch has none": 1,
+  "both show none": 3,
+  "streaming differs for a reason we cannot explain": 5,
+  "flatrate: services only on JustWatch": 2,
+  "flatrate: services only in ours": 20,
+  "flatrate: services in both": 299,
+  "free: services only on JustWatch": 0,
+  "free: services only in ours": 0,
+  "free: services in both": 19,
+  "ads: services only on JustWatch": 2,
+  "ads: services only in ours": 1,
+  "ads: services in both": 39,
+  "rent: services only on JustWatch": 0,
+  "rent: services only in ours": 118,
+  "rent: services in both": 229,
+  "buy: services only on JustWatch": 0,
+  "buy: services only in ours": 128,
+  "buy: services in both": 194,
+  "differences: store JustWatch's pages no longer list (YouTube, Google Play Movies)": 240,
+  "differences: other": 13,
+  "differences: Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 12,
+  "differences: live TV service (fuboTV, Philo): follows the TV schedule": 6
+ },
+ "blank_sample": {
+  "movies": 60,
+  "found_on_justwatch": 15,
+  "all kinds match exactly": 15,
+  "streaming (subscription, free, ads) matches exactly": 15,
+  "we show none, JustWatch has an option": 0,
+  "we show an option, JustWatch has none": 0,
+  "both show none": 15,
+  "streaming differs for a reason we cannot explain": 0,
+  "flatrate: services only on JustWatch": 0,
+  "flatrate: services only in ours": 0,
+  "flatrate: services in both": 0,
+  "free: services only on JustWatch": 0,
+  "free: services only in ours": 0,
+  "free: services in both": 0,
+  "ads: services only on JustWatch": 0,
+  "ads: services only in ours": 0,
+  "ads: services in both": 0,
+  "rent: services only on JustWatch": 0,
+  "rent: services only in ours": 0,
+  "rent: services in both": 0,
+  "buy: services only on JustWatch": 0,
+  "buy: services only in ours": 0,
+  "buy: services in both": 0
+ },
+ "movies": [
+  {
+   "tmdb_id": 1137888,
+   "title": "The Man with the Bag",
+   "year": 2026,
+   "rank": 1,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 771,
+   "title": "Home Alone",
+   "year": 1990,
+   "rank": 2,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1078446,
+   "title": "Violent Night 2",
+   "year": 2026,
+   "rank": 3,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1588626,
+   "title": "In a Holidaze",
+   "year": 2026,
+   "rank": 4,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1567605,
+   "title": "Ebenezer",
+   "year": 2026,
+   "rank": 5,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 772,
+   "title": "Home Alone 2: Lost in New York",
+   "year": 1992,
+   "rank": 6,
+   "group": "top",
+   "found_on_justwatch": false,
+   "ours_any": true
+  },
+  {
+   "tmdb_id": 1551025,
+   "title": "Guarding Stars",
+   "year": 2026,
+   "rank": 7,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1581,
+   "title": "The Holiday",
+   "year": 2006,
+   "rank": 8,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 6,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 8871,
+   "title": "How the Grinch Stole Christmas",
+   "year": 2000,
+   "rank": 9,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 4,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "other": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": true,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 360920,
+   "title": "The Grinch",
+   "year": 2018,
+   "rank": 10,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "other": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": true,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1570488,
+   "title": "A Dog's Perfect Christmas",
+   "year": 2026,
+   "rank": 11,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 5255,
+   "title": "The Polar Express",
+   "year": 2004,
+   "rank": 12,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 3,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 508,
+   "title": "Love Actually",
+   "year": 2003,
+   "rank": 13,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 672,
+   "title": "Harry Potter and the Chamber of Secrets",
+   "year": 2002,
+   "rank": 14,
+   "group": "top",
+   "found_on_justwatch": false,
+   "ours_any": true
+  },
+  {
+   "tmdb_id": 899112,
+   "title": "Violent Night",
+   "year": 2022,
+   "rank": 15,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1519780,
+   "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+   "year": 2026,
+   "rank": 16,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 845781,
+   "title": "Red One",
+   "year": 2024,
+   "rank": 17,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1697911,
+   "title": "Drummer Boy",
+   "year": 2026,
+   "rank": 18,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 3,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 3,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "other": 7
+   },
+   "unexplained_streaming_difference": true,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 10719,
+   "title": "Elf",
+   "year": 2003,
+   "rank": 19,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 5825,
+   "title": "National Lampoon's Christmas Vacation",
+   "year": 1989,
+   "rank": 20,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 4,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1585,
+   "title": "It's a Wonderful Life",
+   "year": 1946,
+   "rank": 21,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 7,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 4,
+    "only_ours": 0,
+    "only_justwatch": 1
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "other": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": true,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 840430,
+   "title": "The Holdovers",
+   "year": 2023,
+   "rank": 22,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 9479,
+   "title": "The Nightmare Before Christmas",
+   "year": 1993,
+   "rank": 23,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 3,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1611767,
+   "title": "Clashing Through the Snow",
+   "year": 2026,
+   "rank": 24,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 508965,
+   "title": "Klaus",
+   "year": 2019,
+   "rank": 25,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1594516,
+   "title": "Holiday Ever After: A Disney World Wish Come True",
+   "year": 2026,
+   "rank": 26,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 6,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 10437,
+   "title": "The Muppet Christmas Carol",
+   "year": 1992,
+   "rank": 27,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 17979,
+   "title": "A Christmas Carol",
+   "year": 2009,
+   "rank": 28,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 3,
+    "only_ours": 0,
+    "only_justwatch": 1
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "live TV service (fuboTV, Philo): follows the TV schedule": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 51052,
+   "title": "Arthur Christmas",
+   "year": 2011,
+   "rank": 29,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 6,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 2
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 9714,
+   "title": "Home Alone 3",
+   "year": 1997,
+   "rank": 30,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1,
+    "live TV service (fuboTV, Philo): follows the TV schedule": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 11395,
+   "title": "The Santa Clause",
+   "year": 1994,
+   "rank": 31,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "live TV service (fuboTV, Philo): follows the TV schedule": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 9279,
+   "title": "Jingle All the Way",
+   "year": 1996,
+   "rank": 32,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 8,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 81188,
+   "title": "Rise of the Guardians",
+   "year": 2012,
+   "rank": 33,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 4,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 527435,
+   "title": "The Christmas Chronicles",
+   "year": 2018,
+   "rank": 34,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 11881,
+   "title": "Miracle on 34th Street",
+   "year": 1947,
+   "rank": 35,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 8,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1801852,
+   "title": "Fraggle Rock: A Holiday Gift",
+   "year": 2026,
+   "rank": 36,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 13377,
+   "title": "How the Grinch Stole Christmas!",
+   "year": 1966,
+   "rank": 37,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 4,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 9647,
+   "title": "Scrooged",
+   "year": 1988,
+   "rank": 38,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 9,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 632856,
+   "title": "Spirited",
+   "year": 2022,
+   "rank": 39,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 2,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 2,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1600653,
+   "title": "The 12 Dates of Christmas",
+   "year": 2026,
+   "rank": 40,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1034541,
+   "title": "Terrifier 3",
+   "year": 2024,
+   "rank": 41,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 9021,
+   "title": "The Santa Clause 2",
+   "year": 2002,
+   "rank": 42,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 3,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 13382,
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "year": 1964,
+   "rank": 43,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "live TV service (fuboTV, Philo): follows the TV schedule": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 2
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 850,
+   "title": "A Christmas Story",
+   "year": 1983,
+   "rank": 44,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 6,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 10510,
+   "title": "Miracle on 34th Street",
+   "year": 1994,
+   "rank": 45,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 3,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 287903,
+   "title": "Krampus",
+   "year": 2015,
+   "rank": 46,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 4,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 13187,
+   "title": "A Charlie Brown Christmas",
+   "year": 1965,
+   "rank": 47,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 12536,
+   "title": "Home Alone 4",
+   "year": 2002,
+   "rank": 48,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 6,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 2
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 10147,
+   "title": "Bad Santa",
+   "year": 2003,
+   "rank": 49,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 9,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 774752,
+   "title": "The Guardians of the Galaxy Holiday Special",
+   "year": 2022,
+   "rank": 50,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 654974,
+   "title": "Home Sweet Home Alone",
+   "year": 2021,
+   "rank": 51,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 5994,
+   "title": "The Family Man",
+   "year": 2000,
+   "rank": 52,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 3,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1022964,
+   "title": "Candy Cane Lane",
+   "year": 2023,
+   "rank": 53,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 2
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 13398,
+   "title": "Tokyo Godfathers",
+   "year": 2003,
+   "rank": 54,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 2,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 2,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 13368,
+   "title": "White Christmas",
+   "year": 1954,
+   "rank": 55,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 11,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 13673,
+   "title": "Christmas with the Kranks",
+   "year": 2004,
+   "rank": 56,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 4,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 6,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 654028,
+   "title": "The Christmas Chronicles: Part Two",
+   "year": 2020,
+   "rank": 57,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 426543,
+   "title": "The Nutcracker and the Four Realms",
+   "year": 2018,
+   "rank": 58,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1780407,
+   "title": "Snoopy Presents: 12 Days of Snoopy",
+   "year": 2026,
+   "rank": 59,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 549053,
+   "title": "Last Christmas",
+   "year": 2019,
+   "rank": 60,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 645757,
+   "title": "That Christmas",
+   "year": 2024,
+   "rank": 61,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1715686,
+   "title": "Mickey's Home Alone",
+   "year": 2026,
+   "rank": 62,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1261825,
+   "title": "Oh. What. Fun.",
+   "year": 2025,
+   "rank": 63,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 12193,
+   "title": "Four Christmases",
+   "year": 2008,
+   "rank": 64,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 3,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1629109,
+   "title": "Unholy Night",
+   "year": 2026,
+   "rank": 65,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 14813,
+   "title": "Mickey's Christmas Carol",
+   "year": 1983,
+   "rank": 66,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 13767,
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": 2006,
+   "rank": 67,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 3,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "live TV service (fuboTV, Philo): follows the TV schedule": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 13189,
+   "title": "A Christmas Carol",
+   "year": 1984,
+   "rank": 68,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 6,
+    "only_ours": 0,
+    "only_justwatch": 1
+   },
+   "free": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 5,
+    "only_ours": 1,
+    "only_justwatch": 1
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "other": 3,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": true,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1757174,
+   "title": "The Christmas Switch",
+   "year": 2026,
+   "rank": 69,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 13394,
+   "title": "Shrek the Halls",
+   "year": 2007,
+   "rank": 70,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 13188,
+   "title": "Scrooge",
+   "year": 1951,
+   "rank": 71,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 5375,
+   "title": "Fred Claus",
+   "year": 2007,
+   "rank": 72,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 9969,
+   "title": "Deck the Halls",
+   "year": 2006,
+   "rank": 73,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 13313,
+   "title": "Beauty and the Beast: The Enchanted Christmas",
+   "year": 1997,
+   "rank": 74,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 2
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 419680,
+   "title": "Daddy's Home 2",
+   "year": 2017,
+   "rank": 75,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 6,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 520172,
+   "title": "Happiest Season",
+   "year": 2020,
+   "rank": 76,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 15400,
+   "title": "Mickey's Once Upon a Christmas",
+   "year": 1999,
+   "rank": 77,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 134375,
+   "title": "Home Alone: The Holiday Heist",
+   "year": 2012,
+   "rank": 78,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 333348,
+   "title": "Love the Coopers",
+   "year": 2015,
+   "rank": 79,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 3,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 15566,
+   "title": "Surviving Christmas",
+   "year": 2004,
+   "rank": 80,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 6,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 9043,
+   "title": "The Family Stone",
+   "year": 2005,
+   "rank": 81,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 770156,
+   "title": "Lucy Shimmers and the Prince of Peace",
+   "year": 2020,
+   "rank": 82,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 6,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 3,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 4,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1602653,
+   "title": "A Grand Biltmore Christmas",
+   "year": 2026,
+   "rank": 83,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 4,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "live TV service (fuboTV, Philo): follows the TV schedule": 1
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 622855,
+   "title": "Jingle Jangle: A Christmas Journey",
+   "year": 2020,
+   "rank": 84,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 286532,
+   "title": "A Merry Friggin' Christmas",
+   "year": 2014,
+   "rank": 85,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 6,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 8,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 939541,
+   "title": "Christmas at the Kringles",
+   "year": 2026,
+   "rank": 86,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 384682,
+   "title": "Office Christmas Party",
+   "year": 2016,
+   "rank": 87,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 4,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1559980,
+   "title": "The Gospel of Christmas",
+   "year": 2026,
+   "rank": 88,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 16716,
+   "title": "A Christmas Carol",
+   "year": 1999,
+   "rank": 89,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1827764,
+   "title": "Family Guy The Peter Clause",
+   "year": 2026,
+   "rank": 90,
+   "group": "top",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 355547,
+   "title": "The Star",
+   "year": 2017,
+   "rank": 91,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 460793,
+   "title": "Olaf's Frozen Adventure",
+   "year": 2017,
+   "rank": 92,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 2
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 431530,
+   "title": "A Bad Moms Christmas",
+   "year": 2017,
+   "rank": 93,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 13,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 5,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1,
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 9745,
+   "title": "Jack Frost",
+   "year": 1998,
+   "rank": 94,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 79218,
+   "title": "Ice Age: A Mammoth Christmas",
+   "year": 2011,
+   "rank": 95,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 3,
+    "only_ours": 1,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 1,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": false,
+   "differences_by_cause": {
+    "Disney+ shown by JustWatch only as a Disney+/Hulu bundle": 1
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 802217,
+   "title": "8-Bit Christmas",
+   "year": 2021,
+   "rank": 96,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1088548,
+   "title": "Bitter Christmas",
+   "year": 2026,
+   "rank": 97,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 13378,
+   "title": "Mickey's Twice Upon a Christmas",
+   "year": 2004,
+   "rank": 98,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 296100,
+   "title": "The Night Before",
+   "year": 2015,
+   "rank": 99,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 2,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 4,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 3,
+    "only_ours": 2,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {
+    "store JustWatch's pages no longer list (YouTube, Google Play Movies)": 4
+   },
+   "unexplained_streaming_difference": false,
+   "all_exact_match": false
+  },
+  {
+   "tmdb_id": 1773280,
+   "title": "An Angel in My Stocking",
+   "year": 2026,
+   "rank": 100,
+   "group": "top",
+   "found_on_justwatch": true,
+   "ours_any": true,
+   "justwatch_any": true,
+   "flatrate": {
+    "same": 5,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1567113,
+   "title": "The Christmas Carols",
+   "year": 2025,
+   "rank": 144,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 11910,
+   "title": "Hogfather",
+   "year": 2007,
+   "rank": 354,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 47257,
+   "title": "A Christmas Carol",
+   "year": 1997,
+   "rank": 513,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 307650,
+   "title": "Tom and Jerry Santa's Little Helpers",
+   "year": 2014,
+   "rank": 622,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 614420,
+   "title": "When Mom Is Away... With the Family",
+   "year": 2020,
+   "rank": 768,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 7088,
+   "title": "Christmas in Boston",
+   "year": 2005,
+   "rank": 915,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 239285,
+   "title": "My Angel",
+   "year": 2011,
+   "rank": 1038,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 423516,
+   "title": "Pettson and Findus: The Best Christmas Ever",
+   "year": 2016,
+   "rank": 1162,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 6296,
+   "title": "Who Killed Santa Claus?",
+   "year": 1941,
+   "rank": 1237,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1549617,
+   "title": "Holiday à la Carte",
+   "year": 2026,
+   "rank": 1316,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 279926,
+   "title": "Christmas Miracle in Caufield, U.S.A.",
+   "year": 1977,
+   "rank": 1368,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 422791,
+   "title": "Santa Swap: Merry Christmas Mr. Andersen",
+   "year": 2016,
+   "rank": 1442,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 79221,
+   "title": "Letters to Santa",
+   "year": 2011,
+   "rank": 1479,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 6147,
+   "title": "Can I Be Your Bratwurst, Please?",
+   "year": 2008,
+   "rank": 1514,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1776416,
+   "title": "Christmas in Wales",
+   "year": 2026,
+   "rank": 1547,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 102022,
+   "title": "The Junky's Christmas",
+   "year": 1993,
+   "rank": 1588,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 26988,
+   "title": "Goof Troop Christmas",
+   "year": 1992,
+   "rank": 1637,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 491066,
+   "title": "Bing Crosby's Merrie Olde Christmas",
+   "year": 1977,
+   "rank": 1673,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 32933,
+   "title": "Raggedy Ann & Andy: The Great Santa Claus Caper",
+   "year": 1978,
+   "rank": 1726,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 231472,
+   "title": "Joulubileet",
+   "year": 1996,
+   "rank": 1763,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1604170,
+   "title": "Disney Parks Magical Christmas Day Parade",
+   "year": 2025,
+   "rank": 1814,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1179186,
+   "title": "A Beachcombers Christmas",
+   "year": 2004,
+   "rank": 1844,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1357356,
+   "title": "Bach - A Christmas Miracle",
+   "year": 2024,
+   "rank": 1866,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 364572,
+   "title": "Thomas & Friends: Thomas' Christmas Carol",
+   "year": 2015,
+   "rank": 1889,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 266796,
+   "title": "Holiday in Your Heart",
+   "year": 1997,
+   "rank": 1916,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 60497,
+   "title": "Victoria Wood's Midlife Christmas",
+   "year": 2009,
+   "rank": 1950,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 5003,
+   "title": "Messy Christmas",
+   "year": 2007,
+   "rank": 1984,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1255995,
+   "title": "Outrageous Fortune: The Movie",
+   "year": 2006,
+   "rank": 2015,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1770657,
+   "title": "Christmas Miracle - Chronicles",
+   "year": 2026,
+   "rank": 2045,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1212213,
+   "title": "A Beverly Hills Christmas",
+   "year": 1987,
+   "rank": 2087,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 993969,
+   "title": "A Royal Christmas Match",
+   "year": 2022,
+   "rank": 2112,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1212199,
+   "title": "Astrid Lindgren's Christmas",
+   "year": 2024,
+   "rank": 2145,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 912541,
+   "title": "'Twas the Fight Before Christmas",
+   "year": 1990,
+   "rank": 2177,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 145037,
+   "title": "Hercules Saves Christmas",
+   "year": 2011,
+   "rank": 2208,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 861900,
+   "title": "We Need A Little Christmas",
+   "year": 2017,
+   "rank": 2237,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1339702,
+   "title": "André Rieu's 2024 Christmas Concert: Gold and Silver",
+   "year": 2024,
+   "rank": 2270,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 492562,
+   "title": "The Chimes",
+   "year": 1999,
+   "rank": 2316,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1219727,
+   "title": "Ren & Stimpy: Have Yourself a Stinky Little Christmas",
+   "year": 1996,
+   "rank": 2352,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 897071,
+   "title": "My Dad is a Santa",
+   "year": 2021,
+   "rank": 2379,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1086670,
+   "title": "Sherlock Santa",
+   "year": 2023,
+   "rank": 2405,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 374317,
+   "title": "A Christmas Eve Conversation With Quentin Tarantino & Paul Thomas Anderson",
+   "year": 2015,
+   "rank": 2437,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 428007,
+   "title": "The First Christmas",
+   "year": 1998,
+   "rank": 2457,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 428936,
+   "title": "The Little Rascals' Christmas Special",
+   "year": 1979,
+   "rank": 2476,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 560517,
+   "title": "Love Is Everything",
+   "year": 2018,
+   "rank": 2496,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 14089,
+   "title": "Christmas on Mars",
+   "year": 2008,
+   "rank": 2519,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1444739,
+   "title": "Aladdin",
+   "year": 1974,
+   "rank": 2544,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 368261,
+   "title": "The Marriage Bed",
+   "year": 1986,
+   "rank": 2568,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 207431,
+   "title": "The Harry Connick, Jr. Christmas Special",
+   "year": 1993,
+   "rank": 2595,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1773270,
+   "title": "Hearts All Aglow",
+   "year": 2026,
+   "rank": 2621,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 1858671,
+   "title": "Christmas in Rockefeller Center 2026",
+   "year": 2026,
+   "rank": 2654,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 583848,
+   "title": "You'll Fall For Me",
+   "year": 1989,
+   "rank": 2675,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 489887,
+   "title": "Scary Little Fuckers (A Christmas Movie)",
+   "year": 2017,
+   "rank": 2703,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1513222,
+   "title": "Letter to Santa Claus",
+   "year": 2025,
+   "rank": 2727,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 216158,
+   "title": "Santa's Christmas Elf (Named Calvin)",
+   "year": 1971,
+   "rank": 2768,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1786205,
+   "title": "The Christmas Treehouse",
+   "year": 2026,
+   "rank": 2791,
+   "group": "blank",
+   "found_on_justwatch": true,
+   "ours_any": false,
+   "justwatch_any": false,
+   "flatrate": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "free": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "ads": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "rent": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "buy": {
+    "same": 0,
+    "only_ours": 0,
+    "only_justwatch": 0
+   },
+   "streaming_exact_match": true,
+   "differences_by_cause": {},
+   "unexplained_streaming_difference": false,
+   "all_exact_match": true
+  },
+  {
+   "tmdb_id": 313036,
+   "title": "Violent Night: The Movie",
+   "year": 2012,
+   "rank": 2814,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 766237,
+   "title": "Incident on Highway 73",
+   "year": 2012,
+   "rank": 2833,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 313969,
+   "title": "The boy and the tree",
+   "year": 2009,
+   "rank": 2867,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 1603053,
+   "title": "Keeping Christmas",
+   "year": 2022,
+   "rank": 2890,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  },
+  {
+   "tmdb_id": 336810,
+   "title": "Eggs and Soldiers",
+   "year": 2015,
+   "rank": 2920,
+   "group": "blank",
+   "found_on_justwatch": false,
+   "ours_any": false
+  }
+ ]
+}

@@ -147,6 +147,33 @@ def unmatched_airing_titles(path: Path | None = None) -> list[str]:
     return titles
 
 
+def title_picks(cur: dict) -> list[dict]:
+    """Hand-picked movies named by title because nobody could look up a TMDB id yet (curation "include_titles":
+    title, year, optional "aka" titles, source). Dec 11 2026 audit: three of that week's premieres were on the
+    networks' own schedules and missing from the site."""
+    return [x for x in cur.get("include_titles", []) if isinstance(x, dict) and x.get("title")]
+
+
+def pick_titles(items: list[dict], search, exclude: set[int]) -> dict[int, str]:
+    """{TMDB id: title} for each hand-picked title that has an exact title match in its year. search(title, year)
+    is TMDB.search. A title TMDB doesn't have yet is skipped and tried again on the next refresh."""
+    out: dict[int, str] = {}
+    for item in items:
+        for title in (item["title"], *item.get("aka", [])):
+            tid = lists.pick(search(title, item.get("year")), title, item.get("year"))
+            if tid and tid not in exclude:
+                out[tid] = item["title"]
+                break
+    return out
+
+
+def picked_by_title(records: list[dict], items: list[dict]) -> set[int]:
+    """TMDB ids of the records a hand-picked title names (same title or "aka", same year). Works offline, so a
+    re-score publishes them the same way the refresh does."""
+    wanted = {(lists.norm(t), item.get("year")) for item in items for t in (item["title"], *item.get("aka", []))}
+    return {r["tmdb_id"] for r in records if (lists.norm(r.get("title") or ""), r.get("year")) in wanted}
+
+
 def long_enough(d: dict, min_runtime: int, this_year: int) -> bool:
     """A movie night, not a short. TMDB leaves runtime empty until a new movie airs, so an empty
     runtime is fine for this year's and next year's releases (otherwise this week's premieres vanish)."""
@@ -227,6 +254,15 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
             recent[tid] = found[tid]
     candidates.update(recent)
     log(f"new releases: {len(recent)} candidates the keywords missed ({len(aired)} unmatched TV titles checked)")
+
+    # Hand-picked titles with no TMDB id known yet (curation "include_titles"): treated like "include" once found.
+    by_title = pick_titles(title_picks(cur), tmdb.search, exclude)
+    for tid in by_title:
+        candidates.setdefault(tid, {"id": tid})
+    include |= set(by_title)
+    waiting = sorted({x["title"] for x in title_picks(cur)} - set(by_title.values()))
+    if title_picks(cur):
+        log(f"hand-picked titles: {len(by_title)} found on TMDB, {len(waiting)} not there yet {waiting}")
 
     details = []
     for i, tid in enumerate(candidates, 1):
@@ -326,6 +362,8 @@ def fetch(previous: list[dict]) -> tuple[list[dict], dict]:
              **({"tmdb_gone": sorted(gone)} if gone else {}),
              "new_releases_added": len(from_recent),
              "new_releases_held": sum(1 for r in records if r.get("held")),
+             **({"picked_titles_waiting": waiting} if waiting else {}),
+             "premiere_wide_over_limited": sum(1 for r in records if (r.get("premiere") or {}).get("limited")),
              "list_titles_added": len(from_lists), **lists.summary(records, listed, still_missing)}
     return records, stats
 
@@ -384,6 +422,7 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
     listed = lists.load() if listed is None else listed
     secretly = cur.get("secretly_christmas", {})
     feature = {int(i) for i in (*cur.get("feature", {}), *cur.get("approved", {}))}
+    feature |= picked_by_title(records, title_picks(cur))   # hand-picked by title: published like a "feature" pick
     missing, on_a_list = lists.apply(records, listed)
     require = cur.get("require_christmas_mention", False)
     facts = {k: v for k, v in cur.get("facts", {}).items() if not k.startswith("_")}
@@ -403,6 +442,7 @@ def finalise(records: list[dict], cur: dict, listed: dict | None = None) -> list
             # A reviewed fact says it never opened in cinemas (direct-to-video, TV): TMDB's theatrical date must not
             # put it back on the Theaters filter. Dec 8 2026: a refresh re-tagged Krampus: The Christmas Devil.
             r["vibes"] = [v for v in r["vibes"] if v != "theatrical"]
+        tags.align_premiere(r, pinned="premiere" in (fact or {}))   # rule R1: one answer to "how did it premiere"
         r["secretly"] = str(r["tmdb_id"]) in secretly or (
             # Critics and editors call it a Christmas movie but its plot summary never says so
             # (Kiss Kiss Bang Bang, About a Boy): it belongs in Secretly Christmas, not unpublished.

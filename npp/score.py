@@ -108,6 +108,23 @@ def confidence(ratings: dict) -> str:
     return "low"
 
 
+SHOW_MIN_VOTES = 25   # TMDB votes before the Picks Score is shown as a number (the same floor as a card's rating)
+
+
+def enough_ratings(ratings: dict | None) -> bool:
+    """Whether the Picks Score says anything yet (rule R8, Dec 11 2026 audit, finding F-17).
+
+    With a handful of votes the formula pulls a movie to the catalog average, so 84% of scores read 29, 30 or 31.
+    Below SHOW_MIN_VOTES TMDB votes (IMDb votes count as an eighth, as everywhere else) and with no critics score,
+    the site says "Not enough ratings yet" instead of printing that number. The score is still worked out and
+    still orders the lists: this only changes what is shown.
+    """
+    ratings = ratings or {}
+    if any(usable(src, ratings.get(src)) for src in ("rt", "metacritic")):
+        return True
+    return audience_votes(ratings) >= SHOW_MIN_VOTES * TMDB_VOTE_FACTOR
+
+
 def buzz(on_lists: int, total_lists: int) -> float:
     """The best-of-lists bonus in Picks points: BUZZ_MAX × √(share of lists naming the movie)."""
     if total_lists <= 0 or on_lists <= 0:

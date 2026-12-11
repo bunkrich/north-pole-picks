@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  actions: write            # the last step may start "Refresh data" (tools/refresh_nudge.py)
 
 concurrency:
   group: refresh            # never races the movie data refresh for a push to main
@@ -97,3 +98,13 @@ jobs:
             --status "$status" --from-jsonl data/airings_runs.jsonl --summary "{errors}" \
             --field "Airings={airings} · {matched} matched" --field "Days read={days_ok} of {of}" \
             --field "Conflicts / time TBC={conflicts} / {time_tbc}" || true
+
+      # Backup trigger for the data refresh (Dec 11, 2026 audit, finding F-02; Brent agreed Dec 11). GitHub has not
+      # fired refresh.yml's own schedule on this repo, but it does run this workflow. If no refresh has started in
+      # the last 20 hours (8 days outside December), start one. Built-in token, no new secret; never fails this run.
+      # The refresh shares this workflow's concurrency group, so it starts once this run has finished.
+      - name: Start the data refresh if it has not run lately
+        if: always() && github.ref_name == 'main'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/refresh_nudge.py
