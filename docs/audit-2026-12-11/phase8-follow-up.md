@@ -153,6 +153,13 @@ as it is. Settling it needs someone to look in the apps, or a clearer source. An
   `tools/search_check.mjs`: 28 real queries pass.
 - Re-deriving with the new facts: the six agreed corrections land as written.
 
+## What the follow-up cost
+
+The third Dec 11 row of `data/cost-log.csv`, written by `tools/cost_row.py`: **$8.65** for this follow-up, which
+brings the session to $58.21 (the row also notes a harness total of $69.57 at its last checkpoint). API list
+prices, not Brent's bill. No checker model was used in the follow-up: the lookups were web searches and page reads
+in the lead session, and the counts are scripts.
+
 ## Still open
 
 | What | Who |
