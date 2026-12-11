@@ -17,7 +17,7 @@ import json
 import math
 from collections import Counter
 
-from . import site
+from . import seasons, site
 from .tags import GROWNUP_CERTS, KID_UNSAFE_CERTS
 from .similar import franchise
 
@@ -112,6 +112,8 @@ def rows(movies: list[dict]) -> list[dict]:
                     "s": (m.get("score") or {}).get("picks"), "pop": round(m.get("popularity") or 0, 2),
                     "w": site.services(m), "r": 1 if (p.get("rent") or p.get("buy")) else 0,
                     "f": franchise(m["title"]), "k": tokens(m), "o": site.other_service(m)})
+        if seasons.few_ratings(m):
+            out[-1]["lo"] = 1   # match.js says "Not enough ratings yet" in place of the number (rule R8)
     return out
 
 

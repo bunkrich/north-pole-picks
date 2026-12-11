@@ -10,6 +10,8 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   const track = (name, props) => { try { window.nppTrack?.(name, props); } catch (e) {} };
   const hm = (m) => (m ? (m >= 60 ? `${Math.floor(m / 60)}h ${m % 60 ? (m % 60) + "m" : ""}`.trim() : `${m}m`) : "");
+  // Same words as npp/layout.py: no score = "Not scored yet"; a score resting on a handful of votes = "Not enough ratings yet"
+  const scoreText = (m, bold) => (m.s == null ? "Not scored yet" : m.lo ? "Not enough ratings yet" : `Picks Score ${bold ? `<b>${m.s}</b>` : m.s}`);
 
   let SPEC, ALL, LABEL;
   const S = { gos: [], who: null, svcs: null, rent: false, rentAsked: false, start: [], pool: [], hist: [], view: "who" };
@@ -223,7 +225,7 @@
         : n > picks.length ? `<p class="mm-lede">${n - picks.length === 1 ? "One more fits, but it's" : `${n - picks.length} more fit, but they're`} from the same series as a pick above, so we show just the best one.</p>` : ""}
       <ol class="mm-picks">${picks.map((m, i) => card(m, i)).join("")}</ol>
       ${cc ? `<p class="mm-close">One more if you're flexible on <b>${esc(cc.miss.a === "*" ? "Something else" : cc.miss.opts.find((o) => o[0] === cc.miss.a)[1])}</b>:
-        <a href="/movie/${esc(cc.m.id)}/" data-track="match-close" data-movie="${esc(cc.m.id)}">${esc(cc.m.t)}${cc.m.y ? ` (${cc.m.y})` : ""}</a>, Picks Score ${cc.m.s}.</p>` : ""}
+        <a href="/movie/${esc(cc.m.id)}/" data-track="match-close" data-movie="${esc(cc.m.id)}">${esc(cc.m.t)}${cc.m.y ? ` (${cc.m.y})` : ""}</a>${cc.m.lo ? "" : `, Picks Score ${cc.m.s}`}.</p>` : ""}
       <details class="mm-why"><summary>Why these?</summary><ul>
         <li><span>Who's watching?</span> ${esc(SPEC.who.find((w) => w[0] === S.who)?.[1] || "")}</li>
         <li><span>Where?</span> ${esc(svcList().join(", "))}${S.rent ? ", rentals" : ""}</li>${answered}</ul>
@@ -251,7 +253,7 @@
       <a class="mm-cardpost" href="/movie/${esc(m.id)}/" tabindex="-1" aria-hidden="true">${poster(m, 342)}</a>
       <div class="mm-cardbody">
         <h3><a href="/movie/${esc(m.id)}/">${esc(m.t)}</a> <span class="mm-y">${m.y || ""}</span></h3>
-        <p class="mm-score">${m.s != null ? `Picks Score <b>${m.s}</b>` : "Not scored yet"}</p>
+        <p class="mm-score">${scoreText(m, true)}</p>
         ${shared ? "" : `<p class="mm-reason">${esc(reason(m))}</p>`}
         <a class="mm-watch" href="/movie/${esc(m.id)}/#watch" data-track="match-watch" data-movie="${esc(m.id)}" data-mine="${w.mine}">${esc(w.text)} ›</a>
       </div></li>`;
@@ -262,7 +264,7 @@
     return `<div class="mm-sheet-in"><div class="mm-grab" aria-hidden="true"></div>
       <h2>${S.pool.length.toLocaleString()} ${S.pool.length === 1 ? "movie" : "movies"} still in play</h2>
       <p class="mm-lede">Ranked the same way as your final picks.</p>
-      <ol class="mm-peeklist">${list.slice(0, 30).map((m) => `<li>${poster(m, 92)}<span><b>${esc(m.t)}</b> ${m.y || ""}<br><small>${m.s != null ? `Picks Score ${m.s}` : "Not scored yet"}</small></span></li>`).join("")}</ol>
+      <ol class="mm-peeklist">${list.slice(0, 30).map((m) => `<li>${poster(m, 92)}<span><b>${esc(m.t)}</b> ${m.y || ""}<br><small>${scoreText(m)}</small></span></li>`).join("")}</ol>
       ${list.length > 30 ? `<p class="mm-lede">and ${(list.length - 30).toLocaleString()} more</p>` : ""}
       <div class="mm-sheet-foot">${S.view === "q" ? `<button class="mm-go" type="button" data-act="finish">Show my matches</button>
       <button class="mm-ghost" type="button" data-act="unpeek">Keep answering</button>` : `<button class="mm-ghost" type="button" data-act="unpeek">Close</button>`}</div></div>`;

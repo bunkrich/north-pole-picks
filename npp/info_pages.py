@@ -7,6 +7,7 @@ from html import escape
 from pathlib import Path
 
 from . import leaving, lists
+from . import score as score_mod
 from .layout import ROOT, card, e, imdb_on, page
 from .movie_page import GAME_NOTE
 
@@ -55,12 +56,17 @@ while our own data still lists the movie on that service.</p>
 <h2>Confidence</h2>
 <p><b>High</b> means three or more rating sources and 5,000+ votes. <b>Medium</b> means two sources and 300+ votes.
 Everything else is <b>low</b>, so treat it as a rough guide.</p>
+<h2>Not enough ratings yet</h2>
+<p>With only a handful of votes, the formula pulls a movie toward the catalog average, so the number says more about
+the average than about the movie. Until a movie has {min_votes} TMDB votes or a critics score, its page says
+<b>Not enough ratings yet</b> instead of showing a number. The score still exists and still orders our lists.</p>
 <p class="muted">Movie data and ratings are refreshed every day in December. <a href="/about/">About North Pole Picks</a>.</p>
 </main>"""
     body = (body.replace("{audience_sources}", "IMDb ratings (from IMDb's own dataset) and TMDB ratings" if imdb_on()
                          else "TMDB ratings")
             .replace("{priors}", "2,500 for IMDb and 150 for TMDB" if imdb_on() else "150")
             .replace("{nlists}", str(len(scoring))).replace("{sources}", sources)
+            .replace("{min_votes}", str(score_mod.SHOW_MIN_VOTES))
             .replace("{checked}", e(listed.get("checked", "")))
             .replace("{leaving_url}", leaving.CREDIT_URL).replace("{leaving_name}", leaving.CREDIT_NAME))
     return page("How the Picks Score Works · North Pole Picks",

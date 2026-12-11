@@ -147,6 +147,18 @@ def _advisories(details: dict) -> list[str]:
 RELEASE_HOW = {2: "theaters", 3: "theaters", 4: "streaming", 6: "tv"}
 
 
+# A cinema date that is not the opening people mean: a premiere night, a festival, a one-night event, a limited run.
+EVENT_NOTE = re.compile(r"premiere|festival|limited|screening|one[- ]night|fathom|preview|re-?release|anniversary", re.I)
+
+
+def _wide_date(us_releases: list[dict]) -> str | None:
+    """The earliest wide US cinema date: TMDB type 3 with no event note. None when TMDB has none."""
+    days = sorted((rel.get("release_date") or "")[:10] for rel in us_releases
+                  if rel.get("type") == 3 and not EVENT_NOTE.search(rel.get("note") or ""))
+    days = [d for d in days if len(d) == 10]
+    return days[0] if days else None
+
+
 def _premiere(details: dict) -> dict | None:
     """The movie's US debut: {"date", "how", "where"}, from TMDB's US release dates.
 
@@ -154,23 +166,32 @@ def _premiere(details: dict) -> dict | None:
     date), but a Hallmark movie's real debut is its US TV premiere. "where" is TMDB's free-text note
     (usually the network, like "Hallmark Channel"), kept only for TV and streaming debuts.
     None when TMDB has no dated US release; the site falls back to release_date.
+
+    A wide cinema release wins over an earlier limited run or event (rule R6, Dec 11 2026 audit, finding F-15:
+    The Family Man showed its Dec 12 premiere night, not the Dec 22 opening). The earlier date is kept as
+    "limited". Only when nothing reached TV or digital before the wide date (so the type never changes) and the
+    wide date is the same or the next year (a wide date years later is a re-release).
     """
-    best, digital = None, None
-    for country in details.get("release_dates", {}).get("results", []):
-        if country.get("iso_3166_1") != US:
-            continue
-        for rel in country.get("release_dates", []):
-            how, day = RELEASE_HOW.get(rel.get("type")), (rel.get("release_date") or "")[:10]
-            if how == "streaming" and len(day) == 10 and (digital is None or day < digital):
-                digital = day
-            if how and len(day) == 10 and (best is None or day < best["date"]):
-                note = (rel.get("note") or "").strip()
-                best = {"date": day, "how": how, "where": clean_network(note) if how != "theaters" else None}
+    best, digital, early = None, None, None
+    us = [rel for country in details.get("release_dates", {}).get("results", [])
+          if country.get("iso_3166_1") == US for rel in country.get("release_dates", [])]
+    for rel in us:
+        how, day = RELEASE_HOW.get(rel.get("type")), (rel.get("release_date") or "")[:10]
+        if how == "streaming" and len(day) == 10 and (digital is None or day < digital):
+            digital = day
+        if how in ("tv", "streaming") and len(day) == 10 and (early is None or day < early):
+            early = day   # the first day it could be watched at home
+        if how and len(day) == 10 and (best is None or day < best["date"]):
+            note = (rel.get("note") or "").strip()
+            best = {"date": day, "how": how, "where": clean_network(note) if how != "theaters" else None}
     if best is None:   # only a disc release (type 5): straight to video, like Disney's DVD sequels
-        discs = sorted((rel.get("release_date") or "")[:10] for c in details.get("release_dates", {}).get("results", [])
-                       if c.get("iso_3166_1") == US for rel in c.get("release_dates", []) if rel.get("type") == 5)
+        discs = sorted((rel.get("release_date") or "")[:10] for rel in us if rel.get("type") == 5)
         if discs and len(discs[0]) == 10:
             best = {"date": discs[0], "how": "video", "where": None}
+    wide = _wide_date(us)
+    if (best and best["how"] == "theaters" and wide and wide > best["date"] and (early is None or early > wide)
+            and int(wide[:4]) - int(best["date"][:4]) <= 1):   # years later is a re-release, not the opening
+        best["limited"], best["date"] = best["date"], wide
     if best and best["how"] == "theaters" and digital and digital > best["date"]:
         best["digital"] = digital   # when a theatrical movie goes to rent/stream: it has left "in theaters only"
     return best
@@ -251,7 +272,8 @@ def derived_vibes(r: dict) -> list[str]:
     (python -m npp score) without another API call. Origins only ever get added here."""
     v = set(r.get("vibes", []))
     where = ((r.get("premiere") or {}).get("where") or "").lower()
-    if (r.get("premiere") or {}).get("how") in ("tv", "streaming"):
+    p = r.get("premiere") or {}
+    if (p.get("tmdb_how") or p.get("how")) in ("tv", "streaming"):   # TMDB's own type (tags.align_premiere keeps it)
         v |= {tag for key, tag in NETWORK_VIBES if key in where}
     if is_concert(r):
         v.discard("musical")

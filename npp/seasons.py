@@ -18,6 +18,8 @@ from __future__ import annotations
 
 from datetime import date, datetime, timedelta, timezone
 
+from . import score
+
 SEASON_STARTS = 7        # month the new Christmas season begins
 ARCHIVE_YEARS = 5        # past seasons kept as /new/<year>/ pages (a rolling window)
 MIN_ARCHIVE = 8          # a past season needs this many movies to get its own page
@@ -176,3 +178,9 @@ def is_new(m: dict, today: date) -> bool:
 def unscored(m: dict) -> bool:
     """No Picks Score: not enough ratings from our licensed sources. Labelled "Not scored yet" everywhere."""
     return (m.get("score") or {}).get("picks") is None
+
+
+def few_ratings(m: dict) -> bool:
+    """It has a Picks Score, but too few ratings behind it to print the number (score.enough_ratings).
+    Labelled "Not enough ratings yet" wherever the number would have been."""
+    return not unscored(m) and not score.enough_ratings(m.get("ratings"))

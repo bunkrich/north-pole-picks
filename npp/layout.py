@@ -340,6 +340,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 
 # -- pages --------------------------------------------------------------------------------------
 UNSCORED_LABEL = "Not scored yet"   # same words in site/app.js and site/match.js
+FEW_RATINGS_LABEL = "Not enough ratings yet"   # a score exists but rests on a handful of votes; same words in site/match.js
 
 
 def next_on_tv(airings: list[dict], now: datetime) -> dict[str, str]:
