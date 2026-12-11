@@ -143,4 +143,4 @@ None of these is built. Hand fixes that no rule would cover are in `proposed-cor
 
 ## Part B: outside checks
 
-See `phase3-external.md`.
+See `phase3-external.md` (findings F-22 to F-26, rules R11 to R13).
