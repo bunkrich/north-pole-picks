@@ -108,7 +108,7 @@ def premiere_sentence(m: dict, today: date) -> str:
     verb = "Premieres" if d >= today else "Premiered"
     how = {"tv": "on TV", "streaming": "on streaming", "theaters": "in theaters", "video": "on video"}.get(p.get("how"), "")
     where = f"on {p['where']}" if p.get("where") else how
-    return f"{verb} {d:%b} {d.day}, {d.year}{' ' + where if where else ''}."
+    return f"{verb} {d:%b} {d.day}, {d.year}{' ' + where if where else ''}".rstrip(".") + "."   # "on Disney Jr." has its own
 
 
 def us_relevant(m: dict) -> bool:

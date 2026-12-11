@@ -159,6 +159,17 @@ class PremiereFollowsReleaseInTheCatalog(unittest.TestCase):
         self.assertEqual(odd, [])
 
 
+class PremiereSentence(unittest.TestCase):
+    def test_a_network_name_that_ends_in_a_period_gets_one_period(self):
+        # after the Dec 11 refresh Mickey's Home Alone read "Premiered Nov 26, 2026 on Disney Jr.."
+        m = {"premiere": {"date": "2026-11-26", "how": "tv", "where": "Disney Jr."}, "year": 2026}
+        self.assertEqual(seasons.premiere_sentence(m, date(2026, 12, 11)), "Premiered Nov 26, 2026 on Disney Jr.")
+        m["premiere"]["where"] = "Hallmark Channel"
+        self.assertEqual(seasons.premiere_sentence(m, date(2026, 12, 11)), "Premiered Nov 26, 2026 on Hallmark Channel.")
+        home = {"home_premiere": {"date": "2023-11-14", "how": "tv", "where": "Nick Jr.", "country": None}}
+        self.assertEqual(site.home_premiere_sentence(home), "First aired Nov 14, 2023 on Nick Jr.")
+
+
 class WideOverLimited(unittest.TestCase):
     """R6. TMDB types: 2 limited cinema, 3 cinema, 4 digital, 5 disc, 6 TV."""
 

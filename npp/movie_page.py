@@ -220,7 +220,7 @@ def home_premiere_sentence(m: dict) -> str:
         d = date.fromisoformat(h["date"])
         when = f" {d:%b} {d.day}, {d.year}"
     verb = "First streamed" if h.get("how") == "streaming" else "First aired"
-    return f"{verb}{when} on {h['where']}" + (f" ({h['country']})" if h.get("country") else "") + "."
+    return (f"{verb}{when} on {h['where']}" + (f" ({h['country']})" if h.get("country") else "")).rstrip(".") + "."
 
 
 def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game: list | None = None,
