@@ -1,0 +1,7 @@
+# Prototype data is a snapshot of licensed catalog data: never commit it.
+data.json
+dist/
+node_modules/
+package-lock.json
+shots/
+obj/*.png

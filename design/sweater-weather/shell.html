@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>North Pole Picks sweater weather</title>
+<meta name="claude:search" content="A working design prototype for North Pole Picks, a Christmas movie guide, styled as a knitted Christmas sweater with embroidered headlines, felt cards and 3D clay toys such as a popcorn bucket, gifts and a Santa in cinema glasses. Browse and filter movie cards, open a movie page with its Picks Score and where to watch, view ranked lists, and switch between three sweater colors. Includes design notes, tokens and the full toy set.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&family=Outfit:wght@400..700&family=Grand+Hotel&display=swap">
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-skip>Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+
+  <filter id="breeze" x="-4%" y="-12%" width="108%" height="124%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.028" numOctaves="1" seed="3" result="a"/><feTurbulence type="fractalNoise" baseFrequency="0.011 0.028" numOctaves="1" seed="11" result="b"/><feComposite in="a" in2="b" operator="arithmetic" k1="0" k2="1" k3="0" k4="0" result="n"><animate attributeName="k2" dur="6s" values="1;0;1" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/><animate attributeName="k3" dur="6s" values="0;1;0" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></feComposite><feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <symbol id="pine-s" viewBox="0 0 17 20"><path d="M8.500 1l5 6H11l4 5h-3l4.500 5H.500L5 12H2l4-5H3.500zM7 17h3v3H7z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5.500 9.500V20h13V9.500M10 20v-6h4v6"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h6.500v9H4zM13.500 4H20v6h-6.500zM13.500 13H20v7h-6.500zM4 16h6.500v4H4z"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.500L6 21z"/></symbol>
+  <symbol id="i-new" viewBox="0 0 24 24"><path d="M12 3l2.200 5.600L20 9.300l-4.400 3.900L17 19l-5-3-5 3 1.400-5.800L4 9.300l5.800-.700z"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><path d="M3 7h18v12H3zM8 3l4 4 4-4"/></symbol>
+  <symbol id="i-game" viewBox="0 0 24 24"><path d="M6 8h12l-1.500 12h-9zM9 8V5h6v3M9.500 12.500h5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.500A8 8 0 0 1 9.500 4 8 8 0 1 0 20 14.500z"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-sweater" viewBox="0 0 24 24"><path d="M8.500 3.500L3 6l-1.500 9 3.500.500V20.500h14V15.500l3.500-.500L21 6l-5.500-2.500c-.500 2-2 3-3.500 3s-3-1-3.500-3z"/><path d="M9 12l3 2.500 3-2.500"/></symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="North Pole Picks, home">
+      <i class="o3 o-ornament" aria-hidden="true"></i>
+      <span>North Pole <b>Picks</b></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#browse" data-nav="browse"><svg aria-hidden="true"><use href="#i-grid"/></svg>Browse</a>
+      <a href="#lists" data-nav="lists"><svg aria-hidden="true"><use href="#i-list"/></svg>Lists</a>
+      <a href="#new" data-nav="new"><svg aria-hidden="true"><use href="#i-new"/></svg>New</a>
+      <a href="#on-tv" data-nav="on-tv"><svg aria-hidden="true"><use href="#i-tv"/></svg>On TV now</a>
+      <a href="#games" data-nav="games"><svg aria-hidden="true"><use href="#i-game"/></svg>Games</a>
+    </nav>
+    <a class="icon-btn" href="#browse" data-focus-search aria-label="Search movies"><svg aria-hidden="true"><use href="#i-search"/></svg></a>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Change sweater color"><svg aria-hidden="true"><use href="#i-sweater"/></svg></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot knit">
+  <div class="wrap">
+    <p>North Pole Picks is a free guide to Christmas movies. No cookies, no ads.</p>
+    <p class="links"><a href="#browse">Every movie</a><a href="#lists">Lists</a><a href="#how-we-score">How we score</a><a href="#wrapped">Wrapped preview</a><a href="#about">About</a><a href="#about">Contact</a><a href="#about">Privacy</a></p>
+    <p class="links"><a href="#notes">Design notes</a><a href="#system">Tokens and toy box</a></p>
+    <p class="small">Movie data and images from <a href="https://www.themoviedb.org" rel="noopener">TMDB</a>. Streaming availability from <a href="https://www.justwatch.com" rel="noopener">JustWatch</a>. Critics scores via <a href="https://www.wikidata.org" rel="noopener">Wikidata</a>. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+    <p class="small">Prototype only. It shows a snapshot of 90 movies taken from northpolepicks.com on Dec 11, 2026, so scores and streaming may be out of date. Where the viewer blocks outside images, knit title plates stand in for TMDB poster art. The 3D toys were modeled and rendered for this prototype.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Main, mobile">
+  <a href="#home" data-nav="home"><svg aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></a>
+  <a href="#browse" data-nav="browse"><svg aria-hidden="true"><use href="#i-grid"/></svg><span>Browse</span></a>
+  <a href="#lists" data-nav="lists"><svg aria-hidden="true"><use href="#i-list"/></svg><span>Lists</span></a>
+  <a href="#new" data-nav="new"><svg aria-hidden="true"><use href="#i-new"/></svg><span>New</span></a>
+  <a href="#on-tv" data-nav="on-tv"><svg aria-hidden="true"><use href="#i-tv"/></svg><span>On TV</span></a>
+</nav>
+
+<dialog class="unwrap" id="unwrap" aria-labelledby="unwrap-h">
+  <div class="box">
+    <button class="icon-btn x" type="button" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h2 id="unwrap-h">A pick, wrapped for you</h2>
+    <div class="giftwrap"><i class="o3 o-giftRed" aria-hidden="true"></i><div class="inside" id="unwrap-inside"></div></div>
+    <div class="pre"><button class="btn red" type="button" data-tear>Tear it open</button><p class="small">One random Top pick you can stream.</p></div>
+    <div class="reveal" id="unwrap-reveal"></div>
+  </div>
+</dialog>
+
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+/*JS*/
+</script>
+</body>
+</html>
