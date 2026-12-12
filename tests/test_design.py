@@ -124,12 +124,29 @@ class FullBleedTest(unittest.TestCase):
         self.assertNotRegex(CSS.split("/* header: a frosted pill")[1].split("/* knit panels")[0], r"\.top\{[^}]*sticky")
         on = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap t-tv"><h1>X</h1></section></main>')
         off = layout.page("t", "d", "/x/", '<main class="wrap prose"><h1>X</h1></main>')
-        self.assertIn('<html lang="en" class="overhero" style="background-color:#B3122B">', on)
+        self.assertIn('<html lang="en" class="overhero" style="--tint:#B3122B;background-color:#B3122B">', on)
         self.assertIn('<meta name="theme-color" content="#B3122B">', on)   # the iPhone status bar wears the knit too
         self.assertIn('<html lang="en">', off)
         self.assertIn('<meta name="theme-color" content="#0F4A30">', off)
         thanks = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap h-thanksgiving"><h1>X</h1></section></main>')
         self.assertIn('content="#8A4B1E"', thanks)
+
+    def test_safari_26_bars_take_the_knit_from_the_body_colour(self):
+        # Safari 26 on iOS ignores theme-color and tints its bars from the body's background colour (Brent, Dec 12,
+        # 2026: the red still stopped short of the top on his iPhone). The felt is an image so that colour stays free.
+        body = re.search(r"\nbody\{min-height[^}]*\}", CSS).group(0)
+        self.assertIn("background-color:var(--tint,var(--ground))", body)
+        self.assertIn("linear-gradient(var(--ground),var(--ground))", body)
+        ui = (ROOT / "site" / "ui.js").read_text()
+        self.assertIn("body.style.backgroundColor", ui)     # follows the scroll: knit at the top, footer at the bottom
+        self.assertIn('"--ground-2"', ui)
+
+    def test_knit_panels_end_in_a_yarn_fringe(self):
+        hero = re.search(r"\n\.hero\{-webkit-mask:[^}]*\}", CSS).group(0)
+        self.assertIn("var(--fringe-m)", hero)
+        self.assertIn("mask:linear-gradient", hero.replace("-webkit-mask", ""))
+        self.assertIn("var(--fringe) left bottom/", CSS)
+        self.assertRegex(CSS, r"\.hero\{position:relative[^}]*border-bottom:(\d+)px solid transparent")
 
     def test_menu_has_line_icons_and_folds_only_with_javascript(self):
         menu = layout.nav("/")

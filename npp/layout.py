@@ -292,8 +292,10 @@ def emoji_safe_headings(body: str) -> str:
 
 
 _OPENS_ON_HERO = re.compile(r'\s*<main[^>]*>\s*<section class="hero')
-# The knit colour a page opens on. It is also the phone's status-bar colour (theme-color) and the colour above the page
-# when it is pulled down, so the sweater reaches the very top of an iPhone (Brent, Dec 12, 2026).
+# The knit colour a page opens on. It is also the phone's status-bar colour and the colour above the page when it is
+# pulled down, so the sweater reaches the very top of an iPhone (Brent, Dec 12, 2026). Safari 26 on iOS ignores
+# theme-color and tints its bars from the body's background colour, so the page carries the colour as --tint for the
+# body too; ui.js then follows the scroll (the knit at the top, the footer's knit at the bottom).
 KNIT_RED, FELT_GREEN = "#B3122B", "#0F4A30"
 _HERO_YARN = {"h-thanksgiving": "#8A4B1E", "h-hanukkah": "#1F3157"}
 
@@ -325,7 +327,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
     ld = "".join(f'<script type="application/ld+json">{ld_json(x)}</script>' for x in lds)
     # A page that opens on a knit panel runs it to the top of the screen, under the header and the iPhone's status bar
     knit = top_color(body)
-    over = f' class="overhero" style="background-color:{knit}"' if knit else ""
+    over = f' class="overhero" style="--tint:{knit};background-color:{knit}"' if knit else ""
     return f"""<!doctype html>
 <html lang="en"{over}>
 <head>
