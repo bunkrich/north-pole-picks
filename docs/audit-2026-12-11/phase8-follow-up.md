@@ -294,12 +294,54 @@ request (`claude/tag-audit-round2`, `fix/refresh-keeps-facts`).
 Nothing was deleted, rewritten or pushed for this. It needs Brent's go on the day, because a force-push to
 `main` cannot be undone, and the request to GitHub Support has to come from the repo owner.
 
+## Brent's answers in the evening (Dec 11, question deck)
+
+Brent answered a deck of questions in the Brent HQ review chat on Dec 11. Each answer and what it did:
+
+| Question | Brent's answer | Result |
+|---|---|---|
+| Add the missing 2026 premieres? | "Yes, add all 5 now" | Already done this morning: only three were missing (section 1). Nothing new to add |
+| The nine corrections marked `needs Brent` | "Apply all of Claude's recommendations" | See the table below |
+| Do Hallmark Hall of Fame movies on CBS, ABC or NBC count as `hallmark`? | "Yes, HHOF counts" | No change: they already carry the tag, and the tag's written definition (docs/TAG-AUDIT-PROMPT.md) already says so. Round 3's question 1 is closed |
+| Per-movie deep check, files 03 to 17 | "Pause it (recommended)" | Paused. The pilot and files 01 and 02 stay as they are |
+| The small follow-up PR (doubled period, cost rows) | "Yes, open and merge it" | Already merged as PR 43 |
+| Alert when a refresh never starts, and a six-month cap on R6 | "Yes to both" | Both built in this PR (below) |
+
+**Claude's recommendations, now applied.** Each source was opened again on Dec 11 before applying.
+
+| Id | Movie | Recommendation | Done |
+|---|---|---|---|
+| C-032 | One Starry Christmas (2014) | TV-G in place of G: it is a TV movie, and Rotten Tomatoes gives TV-G | Pinned in `facts` |
+| C-077 | All I Want for Christmas (2013) | TV-14 in place of PG (Rotten Tomatoes) | Pinned in `facts` |
+| C-078 | Christmas with the Andersons (2016) | TV-PG in place of PG (Rotten Tomatoes) | Pinned in `facts` |
+| C-098 | 31 Minutes: One Hot Christmas, Making Of | Exclude: a making-of featurette, not a movie | Excluded, with its reason |
+| C-018, C-028, C-053 | Silent Night, Lonely Night; Thank God: Christmas at Keller Ranch; Tony, Shelly and the Magic Light | Keep: each is set at Christmas, and an empty "marginal" tier is not worth a rule yet | No change |
+| C-080, C-081 | Season of Love (2019) | Hold: a one-week limited run on Wikipedia's word alone would add the Theaters filter | No change |
+| C-046 | Bratz Babyz Save Christmas | Leave: two Wikipedia pages still disagree | No change |
+
+The dataset was updated offline with `python -m npp score` (it re-applies `curation.json`, no network). It changed
+exactly four movies: the three ratings and the making-of, now unpublished. That file went to the private repo and
+the lock pins it, so the site shows the change as soon as this PR merges, not at the next refresh.
+
+**R6's six-month cap.** A wide cinema date now replaces an earlier limited run only if it comes at most 183 days
+later (`catalog.WIDE_GAP_DAYS`). The old guard was "the same or the next year", which let the unpublished 1966 film
+move 417 days. It's a Wonderful Life (18 days) and every published case from the Dec 11 refresh (median 14 days)
+are well inside it.
+
+**The alert for a refresh that does not start (F-14).** Two layers:
+1. Independent of GitHub, already in place: the Refresh data workflow pings Healthchecks after every run, and the
+   "North Pole Picks: morning refresh" check (1 day, 3 hours' grace) posts to #health when no ping arrives. That
+   fires even if GitHub runs nothing at all.
+2. New here: when the backup trigger (`tools/refresh_nudge.py`) has to start the refresh itself, or cannot check,
+   the airings workflow posts a "Refresh backup" card to #alerts (and #run-logs) saying how many hours it has been.
+   When the refresh started on its own, it stays quiet.
+
 ## Still open
 
 | What | Who |
 |---|---|
 | Letters From Christmas Past: still waiting for a TMDB entry (airs Dec 13) | The refresh, each run |
 | Licensed files in git history: decided ("remove it"), needs a day and Brent's go (plan above) | Brent, then one session |
-| R14 (evidence above), a six-month cap on R6's gap, and the alert for a refresh that does not start | Brent, then build |
-| Nine corrections marked `needs Brent` (ratings on three TV movies, four inclusion calls, Season of Love) and one conflict | Brent |
+| R14 (evidence above) | Brent |
+| One conflict: C-046 Bratz Babyz Save Christmas (two Wikipedia dates) | Waits for a better source |
 | Coverage rules R11 and R12 | After Christmas |

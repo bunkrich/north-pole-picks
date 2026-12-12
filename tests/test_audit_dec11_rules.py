@@ -199,6 +199,14 @@ class WideOverLimited(unittest.TestCase):
         p = catalog._premiere(us((3, "2019-11-22"), (3, "2024-12-01", "re-release")))
         self.assertEqual(p, {"date": "2019-11-22", "how": "theaters", "where": None})
 
+    def test_a_wide_date_more_than_six_months_later_is_a_re_release_even_the_next_year(self):
+        # The Dec 11 refresh moved an unpublished 1966 film 417 days; Brent approved the cap Dec 11.
+        p = catalog._premiere(us((2, "1966-11-01"), (3, "1967-12-22")))
+        self.assertEqual(p["date"], "1966-11-01")
+        self.assertNotIn("limited", p)
+        p = catalog._premiere(us((2, "2019-11-01"), (3, "2020-04-30")))   # 181 days: still the opening
+        self.assertEqual((p["date"], p["limited"]), ("2020-04-30", "2019-11-01"))
+
     def test_tv_and_disc_premieres_are_untouched(self):
         p = catalog._premiere(us((6, "2019-11-01", "Hallmark Channel"), (3, "2019-11-22")))
         self.assertEqual(p, {"date": "2019-11-01", "how": "tv", "where": "Hallmark Channel"})
@@ -447,6 +455,34 @@ class RefreshNudge(unittest.TestCase):
         self.assertIn("actions: write", wf)
         self.assertIn("python tools/refresh_nudge.py", wf)
         self.assertIn("workflow_dispatch", (ROOT / ".github" / "workflows" / "refresh.yml").read_text())
+
+    def run_main(self, api, argv_extra=()):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "nudge.jsonl"
+            with mock.patch.dict("os.environ", {"GITHUB_REPOSITORY": "o/r", "GITHUB_TOKEN": "t"}), \
+                    mock.patch.object(refresh_nudge, "api", side_effect=api):
+                self.assertEqual(refresh_nudge.main(["--out", str(out), *argv_extra]), 0)
+            return json.loads(out.read_text().strip().splitlines()[-1])
+
+    def test_it_reports_for_brent_when_the_refresh_did_not_start_on_its_own(self):
+        # F-14, Brent approved Dec 11: the alert for a refresh that does not start.
+        line = self.run_main(lambda m, p, t, b=None: {"workflow_runs": []} if m == "GET" else {})
+        self.assertEqual((line["action"], line["status"], line["needs_brent"]), ("started", "partial", True))
+        line = self.run_main(mock.Mock(side_effect=OSError("network down")))
+        self.assertEqual((line["action"], line["status"], line["needs_brent"]), ("failed", "failed", True))
+
+    def test_it_stays_quiet_when_the_refresh_started_on_its_own(self):
+        recent = datetime.now(timezone.utc) - timedelta(hours=2)
+        run = {"created_at": recent.strftime("%Y-%m-%dT%H:%M:%SZ"), "status": "completed", "conclusion": "success"}
+        line = self.run_main(lambda m, p, t, b=None: {"workflow_runs": [run]})
+        self.assertEqual((line["action"], line["status"], line["needs_brent"]), ("not_needed", "ok", False))
+
+    def test_the_airings_workflow_posts_the_alert(self):
+        wf = (ROOT / ".github" / "workflows" / "airings.yml").read_text()
+        self.assertIn('refresh_nudge.py --out "$RUNNER_TEMP/nudge.jsonl"', wf)
+        self.assertIn('--job "Refresh backup"', wf)
+        self.assertIn("--attention-if needs_brent", wf)
 
 
 if __name__ == "__main__":

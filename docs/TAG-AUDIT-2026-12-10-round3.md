@@ -37,6 +37,7 @@ Hit rate (applied ÷ proposed): Claude 81%, ChatGPT 68%, Gemini 50%. Round 2 (ol
 
 1. **Hallmark Hall of Fame on broadcast TV**: A Season for Miracles (CBS), Christmas in Conway (ABC), November
    Christmas (CBS) carry the Hallmark tag. Gemini added it on purpose on Dec 7 (PR 68). Keep, or Hallmark channels only?
+   **Answered Dec 11 (Brent): "Yes, HHOF counts." Keep the tag; no change.**
 2. **Dukes and nobility as Royal romance**: A Merry Scottish Christmas, A Royal Date for Christmas.
 3. **One Black lead with a white co-lead**: Northpole (Tessa Thompson), Wrapped Up in Christmas (Tatyana Ali),
    Christmas Unwrapped (Amber Stevens West). Today the tag needs the lead or both leads of a two-hander.
