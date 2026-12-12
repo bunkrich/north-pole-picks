@@ -291,7 +291,19 @@ def emoji_safe_headings(body: str) -> str:
     return _HEADING.sub(lambda h: h.group(1) + _HEADING_TEXT.sub(wrap, h.group(2)) + h.group(3), body)
 
 
-_OPENS_ON_HERO = re.compile(r'\s*<main[^>]*>\s*(?:<section class="hero|<div class="backdrop)')
+_OPENS_ON_HERO = re.compile(r'\s*<main[^>]*>\s*<section class="hero')
+# The knit colour a page opens on. It is also the phone's status-bar colour (theme-color) and the colour above the page
+# when it is pulled down, so the sweater reaches the very top of an iPhone (Brent, Dec 12, 2026).
+KNIT_RED, FELT_GREEN = "#B3122B", "#0F4A30"
+_HERO_YARN = {"h-thanksgiving": "#8A4B1E", "h-hanukkah": "#1F3157"}
+
+
+def top_color(body: str) -> str | None:
+    """The opening knit panel's colour, or None for a page that opens on the green felt."""
+    if not (m := _OPENS_ON_HERO.match(body)):
+        return None
+    tag = body[m.start(): body.index(">", m.end())]
+    return next((c for k, c in _HERO_YARN.items() if k in tag), KNIT_RED)
 
 
 def ld_json(data: dict) -> str:
@@ -311,10 +323,11 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
     og += '<meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="North Pole Picks">'
     lds = jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else []
     ld = "".join(f'<script type="application/ld+json">{ld_json(x)}</script>' for x in lds)
-    # A page that opens on a knit panel (or a movie's backdrop) runs it to the top of the screen, under the header
-    over = ' class="overhero"' if _OPENS_ON_HERO.match(body) else ""
+    # A page that opens on a knit panel runs it to the top of the screen, under the header and the iPhone's status bar
+    knit = top_color(body)
+    over = f' class="overhero" style="background-color:{knit}"' if knit else ""
     return f"""<!doctype html>
-<html lang="en">
+<html lang="en"{over}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -323,7 +336,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 {'<meta name="robots" content="noindex">' if noindex else f'<link rel="canonical" href="{BASE_URL}{path}">'}
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{BASE_URL}{path}"><meta property="og:type" content="{og_type}">{og}
-<meta name="theme-color" content="#0F4A30">
+<meta name="theme-color" content="{knit or FELT_GREEN}">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -333,7 +346,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <link rel="stylesheet" href="{asset("style.css")}">{head}
 {ld}
 </head>
-<body{over}>
+<body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="/">North Pole <b>Picks</b></a>

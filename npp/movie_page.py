@@ -302,7 +302,10 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     where = f"Stream it on {', '.join(x['name'] for x in sv[:3])}." if sv else ""
     rated = (f"{card_rating(m)}." if card_rating(m) else "") + (" A North Pole Picks top pick." if m.get("top_pick") else "")
     desc = clip(f"{with_year(m)}: " + " ".join(x for x in (rated, where, m["overview"]) if x))
+    # The top of the page is a knit panel like every other page's: the backdrop still fades into the red knit,
+    # and the poster, title, score and buttons sit on the sweater (Brent, Dec 12, 2026)
     body = f"""<main class="movie">
+<section class="hero mvhero">
 <div class="backdrop"{backdrop}></div>
 <article class="wrap mv">
   <div class="mv-art">{poster(m["poster"], m["title"], "hero", m.get("year"), m["id"])}</div>
@@ -323,6 +326,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     <div class="tags">{tags}</div>
   </div>
 </article>
+</section>
 <section class="wrap two">
   <div id="watch"><h2>Where to watch {e(m["title"])}</h2>{watch}</div>
   <div class="picks-col">{shelf_line}{scorebox}{only}{note}</div>
