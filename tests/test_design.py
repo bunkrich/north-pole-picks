@@ -83,3 +83,9 @@ class CreditsTest(unittest.TestCase):
         svg = (ROOT / "site" / logo.group(1).lstrip("/")).read_text()
         self.assertIn("<svg", svg)
         self.assertNotIn("<script", svg)
+
+    def test_skip_link_shows_above_the_header_and_filter_sheet(self):
+        # Tabbing in first lands on "Skip to content"; it was drawn under the sticky header (z-index 30).
+        skip = int(re.search(r"\.skip\{[^}]*z-index:(\d+)", CSS).group(1))
+        others = [int(z) for z in re.findall(r"z-index:(\d+)", CSS)]
+        self.assertEqual(skip, max(others))

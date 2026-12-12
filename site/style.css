@@ -45,7 +45,7 @@ img{display:block;max-width:100%}
 .muted{color:var(--mut);font-size:14px}
 :focus-visible{outline:2px solid var(--red);outline-offset:2px}
 [hidden]{display:none!important}
-.skip{position:fixed;top:8px;left:16px;z-index:10;padding:10px 16px;background:var(--ink);color:var(--bg);transform:translateY(-150%)}
+.skip{position:fixed;top:8px;left:16px;z-index:100;padding:10px 16px;background:var(--ink);color:var(--bg);transform:translateY(-150%)}
 .skip:focus{transform:none}
 
 /* header / footer */
