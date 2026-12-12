@@ -153,6 +153,10 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(SRC, out)
+    # CSS and JS are cached for a year (netlify.toml), so every page must ask for the hashed URL. The hand-written
+    # /me page is the one static page that links the stylesheet, so it gets the hash here.
+    me = out / "me" / "index.html"
+    me.write_text(me.read_text().replace('href="/style.css"', f'href="{asset("style.css")}"'))
     (out / "index.html").write_text(index_page(movies, updated, today))
     (out / "new").mkdir(exist_ok=True)
     moves = changes.recent(changes.load(ROOT / "data" / "changes.json"), today)

@@ -31,7 +31,7 @@ IMG = "https://image.tmdb.org/t/p"
 
 
 def asset(name: str) -> str:
-    """/app.js?v=<content hash>: CSS and JS are cached for a day, so every change gets a new URL."""
+    """/app.js?v=<content hash>: CSS and JS are cached for a year (immutable), so every change gets a new URL."""
     return f"/{name}?v={hashlib.sha256((SRC / name).read_bytes()).hexdigest()[:10]}"
 
 # Categories (npp/tags.py derives them). Three rows of filters on the home page, in this order; the first row's
@@ -329,6 +329,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://image.tmdb.org">
 <link rel="preload" href="/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{asset("style.css")}">{head}
 {ld}
 </head>
