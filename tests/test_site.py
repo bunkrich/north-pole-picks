@@ -27,6 +27,9 @@ class SiteBuild(unittest.TestCase):
             self.assertIn("NPP_ANALYTICS", index)
             for f in ("about/index.html", "404.html", "sitemap.xml", "style.css", "app.js", "robots.txt", "track.js", "me/index.html"):
                 self.assertTrue((out / f).exists(), f)
+            # netlify.toml caches CSS/JS for a year, so no page may link one without its ?v=<hash>.
+            for p in out.rglob("*.html"):
+                self.assertNotRegex(p.read_text(), r'(?:href|src)="/[^"?]+\.(?:css|js)"', str(p.relative_to(out)))
 
     def test_featured_limit(self):
         rs = [{"tmdb_id": i, "ratings": {"tmdb": {"value": 7, "votes": i}}} for i in range(10)]

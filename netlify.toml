@@ -23,12 +23,14 @@
   [headers.values]
     Content-Type = "application/manifest+json"
 
+# Every page links CSS and JS by content hash (layout.asset: /style.css?v=<hash>), so a changed file always gets a
+# new URL and the old one can be cached for a year. tests/test_site.py fails if a page links an unhashed one.
 [[headers]]
   for = "/*.css"
   [headers.values]
-    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
+    Cache-Control = "public, max-age=31536000, immutable"
 
 [[headers]]
   for = "/*.js"
   [headers.values]
-    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
+    Cache-Control = "public, max-age=31536000, immutable"
