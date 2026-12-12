@@ -313,6 +313,37 @@ def ld_json(data: dict) -> str:
     return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
 
 
+# A knit panel's toy (the t-<name> class on a hero) is a real picture, not part of the panel's background, so it can cast a
+# shadow and pop in when the page opens (Brent, Dec 12, 2026: "add shadow and animate more"; style.css .htoy). Its size
+# comes from the file, so nothing jumps while it loads, and --toy-r (height / width) lets the title make room for it.
+_HERO_TOY = re.compile(r'<section class="(hero wrap[^"]*?\bt-([A-Za-z]+)\b[^"]*)"([^>]*)>')
+
+
+def _webp_size(path: Path) -> tuple[int, int] | None:
+    b = path.read_bytes()[:30]
+    kind = b[12:16]
+    if kind == b"VP8X":
+        return 1 + int.from_bytes(b[24:27], "little"), 1 + int.from_bytes(b[27:30], "little")
+    if kind == b"VP8 ":
+        return int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF
+    if kind == b"VP8L":
+        bits = int.from_bytes(b[21:25], "little")
+        return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1
+    return None
+
+
+def hero_toys(body: str) -> str:
+    def put(m: re.Match) -> str:
+        f = SRC / "toys" / f"{m.group(2)}.webp"
+        size = _webp_size(f) if f.is_file() else None
+        if not size or "style=" in m.group(3):
+            return m.group(0)
+        w, h = size
+        return (f'<section class="{m.group(1)}"{m.group(3)} style="--toy-r:{h / w:.3f}">'
+                f'<img class="htoy" src="/toys/{m.group(2)}.webp" width="{w}" height="{h}" alt="" decoding="async">')
+    return _HERO_TOY.sub(put, body)
+
+
 def page(title: str, desc: str, path: str, body: str, *, image: str | None = None, jsonld: dict | list | None = None,
          scripts: str = "", noindex: bool = False, og_type: str = "website", head: str = "") -> str:
     # Pages without their own image (home, about, 404) use the site card from tools/share_image.py.
@@ -323,6 +354,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
               f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="North Pole Picks: '
               f'every Christmas movie and where to watch it.">')
     og += '<meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="North Pole Picks">'
+    body = hero_toys(body)
     lds = jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else []
     ld = "".join(f'<script type="application/ld+json">{ld_json(x)}</script>' for x in lds)
     # A page that opens on a knit panel runs it to the top of the screen, under the header and the iPhone's status bar

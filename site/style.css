@@ -491,8 +491,7 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 
 /* knit panels: every page opens on one, edge to edge (Brent, Dec 12), with a ribbed hem and slow folds of light */
 .hero{position:relative;isolation:isolate;margin-top:0;padding:24px 20px 56px;border-radius:0;color:var(--cream);
-  background:var(--toy-img,none) right var(--toy-x,var(--gxv)) top var(--toy-y,14px)/var(--toy-w,74px) auto no-repeat,
-    var(--rib) left bottom/100% 30px no-repeat,linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,.08) 30%,rgba(0,0,0,.2)) left bottom/100% 30px no-repeat,
+  background:var(--rib) left bottom/100% 30px no-repeat,linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,.08) 30%,rgba(0,0,0,.2)) left bottom/100% 30px no-repeat,
     var(--knit),linear-gradient(180deg,rgba(255,255,255,.06),rgba(0,0,0,.1)),var(--k,var(--knit-red));background-color:var(--k,var(--knit-red));
   border-bottom:24px solid transparent;background-clip:padding-box;
   box-shadow:inset 0 2px 0 rgba(255,255,255,.14)}
@@ -505,6 +504,8 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 .hero::after{content:"";position:absolute;left:0;right:0;top:100%;height:24px;pointer-events:none;
   background:var(--fringe) left top/72px 24px repeat-x,var(--knit),var(--k,var(--knit-red));
   -webkit-mask:var(--fringe-m) left top/72px 24px repeat-x;mask:var(--fringe-m) left top/72px 24px repeat-x}
+/* the page's toy (layout.hero_toys): stands on the knit with a soft shadow, pops in when the page opens (motion block) */
+.htoy{position:absolute;z-index:1;right:var(--toy-x,var(--gxv));top:var(--toy-y,14px);translate:0 var(--toy-shift,0);width:var(--toy-w,74px);height:auto;max-height:calc(var(--toy-w,74px) * 1.45);object-fit:contain;object-position:50% 0;transform-origin:50% 85%;filter:drop-shadow(0 10px 8px rgba(0,0,0,.36)) drop-shadow(0 2px 2px rgba(0,0,0,.22));-webkit-user-select:none;user-select:none}
 .hero h1{font-size:clamp(32px,7.4vw,62px);font-weight:700;line-height:1;padding-right:calc(var(--toy-w,74px) + 6px)}
 .hero:not([class*=" t-"]) h1,.hero.home h1{padding-right:0}
 .hero p{color:var(--cream);max-width:64ch}
@@ -527,7 +528,7 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 }
 @media(min-width:900px){
   .hero{padding-block:34px 70px;--toy-w:150px;--toy-x:calc(var(--gxv) + 20px)}
-  .hero,.overhero main>.hero:first-child{--toy-y:50%}
+  .hero,.overhero main>.hero:first-child{--toy-y:50%;--toy-shift:-50%}
   .overhero main>.hero:first-child{padding-top:calc(env(safe-area-inset-top) + 112px);--toy-y:calc(50% + 40px)}
   .hero h1{padding-right:calc(var(--toy-w) + 40px)}
   .hero p{max-width:min(64ch,100% - 200px)}
@@ -776,6 +777,7 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 .hero-acts .cta{margin-top:0}
 .snow{position:absolute;z-index:2;inset:0;overflow:hidden;pointer-events:none}
 .snow i{position:absolute;top:-14px;width:8px;height:8px;border-radius:50%;background:#fff;opacity:0}
+@keyframes toypop{0%{opacity:0;transform:translateY(-22px) scale(.55) rotate(-16deg)}14%{opacity:1;transform:translateY(0) scale(1.1) rotate(7deg)}26%{transform:scale(.95) rotate(-5deg)}38%{transform:scale(1.03) rotate(3deg)}50%{transform:none}66%{transform:translateY(-8px) rotate(-3deg)}82%{transform:translateY(0) rotate(2deg)}to{transform:none}}
 @keyframes fall{0%{opacity:0}12%{opacity:.92}70%{opacity:.92}to{opacity:0;transform:translate3d(var(--dx,20px),min(560px,72vh),0)}}
 
 /* motion: the knit moves for about 5 seconds when a page opens, then rests (WCAG 2.2.2: motion that runs longer than
@@ -786,12 +788,13 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 @media(prefers-reduced-motion:no-preference){
   .hero::before{animation:folds 5s ease-in-out both}
   .hero-stage .o3{animation:float 4.6s ease-in-out}
+  .htoy{animation:toypop 4.6s cubic-bezier(.3,.7,.4,1) both}
   .hero-stage .hs-santa{animation-duration:5s}.hero-stage .hs-star,.hero-stage .hs-cane{animation-duration:4.4s;animation-delay:.3s}
   .hang{animation:swing 4.8s ease-in-out both}
   .ontv .hero .fiband{animation:sway 5s ease-in-out}
   .home .fiband{filter:url(#breeze)}
   .snow i{animation:fall ease-in both}
-  html.motion .hero:not(.play)::before,html.motion .hero:not(.play) .hero-stage .o3,html.motion .hero:not(.play) .hang,html.motion .hero:not(.play) .fiband{animation-name:none}
+  html.motion .hero:not(.play)::before,html.motion .hero:not(.play) .hero-stage .o3,html.motion .hero:not(.play) .hang,html.motion .hero:not(.play) .fiband,html.motion .hero:not(.play) .htoy{animation-name:none}
 }
 @media(prefers-reduced-motion:reduce){
   .art,.btn,.cta,.pill,.tag,.tile,.tile .o3,.prow li a{transition:none}
@@ -803,7 +806,7 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 @media(max-width:600px){
   .hero{padding-block:16px 44px;--toy-w:60px;--toy-y:16px}
   .overhero main>.hero:first-child{padding-top:calc(env(safe-area-inset-top) + 84px);--toy-y:calc(env(safe-area-inset-top) + 84px)}
-  .hero[class*=" t-"]:not(.home) h1{min-height:76px}   /* the text starts below the toy, never under it */
+  .hero[class*=" t-"]:not(.home) h1{min-height:calc(var(--toy-w) * min(var(--toy-r,1.25),1.45) + 2px)}   /* the text starts below the toy, never under it */
   .hero h1{font-size:clamp(28px,8.2vw,36px)}
   .hero p{font-size:14.5px;line-height:1.45;margin-top:8px}
   .ontv .tz{margin-top:12px}.ontv .tz-note{font-size:13px}

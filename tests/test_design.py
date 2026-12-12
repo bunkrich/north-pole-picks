@@ -107,7 +107,21 @@ class MotionAndPhoneTest(unittest.TestCase):
     def test_phone_hero_is_compact(self):
         phone = CSS[CSS.rindex("@media(max-width:600px)"):]
         self.assertIn(".hero-stage{height:142px", phone)
-        self.assertIn("min-height:76px", phone)     # text never runs under a page's toy
+        self.assertIn("min-height:calc(var(--toy-w) * min(var(--toy-r,1.25),1.45) + 2px)", phone)   # text clears the toy
+
+    def test_hero_toys_are_pictures_with_a_shadow_that_pop_in(self):
+        # Brent, Dec 12, 2026 ("this guy looks off … add shadow and animate more"): the toy is a real picture, not part
+        # of the knit's background, so it casts a shadow and moves; its size comes from the file.
+        html = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap t-santa"><h1>X</h1></section></main>')
+        self.assertIn('<section class="hero wrap t-santa" style="--toy-r:1.453"><img class="htoy" src="/toys/santa.webp" '
+                      'width="415" height="603" alt=""', html)
+        self.assertNotIn("toy-img", re.search(r"\n\.hero\{position:relative[^}]*\}", CSS).group(0))
+        self.assertRegex(CSS, r"\n\.htoy\{[^}]*filter:drop-shadow\(")
+        motion = re.search(r"@media\(prefers-reduced-motion:no-preference\)\{(.*?)\n\}", CSS, re.S).group(1)
+        self.assertIn(".htoy{animation:toypop 4.6s", motion)
+        self.assertIn("html.motion .hero:not(.play) .htoy{animation-name:none}", motion)   # replays with the knit
+        plain = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap"><h1>X</h1></section></main>')
+        self.assertNotIn("htoy", plain)
 
 
 class BubbleRuleTest(unittest.TestCase):
