@@ -124,6 +124,30 @@ class MotionAndPhoneTest(unittest.TestCase):
         self.assertNotIn("htoy", plain)
 
 
+class UnwrapAndTrimTest(unittest.TestCase):
+    """Brent, Dec 12, 2026: the page unwraps like a present when a visit starts, and the purple band gets a trim."""
+
+    def test_first_page_of_a_visit_unwraps_once_and_never_blocks(self):
+        html = layout.page("t", "d", "/x/", "<main></main>")
+        self.assertIn('<div class="giftwrap" aria-hidden="true" hidden>', html)    # no JavaScript: never shown
+        script = re.search(r'</div><script>(try\{if\(!sessionStorage.*?)</script>', html).group(1)
+        self.assertIn('prefers-reduced-motion: reduce', script)
+        self.assertIn('sessionStorage.setItem("npp:opened"', script)               # once per visit, no cookie
+        self.assertIn("setTimeout(", script)                                         # it removes itself
+        self.assertNotIn("localStorage", script)
+        self.assertNotIn("document.cookie", script)
+        wrap = re.search(r"html\.unwrap \.giftwrap\{[^}]*\}", CSS).group(0)
+        self.assertIn("pointer-events:none", wrap)                                  # the page is usable at once
+        ends = [float(d) + float(s) for d, s in re.findall(r"html\.unwrap \.gw-[\w-]+\{animation:gw-[\w-]+ ([\d.]+)s ([\d.]+)s", CSS)]
+        self.assertTrue(ends and max(ends) <= 2.0, ends)
+        from npp import info_pages
+        self.assertIn("gift-wrap opening", info_pages.privacy_page())
+
+    def test_velvet_band_has_a_ric_rac_trim(self):
+        self.assertRegex(CSS, r"\.newstrip::before,\.newstrip::after\{[^}]*var\(--ricrac\)")
+        self.assertIn("--ricrac:url(", CSS)
+
+
 class BubbleRuleTest(unittest.TestCase):
     """The "invisible bubble" rule (from Clubhouse Tonight): a title over bubbles starts where the bubbles' words start."""
 

@@ -344,6 +344,25 @@ def hero_toys(body: str) -> str:
     return _HERO_TOY.sub(put, body)
 
 
+# The first page of each visit opens gift-wrapped (Brent, Dec 12, 2026; style.css "Unwrap"). The script runs as the body
+# starts, before the first paint, and only turns the wrapper on once per visit (sessionStorage: nothing leaves the
+# device) and never with reduced motion. It takes the wrapper away itself, so nothing depends on another file loading.
+GIFTWRAP = (
+    '<div class="giftwrap" aria-hidden="true" hidden><i class="gw-half gw-l"></i><i class="gw-half gw-r"></i>'
+    '<i class="gw-band"></i><svg class="gw-bow" viewBox="0 0 200 140" width="200" height="140">'
+    '<g class="gw-tails"><path d="M93 76 66 134l15-6 8 11 15-60z" fill="#C9951F"/><path d="m107 76 27 58-15-6-8 11-15-60z" fill="#D9A52C"/></g>'
+    '<g class="gw-loop-l"><path d="M100 70C70 18 16 24 28 62c9 30 50 24 72 8z" fill="#E0AE38"/>'
+    '<path d="M100 70C80 42 48 42 50 60c2 16 30 16 50 10z" fill="#B9861C"/><path d="M40 44c8-10 24-12 38-4" fill="none" stroke="#F7D77A" stroke-width="4" stroke-linecap="round"/></g>'
+    '<g class="gw-loop-r"><path d="M100 70c30-52 84-46 72-8-9 30-50 24-72 8z" fill="#E0AE38"/>'
+    '<path d="M100 70c20-28 52-28 50-10-2 16-30 16-50 10z" fill="#B9861C"/><path d="M160 44c-8-10-24-12-38-4" fill="none" stroke="#F7D77A" stroke-width="4" stroke-linecap="round"/></g>'
+    '<g class="gw-knot"><rect x="85" y="55" width="30" height="31" rx="10" fill="#D19B26"/><path d="M91 62c4-3 12-3 17 0" fill="none" stroke="#F7D77A" stroke-width="3" stroke-linecap="round"/></g>'
+    '</svg></div>'
+    '<script>try{if(!sessionStorage.getItem("npp:opened")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)'
+    '{sessionStorage.setItem("npp:opened","1");var h=document.documentElement,g=h.querySelector(".giftwrap");'
+    'g.hidden=false;h.classList.add("unwrap");setTimeout(function(){h.classList.remove("unwrap");g.hidden=true},2200)}}'
+    'catch(e){}</script>')
+
+
 def page(title: str, desc: str, path: str, body: str, *, image: str | None = None, jsonld: dict | list | None = None,
          scripts: str = "", noindex: bool = False, og_type: str = "website", head: str = "") -> str:
     # Pages without their own image (home, about, 404) use the site card from tools/share_image.py.
@@ -381,6 +400,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 {ld}
 </head>
 <body>
+{GIFTWRAP}
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="/">North Pole <b>Picks</b></a>
