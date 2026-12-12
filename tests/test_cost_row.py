@@ -59,6 +59,34 @@ class CostRow(unittest.TestCase):
             p.write_text(call("a", 60_000) + call("b", 60_000))   # two short calls: flat, though 120k together
             self.assertEqual(cost_row.row("build", "", p)["cost_usd_list"], "0.01")
 
+    def test_counts_subagents_and_calls_only_the_harness_saw(self):
+        # Shaped like a Dec 12, 2026 run: Sonnet searched the web once; the search ran as a Haiku call that no
+        # transcript shows, priced by the harness at $0.0116223 (its tokens plus $0.01 a search).
+        sonnet = {"input_tokens": 0, "output_tokens": 1000, "cache_read_input_tokens": 0,
+                  "cache_creation_input_tokens": 0}                                   # $0.01
+        haiku = {"input_tokens": 0, "output_tokens": 20_000}                          # $0.01, in a subagent
+        state = {"type": "cost-state", "totalCostUSD": 0.0316223, "modelUsage": {
+            "claude-sonnet-5-5": {"costUSD": 0.01},
+            "claude-haiku-5-5": {"costUSD": 0.0216223, "webSearchRequests": 1}}}
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "sess.jsonl"
+            p.write_text(line(type="assistant", timestamp="2026-12-12T01:00:00Z",
+                              message={"id": "m1", "model": "claude-sonnet-5-5", "usage": sonnet})
+                         + line(**state)
+                         + line(type="assistant", timestamp="2026-12-12T01:05:00Z",   # after the checkpoint
+                                message={"id": "m3", "model": "claude-sonnet-5-5", "usage": sonnet}))
+            (Path(d) / "sess" / "subagents").mkdir(parents=True)
+            (Path(d) / "sess" / "subagents" / "agent-a1.jsonl").write_text(
+                line(type="assistant", timestamp="2026-12-12T00:59:00Z", isSidechain=True,
+                     message={"id": "m2", "model": "claude-haiku-5-5", "usage": haiku}))
+            r = cost_row.row("tagcheck", "", p)
+        self.assertEqual((r["model"], r["steps"], r["tokens_out"]), ("claude-haiku-5-5+claude-sonnet-5-5", 3, 22_000))
+        # Sonnet 0.01 + 0.01 (two calls), Haiku 0.01 (subagent) + 0.0116223 (seen only by the harness).
+        self.assertEqual(r["cost_by_model"], "claude-haiku-5-5 0.02; claude-sonnet-5-5 0.02")
+        self.assertEqual(r["cost_usd_list"], "0.04")
+        self.assertIn("includes 1 subagent transcript(s)", r["note"])
+        self.assertIn("claude-haiku-5-5 $0.01 (1 web searches)", r["note"])
+
 
 if __name__ == "__main__":
     unittest.main()
