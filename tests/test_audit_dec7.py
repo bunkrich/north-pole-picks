@@ -65,8 +65,8 @@ class DiscoveryFirst(unittest.TestCase):
         ms = [rec(id=f"m{i}", score={"picks": i}) for i in range(100)]
         site.mark_tiers(ms)
         self.assertEqual(sorted(m["id"] for m in ms if m["top_pick"]), ["m98", "m99"])
-        self.assertIn('aria-label="Top pick"', site.card(ms[99]))
-        self.assertNotIn('aria-label="Top pick"', site.card(ms[50]))
+        # The flag still marks the movie page; cards no longer wear the gold tree patch (Brent, Dec 12, 2026)
+        self.assertNotIn('score pick', site.card(ms[99]))
 
     def test_cards_show_only_ratings_cleared_for_display(self):
         m = rec(ratings={"tmdb": {"value": 6.7, "votes": 4831}, "rt": {"value": 86, "via": "wikidata"}})

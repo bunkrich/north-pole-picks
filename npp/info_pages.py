@@ -17,10 +17,11 @@ def score_page() -> str:
     scoring = lists.scoring_lists(listed)
     sources = "".join(f'<li><a href="{e(L["url"])}" rel="nofollow noopener" target="_blank">{e(L["publisher"])}</a>: '
                       f'{e(L["title"])}</li>' for L in sorted(scoring, key=lambda L: L["publisher"].lower()))
-    body = """<main class="wrap prose">
-<h1>How the Picks Score works</h1>
+    body = """<main>
+<section class="hero wrap t-medal"><h1>How the Picks Score works</h1>
 <p>Every movie gets one number out of 100 that answers one question: <b>how good is this to watch at Christmas?</b>
-Not "is it great cinema", but "will you be glad you put it on". It's built from three parts, plus a bonus.</p>
+Not "is it great cinema", but "will you be glad you put it on". It's built from three parts, plus a bonus.</p></section>
+<div class="wrap prose">
 <h2>1. Audience (40%)</h2>
 <p>{audience_sources}, mapped onto 0–100. A TV movie with 40 votes averaging 8.9 shouldn't outrank <em>Home Alone</em>,
 so ratings are pulled toward the average Christmas movie until they have enough votes to stand on their own. It's the
@@ -61,6 +62,7 @@ Everything else is <b>low</b>, so treat it as a rough guide.</p>
 the average than about the movie. Until a movie has {min_votes} TMDB votes or a critics score, its page says
 <b>Not enough ratings yet</b> instead of showing a number. The score still exists and still orders our lists.</p>
 <p class="muted">Movie data and ratings are refreshed every day in December. <a href="/about/">About North Pole Picks</a>.</p>
+</div>
 </main>"""
     body = (body.replace("{audience_sources}", "IMDb ratings (from IMDb's own dataset) and TMDB ratings" if imdb_on()
                          else "TMDB ratings")
@@ -160,7 +162,7 @@ or the watch listings.</p>
 
 def thanks_page() -> str:
     return page("Thanks · North Pole Picks", "Your message was sent.", "/about/thanks/", noindex=True, body=
-                '<main class="wrap prose"><h1>🎄 Got it, thank you!</h1><p>Your message is in. Every report gets '
+                '<main class="wrap prose"><h1>Got it, thank you!</h1><p>Your message is in. Every report gets '
                 'checked before anything on the site changes, so a fix can take a day or two.</p>'
                 '<p><a href="/">Back to the movies →</a></p></main>')
 
@@ -189,12 +191,12 @@ asking.</p>
 
 def games_page(movies: list[dict]) -> str:
     grid = "".join(card(m, "open-game") for m in movies)
-    body = f"""<main class="wrap">
-<section class="hero t-popcorn"><h1>🍻 Christmas movie drinking games</h1>
+    body = f"""<main>
+<section class="hero wrap t-popcorn"><h1>Christmas movie drinking games</h1>
 <p>A simple set of rules for {len(movies)} Christmas favorites. Pick a movie, pour something festive, and play along.
 {GAME_NOTE}</p></section>
-<h2 class="vh">The games</h2>
-<div class="grid">{grid}</div>
+<section class="wrap results"><h2 class="vh">The games</h2>
+<div class="grid">{grid}</div></section>
 </main>"""
     return page("Christmas Movie Drinking Games · North Pole Picks",
                 f"Drinking game rules for {len(movies)} Christmas movies, from Elf and Home Alone to Die Hard.",
