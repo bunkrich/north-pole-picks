@@ -107,4 +107,21 @@ jobs:
         if: always() && github.ref_name == 'main'
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python tools/refresh_nudge.py
+        run: python tools/refresh_nudge.py --out "$RUNNER_TEMP/nudge.jsonl"
+
+      # Alert when the refresh did not start on its own (Brent approved Dec 11, 2026; audit F-14): if the step above
+      # had to start the refresh, or could not check, post a card to #alerts (and #run-logs). Quiet when not needed.
+      # The independent alarm (works even if GitHub runs nothing) is the Healthchecks check pinged by refresh.yml.
+      - name: Alert if the refresh did not start on its own
+        if: always() && github.ref_name == 'main'
+        env:
+          DISCORD_RUNLOGS_WEBHOOK: ${{ secrets.DISCORD_RUNLOGS_WEBHOOK }}
+          DISCORD_ALERTS_WEBHOOK: ${{ secrets.DISCORD_ALERTS_WEBHOOK }}
+        run: |
+          f="$RUNNER_TEMP/nudge.jsonl"
+          [ -s "$f" ] || exit 0
+          status=$(python3 -c "import json,sys;print(json.loads(open(sys.argv[1]).read().strip().splitlines()[-1])['status'])" "$f" 2>/dev/null || echo ok)
+          [ "$status" = "ok" ] && exit 0
+          python3 .github/scripts/discord_notify.py --site "North Pole Picks" --job "Refresh backup" \
+            --status "$status" --from-jsonl "$f" --summary "{message}" \
+            --field "Hours since last refresh={hours_since}" --attention-if needs_brent || true

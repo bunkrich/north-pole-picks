@@ -153,6 +153,10 @@ def build(records: list[dict], out: Path = DIST, updated: str | None = None, gam
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(SRC, out)
+    # CSS and JS are cached for a year (netlify.toml), so every page must ask for the hashed URL. The hand-written
+    # /me page is the one static page that links the stylesheet, so it gets the hash here.
+    me = out / "me" / "index.html"
+    me.write_text(me.read_text().replace('href="/style.css"', f'href="{asset("style.css")}"'))
     (out / "index.html").write_text(index_page(movies, updated, today))
     (out / "new").mkdir(exist_ok=True)
     moves = changes.recent(changes.load(ROOT / "data" / "changes.json"), today)
@@ -254,7 +258,7 @@ def holiday_pages(movies: list[dict], by_id: dict[str, dict], out: Path, updated
         others = " · ".join(['<a href="/">🎄 Christmas movies</a>'] + [
             f'<a href="{o.path}">{o.emoji} {o.label} movies</a>' for k, o in holidays.HOLIDAYS.items()
             if k != key and k in sections])
-        hero = (f"<h1>{h.emoji} {h.label} movies</h1>\n  <p>{len(ms):,} {h.label} movies and where to stream each one in the US. "
+        hero = (f"<h1>{h.label} movies</h1>\n  <p>{len(ms):,} {h.label} movies and where to stream each one in the US. "
                 f"{e(h.blurb)} Updated {e(updated)}.</p>\n  <p class=\"muted small\">{others}</p>")
         footer = f'<section class="wrap lists"><h2>More holidays</h2><p>{others}</p></section>'
         d = out / key

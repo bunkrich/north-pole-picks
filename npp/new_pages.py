@@ -5,6 +5,7 @@ from datetime import date
 
 from . import changes, seasons
 from .layout import LEAVING_CREDIT, SERVICE_LABELS, UNSCORED_LABEL, card, e, item_list, page, release_card, short_date
+from .icons import icon
 
 
 def season_nav(current: int, archive: list[int], here: int) -> str:
@@ -40,7 +41,7 @@ def moves_section(events: list[dict], by_tmdb: dict[int, dict], n: int = 30) -> 
         f'<a href="/movie/{e(m["id"])}/" data-track="open-streaming-change">{e(m["title"])}</a> '
         f'{"arrived on" if x["change"] == "added" else "left"} {e(SERVICE_LABELS.get(x["service"], x["service"]))}</li>'
         for x, m in rows)
-    return (f'<section class="wrap"><h2>📺 Just added &amp; just left streaming</h2><p class="muted small">What changed on '
+    return (f'<section class="wrap"><h2>{icon("tv")}Just added &amp; just left streaming</h2><p class="muted small">What changed on '
             f'Netflix, Prime Video, Disney+, Hulu, Max, Peacock, Paramount+, AMC+ and Apple TV in the last '
             f'{changes.SHOW_DAYS} days, from our daily US check (data from JustWatch). We only see a change once it happens, '
             f'so this isn\'t a "leaving soon" list.</p><ul class="moves list">{items}</ul></section>')
@@ -57,7 +58,7 @@ def leaving_section(items: list[dict], by_tmdb: dict[int, dict], n: int = 40) ->
         f'leaves {e(SERVICE_LABELS.get(x["service"], x["service"]))}</li>'
         for x, m in rows)
     checked = f' Checked {short_date(rows[0][0]["checked"])}.' if rows[0][0].get("checked") else ""
-    return (f'<section class="wrap" id="leaving"><h2>⏳ Leaving streaming soon</h2><p class="muted small">Christmas movies '
+    return (f'<section class="wrap" id="leaving"><h2>{icon("clock")}Leaving streaming soon</h2><p class="muted small">Christmas movies '
             f'scheduled to leave a major US streaming service in the next few weeks, soonest first. Services sometimes '
             f'change plans, so check before you count on it.{checked} {LEAVING_CREDIT}</p>'
             f'<ul class="moves list">{items_html}</ul></section>')
@@ -69,15 +70,15 @@ def new_page(movies: list[dict], today: date, archive: list[int], moves: list[di
     season = seasons.current_season(today)
     upcoming, out = seasons.split_season(movies, season, today)
     grid = lambda ms: f'<div class="grid">{"".join(release_card(m, today) for m in ms)}</div>'
-    soon = (f'<section class="wrap"><h2>📅 Coming up</h2><p class="muted small">Premiere dates are US dates. '
+    soon = (f'<section class="wrap"><h2>{icon("calendar")}Coming up</h2><p class="muted small">Premiere dates are US dates. '
             f'TV movies usually air at 8 PM on the network and stream later.</p>{grid(upcoming)}</section>' if upcoming else "")
-    now = (f'<section class="wrap"><h2>🍿 Out now</h2><p class="muted small">Newest first. Movies that say <b>{UNSCORED_LABEL}</b> '
+    now = (f'<section class="wrap"><h2>{icon("play")}Out now</h2><p class="muted small">Newest first. Movies that say <b>{UNSCORED_LABEL}</b> '
            f'don\'t have enough ratings for a Picks Score yet.</p>{grid(out)}</section>' if out else "")
     empty = "" if upcoming or out else f'<section class="wrap"><p class="muted">No {season} Christmas movies announced yet. Check back soon.</p></section>'
     total = len(upcoming) + len(out)
     body = f"""<main>
 <section class="hero wrap t-gift">
-  <h1>🆕 New Christmas movies {season}</h1>
+  <h1>New Christmas movies {season}</h1>
   <p>Every new Christmas movie this season, from Hallmark, Lifetime and Netflix to theaters: {total} so far,
   {len(upcoming)} still to come. Each one shows when it premieres and where to stream it.</p>
   {season_nav(season, archive, season)}

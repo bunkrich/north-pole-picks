@@ -14,6 +14,7 @@ from datetime import date, datetime, timedelta
 
 from . import airings as air
 from . import seasons, site
+from .icons import icon
 
 e = site.e
 ZONES = (("et", "Eastern"), ("ct", "Central"), ("mt", "Mountain"), ("pt", "Pacific"))
@@ -81,7 +82,7 @@ def streaming_picks(movies: list[dict], n: int = 12) -> str:
         return ""
     links = " · ".join(f'<a href="{site.service_path(k)}">{e(site.SERVICE_LABELS[k])}</a>'
                        for k in ("netflix", "prime", "disney", "hulu", "max", "free"))
-    return (f'<section class="wrap alike" id="stream"><h2>📺 Or stream one now</h2>'
+    return (f'<section class="wrap alike" id="stream"><h2>{icon("tv")}Or stream one now</h2>'
             f'<p class="muted">The best Christmas movies you can start this minute. By service: {links}</p>'
             f'<div class="grid row">{"".join(site.card(m, "open-movie-ontv-stream") for m in picks)}</div></section>')
 
@@ -125,16 +126,17 @@ def ontv_page(movies: list[dict], data: dict, today: date, research: dict | None
     body = f"""<main class="ontv">
 <section class="hero wrap t-tv">
   <h1>Christmas movies on TV right now</h1>
-  <p>What's on and coming up over the next two weeks: {len(rows)} airings of {n_movies} movies{unlisted},
+  <div class="glass"><p>What's on and coming up over the next two weeks: {len(rows)} airings of {n_movies} movies{unlisted},
   each with where to stream it if you'd rather not wait.{e(when)}</p>
-  <p class="small"><a href="/hallmark/">Hallmark Christmas movies tonight &amp; this week →</a> The full Hallmark Channel and Hallmark Mystery schedule.</p>
+  <p class="small"><a href="/hallmark/">Hallmark Christmas movies tonight &amp; this week →</a> The full Hallmark Channel and Hallmark Mystery schedule.</p></div>
   <fieldset class="pills wrapline tz" aria-label="Your time zone"><legend class="ask">Your time zone</legend>{zones}</fieldset>
   <p class="muted small tz-note">Times follow each channel's East Coast feed. West Coast feeds air at the same clock time,
   so Pacific matches Eastern; Central and Mountain watch the East feed one and two hours earlier. Check your guide if your
   provider differs.</p>
+  <div class="fiband" aria-hidden="true"></div>
 </section>
 <section class="wrap now" id="now" aria-live="polite">
-  <h2>🔴 On right now</h2>
+  <h2>{icon("live")}On right now</h2>
   <ol class="tvlist" id="now-list"></ol>
   <div id="now-empty" hidden><p>Nothing from our list is on TV this minute.
     <span id="next-up"></span> <a href="#stream">Stream one instead ↓</a></p></div>

@@ -822,8 +822,8 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
-   "status": "needs Brent",
-   "note": "Christmas brings two lonely travelers to the same inn. Their affair drives the drama.",
+   "status": "dropped",
+   "note": "Christmas brings two lonely travelers to the same inn. Their affair drives the drama. Brent, Dec 11 2026 (evening): apply Claude's recommendations; Claude's recommendation was no change (kept in the catalog: set at Christmas).",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -1215,8 +1215,8 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
-   "status": "needs Brent",
-   "note": "An injury three weeks before Christmas brings Wes to the ranch. His recovery and romance drive the story.",
+   "status": "dropped",
+   "note": "An injury three weeks before Christmas brings Wes to the ranch. His recovery and romance drive the story. Brent, Dec 11 2026 (evening): apply Claude's recommendations; Claude's recommendation was no change (kept in the catalog: set at Christmas).",
    "blind_check": {
     "verdict": "cannot confirm",
     "source": "https://tv.apple.com/us/show/thank-god-christmas-at-keller-ranch/umc.cmc.3bg3f17gm6dlcg7hak9zxufj3",
@@ -1379,8 +1379,8 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
-   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies.",
+   "status": "agreed",
+   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies. Brent, Dec 11 2026 (evening): apply Claude's recommendations. Applied in PR 48.",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -2194,8 +2194,8 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
-   "status": "needs Brent",
-   "note": "Set just before the Christmas holidays as a glowing 11-year-old boy and his new neighbor investigate wisps of darkness draining light from their apartment building; Christmas is seasonal atmosphere rather than the central plot.",
+   "status": "dropped",
+   "note": "Set just before the Christmas holidays as a glowing 11-year-old boy and his new neighbor investigate wisps of darkness draining light from their apartment building; Christmas is seasonal atmosphere rather than the central plot. Brent, Dec 11 2026 (evening): apply Claude's recommendations; Claude's recommendation was no change (kept in the catalog: set at Christmas).",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -3156,8 +3156,8 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
-   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies.",
+   "status": "agreed",
+   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies. Brent, Dec 11 2026 (evening): apply Claude's recommendations. Applied in PR 48.",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -3194,8 +3194,8 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
-   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies.",
+   "status": "agreed",
+   "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies. Brent, Dec 11 2026 (evening): apply Claude's recommendations. Applied in PR 48.",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -3280,8 +3280,8 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
-   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Left as is: a one-week limited run, on Wikipedia's word alone, would also put it on the Theaters filter.",
+   "status": "dropped",
+   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Left as is: a one-week limited run, on Wikipedia's word alone, would also put it on the Theaters filter. Brent, Dec 11 2026 (evening): apply Claude's recommendations; Claude's recommendation was no change (held: one unsourced sentence would add the Theaters filter).",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -3318,8 +3318,8 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "needs Brent",
-   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Left as is: goes with C-080.",
+   "status": "dropped",
+   "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Left as is: goes with C-080. Brent, Dec 11 2026 (evening): apply Claude's recommendations; Claude's recommendation was no change (held: one unsourced sentence would add the Theaters filter).",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
@@ -3997,8 +3997,8 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
-   "status": "needs Brent",
-   "note": "One of 12 non-movie titles in F-19; excluding is Brent's call (rule R9).",
+   "status": "agreed",
+   "note": "One of 12 non-movie titles in F-19; excluding is Brent's call (rule R9). Brent, Dec 11 2026 (evening): apply Claude's recommendations. Applied in PR 48.",
    "blind_check": {
     "verdict": "not in the blind sample"
    }
