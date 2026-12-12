@@ -354,7 +354,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <script>window.NPP_ANALYTICS={json.dumps(SETTINGS["analytics"])}</script>
 <script src="{asset("track.js")}" defer></script>
 <script src="{asset("scroll.js")}" defer></script>
-<script src="{asset("menu.js")}" defer></script>
+<script src="{asset("ui.js")}" defer></script>
 {scripts}
 </body>
 </html>

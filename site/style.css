@@ -445,6 +445,7 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 @keyframes float{50%{transform:translateY(-9px) rotate(2.5deg)}}
 @keyframes swing{0%,100%{transform:rotate(5deg)}50%{transform:rotate(-5deg)}}
 @keyframes folds{from{transform:translateX(-20%)}to{transform:translateX(20%)}}
+@keyframes sway{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
 
 /* header: a frosted pill that scrolls away with the page (Brent, Dec 12: it doesn't need to stay). On a page that opens
    on a knit panel it floats over the panel, so the knit runs to the top of the screen. On phones the links fold into a menu */
@@ -692,7 +693,7 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 /* TV guide */
 /* On TV's knit panel gets the Fair Isle band from the home sweater, so it feels as knitted as the front page */
 .ontv:not(.hm) .hero{padding-bottom:142px}
-.ontv .hero .fiband{height:82px}
+.ontv .hero .fiband{height:82px;left:-40px;right:-40px}
 @media(max-width:600px){.ontv:not(.hm) .hero{padding-bottom:120px}.ontv .hero .fiband{height:66px}}
 /* On right now: a tidy panel; each row is poster | ends-in tag over title, network and where to stream */
 .ontv .now{margin-top:30px;padding:20px 20px 10px}
@@ -739,10 +740,20 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 .snow i{position:absolute;top:-14px;width:8px;height:8px;border-radius:50%;background:#fff;opacity:.9}
 @keyframes fall{to{transform:translate3d(var(--dx,20px),760px,0)}}
 
-/* motion: the cloth moves a little when the page opens, then settles (about 6 seconds, Brent Dec 12: WCAG 2.2.2
-   wants motion longer than 5 seconds to stop or have a pause). All of it is off when the device asks for reduced motion.
-   The Fair Isle band's sway (home.py, #breeze) plays once the same way; only on home, where the filter lives
-   (a filter that isn't on the page would hide the band). Only the snow, which the visitor turns on, loops. */
+/* the pause switch (ui.js adds it when the motion loops): a frosted button on the panel's ribbed hem,
+   or beside "Let it snow" on the home page */
+.motionbtn{position:absolute;z-index:3;right:var(--gx);bottom:9px;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:44px;height:36px;padding:0 13px 0 11px;border:0;border-radius:99px;background:rgba(20,4,8,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:var(--cream);font:600 13px/1 var(--font);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.1);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.motionbtn svg+svg,.motionbtn[aria-pressed=false] svg:first-child{display:none}.motionbtn[aria-pressed=false] svg+svg{display:block}
+.motionbtn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero-acts .motionbtn{position:static;height:44px;padding:0 16px 0 13px;background:rgba(0,0,0,.26);font-size:14.5px}
+.hero-acts .motionbtn span{display:inline}
+@media(prefers-reduced-motion:reduce){.motionbtn{display:none}}
+
+/* motion: without JavaScript the cloth moves for about 6 seconds when the page opens, then settles (WCAG 2.2.2 wants
+   motion longer than 5 seconds to stop or have a pause). With JavaScript (html.motion, set by ui.js once every knit panel
+   has its pause switch) it keeps moving gently: Brent chose "gentle loop + pause" on Dec 12. A panel out of sight rests.
+   The home Fair Isle band's ripple (home.py, #breeze) always plays once: that filter is heavy on phones, and it is only
+   on home, where the filter lives (a filter that isn't on the page would hide the band). Off for reduced motion. */
 @media(prefers-reduced-motion:no-preference){
   .hero::before{animation:folds 6s ease-in-out both}
   .hero-stage .o3{animation:float 5s ease-in-out}
@@ -750,6 +761,11 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
   .hang{animation:swing 5s ease-in-out both}
   .home .fiband{filter:url(#breeze)}
   .snow i{animation:fall linear infinite}.snow.off i{animation-play-state:paused}
+  html.motion .hero::before{animation:folds 9s ease-in-out infinite alternate}
+  html.motion .hero-stage .o3,html.motion .hang{animation-iteration-count:infinite}
+  html.motion .ontv .hero .fiband{animation:sway 7s ease-in-out infinite alternate}
+  html.motion.still .hero::before,html.motion .hero.offscreen::before,html.motion.still .hero-stage .o3,html.motion .offscreen .hero-stage .o3,
+  html.motion.still .hang,html.motion .offscreen .hang,html.motion.still .ontv .hero .fiband,html.motion .ontv .offscreen .fiband{animation-play-state:paused}
 }
 @media(prefers-reduced-motion:reduce){
   .art,.btn,.cta,.pill,.tag,.tile,.tile .o3,.prow li a{transition:none}
