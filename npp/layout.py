@@ -19,6 +19,7 @@ except Exception:  # no tz database: fixed EST is close enough in Nov-Jan
     ET = timezone(timedelta(hours=-5))
 
 from . import catalog, leaving, seasons
+from .icons import icon
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -265,10 +266,10 @@ def with_year(m: dict) -> str:
     return f"{m['title']} ({m['year']})" if m.get("year") else m["title"]
 
 
-_ni = lambda emoji: f'<span class="ni" aria-hidden="true">{emoji}</span> '   # the icon: beside the label, above it in the phone dock
-NAV = (("/on-tv/", _ni("📺") + '<span class="lg">On TV now</span><span class="sm">On TV</span>', ""), ("/new/", _ni("🆕") + "New", ""),
-       ("/#browse", _ni("🎬") + "Browse", ' class="nb"'), ("/drinking-games/", _ni("🍻") + "Games", ' aria-label="Drinking games"'),
-       ("/how-we-score/", _ni("⭐") + '<span class="lg">How we score</span><span class="sm">Scoring</span>', ""))
+_ni = lambda name: icon(name, "ni") + " "   # a line icon: beside the label, above it in the phone menu (no emoji, Brent Dec 12)
+NAV = (("/on-tv/", _ni("tv") + '<span class="lg">On TV now</span><span class="sm">On TV</span>', ""), ("/new/", _ni("new") + "New", ""),
+       ("/#browse", _ni("browse") + "Browse", ' class="nb"'), ("/drinking-games/", _ni("mug") + "Games", ' aria-label="Drinking games"'),
+       ("/how-we-score/", _ni("star") + '<span class="lg">How we score</span><span class="sm">Scoring</span>', ""))
 
 
 def nav(path: str) -> str:
@@ -290,6 +291,9 @@ def emoji_safe_headings(body: str) -> str:
     return _HEADING.sub(lambda h: h.group(1) + _HEADING_TEXT.sub(wrap, h.group(2)) + h.group(3), body)
 
 
+_OPENS_ON_HERO = re.compile(r'\s*<main[^>]*>\s*(?:<section class="hero|<div class="backdrop)')
+
+
 def ld_json(data: dict) -> str:
     """JSON for a <script> block: "<" escaped so a title like "</script>" can't end the block."""
     return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
@@ -307,6 +311,8 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
     og += '<meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="North Pole Picks">'
     lds = jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else []
     ld = "".join(f'<script type="application/ld+json">{ld_json(x)}</script>' for x in lds)
+    # A page that opens on a knit panel (or a movie's backdrop) runs it to the top of the screen, under the header
+    over = ' class="overhero"' if _OPENS_ON_HERO.match(body) else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -326,11 +332,11 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <link rel="stylesheet" href="{asset("style.css")}">{head}
 {ld}
 </head>
-<body>
+<body{over}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="/">North Pole <b>Picks</b></a>
-  <nav aria-label="Main">{nav(path)}</nav>
+  <nav id="menu" aria-label="Main">{nav(path)}</nav>
 </div></header>
 {emoji_safe_headings(body).replace('<main', '<main id="main"', 1)}
 <footer class="foot"><div class="wrap">
@@ -347,6 +353,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 <script>window.NPP_ANALYTICS={json.dumps(SETTINGS["analytics"])}</script>
 <script src="{asset("track.js")}" defer></script>
 <script src="{asset("scroll.js")}" defer></script>
+<script src="{asset("menu.js")}" defer></script>
 {scripts}
 </body>
 </html>
@@ -400,8 +407,8 @@ def card(m: dict, track: str = "open-movie", meta: str | None = None,
             on = '<span class="on th">🎟️ In theaters now</span>'
         hows = [(m.get("premiere") or {}).get("how") or "other", (seasons.then_debut(m) or {}).get("how")]
         how = f' data-how="{e(" ".join(dict.fromkeys(h for h in hows if h)))}"'   # two debuts: both filter chips
-    badge = ('<span class="score new" title="New this season">New</span>' if m.get("is_new") else
-             '<span class="score pick" title="Top pick: one of the best-scored Christmas movies" aria-label="Top pick">🎄</span>' if m.get("top_pick") else "")
+    # Only new releases get a corner tag. The gold tree patch for Top picks is gone (Brent, Dec 12, 2026: it read as random).
+    badge = '<span class="score new" title="New this season">New</span>' if m.get("is_new") else ""
     stars = (f'<p class="stars">{e(rating)}</p>' if (rating := card_rating(m)) else
              f'<p class="stars unscored">{UNSCORED_LABEL}</p>' if seasons.unscored(m) else "")
     return (f'<a class="card" href="/movie/{e(m["id"])}/" data-id="{e(m["id"])}" data-track="{e(track)}" data-movie="{e(m["id"])}"{how}>'

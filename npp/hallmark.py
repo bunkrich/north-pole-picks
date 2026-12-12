@@ -25,6 +25,7 @@ from pathlib import Path
 
 from . import airings as air
 from . import ontv, site
+from .icons import icon
 
 e = site.e
 ROOT = Path(__file__).resolve().parent.parent
@@ -214,7 +215,7 @@ def hallmark_page(movies: list[dict], tv_now: dict, research: dict, today: date)
   provider differs.</p>
 </section>
 <section class="wrap now" id="now" aria-live="polite">
-  <h2>🔴 On Hallmark right now</h2>
+  <h2>{icon("live")}On Hallmark right now</h2>
   <ol class="tvlist" id="now-list"></ol>
   <div id="now-empty" hidden><p>Nothing from this schedule is on this minute.
     <span id="next-up"></span> <a href="#stream">Stream one instead ↓</a></p></div>
@@ -271,7 +272,7 @@ def stream_picks(movies: list[dict], n: int = 12) -> str:
     picks = [m for m in movies if "hallmark" in (m.get("vibes") or []) and site.services(m)][:n]
     if not picks:
         return ""
-    return (f'<section class="wrap alike" id="stream"><h2>📺 Or stream a Hallmark movie now</h2>'
+    return (f'<section class="wrap alike" id="stream"><h2>{icon("tv")}Or stream a Hallmark movie now</h2>'
             f'<p class="muted">The best-scored Hallmark Christmas movies you can start this minute. '
             f'<a href="/best/hallmark/">All Hallmark Christmas movies, ranked →</a></p>'
             f'<div class="grid row">{"".join(site.card(m, "open-movie-hallmark-stream") for m in picks)}</div></section>')

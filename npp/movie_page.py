@@ -13,6 +13,7 @@ from .layout import (
     vibe_path, with_year,
 )
 from .list_pages import LIST_VIBES, SHELF_PATHS
+from .icons import icon
 
 
 def provider_row(label: str, items: list[dict], link: str | None = None, movie: str = "") -> str:
@@ -39,7 +40,7 @@ def game_box(m: dict, rules: list | None) -> str:
     if not rules:
         return ""
     items = "".join(f'<li class="{e(do)}"><b>{GAME_VERBS.get(do, e(do).title())}</b> when {e(when)}</li>' for do, when in rules)
-    return (f'<section class="wrap game" id="drinking-game"><h2>🍻 Drinking game</h2>'
+    return (f'<section class="wrap game" id="drinking-game"><h2>{icon("mug")}Drinking game</h2>'
             f'<ul>{items}</ul><p class="muted small">{GAME_NOTE} <a href="/drinking-games/">More drinking games</a></p></section>')
 
 

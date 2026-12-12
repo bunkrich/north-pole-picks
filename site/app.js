@@ -47,7 +47,7 @@
       : placeholder(r);
     // Same rules as npp/site.py card(): "New" = premiered this season; no Picks Score = "Not scored yet"
     const badge = r.nw ? `<span class="score new" title="New this season">New</span>`
-      : r.tp ? `<span class="score pick" title="Top pick: one of the best-scored Christmas movies" aria-label="Top pick">🎄</span>` : "";
+      : "";   // no Top pick patch (Brent, Dec 12, 2026)
     const stars = r.g ? `<p class="stars">${esc(r.g)}</p>` : r.s == null ? `<p class="stars unscored">Not scored yet</p>` : "";
     const meta = [r.y, runtime(r.rt), r.c].filter(Boolean).join(" · ");
     const sv = r.w.map((k) => svcLabels[k]).filter(Boolean);

@@ -254,7 +254,7 @@ def holiday_pages(movies: list[dict], by_id: dict[str, dict], out: Path, updated
         others = " · ".join(['<a href="/">🎄 Christmas movies</a>'] + [
             f'<a href="{o.path}">{o.emoji} {o.label} movies</a>' for k, o in holidays.HOLIDAYS.items()
             if k != key and k in sections])
-        hero = (f"<h1>{h.emoji} {h.label} movies</h1>\n  <p>{len(ms):,} {h.label} movies and where to stream each one in the US. "
+        hero = (f"<h1>{h.label} movies</h1>\n  <p>{len(ms):,} {h.label} movies and where to stream each one in the US. "
                 f"{e(h.blurb)} Updated {e(updated)}.</p>\n  <p class=\"muted small\">{others}</p>")
         footer = f'<section class="wrap lists"><h2>More holidays</h2><p>{others}</p></section>'
         d = out / key

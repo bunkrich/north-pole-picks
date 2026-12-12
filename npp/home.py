@@ -9,6 +9,7 @@ from .layout import (
     BASE_URL, NOSCRIPT_CSS, SERVICE_LABELS, asset, card, e, finder, hot, item_list, page, release_card,
 )
 from .list_pages import browse_links
+from .icons import icon
 
 
 # The browse page server-renders this many top cards (fast first paint, works without JavaScript);
@@ -51,7 +52,7 @@ def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
     picks = out[:n - len(soon)] + soon
     if not picks:
         return ""
-    return (f'<section class="wrap alike newstrip"><h2><a href="/new/">🆕 New for {season}</a></h2>'
+    return (f'<section class="wrap alike newstrip"><h2><a href="/new/">{icon("new")}New for {season}</a></h2>'
             f'<p class="muted small">{len(upcoming) + len(out)} new Christmas movies this season. '
             f'<a href="/new/" data-track="open-new-page">See them all →</a></p>'
             f'<div class="grid row">{"".join(release_card(m, today, "open-new-strip") for m in picks)}</div></section>')
@@ -83,7 +84,7 @@ def browse_page(movies: list[dict], *, path: str, hero: str, title: str, desc: s
     main = sorted((m for m in movies if not m.get("secretly")), key=hot, reverse=True)
     secret = sorted((m for m in movies if m.get("secretly")), key=hot, reverse=True)
     secret_cards = "".join(card(m) for m in secret)
-    secret_html = ('<section id="secretly" class="wrap secretly">\n  <h2>🎁 Secretly Christmas</h2>\n'
+    secret_html = ('<section id="secretly" class="wrap secretly">\n  <h2>' + icon("gift") + 'Secretly Christmas</h2>\n'
                    '  <p class="muted">Great movies that happen at Christmas but aren\'t really about it. Yes, Die Hard is here. '
                    'Argue amongst yourselves.</p>\n'
                    f'  <div class="grid" id="grid-secretly">{secret_cards}</div>\n</section>') if secret else ""

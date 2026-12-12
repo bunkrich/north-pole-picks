@@ -109,3 +109,33 @@ class QuizHeadingTest(unittest.TestCase):
         js = (ROOT / "site" / "match.js").read_text()
         self.assertNotIn('<h2 class="mm-q">', js)
         self.assertGreaterEqual(js.count('<h1 class="mm-q">'), 6)
+
+
+class FullBleedTest(unittest.TestCase):
+    """Brent, Dec 12, 2026: knit panels and fabric bands run edge to edge and up under a header that scrolls away;
+    headings and the menu use line icons, not emoji; the phone menu folds behind one button (only with JavaScript)."""
+
+    def test_header_scrolls_away_and_pages_that_open_on_a_panel_run_it_to_the_top(self):
+        self.assertIn(".overhero .top{position:absolute", CSS)
+        self.assertNotRegex(CSS.split("/* header: a frosted pill")[1].split("/* knit panels")[0], r"\.top\{[^}]*sticky")
+        on = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap t-tv"><h1>X</h1></section></main>')
+        off = layout.page("t", "d", "/x/", '<main class="wrap prose"><h1>X</h1></main>')
+        self.assertIn('<body class="overhero">', on)
+        self.assertIn("<body>", off)
+
+    def test_menu_has_line_icons_and_folds_only_with_javascript(self):
+        menu = layout.nav("/")
+        self.assertEqual(menu.count('<svg class="ni"'), 5)
+        self.assertIsNone(layout._EMOJI.search(menu))
+        self.assertIn('<nav id="menu" aria-label="Main">', layout.page("t", "d", "/", "<main></main>"))
+        self.assertIn("html.menu-fold .top nav{", CSS)    # menu.js adds menu-fold; no JS, the menu stays open
+        self.assertTrue((ROOT / "site" / "menu.js").is_file())
+
+    def test_no_emoji_in_page_headings(self):
+        html = home.index_page([], "Dec 1, 2026")
+        for h in re.findall(r"<h[12][^>]*>(.*?)</h[12]>", html, re.S):
+            self.assertIsNone(layout._EMOJI.search(re.sub(r"<[^>]+>", "", h)), h)
+
+    def test_bands_and_footer_are_full_width(self):
+        self.assertIn(".hero.wrap,.newstrip.wrap,.secretly.wrap{width:auto;margin-inline:0;padding-inline:var(--gx)}", CSS)
+        self.assertRegex(CSS, r"\.foot\{position:relative;margin:64px 0 0;[^}]*border-radius:0")

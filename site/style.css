@@ -420,7 +420,8 @@ main:has(#how-streaming:checked) section.wrap:has(.grid):not(:has(.card[data-how
 @font-face{font-family:Outfit;src:url(/fonts/outfit.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:"Grand Hotel";src:url(/fonts/grandhotel.woff2) format("woff2");font-weight:400;font-display:swap}
 
-html{scroll-padding-top:96px}
+html{scroll-padding-top:16px;--gx:max(max(16px,4vw),(100% - var(--wrap))/2);--gxv:max(max(16px,4vw),(100vw - var(--wrap))/2)}
+/* --gx: the side padding that lines a full-width band's content up with the page column (--gxv: the same in vw, for backgrounds) */
 body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--felt),radial-gradient(120% 60vh at 50% 0,rgba(255,255,255,.08),transparent 60%),var(--ground);background-color:var(--ground)}
 body>main{flex:1 0 auto}
 h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
@@ -435,6 +436,8 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
   :where(main) :is(h1,h2) .emo{-webkit-text-fill-color:initial}
 }
 @media(forced-colors:active){:where(main) :is(h1,h2){background:none;-webkit-text-fill-color:currentColor;filter:none}}
+/* section icons: a line drawing in the thread colour before the words (npp/icons.py; no emoji in headings, Brent Dec 12) */
+.hi{display:inline-block;width:.92em;height:.92em;margin:0 .36em .08em 0;vertical-align:middle;color:var(--thread-a);stroke-width:2.3}
 
 /* clay toys: transparent pictures rendered from our own 3D models */
 .o3{display:block;flex:none;background:center/contain no-repeat;pointer-events:none;filter:drop-shadow(0 12px 9px rgba(0,0,0,.28))}
@@ -443,33 +446,47 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 @keyframes swing{0%,100%{transform:rotate(5deg)}50%{transform:rotate(-5deg)}}
 @keyframes folds{from{transform:translateX(-20%)}to{transform:translateX(20%)}}
 
-/* header: a dark pill; on phones the links become a dock at the bottom of the screen */
+/* header: a frosted pill that scrolls away with the page (Brent, Dec 12: it doesn't need to stay). On a page that opens
+   on a knit panel it floats over the panel, so the knit runs to the top of the screen. On phones the links fold into a menu */
 /* the skip link sits above the floating header, or keyboard users would never see it */
 .skip{z-index:40;border-radius:99px;font-weight:650}
-.top{z-index:30;padding:calc(10px + env(safe-area-inset-top)) 10px 0;background:linear-gradient(var(--ground) 0,var(--ground) 45%,rgba(15,74,48,0));border:0;-webkit-backdrop-filter:none;backdrop-filter:none}
-.top .wrap{width:min(1260px,100%);min-height:62px;padding:8px 12px 8px 18px;border-radius:99px;background:var(--bar);color:var(--cream);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 10px 22px rgba(0,0,0,.3)}
+.top{position:relative;z-index:30;padding:calc(10px + env(safe-area-inset-top)) 10px 0;background:none;border:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+.overhero .top{position:absolute;left:0;right:0;top:0}
+.top .wrap{position:relative;z-index:0;width:min(1260px,100%);min-height:62px;padding:8px 12px 8px 18px;border-radius:99px;color:var(--cream)}
+/* the glass is a layer behind the pill, not the pill itself: a backdrop-filter on the pill would pin the fixed phone menu inside it */
+.top .wrap::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:rgba(8,32,22,.5);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.08),0 10px 22px rgba(0,0,0,.22)}
 .brand{display:flex;align-items:center;gap:9px;font:700 20px/1 var(--display);letter-spacing:0;color:var(--cream)}
 .brand::before{content:"";flex:none;width:30px;height:36px;background:url(/toys/ornament.webp) center/contain no-repeat;transform-origin:50% 0}
 .brand b{color:#FF8FA0;font-weight:700}
 .top nav{gap:2px}
-.top nav a{display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:99px;font:600 15px/1 var(--font);color:var(--cream)}
+.top nav a{display:flex;align-items:center;gap:7px;padding:10px 14px;border-radius:99px;font:600 15px/1 var(--font);color:var(--cream)}
 .top nav a:hover{background:rgba(255,255,255,.12);color:var(--cream)}
 .top nav a[aria-current=page]{background:var(--cream);color:var(--dark)}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.brand:hover::before{animation:swing 1s ease-in-out infinite}}
+/* menu icons: line drawings (npp/icons.py), no emoji */
+.ni{flex:none;width:18px;height:18px}
+.menubtn{display:none}
 @media(max-width:860px){
-  html{scroll-padding-top:86px}
-  .top .wrap{flex-wrap:nowrap;gap:8px;min-height:56px;padding:8px 12px 8px 16px}
+  .top .wrap{flex-wrap:nowrap;gap:8px;width:max-content;min-height:56px;margin:0;padding:8px 18px 8px 14px}
   .top nav{position:fixed;z-index:30;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:auto;justify-content:space-around;gap:0;padding:7px;border-radius:99px;background:var(--bar);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 12px 26px rgba(0,0,0,.4)}
   .top nav a,.top nav a.nb{flex:1 1 0;display:grid;justify-items:center;align-content:center;gap:4px;min-height:50px;padding:6px 2px;font:600 11.5px/1 var(--font)}
-  .top nav a .ni{font-size:19px;line-height:1}
+  .top nav a .ni{width:22px;height:22px}
   .top .lg{display:none}.top .sm{display:inline}
-  html.sheet-open .top nav{visibility:hidden}
-  .foot{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+  html.sheet-open .top nav,html.sheet-open .menubtn{visibility:hidden}
+  /* with JavaScript the menu folds behind one round button until it's opened (menu.js); without it, it stays open */
+  .menubtn{position:fixed;z-index:31;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));display:grid;justify-items:center;align-content:center;gap:4px;width:64px;height:64px;padding:0;border:0;border-radius:50%;background:var(--bar);color:var(--cream);font:600 11.5px/1 var(--font);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 12px 26px rgba(0,0,0,.4);cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .menubtn svg{width:22px;height:22px}
+  .menubtn svg+svg,.menubtn[aria-expanded=true] svg:first-child{display:none}.menubtn[aria-expanded=true] svg+svg{display:block}
+  .menubtn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  html.menu-fold .top nav{right:84px;transform-origin:100% 50%;opacity:0;visibility:hidden;transform:translateX(28px) scale(.9);transition:opacity .16s,transform .24s var(--bounce),visibility 0s .24s}
+  html.menu-open .top nav{opacity:1;visibility:visible;transform:none;transition:opacity .16s,transform .24s var(--bounce)}
+  html.menu-open .menubtn{background:var(--cream);color:var(--dark)}
+  .foot{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
 }
 
-/* knit panels: every page opens on one, with a ribbed hem and slow folds of light */
-.hero{position:relative;isolation:isolate;overflow:hidden;margin-top:12px;padding:24px 20px 56px;border-radius:34px;color:var(--cream);
-  background:var(--toy-img,none) right 14px top 14px/var(--toy-w,74px) auto no-repeat,var(--knit),linear-gradient(180deg,rgba(255,255,255,.06),rgba(0,0,0,.1)),var(--k,var(--knit-red));background-color:var(--k,var(--knit-red));
+/* knit panels: every page opens on one, edge to edge (Brent, Dec 12), with a ribbed hem and slow folds of light */
+.hero{position:relative;isolation:isolate;overflow:hidden;margin-top:0;padding:24px 20px 56px;border-radius:0;color:var(--cream);
+  background:var(--toy-img,none) right var(--toy-x,var(--gxv)) top var(--toy-y,14px)/var(--toy-w,74px) auto no-repeat,var(--knit),linear-gradient(180deg,rgba(255,255,255,.06),rgba(0,0,0,.1)),var(--k,var(--knit-red));background-color:var(--k,var(--knit-red));
   box-shadow:inset 0 2px 0 rgba(255,255,255,.14),0 16px 30px rgba(0,0,0,.3)}
 .hero::before{content:"";position:absolute;z-index:-1;inset:0 -60%;pointer-events:none;background:linear-gradient(101deg,rgba(0,0,0,0) 0 16%,rgba(255,255,255,.1) 24%,rgba(0,0,0,.15) 31%,rgba(0,0,0,0) 41%,rgba(0,0,0,0) 56%,rgba(255,255,255,.08) 64%,rgba(0,0,0,.12) 70%,rgba(0,0,0,0) 80%)}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30px;pointer-events:none;background:var(--rib),linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,.08) 30%,rgba(0,0,0,.2))}
@@ -477,15 +494,22 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 .hero:not([class*=" t-"]) h1,.hero.home h1{padding-right:0}
 .hero p{color:var(--cream);max-width:64ch}
 .hero .muted{color:#FFE4D6}
+/* the small text sits on frosted glass, so the stitches behind it blur away (Brent, Dec 12) */
+.hero>p:not(.ask),.hero .hero-copy>p,.hero .glass{width:fit-content;padding:10px 15px;border-radius:18px;background:rgba(30,4,10,.3);-webkit-backdrop-filter:blur(9px) saturate(1.2);backdrop-filter:blur(9px) saturate(1.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.08)}
+.hero .glass{max-width:64ch;margin-top:12px}.hero .glass>p{margin:0;max-width:none}.hero .glass>p+p{margin-top:8px}
+.hero>p.small,.hero .tz-note{padding:8px 13px;border-radius:14px}
 .hero .ask{color:var(--cream)}
 .hero.h-thanksgiving{--k:#8A4B1E}.hero.h-hanukkah{--k:#1F3157}   /* the other holidays get their own yarn */
-main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
+.hero+.grid{margin-top:28px}
+.hero.wrap,.newstrip.wrap,.secretly.wrap{width:auto;margin-inline:0;padding-inline:var(--gx)}
+.overhero main>.hero:first-child{padding-top:calc(env(safe-area-inset-top) + 92px);--toy-y:calc(env(safe-area-inset-top) + 92px)}
 @media(max-width:600px){
-  .hero.wrap,.newstrip.wrap,.secretly.wrap{width:calc(100% - 20px)}
-  .hero{padding:20px 18px 50px}.hero h1{font-size:clamp(30px,9.4vw,44px)}.hero p{font-size:15.5px;margin-top:10px}
+  .hero{padding-block:20px 50px}.hero h1{font-size:clamp(30px,9.4vw,44px)}.hero p{font-size:15.5px;margin-top:10px}
 }
 @media(min-width:900px){
-  .hero{padding:34px 44px 70px;--toy-w:150px;background-position:right 46px top 50%,0 0,0 0,0 0}
+  .hero{padding-block:34px 70px;--toy-w:150px;--toy-x:calc(var(--gxv) + 20px)}
+  .hero,.overhero main>.hero:first-child{--toy-y:50%}
+  .overhero main>.hero:first-child{padding-top:calc(env(safe-area-inset-top) + 112px);--toy-y:calc(50% + 40px)}
   .hero h1{padding-right:calc(var(--toy-w) + 40px)}
   .hero p{max-width:min(64ch,100% - 200px)}
 }
@@ -511,13 +535,13 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
   .hero.home{min-height:600px;padding-bottom:172px}
   .hero.home h1{padding-right:0;font-size:clamp(56px,6vw,88px)}
   .hero.home .hero-copy{max-width:56%}
-  .hero-stage{position:absolute;right:2%;top:40px;bottom:34px;width:44%;height:auto;margin:0}
+  .hero-stage{position:absolute;right:calc(var(--gxv) - 20px);top:96px;bottom:34px;width:calc((100% - 2 * var(--gxv)) * .46);height:auto;margin:0}
   .hs-pop{width:300px;height:336px;left:44%;margin-left:-150px;bottom:4%}
   .hs-santa{width:190px;height:270px;left:-4%;bottom:14%}
   .hs-gift{width:190px;height:204px;right:0;bottom:2%}
   .hs-cane{width:84px;height:170px;left:20%;top:2%}
   .hs-star{width:92px;height:94px;right:30%;top:8%}
-  .hang{right:8%}.hang::before{height:70px}.hang .o3{width:92px;height:112px}
+  .hang{right:calc(var(--gxv) + 4%)}.hang::before{height:70px}.hang .o3{width:92px;height:112px}
 }
 
 /* buttons: chunky and pressable */
@@ -543,8 +567,8 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
 .pill[aria-pressed=true],.pill[aria-current=page],.howf input:checked+label,.ontv .tz .pill:has(input:checked){background:var(--cream);color:var(--cran-deep);outline-color:rgba(142,11,32,.45);font-weight:700}
 .pills{gap:9px;padding:4px 3px 9px}
 .pills.wrapline{gap:10px 9px}
-.lists .small{font:400 21px/1.1 var(--script);color:var(--accent);margin:20px 0 6px}
-.lists .small a{font:600 15px/1.4 var(--font)}
+.lists .small,.prow h3{font:700 13px/1.2 var(--display);letter-spacing:.11em;text-transform:uppercase;color:var(--text-2);margin:24px 0 6px;padding-left:19px}
+.lists .small a{font:600 15px/1.4 var(--font);letter-spacing:0;text-transform:none}
 .qlabel,.dd-h{color:var(--accent)}
 .chipx{border:0;background:var(--cream);color:var(--cran-deep);box-shadow:var(--puff-sm)}
 .n{background:var(--cran)}
@@ -586,9 +610,8 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
 @media(max-width:600px){.grid{gap:22px 12px}}
 .grid.row{padding-block:10px 14px}
 .newstrip .grid.row{padding-block:10px 16px}
-/* corner patches: a gold star patch for Top picks, a sewn tag for new releases */
+/* corner patch: a sewn tag for new releases (the Top pick patch is gone, Brent Dec 12) */
 .score{color:#3A2600;font-family:var(--display)}
-.score.pick{left:auto;right:-7px;bottom:-7px;width:44px;height:44px;min-width:0;border-radius:50%;font-size:19px;color:#3A2600;background:radial-gradient(circle,#FFF3CF 0 60%,transparent 62%),repeating-conic-gradient(var(--gold-deep) 0 9deg,#FFD873 9deg 18deg);box-shadow:0 3px 0 rgba(0,0,0,.25),0 7px 10px rgba(0,0,0,.3)}
 .score.new{left:-5px;top:12px;bottom:auto;height:26px;min-width:0;padding:0 11px;border-radius:6px 99px 99px 6px;background:var(--gold);color:#3A2600;font:700 12px/1 var(--display);letter-spacing:.08em;rotate:-6deg;box-shadow:0 3px 0 var(--gold-deep),0 6px 8px rgba(0,0,0,.25)}
 
 /* a movie with no poster gets a fabric swatch, a toy and its title on a sewn-in label (six looks, fixed per movie) */
@@ -608,14 +631,14 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
 .tv-art .ph-t{font-size:8px;line-height:1.1;padding:2px 3px;border-radius:3px;box-shadow:none;outline:0;rotate:0}
 
 /* fabric panels on the home page */
-.newstrip{position:relative;margin-top:26px;padding:22px 26px 12px;border-radius:34px;background:var(--f-velvet),var(--felt),#5A1E3C;background-color:#5A1E3C;box-shadow:inset 0 2px 0 rgba(255,255,255,.12),0 14px 26px rgba(0,0,0,.26)}
+.newstrip{position:relative;margin-top:30px;padding-block:26px 14px;border-radius:0;background:var(--f-velvet),var(--felt),#5A1E3C;background-color:#5A1E3C;box-shadow:inset 0 2px 0 rgba(255,255,255,.12),0 14px 26px rgba(0,0,0,.26)}
 .newstrip p{margin:2px 0 6px}.newstrip .muted{color:#F1D7E2}
-.secretly{padding:28px 26px 34px;border:0;border-radius:34px;background:linear-gradient(rgba(31,49,87,.7),rgba(31,49,87,.7)),var(--f-quilt),#1F3157;background-color:#1F3157;box-shadow:inset 0 2px 0 rgba(255,255,255,.12),0 14px 26px rgba(0,0,0,.26)}
+.secretly{padding-block:30px 36px;border:0;border-radius:0;background:linear-gradient(rgba(31,49,87,.7),rgba(31,49,87,.7)),var(--f-quilt),#1F3157;background-color:#1F3157;box-shadow:inset 0 2px 0 rgba(255,255,255,.12),0 14px 26px rgba(0,0,0,.26)}
 .secretly .muted{color:#D9DFEE}
 .secretly .art,.newstrip .art{background-color:rgba(0,0,0,.28);background-image:none}
 @media(max-width:600px){
-  .newstrip{padding:20px max(16px,4vw) 8px}.newstrip .scroller{margin-inline:calc(-1 * max(16px,4vw))}
-  .secretly{padding:22px 12px 26px}
+  .newstrip{padding-block:24px 10px}.newstrip .scroller{margin-inline:calc(-1 * max(16px,4vw))}
+  .secretly{padding-block:26px 28px}
 }
 .results{padding-top:26px}
 .jump{color:var(--accent)}
@@ -647,7 +670,7 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
 .badge{border:1.5px dashed var(--line);color:var(--cream);font-family:var(--display)}
 .badge.pick{border:0;background:var(--gold);color:#3A2600;padding:5px 12px;box-shadow:0 3px 0 var(--gold-deep)}
 .pnum{display:inline-grid;place-items:center;width:58px;height:58px;margin-left:10px;padding:0;border:0;border-radius:50%;vertical-align:middle;font:700 25px/1 var(--display);color:#3A2600;-webkit-text-fill-color:#3A2600;background:radial-gradient(circle,#FFF3CF 0 60%,transparent 62%),repeating-conic-gradient(var(--gold-deep) 0 9deg,#FFD873 9deg 18deg)}
-.prow h3{color:var(--accent);font:400 20px/1.1 var(--script);margin:16px 0 10px}
+.prow h3{margin:18px 0 10px;padding-left:6px}
 .prow ul{gap:12px 10px}
 .prow li a{border:0;border-radius:99px;background:var(--cream);color:var(--dark);padding:5px 18px 5px 6px;box-shadow:0 4px 0 #CDBD98,0 8px 12px rgba(0,0,0,.2);transition:transform .11s,box-shadow .11s}
 .prow li a:hover{transform:translateY(-1px)}.prow li a:active{transform:translateY(3px);box-shadow:0 1px 0 #CDBD98}
@@ -667,15 +690,28 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
 }
 
 /* TV guide */
-.ontv .now{padding:18px 20px}
+/* On TV's knit panel gets the Fair Isle band from the home sweater, so it feels as knitted as the front page */
+.ontv:not(.hm) .hero{padding-bottom:142px}
+.ontv .hero .fiband{height:82px}
+@media(max-width:600px){.ontv:not(.hm) .hero{padding-bottom:120px}.ontv .hero .fiband{height:66px}}
+/* On right now: a tidy panel; each row is poster | ends-in tag over title, network and where to stream */
+.ontv .now{margin-top:30px;padding:20px 20px 10px}
+.ontv .now h2{margin:0 0 4px;font-size:clamp(22px,5.6vw,28px)}
+.now .air{grid-template-columns:56px 1fr;grid-template-areas:"art when" "art what";column-gap:14px;row-gap:5px;align-items:start;padding:14px 0}
+.now .air:last-child{border-bottom:0}
+.now .air .tv-art{grid-area:art}.now .air .what{grid-area:what;min-width:0}
+.now .air .when{grid-area:when;justify-self:start;padding:5px 10px;border-radius:99px;background:var(--cran);color:#fff;font:700 12.5px/1 var(--display);letter-spacing:.02em}
+.now .air .tv-art .poster{width:56px}
+@media(max-width:600px){.ontv .now{width:auto;margin-inline:0;border-radius:0;padding:22px var(--gx) 8px}}
 .tv-day h2{display:inline-block;padding:9px 18px;border-radius:99px;background:var(--bar);color:var(--cream);-webkit-text-fill-color:currentColor;filter:none;font-size:17px;box-shadow:0 6px 14px rgba(0,0,0,.25)}
-@media(min-width:561px){.tv-day h2{top:86px}}
+@media(min-width:561px){.tv-day h2{top:12px}}
 .tv-art .poster{border-radius:8px}
 .air .bdg{border:0;background:var(--ground-2);color:var(--cream)}
 .air .bdg.prem{background:var(--cran);color:#fff}
 
 /* reading pages, forms, small parts */
 .prose{padding:30px 0 40px}
+.hero+.prose{margin-inline:var(--gx) auto;padding-top:18px}   /* under a knit panel the text lines up with the panel's words */
 .prose a{color:var(--accent)}
 .prose code,.prose pre{background:var(--ground-2)}
 .contact{padding:20px}
@@ -685,9 +721,11 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
 .fhead::before{background:var(--line)}
 
 /* footer: the ribbed hem of the page */
-.foot{position:relative;margin:64px 10px 0;padding-top:50px;border:0;border-radius:34px 34px 0 0;background:var(--knit),var(--ground-2);background-color:var(--ground-2);color:var(--text-2)}
-.foot::before{content:"";position:absolute;left:0;right:0;top:0;height:28px;border-radius:34px 34px 0 0;background:var(--rib),linear-gradient(180deg,rgba(0,0,0,.24),rgba(0,0,0,.06));pointer-events:none}
+.foot{position:relative;margin:64px 0 0;padding-top:50px;border:0;border-radius:0;background:var(--knit),var(--ground-2);background-color:var(--ground-2);color:var(--text-2)}
+.foot::before{content:"";position:absolute;left:0;right:0;top:0;height:28px;background:var(--rib),linear-gradient(180deg,rgba(0,0,0,.24),rgba(0,0,0,.06));pointer-events:none}
 .foot p{color:var(--text-2)}
+.foot .wrap{padding:16px 20px;border-radius:24px;background:rgba(4,18,12,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 0 0 1px rgba(255,255,255,.07)}
+.foot .wrap p{color:#D5E6DB}
 
 /* "Let it snow": a switch in the home hero (app.js shows it; off until tapped). The flakes stay inside the knit panel */
 .hero-acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:18px}
@@ -703,13 +741,14 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
 
 /* motion: the cloth moves a little when the page opens, then settles (about 6 seconds, Brent Dec 12: WCAG 2.2.2
    wants motion longer than 5 seconds to stop or have a pause). All of it is off when the device asks for reduced motion.
-   The Fair Isle band's sway (home.py, #breeze) plays once the same way. Only the snow, which the visitor turns on, loops. */
+   The Fair Isle band's sway (home.py, #breeze) plays once the same way; only on home, where the filter lives
+   (a filter that isn't on the page would hide the band). Only the snow, which the visitor turns on, loops. */
 @media(prefers-reduced-motion:no-preference){
   .hero::before{animation:folds 6s ease-in-out both}
   .hero-stage .o3{animation:float 5s ease-in-out}
   .hero-stage .hs-santa{animation-duration:5.6s}.hero-stage .hs-star,.hero-stage .hs-cane{animation-duration:4.6s;animation-delay:.4s}
   .hang{animation:swing 5s ease-in-out both}
-  .fiband{filter:url(#breeze)}
+  .home .fiband{filter:url(#breeze)}
   .snow i{animation:fall linear infinite}.snow.off i{animation-play-state:paused}
 }
 @media(prefers-reduced-motion:reduce){
@@ -720,7 +759,8 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
 
 /* phones: a shorter knit panel, so search and the first movies show on the first screen (Brent, Dec 12, 2026) */
 @media(max-width:600px){
-  .hero{padding:16px 16px 44px;--toy-w:60px;background-position:right 12px top 12px,0 0,0 0,0 0}
+  .hero{padding-block:16px 44px;--toy-w:60px;--toy-y:16px}
+  .overhero main>.hero:first-child{padding-top:calc(env(safe-area-inset-top) + 84px);--toy-y:calc(env(safe-area-inset-top) + 84px)}
   .hero[class*=" t-"]:not(.home) h1{min-height:76px}   /* the text starts below the toy, never under it */
   .hero h1{font-size:clamp(28px,8.2vw,36px)}
   .hero p{font-size:14.5px;line-height:1.45;margin-top:8px}
@@ -735,5 +775,5 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
   .hs-cane{width:36px;height:72px;left:26%}
   .hs-star{width:38px;height:40px;right:24%;top:0}
   .fiband{height:74px;bottom:30px}
-  .hang{right:16px}.hang::before{height:26px}.hang .o3{width:44px;height:53px}
+  .hang{right:var(--gxv)}.hang::before{height:calc(26px + env(safe-area-inset-top))}.hang .o3{width:44px;height:53px}
 }
