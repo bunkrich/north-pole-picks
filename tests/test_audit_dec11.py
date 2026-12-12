@@ -105,6 +105,9 @@ class Corrections(unittest.TestCase):
                         if k == "premiere":   # a second debut ("then") added later does not undo the correction
                             got = {a: b for a, b in got.items() if a != "then"}
                         self.assertEqual(got, v)
+                elif where == "exclude":   # an agreed exclude: in the list, with its reason
+                    self.assertIn(c["tmdb_id"], self.cur["exclude"])
+                    self.assertTrue(self.cur["exclude_why"].get(str(c["tmdb_id"]), "").strip())
                 else:
                     self.assertIn(new, self.cur["vibes"][str(c["tmdb_id"])])
 
