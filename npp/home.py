@@ -33,12 +33,14 @@ HERO_TOYS = ('<div class="hero-stage" aria-hidden="true"><i class="o3 o-cane hs-
              'repeatCount="1"/></feComposite><feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" '
              'yChannelSelector="G"/></filter></svg>')
 
-# "Let it snow": 18 flakes inside the home hero, hidden until the switch (shown by app.js) is tapped. Each flake gets
-# its own place, drift, speed and size from its number, so the page is the same on every build.
-SNOW = ('<div class="snow" aria-hidden="true" hidden>' + "".join(
-    f'<i style="left:{(i * 6.1 + 2) % 100:.1f}%;--dx:{(-1 if i % 2 else 1) * (12 + i * 3)}px;'
-    f'animation-duration:{8 + (i * 1.7) % 7:.1f}s;animation-delay:-{(i * 1.3) % 9:.1f}s;scale:{.5 + (i % 4) * .22:.2f}"></i>'
-    for i in range(18)) + "</div>")
+# Snow: a short flurry in the home hero when the page opens, then it stops (Brent, Dec 12, 2026: no "Let it snow"
+# switch; snow for a few seconds on landing, then off). Pure CSS, so it also falls with JavaScript off; every flake is done
+# within 5 seconds (WCAG 2.2.2) and none fall when the device asks for reduced motion. Each flake gets its own place,
+# drift, speed, delay and size from its number, so the page is the same on every build.
+SNOW = ('<div class="snow" aria-hidden="true">' + "".join(
+    f'<i style="left:{(i * 4.3 + 1.5) % 100:.1f}%;--dx:{(-1 if i % 2 else 1) * (10 + i * 2)}px;'
+    f'animation-duration:{2.9 + (i * .37) % 1.2:.2f}s;animation-delay:{(i * .29) % 1.1:.2f}s;scale:{.5 + (i % 4) * .22:.2f}"></i>'
+    for i in range(26)) + "</div>")
 
 
 def new_strip(movies: list[dict], today: date, n: int = 12) -> str:
@@ -63,8 +65,7 @@ def index_page(movies: list[dict], updated: str, today: date | None = None) -> s
     main = [m for m in movies if not m.get("secretly")]
     hero = f"""<div class="hero-copy"><h1>Every Christmas movie, ranked.</h1>
   <p>{len(main):,} movies, one Picks Score, and where to stream each one in the US. Updated {e(updated)}.</p>
-  <div class="hero-acts"><a class="cta" href="/match/" data-track="match-cta"><span class="cta-q">Not sure what to watch? </span><b>Take the Matchmaker quiz</b> ›</a>
-  <button class="snowtoggle" id="snow" type="button" aria-pressed="false" data-track="snow" hidden><i></i>Let it snow</button></div></div>
+  <div class="hero-acts"><a class="cta" href="/match/" data-track="match-cta"><span class="cta-q">Not sure what to watch? </span><b>Take the Matchmaker quiz</b> ›</a></div></div>
   {HERO_TOYS}{SNOW}"""
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "North Pole Picks", "url": f"{BASE_URL}/",
                "description": "Every Christmas movie, one score, and where to watch it."}

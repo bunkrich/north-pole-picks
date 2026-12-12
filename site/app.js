@@ -7,21 +7,6 @@
   const q = $("#q"), sort = $("#sort");
   const finder = $("#browse"), active = $("#active");
   const ftoggle = $("#ftoggle"), fpanel = $("#fpanel"), fscrim = $("#fscrim"), fshow = $("#fshow"), fcount = $("#fcount");
-  // "Let it snow": the switch in the home hero. Off until tapped; the choice stays on this device (no cookie).
-  // The flakes pause while the hero is off screen, and style.css hides the lot when the device asks for less motion.
-  const snowBtn = $("#snow"), snow = $(".snow");
-  if (snowBtn && snow) {
-    let on = false;
-    try { on = localStorage.getItem("npp:snow") === "on"; } catch { /* private mode */ }
-    const draw = () => { snowBtn.setAttribute("aria-pressed", on); snow.hidden = !on; };
-    draw();
-    snowBtn.hidden = false;
-    snowBtn.addEventListener("click", () => {
-      on = !on; draw();
-      try { localStorage.setItem("npp:snow", on ? "on" : "off"); } catch { /* private mode */ }
-    });
-    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => snow.classList.toggle("off", !e.isIntersecting)).observe(snow.parentElement);
-  }
   if (!grid) return;
   // The first sort option is the page's own order: "Most popular" on the home page, "Ranked" on a list page
   const DEFAULT_SORT = sort.options[0].value;
