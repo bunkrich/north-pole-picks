@@ -177,7 +177,7 @@
     svc: () => {
       const sel = S.svcs || new Set();
       return `<section class="mm-screen">${S.who ? `<div class="mm-bar"><button class="mm-back" type="button" data-act="back-who">‹ Back</button><span></span></div>` : ""}
-      <h2 class="mm-q">Where are you watching?</h2>
+      <h1 class="mm-q">Where are you watching?</h1>
       <p class="mm-lede">Pick every service you have. We'll remember them on this device.</p>
       <div class="mm-chips">${SPEC.services.map(([k, l]) => `<button class="mm-chip" type="button" data-svc="${k}" aria-pressed="${sel.has(k)}">${esc(l)}</button>`).join("")}
         <button class="mm-chip" type="button" data-rent aria-pressed="${S.rent}">I'll rent or buy</button></div>
@@ -189,7 +189,7 @@
       const extra = ALL.filter((m) => (!SPEC.who_needs[S.who] || m.ks.has(SPEC.who_needs[S.who])) && m.r && !inStart.has(m.id)).length;
       const kidWord = S.who === "kids" ? "kids' movies" : S.who === "teens" ? "teen-friendly movies" : "movies";
       return `<section class="mm-screen">${bar()}
-      <h2 class="mm-q">${S.start.length ? `Only ${S.start.length} ${kidWord} match on your services.` : `No ${kidWord} match on your services.`} Include rentals?</h2>
+      <h1 class="mm-q">${S.start.length ? `Only ${S.start.length} ${kidWord} match on your services.` : `No ${kidWord} match on your services.`} Include rentals?</h1>
       <p class="mm-lede">Rentals open up ${extra.toLocaleString()} more. You can also change your services.</p>
       <div class="mm-opts"><button class="mm-opt" type="button" data-act="rent-yes">Yes, include rentals</button>
       <button class="mm-opt" type="button" data-act="rent-no">No, just my services</button></div>
@@ -204,7 +204,7 @@
       <p class="mm-progress">${k ? `about ${k} to go` : "almost there"}</p>
       ${wall()}
       <p class="mm-react" aria-live="polite">${esc(react || "")}</p>
-      <h2 class="mm-q">${esc(date ? q.date_ask : q.ask)}</h2>
+      <h1 class="mm-q">${esc(date ? q.date_ask : q.ask)}</h1>
       <div class="mm-opts${opts.length > 5 ? " two" : ""}">${opts.map((o) => `<button class="mm-opt" type="button" data-a="${esc(o[0])}">${esc(o[1])}</button>`).join("")}
         ${rest ? `<button class="mm-opt mm-else" type="button" data-a="*">Something else</button>` : ""}</div>
       <button class="mm-skip" type="button" data-a="">${date ? esc(q.date_skip) : "Skip this one"}</button>
@@ -220,7 +220,7 @@
       }).join("");
       const ids = picks.map((m) => m.id).join(".");
       return `<section class="mm-screen mm-done">${bar()}
-      <h2 class="mm-q">${head}</h2>
+      <h1 class="mm-q">${head}</h1>
       ${n > SPEC.target ? `<p class="mm-lede">Your answers fit ${n.toLocaleString()} movies equally well, so these are the best scored.</p>`
         : n > picks.length ? `<p class="mm-lede">${n - picks.length === 1 ? "One more fits, but it's" : `${n - picks.length} more fit, but they're`} from the same series as a pick above, so we show just the best one.</p>` : ""}
       <ol class="mm-picks">${picks.map((m, i) => card(m, i)).join("")}</ol>

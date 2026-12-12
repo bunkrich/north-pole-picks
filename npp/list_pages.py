@@ -159,6 +159,7 @@ def list_page(path: str, heading: str, ranked: list[dict], updated: str, season:
 </section>
 {bar}
 <section class="wrap results" aria-label="Movies">
+  <h2 class="vh">The movies</h2>
   <div class="countrow"><p class="count" id="count" aria-live="polite">{len(ranked):,} movies</p></div>
   <div class="grid" id="grid" {grid_attrs}>{grid}</div>{more}
 </section>

@@ -347,4 +347,7 @@ def movie_page(m: dict, updated: str = "", alike: list[dict] | None = None, game
     # would have republished IMDb's numbers in structured data.
     return page(movie_title(m), desc, f"/movie/{m['id']}/", body, noindex=thin(m, today),
                 image=f"{IMG}/w780{m['backdrop']}" if m.get("backdrop") else None, og_type="video.movie",
-                jsonld=[{k: v for k, v in ld.items() if v is not None}, crumbs])
+                jsonld=[{k: v for k, v in ld.items() if v is not None}, crumbs],
+                # the backdrop is a CSS background, so the browser finds it late; it is the page's largest paint
+                head=(f'<link rel="preload" as="image" href="{IMG}/w1280{e(m["backdrop"])}" fetchpriority="high">'
+                      if m.get("backdrop") else ""))

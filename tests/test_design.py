@@ -75,3 +75,37 @@ class HeadingEmojiTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CreditsTest(unittest.TestCase):
+    def test_tmdb_logo_is_served_from_our_own_site(self):
+        # TMDB moved its logo files in 2026 and the old hotlink answered 403, so the credit showed a broken image.
+        html = layout.page("t", "d", "/about/", "<main></main>")
+        logo = re.search(r'<a class="tmdb"[^>]*><img\s+src="([^"]+)"', html)
+        self.assertIsNotNone(logo)
+        self.assertTrue(logo.group(1).startswith("/"), logo.group(1))
+        svg = (ROOT / "site" / logo.group(1).lstrip("/")).read_text()
+        self.assertIn("<svg", svg)
+        self.assertNotIn("<script", svg)
+
+
+class MotionAndPhoneTest(unittest.TestCase):
+    def test_hero_motion_settles(self):
+        # Brent, Dec 12: the hero plays when the page opens, then rests (WCAG 2.2.2). Only the opt-in snow loops,
+        # and the logo's swing while a mouse hovers it.
+        motion = re.search(r"@media\(prefers-reduced-motion:no-preference\)\{(.*?)\n\}", CSS, re.S).group(1)
+        loops = [r for r in re.findall(r"[^{}]+\{[^}]*infinite[^}]*\}", motion) if not r.strip().startswith(".snow")]
+        self.assertEqual(loops, [])
+        self.assertNotIn('repeatCount="indefinite"', home.HERO_TOYS)
+
+    def test_phone_hero_is_compact(self):
+        phone = CSS[CSS.rindex("@media(max-width:600px)"):]
+        self.assertIn(".hero-stage{height:142px", phone)
+        self.assertIn("min-height:76px", phone)     # text never runs under a page's toy
+
+
+class QuizHeadingTest(unittest.TestCase):
+    def test_every_quiz_screen_has_an_h1(self):
+        js = (ROOT / "site" / "match.js").read_text()
+        self.assertNotIn('<h2 class="mm-q">', js)
+        self.assertGreaterEqual(js.count('<h1 class="mm-q">'), 6)

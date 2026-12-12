@@ -701,12 +701,14 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
 .snow i{position:absolute;top:-14px;width:8px;height:8px;border-radius:50%;background:#fff;opacity:.9}
 @keyframes fall{to{transform:translate3d(var(--dx,20px),760px,0)}}
 
-/* motion: the cloth moves a little. All of it stops when the device asks for reduced motion */
+/* motion: the cloth moves a little when the page opens, then settles (about 6 seconds, Brent Dec 12: WCAG 2.2.2
+   wants motion longer than 5 seconds to stop or have a pause). All of it is off when the device asks for reduced motion.
+   The Fair Isle band's sway (home.py, #breeze) plays once the same way. Only the snow, which the visitor turns on, loops. */
 @media(prefers-reduced-motion:no-preference){
-  .hero::before{animation:folds 15s ease-in-out infinite alternate;will-change:transform}
-  .hero-stage .o3{animation:float 6s ease-in-out infinite}
-  .hero-stage .hs-santa{animation-duration:7.5s;animation-delay:-2s}.hero-stage .hs-star,.hero-stage .hs-cane{animation-duration:5.2s;animation-delay:-3.5s}
-  .hang{animation:swing 5s ease-in-out infinite}
+  .hero::before{animation:folds 6s ease-in-out both}
+  .hero-stage .o3{animation:float 5s ease-in-out}
+  .hero-stage .hs-santa{animation-duration:5.6s}.hero-stage .hs-star,.hero-stage .hs-cane{animation-duration:4.6s;animation-delay:.4s}
+  .hang{animation:swing 5s ease-in-out both}
   .fiband{filter:url(#breeze)}
   .snow i{animation:fall linear infinite}.snow.off i{animation-play-state:paused}
 }
@@ -714,4 +716,24 @@ main.wrap>.hero{margin-top:12px}.hero+.grid{margin-top:28px}
   .art,.btn,.cta,.pill,.tag,.tile,.tile .o3,.prow li a{transition:none}
   .snowtoggle,.snow{display:none}
   .card:hover .art,.tile:hover,.tile:hover .o3{transform:none}
+}
+
+/* phones: a shorter knit panel, so search and the first movies show on the first screen (Brent, Dec 12, 2026) */
+@media(max-width:600px){
+  .hero{padding:16px 16px 44px;--toy-w:60px;background-position:right 12px top 12px,0 0,0 0,0 0}
+  .hero[class*=" t-"]:not(.home) h1{min-height:76px}   /* the text starts below the toy, never under it */
+  .hero h1{font-size:clamp(28px,8.2vw,36px)}
+  .hero p{font-size:14.5px;line-height:1.45;margin-top:8px}
+  .ontv .tz{margin-top:12px}.ontv .tz-note{font-size:13px}
+  .hero.home h1{font-size:clamp(34px,10.4vw,46px);padding-right:58px}
+  .hero.home .hero-copy p{font-size:15px}
+  .hero-acts{margin-top:14px;gap:10px}
+  .hero-stage{height:142px;margin-top:4px}
+  .hs-pop{width:112px;height:126px;margin-left:-56px;bottom:22px}
+  .hs-santa{width:76px;height:108px;left:12px;bottom:24px}
+  .hs-gift{width:80px;height:86px;right:2%;bottom:22px}
+  .hs-cane{width:36px;height:72px;left:26%}
+  .hs-star{width:38px;height:40px;right:24%;top:0}
+  .fiband{height:74px;bottom:30px}
+  .hang{right:16px}.hang::before{height:26px}.hang .o3{width:44px;height:53px}
 }

@@ -50,7 +50,7 @@
 .mm-opt:hover{background:#FFE9B0}
 .mm-opt:active{transform:translateY(4px);box-shadow:0 1px 0 var(--btn-edge),0 3px 6px rgba(0,0,0,.2)}
 .mm-else{background:var(--pillow-2);color:var(--cream);font-weight:500;box-shadow:0 5px 0 var(--ground-2),0 9px 14px rgba(0,0,0,.2)}
-.mm-else:hover{background:#2B8660}
+.mm-else:hover{background:#1F6B4B}   /* cream text stays above 4.5:1 */
 .mm-else:active{box-shadow:0 1px 0 var(--ground-2),0 3px 6px rgba(0,0,0,.2)}
 .mm-skip{display:block;margin:12px auto 0}
 .mm-chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}

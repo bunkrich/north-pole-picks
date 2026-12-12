@@ -28,8 +28,8 @@ HERO_TOYS = ('<div class="hero-stage" aria-hidden="true"><i class="o3 o-cane hs-
              'width="108%" height="124%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.028" '
              'numOctaves="1" seed="3" result="a"/><feTurbulence type="fractalNoise" baseFrequency="0.011 0.028" numOctaves="1" seed="11" '
              'result="b"/><feComposite in="a" in2="b" operator="arithmetic" k1="0" k2="1" k3="0" k4="0" result="n"><animate '
-             'attributeName="k2" dur="6s" values="1;0;1" repeatCount="indefinite"/><animate attributeName="k3" dur="6s" values="0;1;0" '
-             'repeatCount="indefinite"/></feComposite><feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" '
+             'attributeName="k2" dur="6s" values="1;0;1" repeatCount="1"/><animate attributeName="k3" dur="6s" values="0;1;0" '
+             'repeatCount="1"/></feComposite><feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" '
              'yChannelSelector="G"/></filter></svg>')
 
 # "Let it snow": 18 flakes inside the home hero, hidden until the switch (shown by app.js) is tapped. Each flake gets
@@ -94,6 +94,7 @@ def browse_page(movies: list[dict], *, path: str, hero: str, title: str, desc: s
 {finder(movies, placeholder=f"Search {len(main):,} {noun}")}
 {strip}
 <section class="wrap results" aria-label="Movies">
+  <h2 class="vh">The movies</h2>
   <div class="countrow"><p class="count" id="count" aria-live="polite">{len(main):,} movies</p>
   {f'<a class="jump" href="#secretly" data-track="jump-secretly">🎁 Secretly Christmas ({len(secret)}) ↓</a>' if secret else ""}
 </div>
