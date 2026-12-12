@@ -23,7 +23,7 @@ def place_page(slug: str, label: str, ms: list[dict], season: int, others: list[
   <h1>{e(h1)}</h1>
   <p>{lede}</p>
 </section>
-<section class="wrap"><div class="grid">{grid}</div></section>
+<section class="wrap"><h2 class="vh">The movies</h2><div class="grid">{grid}</div></section>
 <section class="wrap lists"><h2>More places</h2><nav class="pills wrapline" aria-label="Movies by place">{more}</nav>
 <p class="muted small"><a href="/set-in/">Every place →</a></p></section>
 </main>"""
