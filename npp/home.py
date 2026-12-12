@@ -28,8 +28,8 @@ HERO_TOYS = ('<div class="hero-stage" aria-hidden="true"><i class="o3 o-cane hs-
              'width="108%" height="124%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.028" '
              'numOctaves="1" seed="3" result="a"/><feTurbulence type="fractalNoise" baseFrequency="0.011 0.028" numOctaves="1" seed="11" '
              'result="b"/><feComposite in="a" in2="b" operator="arithmetic" k1="0" k2="1" k3="0" k4="0" result="n"><animate '
-             'attributeName="k2" dur="6s" values="1;0;1" repeatCount="indefinite"/><animate attributeName="k3" dur="6s" values="0;1;0" '
-             'repeatCount="indefinite"/></feComposite><feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" '
+             'attributeName="k2" dur="6s" values="1;0;1" repeatCount="1"/><animate attributeName="k3" dur="6s" values="0;1;0" '
+             'repeatCount="1"/></feComposite><feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" '
              'yChannelSelector="G"/></filter></svg>')
 
 # "Let it snow": 18 flakes inside the home hero, hidden until the switch (shown by app.js) is tapped. Each flake gets
