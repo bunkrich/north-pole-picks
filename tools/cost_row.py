@@ -30,7 +30,30 @@ COLUMNS = ["date", "kind", "minutes", "model", "steps", "tokens_new", "tokens_re
 
 # US$ per million tokens, API list prices: input, output, cache read, cache write (1-hour), cache write (5-minute).
 # claude-opus-5-5 measured Dec 7, 2026 by fitting the harness's own cost-state totals (exact fit).
-PRICES = {"claude-opus-5-5": (4.0, 20.0, 0.20, 8.0, 5.0)}
+# claude-sonnet-5-5 and claude-haiku-5-5 measured Dec 12, 2026 the same way: headless runs of each model with
+# caching on, off and forced to 5 minutes, fitted to the harness's own per-model costUSD ("costBasis": "list");
+# every run matched to the last digit (9 runs each). Sonnet stayed flat on a 227k-token prompt.
+PRICES = {
+    "claude-opus-5-5": (4.0, 20.0, 0.20, 8.0, 5.0),
+    "claude-sonnet-5-5": (2.0, 10.0, 0.10, 4.0, 2.5),
+    "claude-haiku-5-5": (0.10, 0.50, 0.01, 0.20, 0.125),
+}
+# Long-prompt pricing: a request whose prompt (new + re-read + written tokens) is above the threshold is charged
+# these rates instead, for all of its tokens. Haiku 5.5 measured Dec 12, 2026: a 99,172-token prompt was priced
+# flat and 100,033 at 5x, on every rate (input, output, cache read, both cache writes), up to 740k tokens.
+LONG_PROMPT = {"claude-haiku-5-5": (100_000, (0.50, 2.50, 0.05, 1.0, 0.625))}
+
+
+def call_cost(model: str, new: int, out: int, reread: int, w1h: int, w5m: int) -> float | None:
+    """US$ list price of one API call, or None if the model's price isn't known."""
+    if model not in PRICES:
+        return None
+    rates = PRICES[model]
+    long = LONG_PROMPT.get(model)
+    if long and new + reread + w1h + w5m > long[0]:
+        rates = long[1]
+    i, o, cr, w1, w5 = rates
+    return (new * i + out * o + reread * cr + w1h * w1 + w5m * w5) / 1e6
 
 
 def newest_transcript() -> Path:
@@ -58,21 +81,21 @@ def measure(path: Path) -> dict:
             calls[m.get("id") or d.get("uuid")] = (m.get("model") or "unknown", m["usage"])
     per: dict[str, dict] = {}
     for model, u in calls.values():
-        t = per.setdefault(model, {"steps": 0, "new": 0, "reread": 0, "w1h": 0, "w5m": 0, "out": 0})
+        t = per.setdefault(model, {"steps": 0, "new": 0, "reread": 0, "w1h": 0, "w5m": 0, "out": 0, "cost": 0.0})
         cc = u.get("cache_creation") or {}
         written = u.get("cache_creation_input_tokens") or 0
-        w5m = cc.get("ephemeral_5m_input_tokens") or 0
+        c = {"new": u.get("input_tokens") or 0, "reread": u.get("cache_read_input_tokens") or 0,
+             "w5m": cc.get("ephemeral_5m_input_tokens") or 0, "out": u.get("output_tokens") or 0}
+        c["w1h"] = written - c["w5m"]
+        for k, v in c.items():
+            t[k] += v
         t["steps"] += 1
-        t["new"] += u.get("input_tokens") or 0
-        t["reread"] += u.get("cache_read_input_tokens") or 0
-        t["w5m"] += w5m
-        t["w1h"] += written - w5m
-        t["out"] += u.get("output_tokens") or 0
+        price = call_cost(model, c["new"], c["out"], c["reread"], c["w1h"], c["w5m"])   # per call: long prompts
+        t["cost"] += price or 0.0
     notes, costs = [], {}
     for model, t in per.items():
         if model in PRICES:
-            i, o, cr, w1, w5 = PRICES[model]
-            costs[model] = (t["new"] * i + t["out"] * o + t["reread"] * cr + t["w1h"] * w1 + t["w5m"] * w5) / 1e6
+            costs[model] = t["cost"]
         elif cost_state and model in (cost_state.get("modelUsage") or {}):
             costs[model] = cost_state["modelUsage"][model].get("costUSD") or 0.0
             notes.append(f"{model} priced from the harness total at its last checkpoint")
