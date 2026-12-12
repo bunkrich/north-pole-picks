@@ -16,6 +16,12 @@
 .mm-done .mm-q{font-size:clamp(28px,5.4vw,42px)}
 .mm-ask{margin:28px 0 12px;font:600 23px/1.2 var(--display)}
 .mm-lede{margin:0 0 22px;color:var(--text-2);max-width:52ch;text-wrap:pretty}
+/* Titles over bubbles start where the bubbles' words start (the "invisible bubble" rule, from Clubhouse Tonight; Brent,
+   Dec 12, 2026). --in is the answer buttons' and chips' side padding, so every heading, line of text and the Back link
+   lines up with the words inside them; the result cards use the same inset, so "Your matches" lines up with the posters. */
+.mm{--in:20px}
+.mm-kicker,.mm-q,.mm-ask,.mm-lede,.mm-progress,.mm-react,.mm-svcpill,.mm-bar,.mm-screen>h2,.mm-screen>h3{padding-left:var(--in)}
+.mm-wall{margin-left:var(--in)}
 /* the first screen: Santa sits on the corner of the cushion */
 .mm-intro .mm-kicker,.mm-intro .mm-q{padding-right:92px}
 .mm-intro::before{content:"";position:absolute;z-index:1;right:10px;top:-14px;width:104px;height:104px;background:url(/toys/santa.webp) center/contain no-repeat;filter:drop-shadow(0 8px 8px rgba(0,0,0,.3));pointer-events:none}
@@ -46,7 +52,7 @@
 .mm-opts{display:grid;gap:13px;padding-bottom:5px}
 .mm-opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:480px){.mm-opts.two{grid-template-columns:1fr}}
-.mm-opt{font:600 17px/1.2 var(--display);text-align:left;color:var(--dark);background:var(--btn);border:0;border-radius:18px;padding:14px 20px;min-height:54px;cursor:pointer;box-shadow:0 5px 0 var(--btn-edge),0 9px 14px rgba(0,0,0,.2);transition:transform .11s,box-shadow .11s,background .15s;-webkit-tap-highlight-color:transparent}
+.mm-opt{font:600 17px/1.2 var(--display);text-align:left;color:var(--dark);background:var(--btn);border:0;border-radius:18px;padding:14px var(--in);min-height:54px;cursor:pointer;box-shadow:0 5px 0 var(--btn-edge),0 9px 14px rgba(0,0,0,.2);transition:transform .11s,box-shadow .11s,background .15s;-webkit-tap-highlight-color:transparent}
 .mm-opt:hover{background:#FFE9B0}
 .mm-opt:active{transform:translateY(4px);box-shadow:0 1px 0 var(--btn-edge),0 3px 6px rgba(0,0,0,.2)}
 .mm-else{background:var(--pillow-2);color:var(--cream);font-weight:500;box-shadow:0 5px 0 var(--ground-2),0 9px 14px rgba(0,0,0,.2)}
@@ -54,7 +60,7 @@
 .mm-else:active{box-shadow:0 1px 0 var(--ground-2),0 3px 6px rgba(0,0,0,.2)}
 .mm-skip{display:block;margin:12px auto 0}
 .mm-chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
-.mm-chip{font:550 15px/1 var(--font);color:var(--cream);background:var(--pillow-2);border:0;outline:1.5px dashed var(--line);outline-offset:-5px;border-radius:99px;padding:0 18px;min-height:46px;cursor:pointer;box-shadow:var(--puff-sm);transition:transform .2s}
+.mm-chip{font:550 15px/1 var(--font);color:var(--cream);background:var(--pillow-2);border:0;outline:1.5px dashed var(--line);outline-offset:-5px;border-radius:99px;padding:0 var(--in);min-height:46px;cursor:pointer;box-shadow:var(--puff-sm);transition:transform .2s}
 .mm-chip:active{transform:scale(.95)}
 .mm-chip[aria-pressed=true]{background:var(--cream);color:var(--cran-deep);outline-color:rgba(142,11,32,.45);font-weight:700}
 .mm-go,.mm-ghost{font:650 16px/1.1 var(--display);border:0;border-radius:99px;padding:10px 26px;min-height:52px;cursor:pointer;transition:transform .11s,box-shadow .11s;-webkit-tap-highlight-color:transparent}
@@ -68,8 +74,8 @@
 
 /* results: the top pick lies on red knit, the others in stitched pockets */
 .mm-picks{list-style:none;margin:8px 0 22px;padding:0;display:grid;gap:14px}
-.mm-card{position:relative;display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;padding:14px;border-radius:22px;background:rgba(0,0,0,.2);outline:1.5px dashed var(--line);outline-offset:-6px;animation:mm-rise .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 90ms + 120ms)}
-.mm-card:first-child{grid-template-columns:132px 1fr;padding:16px;background:var(--knit),var(--knit-red);background-color:var(--knit-red);outline-color:rgba(255,210,122,.7);box-shadow:var(--puff);animation-name:mm-reveal;animation-duration:.8s;animation-delay:60ms}
+.mm-card{position:relative;display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;padding:14px var(--in);border-radius:22px;background:rgba(0,0,0,.2);outline:1.5px dashed var(--line);outline-offset:-6px;animation:mm-rise .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 90ms + 120ms)}
+.mm-card:first-child{grid-template-columns:132px 1fr;padding:16px var(--in);background:var(--knit),var(--knit-red);background-color:var(--knit-red);outline-color:rgba(255,210,122,.7);box-shadow:var(--puff);animation-name:mm-reveal;animation-duration:.8s;animation-delay:60ms}
 .mm-card:first-child::after{content:"";position:absolute;right:-8px;top:-16px;width:62px;height:62px;background:url(/toys/medal.webp) center/contain no-repeat;filter:drop-shadow(0 4px 5px rgba(0,0,0,.35));pointer-events:none}
 .mm-cardpost .mm-post{width:100%;height:auto;aspect-ratio:2/3;border-radius:10px;border:3px solid var(--cream);box-shadow:0 8px 14px rgba(0,0,0,.35)}
 .mm-cardbody h3{margin:0;font:600 21px/1.15 var(--display)}
@@ -84,8 +90,8 @@
 .mm-watch{display:inline-flex;align-items:center;margin:12px 0 5px;min-height:42px;padding:0 18px;border-radius:99px;background:var(--btn);color:var(--dark);font:650 14.5px/1.1 var(--display);text-decoration:none;box-shadow:0 4px 0 var(--btn-edge),0 8px 12px rgba(0,0,0,.22);transition:transform .11s,box-shadow .11s}
 .mm-watch:hover{background:#FFE9B0;color:var(--dark)}
 .mm-watch:active{transform:translateY(3px);box-shadow:0 1px 0 var(--btn-edge),0 3px 6px rgba(0,0,0,.2)}
-.mm-close,.mm-why{margin:0 0 22px;padding:14px 18px;border-radius:18px;background:rgba(0,0,0,.2);font-size:14.5px;color:var(--text-2)}
-.mm-close{border-left:4px solid var(--gold)}
+.mm-close,.mm-why{margin:0 0 22px;padding:14px var(--in);border-radius:18px;background:rgba(0,0,0,.2);font-size:14.5px;color:var(--text-2)}
+.mm-close{border-left:4px solid var(--gold);padding-left:calc(var(--in) - 4px)}
 .mm-close a{color:var(--cream)}
 .mm-why summary{cursor:pointer;font-weight:700;color:var(--cream)}
 .mm-why ul{padding:0;margin:10px 0;list-style:none;display:grid;gap:4px}
@@ -115,7 +121,7 @@
 ::view-transition-new(mm-screen){animation:.32s cubic-bezier(.2,.8,.2,1) both mm-in}
 @keyframes mm-out{to{opacity:0;transform:translateY(-8px)}}
 @keyframes mm-in{from{opacity:0;transform:translateY(12px)}}
-@media(prefers-reduced-motion:no-preference){.mm-intro::before{animation:float 6s ease-in-out infinite}}
+@media(prefers-reduced-motion:no-preference){.mm-intro::before{animation:float 5s ease-in-out}}   /* once, then rests: nothing loops */
 @media(prefers-reduced-motion:reduce){
   .mm-card,.mm-card:first-child,.mm-sheet[open]{animation:mm-fade .2s both}
   ::view-transition-old(mm-screen){animation:mm-fadeout .12s both}::view-transition-new(mm-screen){animation:mm-fade .15s both}

@@ -49,3 +49,33 @@
   });
   document.documentElement.classList.add("motion");
 })();
+
+// Browser-bar colour: Safari 26 on iOS tints its status bar and toolbar from the body's background colour (it ignores
+// theme-color), so the knit only reaches the very top and bottom of an iPhone if that colour follows the page: the
+// opening knit while it touches the top of the screen, the footer's knit once the footer is on screen, the felt between.
+// The colour is never seen on the page itself (the felt is painted over it). Without JavaScript the bars keep the
+// opening knit's colour. Also kept in step: the colour shown when the page is pulled past either end, and theme-color.
+(() => {
+  const root = document.documentElement, body = document.body;
+  const css = getComputedStyle(root);
+  const knit = root.style.getPropertyValue("--tint").trim();
+  const felt = css.getPropertyValue("--ground").trim(), cuff = css.getPropertyValue("--ground-2").trim();
+  const hero = knit && document.querySelector("main > .hero:first-child");
+  const foot = document.querySelector("body > .foot");
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (!felt) return;
+  let now = "", queued = false;
+  const update = () => {
+    queued = false;
+    const c = hero && hero.getBoundingClientRect().bottom > 1 ? knit
+      : foot && scrollY > 8 && foot.getBoundingClientRect().top < innerHeight - 1 ? cuff : felt;
+    if (c === now) return;
+    now = c;
+    root.style.backgroundColor = body.style.backgroundColor = c;
+    if (meta) meta.content = c;
+  };
+  const soon = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+  addEventListener("scroll", soon, { passive: true });
+  addEventListener("resize", soon);
+  update();
+})();

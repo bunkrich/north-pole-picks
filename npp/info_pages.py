@@ -181,6 +181,9 @@ browser does talk to them.</p>
 private forms inbox, and a copy is posted to a private Discord channel that only Brent can see. Netlify also checks
 messages for spam. Your email is optional and only used to reply to you. To have a message deleted, send another one
 asking.</p>
+<h2>On your device</h2>
+<p>The Matchmaker can remember the streaming services you pick, and the site notes that you've already seen the
+gift-wrap opening this visit so it doesn't play again. Both stay in your browser; nothing is sent anywhere.</p>
 <h2>Links out</h2>
 <p>Watch buttons link to streaming services, TMDB and JustWatch. Their own privacy policies apply once you're there.</p>
 <p class="muted">Last updated December 10, 2026. <a href="/about/">About North Pole Picks</a>.</p>

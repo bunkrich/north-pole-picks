@@ -24,12 +24,15 @@ class DesignFilesTest(unittest.TestCase):
         self.assertNotIn("@font-face", quiz)            # fonts and colors come from style.css
         self.assertNotIn("prefers-color-scheme", quiz)
 
-    def test_snow_is_off_until_the_visitor_turns_it_on(self):
+    def test_snow_falls_once_on_landing_with_no_switch(self):
+        # Brent, Dec 12, 2026: no "Let it snow" switch; it snows for a few seconds when the page opens, then stops.
         hero = home.index_page([], "Dec 1, 2026")
-        self.assertRegex(hero, r'<button class="snowtoggle"[^>]* hidden>')     # app.js shows it; no JS, no switch
-        self.assertIn('<div class="snow" aria-hidden="true" hidden>', hero)
-        self.assertEqual(home.SNOW.count("<i "), 18)
-        self.assertIn(".snowtoggle,.snow{display:none}", CSS.split("prefers-reduced-motion:reduce")[-1])
+        self.assertNotIn("snowtoggle", hero + CSS + (ROOT / "site" / "app.js").read_text())
+        self.assertIn('<div class="snow" aria-hidden="true">', hero)
+        self.assertEqual(home.SNOW.count("<i "), 26)
+        for dur, delay in re.findall(r"animation-duration:([\d.]+)s;animation-delay:([\d.]+)s", home.SNOW):
+            self.assertLessEqual(float(dur) + float(delay), 5)        # every flake is done within 5 seconds
+        self.assertIn(".snow{display:none}", CSS.split("prefers-reduced-motion:reduce")[-1])
 
     def test_the_skip_link_sits_above_the_header(self):
         z = lambda sel: max(int(n) for n in re.findall(re.escape(sel) + r"\{[^}]*?z-index:(\d+)", CSS))
@@ -91,12 +94,11 @@ class CreditsTest(unittest.TestCase):
 
 class MotionAndPhoneTest(unittest.TestCase):
     def test_hero_motion_settles(self):
-        # Brent, Dec 12: the hero plays when the page opens, then rests (WCAG 2.2.2). Only the opt-in snow loops,
-        # and the logo's swing while a mouse hovers it.
+        # Brent, Dec 12: the hero plays when the page opens, then rests (WCAG 2.2.2). The snow falls once too.
         motion = re.search(r"@media\(prefers-reduced-motion:no-preference\)\{(.*?)\n\}", CSS, re.S).group(1)
         # No pause switch (Brent took it out, Dec 12), so nothing may loop: each run stops within about 5 seconds.
-        loops = [r for r in re.findall(r"[^{}]+\{[^}]*infinite[^}]*\}", motion) if not r.strip().startswith(".snow")]
-        self.assertEqual(loops, [])
+        self.assertNotIn("infinite", motion)
+        self.assertNotIn("infinite", (ROOT / "site" / "match.css").read_text())   # the quiz's Santa floats once too
         self.assertNotIn("motionbtn", CSS + (ROOT / "site" / "ui.js").read_text())
         for secs in re.findall(r"animation:\w+ ([\d.]+)s", motion):
             self.assertLessEqual(float(secs), 5, secs)
@@ -105,7 +107,58 @@ class MotionAndPhoneTest(unittest.TestCase):
     def test_phone_hero_is_compact(self):
         phone = CSS[CSS.rindex("@media(max-width:600px)"):]
         self.assertIn(".hero-stage{height:142px", phone)
-        self.assertIn("min-height:76px", phone)     # text never runs under a page's toy
+        self.assertIn("min-height:calc(var(--toy-w) * min(var(--toy-r,1.25),1.45) + 2px)", phone)   # text clears the toy
+
+    def test_hero_toys_are_pictures_with_a_shadow_that_pop_in(self):
+        # Brent, Dec 12, 2026 ("this guy looks off … add shadow and animate more"): the toy is a real picture, not part
+        # of the knit's background, so it casts a shadow and moves; its size comes from the file.
+        html = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap t-santa"><h1>X</h1></section></main>')
+        self.assertIn('<section class="hero wrap t-santa" style="--toy-r:1.453"><img class="htoy" src="/toys/santa.webp" '
+                      'width="415" height="603" alt=""', html)
+        self.assertNotIn("toy-img", re.search(r"\n\.hero\{position:relative[^}]*\}", CSS).group(0))
+        self.assertRegex(CSS, r"\n\.htoy\{[^}]*filter:drop-shadow\(")
+        motion = re.search(r"@media\(prefers-reduced-motion:no-preference\)\{(.*?)\n\}", CSS, re.S).group(1)
+        self.assertIn(".htoy{animation:toypop 4.6s", motion)
+        self.assertIn("html.motion .hero:not(.play) .htoy{animation-name:none}", motion)   # replays with the knit
+        plain = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap"><h1>X</h1></section></main>')
+        self.assertNotIn("htoy", plain)
+
+
+class UnwrapAndTrimTest(unittest.TestCase):
+    """Brent, Dec 12, 2026: the page unwraps like a present when a visit starts, and the purple band gets a trim."""
+
+    def test_first_page_of_a_visit_unwraps_once_and_never_blocks(self):
+        html = layout.page("t", "d", "/x/", "<main></main>")
+        self.assertIn('<div class="giftwrap" aria-hidden="true" hidden>', html)    # no JavaScript: never shown
+        script = re.search(r'</div><script>(try\{if\(!sessionStorage.*?)</script>', html).group(1)
+        self.assertIn('prefers-reduced-motion: reduce', script)
+        self.assertIn('sessionStorage.setItem("npp:opened"', script)               # once per visit, no cookie
+        self.assertIn("setTimeout(", script)                                         # it removes itself
+        self.assertNotIn("localStorage", script)
+        self.assertNotIn("document.cookie", script)
+        wrap = re.search(r"html\.unwrap \.giftwrap\{[^}]*\}", CSS).group(0)
+        self.assertIn("pointer-events:none", wrap)                                  # the page is usable at once
+        ends = [float(d) + float(s) for d, s in re.findall(r"html\.unwrap \.gw-[\w-]+\{animation:gw-[\w-]+ ([\d.]+)s ([\d.]+)s", CSS)]
+        self.assertTrue(ends and max(ends) <= 2.0, ends)
+        from npp import info_pages
+        self.assertIn("gift-wrap opening", info_pages.privacy_page())
+
+    def test_velvet_band_has_a_ric_rac_trim(self):
+        self.assertRegex(CSS, r"\.newstrip::before,\.newstrip::after\{[^}]*var\(--ricrac\)")
+        self.assertIn("--ricrac:url(", CSS)
+
+
+class BubbleRuleTest(unittest.TestCase):
+    """The "invisible bubble" rule (from Clubhouse Tonight): a title over bubbles starts where the bubbles' words start."""
+
+    def test_quiz_titles_line_up_with_the_words_in_its_buttons(self):
+        quiz = (ROOT / "site" / "match.css").read_text()
+        self.assertIn(".mm{--in:20px}", quiz)
+        titles = re.search(r"\n(\.mm-kicker,[^{]*)\{padding-left:var\(--in\)\}", quiz).group(1)
+        for cls in (".mm-kicker", ".mm-q", ".mm-ask", ".mm-lede", ".mm-bar"):
+            self.assertIn(cls, titles)
+        self.assertRegex(quiz, r"\.mm-opt\{[^}]*padding:14px var\(--in\)")
+        self.assertRegex(quiz, r"\.mm-chip\{[^}]*padding:0 var\(--in\)")
 
 
 class QuizHeadingTest(unittest.TestCase):
@@ -124,12 +177,32 @@ class FullBleedTest(unittest.TestCase):
         self.assertNotRegex(CSS.split("/* header: a frosted pill")[1].split("/* knit panels")[0], r"\.top\{[^}]*sticky")
         on = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap t-tv"><h1>X</h1></section></main>')
         off = layout.page("t", "d", "/x/", '<main class="wrap prose"><h1>X</h1></main>')
-        self.assertIn('<html lang="en" class="overhero" style="background-color:#B3122B">', on)
+        self.assertIn('<html lang="en" class="overhero" style="--tint:#B3122B;background-color:#B3122B">', on)
         self.assertIn('<meta name="theme-color" content="#B3122B">', on)   # the iPhone status bar wears the knit too
         self.assertIn('<html lang="en">', off)
         self.assertIn('<meta name="theme-color" content="#0F4A30">', off)
         thanks = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap h-thanksgiving"><h1>X</h1></section></main>')
         self.assertIn('content="#8A4B1E"', thanks)
+
+    def test_safari_26_bars_take_the_knit_from_the_body_colour(self):
+        # Safari 26 on iOS ignores theme-color and tints its bars from the body's background colour (Brent, Dec 12,
+        # 2026: the red still stopped short of the top on his iPhone). The felt is an image so that colour stays free.
+        body = re.search(r"\nbody\{min-height[^}]*\}", CSS).group(0)
+        self.assertIn("background-color:var(--tint,var(--ground))", body)
+        self.assertIn("linear-gradient(var(--ground),var(--ground))", body)
+        ui = (ROOT / "site" / "ui.js").read_text()
+        self.assertIn("body.style.backgroundColor", ui)     # follows the scroll: knit at the top, footer at the bottom
+        self.assertIn('"--ground-2"', ui)
+
+    def test_knit_panels_end_in_a_yarn_fringe_with_a_shadow(self):
+        fringe = re.search(r"\n\.hero::after\{content:\"\";position:absolute;left:0;right:0;top:100%[^}]*\}", CSS).group(0)
+        self.assertIn("mask:var(--fringe-m)", fringe)
+        self.assertIn("var(--fringe) left top/", fringe)
+        self.assertRegex(CSS, r"\.hero\{position:relative[^}]*border-bottom:24px solid transparent;background-clip:padding-box")
+        shadow = re.search(r"\n\.hero\{overflow-x:clip;clip-path:[^}]*\}", CSS).group(0)     # "add a little shadow" (Brent, Dec 12)
+        self.assertIn("filter:drop-shadow(", shadow)
+        self.assertIn("overflow-x:clip", shadow)        # the wide sweep never widens the page
+        self.assertNotRegex(re.search(r"\n\.hero\{position:relative[^}]*\}", CSS).group(0), r"overflow:hidden")
 
     def test_menu_has_line_icons_and_folds_only_with_javascript(self):
         menu = layout.nav("/")

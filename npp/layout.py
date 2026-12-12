@@ -292,8 +292,10 @@ def emoji_safe_headings(body: str) -> str:
 
 
 _OPENS_ON_HERO = re.compile(r'\s*<main[^>]*>\s*<section class="hero')
-# The knit colour a page opens on. It is also the phone's status-bar colour (theme-color) and the colour above the page
-# when it is pulled down, so the sweater reaches the very top of an iPhone (Brent, Dec 12, 2026).
+# The knit colour a page opens on. It is also the phone's status-bar colour and the colour above the page when it is
+# pulled down, so the sweater reaches the very top of an iPhone (Brent, Dec 12, 2026). Safari 26 on iOS ignores
+# theme-color and tints its bars from the body's background colour, so the page carries the colour as --tint for the
+# body too; ui.js then follows the scroll (the knit at the top, the footer's knit at the bottom).
 KNIT_RED, FELT_GREEN = "#B3122B", "#0F4A30"
 _HERO_YARN = {"h-thanksgiving": "#8A4B1E", "h-hanukkah": "#1F3157"}
 
@@ -311,6 +313,56 @@ def ld_json(data: dict) -> str:
     return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
 
 
+# A knit panel's toy (the t-<name> class on a hero) is a real picture, not part of the panel's background, so it can cast a
+# shadow and pop in when the page opens (Brent, Dec 12, 2026: "add shadow and animate more"; style.css .htoy). Its size
+# comes from the file, so nothing jumps while it loads, and --toy-r (height / width) lets the title make room for it.
+_HERO_TOY = re.compile(r'<section class="(hero wrap[^"]*?\bt-([A-Za-z]+)\b[^"]*)"([^>]*)>')
+
+
+def _webp_size(path: Path) -> tuple[int, int] | None:
+    b = path.read_bytes()[:30]
+    kind = b[12:16]
+    if kind == b"VP8X":
+        return 1 + int.from_bytes(b[24:27], "little"), 1 + int.from_bytes(b[27:30], "little")
+    if kind == b"VP8 ":
+        return int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF
+    if kind == b"VP8L":
+        bits = int.from_bytes(b[21:25], "little")
+        return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1
+    return None
+
+
+def hero_toys(body: str) -> str:
+    def put(m: re.Match) -> str:
+        f = SRC / "toys" / f"{m.group(2)}.webp"
+        size = _webp_size(f) if f.is_file() else None
+        if not size or "style=" in m.group(3):
+            return m.group(0)
+        w, h = size
+        return (f'<section class="{m.group(1)}"{m.group(3)} style="--toy-r:{h / w:.3f}">'
+                f'<img class="htoy" src="/toys/{m.group(2)}.webp" width="{w}" height="{h}" alt="" decoding="async">')
+    return _HERO_TOY.sub(put, body)
+
+
+# The first page of each visit opens gift-wrapped (Brent, Dec 12, 2026; style.css "Unwrap"). The script runs as the body
+# starts, before the first paint, and only turns the wrapper on once per visit (sessionStorage: nothing leaves the
+# device) and never with reduced motion. It takes the wrapper away itself, so nothing depends on another file loading.
+GIFTWRAP = (
+    '<div class="giftwrap" aria-hidden="true" hidden><i class="gw-half gw-l"></i><i class="gw-half gw-r"></i>'
+    '<i class="gw-band"></i><svg class="gw-bow" viewBox="0 0 200 140" width="200" height="140">'
+    '<g class="gw-tails"><path d="M93 76 66 134l15-6 8 11 15-60z" fill="#C9951F"/><path d="m107 76 27 58-15-6-8 11-15-60z" fill="#D9A52C"/></g>'
+    '<g class="gw-loop-l"><path d="M100 70C70 18 16 24 28 62c9 30 50 24 72 8z" fill="#E0AE38"/>'
+    '<path d="M100 70C80 42 48 42 50 60c2 16 30 16 50 10z" fill="#B9861C"/><path d="M40 44c8-10 24-12 38-4" fill="none" stroke="#F7D77A" stroke-width="4" stroke-linecap="round"/></g>'
+    '<g class="gw-loop-r"><path d="M100 70c30-52 84-46 72-8-9 30-50 24-72 8z" fill="#E0AE38"/>'
+    '<path d="M100 70c20-28 52-28 50-10-2 16-30 16-50 10z" fill="#B9861C"/><path d="M160 44c-8-10-24-12-38-4" fill="none" stroke="#F7D77A" stroke-width="4" stroke-linecap="round"/></g>'
+    '<g class="gw-knot"><rect x="85" y="55" width="30" height="31" rx="10" fill="#D19B26"/><path d="M91 62c4-3 12-3 17 0" fill="none" stroke="#F7D77A" stroke-width="3" stroke-linecap="round"/></g>'
+    '</svg></div>'
+    '<script>try{if(!sessionStorage.getItem("npp:opened")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)'
+    '{sessionStorage.setItem("npp:opened","1");var h=document.documentElement,g=h.querySelector(".giftwrap");'
+    'g.hidden=false;h.classList.add("unwrap");setTimeout(function(){h.classList.remove("unwrap");g.hidden=true},2200)}}'
+    'catch(e){}</script>')
+
+
 def page(title: str, desc: str, path: str, body: str, *, image: str | None = None, jsonld: dict | list | None = None,
          scripts: str = "", noindex: bool = False, og_type: str = "website", head: str = "") -> str:
     # Pages without their own image (home, about, 404) use the site card from tools/share_image.py.
@@ -321,11 +373,12 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
               f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="North Pole Picks: '
               f'every Christmas movie and where to watch it.">')
     og += '<meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="North Pole Picks">'
+    body = hero_toys(body)
     lds = jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else []
     ld = "".join(f'<script type="application/ld+json">{ld_json(x)}</script>' for x in lds)
     # A page that opens on a knit panel runs it to the top of the screen, under the header and the iPhone's status bar
     knit = top_color(body)
-    over = f' class="overhero" style="background-color:{knit}"' if knit else ""
+    over = f' class="overhero" style="--tint:{knit};background-color:{knit}"' if knit else ""
     return f"""<!doctype html>
 <html lang="en"{over}>
 <head>
@@ -347,6 +400,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
 {ld}
 </head>
 <body>
+{GIFTWRAP}
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="/">North Pole <b>Picks</b></a>
