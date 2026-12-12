@@ -268,7 +268,8 @@
   "308764": "A Star Shall Rise (1952): Christmas TV special about the Magi following the star",
   "315096": "The Story of the Other Wise Man (1989): Henry van Dyke's Christmas story of a fourth Magus",
   "18298": "The Three Kings (2001): animated story of the Magi journeying to Bethlehem",
-  "297124": "Il mio amico Babbo Natale 2 (2006): Italian Santa Claus TV movie"
+  "297124": "Il mio amico Babbo Natale 2 (2006): Italian Santa Claus TV movie",
+  "1543766": "Priest and the Ugly Christmas Tree (2025): Finnish short by director Maarit Lalli (Jussi-winning Almost 18), a Christmas tale about a pastor and a community tree; listed in the Finnish Short Film Agency catalogue (ses.fi)"
  },
  "include": [
   162
@@ -3366,6 +3367,25 @@
   "144903": [
    "romance",
    "santa"
+  ],
+  "1075739": [
+   "romance",
+   "royal"
+  ],
+  "1220805": [
+   "romance",
+   "royal"
+  ],
+  "1861377": [
+   "horror"
+  ],
+  "1864114": [
+   "black-leads"
+  ],
+  "1870199": [
+   "-action",
+   "-comedy",
+   "-drama"
   ]
  },
  "thanksgiving": {
