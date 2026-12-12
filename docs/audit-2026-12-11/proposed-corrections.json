@@ -822,7 +822,7 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
-   "status": "needs Brent",
+   "status": "kept (Brent, Dec 11: Claude's recommendation)",
    "note": "Christmas brings two lonely travelers to the same inn. Their affair drives the drama.",
    "blind_check": {
     "verdict": "not in the blind sample"
@@ -1215,7 +1215,7 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
-   "status": "needs Brent",
+   "status": "kept (Brent, Dec 11: Claude's recommendation)",
    "note": "An injury three weeks before Christmas brings Wes to the ranch. His recovery and romance drive the story.",
    "blind_check": {
     "verdict": "cannot confirm",
@@ -1379,7 +1379,7 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
+   "status": "applied",
    "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies.",
    "blind_check": {
     "verdict": "not in the blind sample"
@@ -2194,7 +2194,7 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
-   "status": "needs Brent",
+   "status": "kept (Brent, Dec 11: Claude's recommendation)",
    "note": "Set just before the Christmas holidays as a glowing 11-year-old boy and his new neighbor investigate wisps of darkness draining light from their apartment building; Christmas is seasonal atmosphere rather than the central plot.",
    "blind_check": {
     "verdict": "not in the blind sample"
@@ -3156,7 +3156,7 @@
    "severity": "medium",
    "confidence": "high",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
+   "status": "applied",
    "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies.",
    "blind_check": {
     "verdict": "not in the blind sample"
@@ -3194,7 +3194,7 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
+   "status": "applied",
    "note": "Source order: our rating comes from licensed data and a lower-ranked source disagrees. Ties in with the open question on film ratings shown for TV movies.",
    "blind_check": {
     "verdict": "not in the blind sample"
@@ -3280,7 +3280,7 @@
    "severity": "medium",
    "confidence": "medium",
    "prevent": "F-15, rule R6: keep TMDB's release type and prefer the wide date; pin the fact in curation.json",
-   "status": "needs Brent",
+   "status": "held (Brent, Dec 11: Claude's recommendation)",
    "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Left as is: a one-week limited run, on Wikipedia's word alone, would also put it on the Theaters filter.",
    "blind_check": {
     "verdict": "not in the blind sample"
@@ -3318,7 +3318,7 @@
    "severity": "low",
    "confidence": "medium",
    "prevent": "F-18: hand-only tags need a review pass by rank; phase 5 adds a source to every override",
-   "status": "needs Brent",
+   "status": "held (Brent, Dec 11: Claude's recommendation)",
    "note": "Brent, Dec 11 2026: Wikipedia may override TMDB for a premiere date or network where it makes sense. Left as is: goes with C-080.",
    "blind_check": {
     "verdict": "not in the blind sample"
@@ -3997,7 +3997,7 @@
    "severity": "low",
    "confidence": "high",
    "prevent": "F-19, rule R9: hold back making-ofs and non-movies for review",
-   "status": "needs Brent",
+   "status": "applied",
    "note": "One of 12 non-movie titles in F-19; excluding is Brent's call (rule R9).",
    "blind_check": {
     "verdict": "not in the blind sample"

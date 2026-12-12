@@ -312,7 +312,8 @@
   1861780,
   67629,
   491174,
-  1799527
+  1799527,
+  1589280
  ],
  "exclude_why": {
   "_about": "Why each exclude is there: 'Title (year): reason'. Every exclude needs one; the hidden page /removed/ lists them all.",
@@ -354,7 +355,8 @@
   "1861780": "ABOT:A Christmas special film (2026): an amateur upload with no release information (Brent, Dec 8 2026: remove non-movies)",
   "67629": "Holiday Fire (2008): a fireplace video with holiday carols, not a movie (Brent, Dec 8 2026: remove non-movies)",
   "491174": "The Chrisley Knows Best Holiday Special (2017): an episode of the reality series, not a movie (Brent, Dec 8 2026: remove non-movies)",
-  "1799527": "Love on the Christmas List (2026): a duplicate TMDB entry for the same Lifetime movie as 1770388 (same title, network, Dec 19 premiere and plot; this one has no cast, director or IMDb id). Found in the Dec 9 2026 audit."
+  "1799527": "Love on the Christmas List (2026): a duplicate TMDB entry for the same Lifetime movie as 1770388 (same title, network, Dec 19 premiere and plot; this one has no cast, director or IMDb id). Found in the Dec 9 2026 audit.",
+  "1589280": "31 Minutes: One Hot Christmas | Making Of: a making-of featurette, not a movie (Dec 11 2026 audit, C-098; Brent approved Claude's recommendation Dec 11)"
  },
  "secretly_christmas": {
   "15749": "While She Was Out (2008): a thriller that happens on Christmas Eve, not about Christmas",
@@ -5855,6 +5857,21 @@
    },
    "source": "https://www.greatamericanfamily.com/2026/",
    "why": "Christmas Wrapped in Love: Great American Media's own 2026 lineup (read Dec 11 2026) gives the world premiere as Dec 17 on Great American Pure Flix and the TV premiere as Dec 19 (8p) on Great American Family. Brent, Dec 11 2026: show both dates, the first one as the premiere."
+  },
+  "299574": {
+   "certification": "TV-G",
+   "source": "https://www.rottentomatoes.com/m/one_starry_christmas",
+   "why": "One Starry Christmas (2014), TV movie: Rotten Tomatoes lists Rating TV-G; TMDB's US rating was the film rating G (Dec 11 2026 audit, C-032; found by Gemini (deep check 01); re-read by Claude Dec 11). Brent, Dec 11 2026: apply Claude's recommendations."
+  },
+  "249042": {
+   "certification": "TV-14",
+   "source": "https://www.rottentomatoes.com/m/all_i_want_for_christmas_2013",
+   "why": "All I Want for Christmas (2013), TV movie: Rotten Tomatoes lists Rating TV-14; TMDB's US rating was the film rating PG (Dec 11 2026 audit, C-077; found by ChatGPT and Gemini (deep check 01); re-read by Claude Dec 11). Brent, Dec 11 2026: apply Claude's recommendations."
+  },
+  "429743": {
+   "certification": "TV-PG",
+   "source": "https://www.rottentomatoes.com/m/christmas_with_the_andersons",
+   "why": "Christmas with the Andersons (2016), TV movie: Rotten Tomatoes lists Rating TV-PG; TMDB's US rating was the film rating PG (Dec 11 2026 audit, C-078; found by Gemini (deep check 01); re-read by Claude Dec 11). Brent, Dec 11 2026: apply Claude's recommendations."
   }
  },
  "aliases": {

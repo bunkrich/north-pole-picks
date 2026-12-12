@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import re
 import unicodedata
+from datetime import date
 from pathlib import Path
 
 US = "US"
@@ -151,6 +152,14 @@ RELEASE_HOW = {2: "theaters", 3: "theaters", 4: "streaming", 6: "tv"}
 EVENT_NOTE = re.compile(r"premiere|festival|limited|screening|one[- ]night|fathom|preview|re-?release|anniversary", re.I)
 
 
+# Rule R6's cap: a wide date more than about six months after the limited run is a re-release (Brent, Dec 11 2026).
+WIDE_GAP_DAYS = 183
+
+
+def _days_between(first: str, later: str) -> int:
+    return (date.fromisoformat(later) - date.fromisoformat(first)).days
+
+
 def _wide_date(us_releases: list[dict]) -> str | None:
     """The earliest wide US cinema date: TMDB type 3 with no event note. None when TMDB has none."""
     days = sorted((rel.get("release_date") or "")[:10] for rel in us_releases
@@ -170,7 +179,8 @@ def _premiere(details: dict) -> dict | None:
     A wide cinema release wins over an earlier limited run or event (rule R6, Dec 11 2026 audit, finding F-15:
     The Family Man showed its Dec 12 premiere night, not the Dec 22 opening). The earlier date is kept as
     "limited". Only when nothing reached TV or digital before the wide date (so the type never changes) and the
-    wide date is the same or the next year (a wide date years later is a re-release).
+    wide date is at most WIDE_GAP_DAYS after the limited one (later than that reads as a re-release, not the
+    opening: the Dec 11 refresh moved an unpublished 1966 film 417 days; Brent approved the six-month cap Dec 11).
     """
     best, digital, early = None, None, None
     us = [rel for country in details.get("release_dates", {}).get("results", [])
@@ -190,7 +200,7 @@ def _premiere(details: dict) -> dict | None:
             best = {"date": discs[0], "how": "video", "where": None}
     wide = _wide_date(us)
     if (best and best["how"] == "theaters" and wide and wide > best["date"] and (early is None or early > wide)
-            and int(wide[:4]) - int(best["date"][:4]) <= 1):   # years later is a re-release, not the opening
+            and _days_between(best["date"], wide) <= WIDE_GAP_DAYS):   # later is a re-release, not the opening
         best["limited"], best["date"] = best["date"], wide
     if best and best["how"] == "theaters" and digital and digital > best["date"]:
         best["digital"] = digital   # when a theatrical movie goes to rent/stream: it has left "in theaters only"
