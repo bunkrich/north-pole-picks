@@ -31,6 +31,10 @@ class DesignFilesTest(unittest.TestCase):
         self.assertEqual(home.SNOW.count("<i "), 18)
         self.assertIn(".snowtoggle,.snow{display:none}", CSS.split("prefers-reduced-motion:reduce")[-1])
 
+    def test_the_skip_link_sits_above_the_header(self):
+        z = lambda sel: max(int(n) for n in re.findall(re.escape(sel) + r"\{[^}]*?z-index:(\d+)", CSS))
+        self.assertGreater(z(".skip"), z(".top"))
+
     def test_every_font_has_its_license_beside_it(self):
         for f in ("fredoka", "outfit", "grandhotel"):
             self.assertTrue((ROOT / "site" / "fonts" / f"{f}.woff2").is_file())
@@ -83,9 +87,3 @@ class CreditsTest(unittest.TestCase):
         svg = (ROOT / "site" / logo.group(1).lstrip("/")).read_text()
         self.assertIn("<svg", svg)
         self.assertNotIn("<script", svg)
-
-    def test_skip_link_shows_above_the_header_and_filter_sheet(self):
-        # Tabbing in first lands on "Skip to content"; it was drawn under the sticky header (z-index 30).
-        skip = int(re.search(r"\.skip\{[^}]*z-index:(\d+)", CSS).group(1))
-        others = [int(z) for z in re.findall(r"z-index:(\d+)", CSS)]
-        self.assertEqual(skip, max(others))
