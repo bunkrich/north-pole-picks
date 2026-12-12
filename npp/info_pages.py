@@ -25,7 +25,7 @@ Not "is it great cinema", but "will you be glad you put it on". It's built from 
 <p>{audience_sources}, mapped onto 0–100. A TV movie with 40 votes averaging 8.9 shouldn't outrank <em>Home Alone</em>,
 so ratings are pulled toward the average Christmas movie until they have enough votes to stand on their own. It's the
 same idea IMDb uses for its Top 250:</p>
-<pre>adjusted = v/(v+m) × rating + m/(v+m) × average</pre>
+<pre tabindex="0">adjusted = v/(v+m) × rating + m/(v+m) × average</pre>
 <p>where <code>v</code> is the movie's vote count and <code>m</code> is {priors}.</p>
 <h2>2. Crowd (40%)</h2>
 <p>How many people have actually rated it, on a log scale: 1,000 ratings scores 0 and a million or more scores 100.
@@ -193,6 +193,7 @@ def games_page(movies: list[dict]) -> str:
 <section class="hero t-popcorn"><h1>🍻 Christmas movie drinking games</h1>
 <p>A simple set of rules for {len(movies)} Christmas favorites. Pick a movie, pour something festive, and play along.
 {GAME_NOTE}</p></section>
+<h2 class="vh">The games</h2>
 <div class="grid">{grid}</div>
 </main>"""
     return page("Christmas Movie Drinking Games · North Pole Picks",

@@ -94,6 +94,7 @@ def browse_page(movies: list[dict], *, path: str, hero: str, title: str, desc: s
 {finder(movies, placeholder=f"Search {len(main):,} {noun}")}
 {strip}
 <section class="wrap results" aria-label="Movies">
+  <h2 class="vh">The movies</h2>
   <div class="countrow"><p class="count" id="count" aria-live="polite">{len(main):,} movies</p>
   {f'<a class="jump" href="#secretly" data-track="jump-secretly">🎁 Secretly Christmas ({len(secret)}) ↓</a>' if secret else ""}
 </div>

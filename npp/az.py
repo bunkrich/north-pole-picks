@@ -56,7 +56,7 @@ def az_row(m: dict) -> str:
 
 def az_index_page(groups: dict[str, list[dict]], links: str = "") -> str:
     total = sum(len(v) for v in groups.values())
-    rows = "".join(f'<li><a href="/movies/{k}/">{AZ_LABEL(k)}</a> <span class="muted">{len(v):,} movies</span></li>'
+    rows = "".join(f'<li><a href="/movies/{k}/">{AZ_LABEL(k)}</a> <span class="muted">{len(v):,} movie{"" if len(v) == 1 else "s"}</span></li>'
                    for k, v in groups.items())
     body = f"""<main>
 <section class="hero wrap t-clapper">

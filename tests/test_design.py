@@ -71,3 +71,15 @@ class HeadingEmojiTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CreditsTest(unittest.TestCase):
+    def test_tmdb_logo_is_served_from_our_own_site(self):
+        # TMDB moved its logo files in 2026 and the old hotlink answered 403, so the credit showed a broken image.
+        html = layout.page("t", "d", "/about/", "<main></main>")
+        logo = re.search(r'<a class="tmdb"[^>]*><img\s+src="([^"]+)"', html)
+        self.assertIsNotNone(logo)
+        self.assertTrue(logo.group(1).startswith("/"), logo.group(1))
+        svg = (ROOT / "site" / logo.group(1).lstrip("/")).read_text()
+        self.assertIn("<svg", svg)
+        self.assertNotIn("<script", svg)

@@ -338,7 +338,7 @@ def page(title: str, desc: str, path: str, body: str, *, image: str | None = Non
   <a href="/movies/">Every movie, A–Z</a> · <a href="/new/">New this year</a> · <a href="/how-we-score/">How we score</a></p>
   <p><a href="/about/">About</a> · <a href="/about/#contact">Contact / report a problem</a> · <a href="/privacy/">Privacy</a></p>
   <p class="credits"><a class="tmdb" href="https://www.themoviedb.org" aria-label="The Movie Database (TMDB)"><img
-  src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg"
+  src="/tmdb.svg"
   width="120" height="16" alt="TMDB" loading="lazy"></a>
   Movie data and images from <a href="https://www.themoviedb.org">TMDB</a>. Streaming availability from
   <a href="https://www.justwatch.com">JustWatch</a>. Critics scores via <a href="https://www.wikidata.org">Wikidata</a>.
