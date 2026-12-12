@@ -94,14 +94,12 @@ class MotionAndPhoneTest(unittest.TestCase):
         # Brent, Dec 12: the hero plays when the page opens, then rests (WCAG 2.2.2). Only the opt-in snow loops,
         # and the logo's swing while a mouse hovers it.
         motion = re.search(r"@media\(prefers-reduced-motion:no-preference\)\{(.*?)\n\}", CSS, re.S).group(1)
-        # Since Dec 12 (Brent chose "gentle loop + pause"), the knit may loop only under html.motion, which ui.js sets
-        # only when it has added a pause switch to every knit panel. Without JavaScript it still plays once.
-        loops = [r for r in re.findall(r"[^{}]+\{[^}]*infinite[^}]*\}", motion)
-                 if not r.strip().startswith((".snow", "html.motion"))]
+        # No pause switch (Brent took it out, Dec 12), so nothing may loop: each run stops within about 5 seconds.
+        loops = [r for r in re.findall(r"[^{}]+\{[^}]*infinite[^}]*\}", motion) if not r.strip().startswith(".snow")]
         self.assertEqual(loops, [])
-        self.assertIn("html.motion.still", motion)          # the switch pauses every loop
-        ui = (ROOT / "site" / "ui.js").read_text()
-        self.assertLess(ui.index("motionbtn"), ui.index('root.classList.add("motion")'))
+        self.assertNotIn("motionbtn", CSS + (ROOT / "site" / "ui.js").read_text())
+        for secs in re.findall(r"animation:\w+ ([\d.]+)s", motion):
+            self.assertLessEqual(float(secs), 5, secs)
         self.assertNotIn('repeatCount="indefinite"', home.HERO_TOYS)
 
     def test_phone_hero_is_compact(self):
@@ -126,8 +124,12 @@ class FullBleedTest(unittest.TestCase):
         self.assertNotRegex(CSS.split("/* header: a frosted pill")[1].split("/* knit panels")[0], r"\.top\{[^}]*sticky")
         on = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap t-tv"><h1>X</h1></section></main>')
         off = layout.page("t", "d", "/x/", '<main class="wrap prose"><h1>X</h1></main>')
-        self.assertIn('<body class="overhero">', on)
-        self.assertIn("<body>", off)
+        self.assertIn('<html lang="en" class="overhero" style="background-color:#B3122B">', on)
+        self.assertIn('<meta name="theme-color" content="#B3122B">', on)   # the iPhone status bar wears the knit too
+        self.assertIn('<html lang="en">', off)
+        self.assertIn('<meta name="theme-color" content="#0F4A30">', off)
+        thanks = layout.page("t", "d", "/x/", '<main>\n<section class="hero wrap h-thanksgiving"><h1>X</h1></section></main>')
+        self.assertIn('content="#8A4B1E"', thanks)
 
     def test_menu_has_line_icons_and_folds_only_with_javascript(self):
         menu = layout.nav("/")

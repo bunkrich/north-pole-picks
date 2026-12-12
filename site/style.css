@@ -445,7 +445,7 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 @keyframes float{50%{transform:translateY(-9px) rotate(2.5deg)}}
 @keyframes swing{0%,100%{transform:rotate(5deg)}50%{transform:rotate(-5deg)}}
 @keyframes folds{from{transform:translateX(-20%)}to{transform:translateX(20%)}}
-@keyframes sway{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
+@keyframes sway{25%{transform:translateX(-24px)}75%{transform:translateX(24px)}}
 
 /* header: a frosted pill that scrolls away with the page (Brent, Dec 12: it doesn't need to stay). On a page that opens
    on a knit panel it floats over the panel, so the knit runs to the top of the screen. On phones the links fold into a menu */
@@ -498,7 +498,11 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 /* the small text sits on frosted glass, so the stitches behind it blur away (Brent, Dec 12) */
 .hero>p:not(.ask),.hero .hero-copy>p,.hero .glass{width:fit-content;padding:10px 15px;border-radius:18px;background:rgba(30,4,10,.3);-webkit-backdrop-filter:blur(9px) saturate(1.2);backdrop-filter:blur(9px) saturate(1.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.08)}
 .hero .glass{max-width:64ch;margin-top:12px}.hero .glass>p{margin:0;max-width:none}.hero .glass>p+p{margin-top:8px}
-.hero>p.small,.hero .tz-note{padding:8px 13px;border-radius:14px}
+.hero>p.small,.hero .tz-note{padding:8px 15px;border-radius:14px}
+/* Clubhouse Tonight's "invisible bubble" rule: a title over a frosted bubble starts where the bubble's words start,
+   and a label over a row of pills starts where the pill words start (Brent, Dec 12) */
+.hero h1{padding-left:15px}
+.hero legend.ask,.hero .ask{padding-left:19px}
 .hero .ask{color:var(--cream)}
 .hero.h-thanksgiving{--k:#8A4B1E}.hero.h-hanukkah{--k:#1F3157}   /* the other holidays get their own yarn */
 .hero+.grid{margin-top:28px}
@@ -656,8 +660,25 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 .f-cable{--fab:var(--f-cable);--k:#F4E9D2}.f-cord{--fab:var(--f-cord);--k:#DFA51F}.f-velvet{--fab:var(--f-velvet),var(--felt);--k:#5A1E3C}.f-quilt{--fab:var(--f-quilt);--k:#BFDDE4}
 .f-gingham{--fab:var(--f-gingham);--k:#0E7A3B}.f-tartan{--fab:var(--f-tartan)}.f-buffalo{--fab:var(--f-buffalo);--k:#C8102E}.f-fairisle{--fab:var(--knit),var(--f-fairisle);--k:#1F3157}
 
-/* movie page */
-.backdrop:not([style]){background:var(--knit),var(--knit-red)}
+/* movie page: a knit panel like every page's. The backdrop sits at its top, under the header and the status bar, and
+   fades into the red knit; the poster, title, score, buttons and story sit on the sweater, the ribbed hem below (Dec 12) */
+.hero.mvhero{padding:0 0 64px}
+.overhero main>.hero.mvhero:first-child{padding-top:0}
+.mvhero .backdrop{position:relative;z-index:-1;height:calc(env(safe-area-inset-top) + clamp(230px,62vw,320px));background:var(--bd,none) center 22%/cover;-webkit-mask-image:linear-gradient(#000 40%,rgba(0,0,0,.55) 68%,transparent);mask-image:linear-gradient(#000 40%,rgba(0,0,0,.55) 68%,transparent)}
+.mvhero .backdrop:not([style]){height:calc(env(safe-area-inset-top) + 150px);background:none}
+.mvhero .mv{margin-top:-96px}
+.mvhero .mv h1{padding:0}
+.mvhero .meta,.mvhero .tagline,.mvhero .muted,.mvhero .premiere{color:#FFE4D6}
+.mvhero .overview{width:auto;margin:16px 0 12px;padding:12px 16px;border-radius:18px;background:rgba(30,4,10,.3);-webkit-backdrop-filter:blur(9px) saturate(1.2);backdrop-filter:blur(9px) saturate(1.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.08)}
+.mvhero .mv-body>.muted{padding-left:16px}   /* the credits line up with the story's words above them */
+.mvhero .mv-body .acts .btn:first-child{--btn:var(--gold);--btn-edge:var(--gold-deep);color:#3A2600}   /* red on red would vanish */
+.mvhero .tags{padding-bottom:4px}
+.mvhero .btn.ghost{background:var(--pillow);outline-color:rgba(255,246,228,.4)}
+@media(min-width:720px){
+  .mvhero .backdrop{height:calc(env(safe-area-inset-top) + clamp(320px,30vw,470px))}
+  .mvhero .mv{margin-top:clamp(-170px,-13vw,-110px)}
+  .mvhero .mv-score .ratebox{padding:14px 20px}
+}
 .mv-art{position:relative;align-self:start;padding:6px;border-radius:22px;background:var(--felt),var(--pillow);background-color:var(--pillow);box-shadow:var(--puff)}
 .mv-art::after{content:"";position:absolute;inset:3px;border-radius:19px;border:1.5px dashed var(--line);pointer-events:none}
 .mv-art .poster{border-radius:16px;box-shadow:none}
@@ -712,7 +733,7 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 
 /* reading pages, forms, small parts */
 .prose{padding:30px 0 40px}
-.hero+.prose{margin-inline:var(--gx) auto;padding-top:18px}   /* under a knit panel the text lines up with the panel's words */
+.hero+.prose{margin-inline:calc(var(--gx) + 15px) auto;padding-top:18px}   /* under a knit panel the text lines up with the panel's words */
 .prose a{color:var(--accent)}
 .prose code,.prose pre{background:var(--ground-2)}
 .contact{padding:20px}
@@ -740,32 +761,20 @@ h1,h2,h3{font-family:var(--display);font-weight:650;text-wrap:balance}
 .snow i{position:absolute;top:-14px;width:8px;height:8px;border-radius:50%;background:#fff;opacity:.9}
 @keyframes fall{to{transform:translate3d(var(--dx,20px),760px,0)}}
 
-/* the pause switch (ui.js adds it when the motion loops): a frosted button on the panel's ribbed hem,
-   or beside "Let it snow" on the home page */
-.motionbtn{position:absolute;z-index:3;right:var(--gx);bottom:9px;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:44px;height:36px;padding:0 13px 0 11px;border:0;border-radius:99px;background:rgba(20,4,8,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:var(--cream);font:600 13px/1 var(--font);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.1);cursor:pointer;-webkit-tap-highlight-color:transparent}
-.motionbtn svg+svg,.motionbtn[aria-pressed=false] svg:first-child{display:none}.motionbtn[aria-pressed=false] svg+svg{display:block}
-.motionbtn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.hero-acts .motionbtn{position:static;height:44px;padding:0 16px 0 13px;background:rgba(0,0,0,.26);font-size:14.5px}
-.hero-acts .motionbtn span{display:inline}
-@media(prefers-reduced-motion:reduce){.motionbtn{display:none}}
-
-/* motion: without JavaScript the cloth moves for about 6 seconds when the page opens, then settles (WCAG 2.2.2 wants
-   motion longer than 5 seconds to stop or have a pause). With JavaScript (html.motion, set by ui.js once every knit panel
-   has its pause switch) it keeps moving gently: Brent chose "gentle loop + pause" on Dec 12. A panel out of sight rests.
-   The home Fair Isle band's ripple (home.py, #breeze) always plays once: that filter is heavy on phones, and it is only
-   on home, where the filter lives (a filter that isn't on the page would hide the band). Off for reduced motion. */
+/* motion: the knit moves for about 5 seconds when a page opens, then rests (WCAG 2.2.2: motion that runs longer than
+   5 seconds needs a pause control, and Brent didn't want one, Dec 12). With JavaScript (html.motion) ui.js plays it again
+   each time a panel scrolls back into view, and when it's tapped. The home Fair Isle ripple (home.py, #breeze) plays once,
+   only on home, where the filter lives (a filter that isn't on the page would hide the band). Only the snow, which the
+   visitor turns on, loops. All of it is off when the device asks for reduced motion. */
 @media(prefers-reduced-motion:no-preference){
-  .hero::before{animation:folds 6s ease-in-out both}
-  .hero-stage .o3{animation:float 5s ease-in-out}
-  .hero-stage .hs-santa{animation-duration:5.6s}.hero-stage .hs-star,.hero-stage .hs-cane{animation-duration:4.6s;animation-delay:.4s}
-  .hang{animation:swing 5s ease-in-out both}
+  .hero::before{animation:folds 5s ease-in-out both}
+  .hero-stage .o3{animation:float 4.6s ease-in-out}
+  .hero-stage .hs-santa{animation-duration:5s}.hero-stage .hs-star,.hero-stage .hs-cane{animation-duration:4.4s;animation-delay:.3s}
+  .hang{animation:swing 4.8s ease-in-out both}
+  .ontv .hero .fiband{animation:sway 5s ease-in-out}
   .home .fiband{filter:url(#breeze)}
   .snow i{animation:fall linear infinite}.snow.off i{animation-play-state:paused}
-  html.motion .hero::before{animation:folds 9s ease-in-out infinite alternate}
-  html.motion .hero-stage .o3,html.motion .hang{animation-iteration-count:infinite}
-  html.motion .ontv .hero .fiband{animation:sway 7s ease-in-out infinite alternate}
-  html.motion.still .hero::before,html.motion .hero.offscreen::before,html.motion.still .hero-stage .o3,html.motion .offscreen .hero-stage .o3,
-  html.motion.still .hang,html.motion .offscreen .hang,html.motion.still .ontv .hero .fiband,html.motion .ontv .offscreen .fiband{animation-play-state:paused}
+  html.motion .hero:not(.play)::before,html.motion .hero:not(.play) .hero-stage .o3,html.motion .hero:not(.play) .hang,html.motion .hero:not(.play) .fiband{animation-name:none}
 }
 @media(prefers-reduced-motion:reduce){
   .art,.btn,.cta,.pill,.tag,.tile,.tile .o3,.prow li a{transition:none}
