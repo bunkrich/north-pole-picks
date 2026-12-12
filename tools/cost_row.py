@@ -3,9 +3,11 @@
 Same columns and rules as Clubhouse Tonight's cost log (bravo-watch docs/v2/DECISIONS.md, D-10 / R-13):
 measured from the session's own transcript, never estimated; costs are API list prices, not Brent's bill.
 
-Reads the newest transcript under ~/.claude/projects (or --transcript PATH). Counts each API call once
-(streamed chunks share a message id). Prices come from the per-model table below; for a model not in the
-table it falls back to the harness's own running total (the transcript's latest "cost-state" record) and says so.
+Reads the newest transcript under ~/.claude/projects (or --transcript PATH) and its subagents' transcripts.
+Counts each API call once (streamed chunks share a message id). Prices come from the per-model table below; for
+a model not in the table it falls back to the harness's own running total (the transcript's latest "cost-state"
+record) and says so. Calls that no transcript shows (web searches, the harness's side calls) are taken from that
+checkpoint too: its cost per model minus what the transcripts priced up to it. Anything after it isn't counted.
 
 Usage:  python tools/cost_row.py --kind build --note "tag review"   (prints the row and appends it)
         python tools/cost_row.py --kind tagcheck --dry-run
@@ -58,29 +60,49 @@ def call_cost(model: str, new: int, out: int, reread: int, w1h: int, w5m: int) -
 
 def newest_transcript() -> Path:
     base = os.environ.get("CLAUDE_CONFIG_DIR") or os.path.expanduser("~/.claude")
-    files = glob.glob(os.path.join(base, "projects", "*", "*.jsonl"))
+    here = "".join(ch if ch.isalnum() else "-" for ch in str(ROOT))   # the harness's folder name for this repo
+    files = (glob.glob(os.path.join(base, "projects", glob.escape(here), "*.jsonl"))
+             or glob.glob(os.path.join(base, "projects", "*", "*.jsonl")))   # sessions started elsewhere
     if not files:
         raise SystemExit("no session transcript found")
     return Path(max(files, key=os.path.getmtime))
 
 
-def measure(path: Path) -> dict:
-    calls: dict[str, tuple[str, dict]] = {}
-    times, cost_state, session = [], None, path.stem
+def read_calls(path: Path, calls: dict, times: list | None = None) -> dict | None:
+    """Add the transcript's API calls to `calls` (id -> (model, usage, timestamp)); return its latest
+    cost-state record, with "_at" set to the newest timestamp written before it."""
+    cost_state, last_ts = None, ""
     for line in path.open(encoding="utf-8"):
         try:
             d = json.loads(line)
         except ValueError:
             continue
         if d.get("timestamp"):
-            times.append(d["timestamp"])
+            last_ts = max(last_ts, d["timestamp"])
+            if times is not None:
+                times.append(d["timestamp"])
         if d.get("type") == "cost-state":
-            cost_state = d
+            cost_state = d | {"_at": last_ts}
         m = d.get("message")
         if d.get("type") == "assistant" and isinstance(m, dict) and m.get("usage"):
-            calls[m.get("id") or d.get("uuid")] = (m.get("model") or "unknown", m["usage"])
+            calls[m.get("id") or d.get("uuid")] = (m.get("model") or "unknown", m["usage"], d.get("timestamp") or "")
+    return cost_state
+
+
+def measure(path: Path) -> dict:
+    """Every API call in the session's transcript and its subagents' transcripts (<session>/subagents/*.jsonl),
+    each priced on its own. Calls no transcript shows (web searches, the harness's own side calls) come from
+    the harness's latest cost-state checkpoint: its cost per model minus what the transcripts priced up to it."""
+    calls: dict[str, tuple[str, dict, str]] = {}
+    times: list[str] = []
+    session = path.stem
+    cost_state = read_calls(path, calls, times)
+    subagents = sorted(path.with_suffix("").glob("subagents/*.jsonl"))
+    for sub in subagents:
+        read_calls(sub, calls)
     per: dict[str, dict] = {}
-    for model, u in calls.values():
+    upto: dict[str, float] = {}   # cost of each model's calls made by the checkpoint
+    for model, u, ts in calls.values():
         t = per.setdefault(model, {"steps": 0, "new": 0, "reread": 0, "w1h": 0, "w5m": 0, "out": 0, "cost": 0.0})
         cc = u.get("cache_creation") or {}
         written = u.get("cache_creation_input_tokens") or 0
@@ -90,20 +112,38 @@ def measure(path: Path) -> dict:
         for k, v in c.items():
             t[k] += v
         t["steps"] += 1
-        price = call_cost(model, c["new"], c["out"], c["reread"], c["w1h"], c["w5m"])   # per call: long prompts
-        t["cost"] += price or 0.0
+        price = call_cost(model, c["new"], c["out"], c["reread"], c["w1h"], c["w5m"]) or 0.0   # per call: long prompts
+        t["cost"] += price
+        if cost_state and ts and ts <= cost_state["_at"]:
+            upto[model] = upto.get(model, 0.0) + price
     notes, costs = [], {}
+    if subagents:
+        notes.append(f"includes {len(subagents)} subagent transcript(s)")
+    harness = (cost_state or {}).get("modelUsage") or {}
     for model, t in per.items():
         if model in PRICES:
             costs[model] = t["cost"]
-        elif cost_state and model in (cost_state.get("modelUsage") or {}):
-            costs[model] = cost_state["modelUsage"][model].get("costUSD") or 0.0
+        elif model in harness:
+            costs[model] = harness[model].get("costUSD") or 0.0
             notes.append(f"{model} priced from the harness total at its last checkpoint")
         else:
             notes.append(f"{model}: no price known, cost left out")
+    side = {}
+    for model, h in harness.items():
+        if model in per and model not in PRICES:
+            continue   # already taken whole from the harness above
+        extra = (h.get("costUSD") or 0.0) - upto.get(model, 0.0)
+        if extra > 0.005:   # under half a cent is rounding, not a call
+            side[model] = extra
+            costs[model] = costs.get(model, 0.0) + extra
+    if side:
+        searches = sum(h.get("webSearchRequests") or 0 for h in harness.values())
+        notes.append("calls no transcript shows, from the harness checkpoint: "
+                     + ", ".join(f"{m} ${c:.2f}" for m, c in sorted(side.items()))
+                     + (f" ({searches} web searches)" if searches else ""))
     if cost_state:
         t = cost_state.get("totalCostUSD")
-        if t is not None:   # written now and then, so it can trail the transcript; it also counts side calls
+        if t is not None:   # written now and then, so it can trail the transcript
             notes.append(f"harness total at its last checkpoint ${t:.2f}")
     ts = sorted(times)
     minutes = ""
@@ -125,7 +165,7 @@ def row(kind: str, note: str, path: Path) -> dict:
         "date": day.astimezone(ZoneInfo("America/New_York")).date().isoformat(),
         "kind": kind,
         "minutes": r["minutes"],
-        "model": "+".join(sorted(per)) or "unknown",
+        "model": "+".join(sorted(set(per) | set(costs))) or "unknown",
         "steps": total("steps"),
         "tokens_new": total("new"),
         "tokens_reread": total("reread"),
