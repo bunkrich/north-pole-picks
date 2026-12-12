@@ -28,6 +28,37 @@ class CostRow(unittest.TestCase):
         self.assertEqual(r["cost_usd_list"], "1.02")
         self.assertEqual(list(r), cost_row.COLUMNS)
 
+    def test_prices_sonnet(self):
+        # The Dec 11, 2026 tag check's tokens (PR #49), logged then with no Sonnet price: now $0.62, not 0.00.
+        u = {"input_tokens": 40, "output_tokens": 8290, "cache_read_input_tokens": 2_211_182,
+             "cache_creation_input_tokens": 78_432, "cache_creation": {"ephemeral_1h_input_tokens": 78_432,
+                                                                       "ephemeral_5m_input_tokens": 0}}
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "sess.jsonl"
+            p.write_text(line(type="assistant", timestamp="2026-12-11T12:00:00Z",
+                              message={"id": "m1", "model": "claude-sonnet-5-5", "usage": u}))
+            r = cost_row.row("tagcheck", "", p)
+        # 40*2 + 8290*10 + 2,211,182*0.10 + 78,432*4 = 617,826.2 per million
+        self.assertEqual((r["cost_usd_list"], r["cost_by_model"]), ("0.62", "claude-sonnet-5-5 0.62"))
+        self.assertNotIn("no price known", r["note"])
+
+    def test_haiku_long_prompt_is_priced_per_call(self):
+        # Rows from the harness's own costUSD (Dec 12, 2026): 99,172 tokens in + 608 out = $0.0102212 (flat),
+        # 100,033 in + 348 out = $0.0508865 (5x), 2 in + 15,832 re-read + 534,494 written (1h) + 106 out = $0.5355516.
+        self.assertAlmostEqual(cost_row.call_cost("claude-haiku-5-5", 99_172, 608, 0, 0, 0), 0.0102212, places=10)
+        self.assertAlmostEqual(cost_row.call_cost("claude-haiku-5-5", 100_033, 348, 0, 0, 0), 0.0508865, places=10)
+        self.assertAlmostEqual(cost_row.call_cost("claude-haiku-5-5", 2, 106, 15_832, 534_494, 0), 0.5355516, places=10)
+        # Sonnet has no long-prompt price: 226,654 in + 213 out = $0.455438.
+        self.assertAlmostEqual(cost_row.call_cost("claude-sonnet-5-5", 226_654, 213, 0, 0, 0), 0.455438, places=10)
+        self.assertIsNone(cost_row.call_cost("claude-unknown", 1, 1, 1, 1, 1))
+        call = lambda i, n: line(type="assistant", timestamp="2026-12-12T01:00:00Z",
+                                 message={"id": i, "model": "claude-haiku-5-5",
+                                          "usage": {"input_tokens": n, "output_tokens": 0}})
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "sess.jsonl"
+            p.write_text(call("a", 60_000) + call("b", 60_000))   # two short calls: flat, though 120k together
+            self.assertEqual(cost_row.row("build", "", p)["cost_usd_list"], "0.01")
+
 
 if __name__ == "__main__":
     unittest.main()
